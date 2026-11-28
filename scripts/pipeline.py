@@ -140,6 +140,7 @@ def suspect_email(email, website="", verify=""):
     domain is not the org's own, or an address the desk flagged risky (re-approved by the user). Offline check, no network."""
     em = str(email or "").lower().strip()
     if verify == "risky": return 1
+    if verify == "ok_on_site": return 0          # webmail printed on the org's own official site: acceptable
     if WEBMAIL.search(em): return 1
     return 0
 def hire_score(name, typ, rel, email, website, careers, wa_rank=0):

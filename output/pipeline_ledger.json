@@ -1634,7 +1634,7 @@
   "date": "2026-11-27",
   "run": "2026-11-27_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 41,
   "name": "Oryx International School",
@@ -1645,7 +1645,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-11-28"
  },
  {
   "date": "2026-11-27",
@@ -3165,6 +3166,24 @@
   "email": "qamsheireb@qf.org.qa",
   "phone": "",
   "subject": "Application | Learning Support / Inclusion | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-11-28"
+ },
+ {
+  "date": "2026-11-28",
+  "run": "2026-11-26-2215-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": 16,
+  "name": "American Academy School",
+  "email": "admission@americanacademy.sch.qa",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

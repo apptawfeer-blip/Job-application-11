@@ -135,6 +135,13 @@ SPECIAL = re.compile(r"autis|special (?:needs|education|ed\b)|needs\b|learning (
                      r"توحد|ذوي الاحتياجات|تربية خاصة|التربية الخاصة|تأهيل|إعاقة|اعاقة|نطق|سمع|صم|مكفوف|صعوبات|دمج|الهمم", re.I)
 def _domain(u):
     m = re.search(r"(?:https?://)?(?:www\.)?([^/\s]+)", str(u or "")); return (m.group(1).lower() if m else "")
+def suspect_email(email, website="", verify=""):
+    """user 28/11: doubtful addresses go LAST (after every clean one). Doubtful = free webmail (gmail/yahoo/hotmail...) whose
+    domain is not the org's own, or an address the desk flagged risky (re-approved by the user). Offline check, no network."""
+    em = str(email or "").lower().strip()
+    if verify == "risky": return 1
+    if WEBMAIL.search(em): return 1
+    return 0
 def hire_score(name, typ, rel, email, website, careers, wa_rank=0):
     """Lower = more likely to hire. Order: org kind, relevance, careers page, email quality, website, whatsapp."""
     rel_r = 0 if rel == "عالية" else 1 if rel == "متوسطة" else 2
@@ -160,7 +167,7 @@ def select(a):
     L = load_ledger(); taken = contacted_keys(L)
     lw = load_workbook(log_tool.LOG)["Applications"] if os.path.exists(log_tool.LOG) else None
     countries = a.countries.split(",") if a.countries else COUNTRIES
-    pools = {}
+    pools = {}; tail = {}
     for c in countries:
         ws = load_workbook(targets_tool.path(c), read_only=True)["الجهات"]; pool = []
         for r, row in enumerate(ws.iter_rows(min_row=2, values_only=True), start=2):
@@ -183,16 +190,20 @@ def select(a):
             pool.append((score, r, {"country": c, "row": r, "name": name, "type": typ, "email": email if a.channel == "email" else "",
                                      "whatsapp": contact if a.channel == "whatsapp" else "", "phone": phone, "city": row[7],
                                      "website": row[8], "careers": row[9] or "", "source": row[10], "lang": lang_for(name, typ, row[8]), "cv": row[12], "relevance": rel}))
-        pool.sort(key=lambda x: (x[0], x[1])); pools[c] = [p[2] for p in pool]
+        pool.sort(key=lambda x: (x[0], x[1]))
+        # user 28/11: doubtful emails last: clean addresses from every country first, then the doubtful ones
+        pools[c] = [p[2] for p in pool if not suspect_email(p[2].get("email"))]
+        tail.setdefault(c, []).extend(p[2] for p in pool if suspect_email(p[2].get("email")))
     # weighted spread across countries (smooth weighted round-robin); user priority: Qatar ~50%
     W = POLICY.get("country_weights", {})
     w = {c: float(W.get(c, 1)) for c in countries}; cur = {c: 0.0 for c in countries}; picked = []
-    while len(picked) < a.count and any(pools.values()):
-        live = [c for c in countries if pools.get(c)]
-        tot = sum(w[c] for c in live)
-        for c in live: cur[c] += w[c]
-        c = max(live, key=lambda x: cur[x]); cur[c] -= tot
-        picked.append(pools[c].pop(0))
+    for phase in (pools, tail):          # phase 1 clean emails, phase 2 doubtful (only when clean ones run out)
+        while len(picked) < a.count and any(phase.values()):
+            live = [c for c in countries if phase.get(c)]
+            tot = sum(w[c] for c in live)
+            for c in live: cur[c] += w[c]
+            c = max(live, key=lambda x: cur[x]); cur[c] -= tot
+            picked.append(phase[c].pop(0))
     # user priority 26/11: country first (Qatar first), then hiring likelihood within each country
     order = {c: i for i, c in enumerate(sorted(countries, key=lambda c: -w[c]))}
     picked.sort(key=lambda p: order[p["country"]])
@@ -693,7 +704,7 @@ def send_plan(a):
     # the daily cap covers every email sent today, including ones sent outside the desk (other sessions, careers emails): use the ledger too
     led = sum(1 for e in load_ledger() if e.get("channel") == "email" and e.get("status") in ("sent", "bounced", "replied") and str(e.get("sent_date", ""))[:10] == t)
     sent_today = max(sent_today, led)
-    approved = sorted([d for d in docs if d.get("status") == "approved"], key=lambda d: (0 if d.get("priority") else 1, str(d.get("approved_at", "")), d.get("n", 0)))
+    approved = sorted([d for d in docs if d.get("status") == "approved"], key=lambda d: (0 if d.get("priority") else 1, suspect_email(d.get("to"), verify=d.get("verify", "")), str(d.get("approved_at", "")), d.get("n", 0)))  # doubtful last (user 28/11)
     remaining = max(0, daily_max - sent_today); runs_left = max(1, 24 - now.hour)
     per_run = 2 if daily_max <= 48 else 3   # 50+/day needs up to 3 per hourly round (still 2-5 min apart)
     # spread the day's quota evenly until the last round (user 27/11): send round(remaining / rounds left), halves rounded down,

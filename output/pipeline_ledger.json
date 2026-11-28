@@ -1256,7 +1256,7 @@
   "date": "2026-11-26",
   "run": "2026-11-26_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 570,
   "name": "الثقة لذوي الاحتياجات الخاصة-Trust Center",
@@ -1267,7 +1267,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-11-28"
  },
  {
   "date": "2026-11-26",
@@ -3145,6 +3146,24 @@
   "email": "fds@nobleqatar.com",
   "phone": "",
   "subject": "Application | Learning Support / Special Education Teacher | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-11-28"
+ },
+ {
+  "date": "2026-11-28",
+  "run": "2026-11-26-1750-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": 73,
+  "name": "Qatar Academy Msheireb",
+  "email": "qamsheireb@qf.org.qa",
+  "phone": "",
+  "subject": "Application | Learning Support / Inclusion | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

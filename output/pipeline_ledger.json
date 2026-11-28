@@ -3097,5 +3097,41 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-11-28"
+ },
+ {
+  "date": "2026-11-28",
+  "run": "2026-11-26-1130-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": 168,
+  "name": "DPS Modern Indian School",
+  "email": "hr@dpsmisdoha.com",
+  "phone": "",
+  "subject": "Application | Special Education Teacher, DPS-MIS | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-11-28"
+ },
+ {
+  "date": "2026-11-28",
+  "run": "2026-11-26-1130-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": 775,
+  "name": "Ebla International Primary School",
+  "email": "info@eis.qa",
+  "phone": "",
+  "subject": "طلب توظيف | معلم تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-11-28"
  }
 ]

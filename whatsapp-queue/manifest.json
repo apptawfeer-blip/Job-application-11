@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "طابور واتساب",
+  "version": "1.0.0",
+  "description": "طابور إرسال رسائل واتساب ويب تلقائياً من رقمك، مع فواصل زمنية وحدود بالساعة واليوم.",
+  "permissions": ["storage", "alarms", "tabs"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "طابور واتساب" },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

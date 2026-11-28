@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 00:02",
+ "generated": "2026-11-29 01:00",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 0,
-  "email_sent": 1,
+  "email_sent": 2,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 1,
+  "email_sent": 2,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 69,
+  "drafted": 68,
   "queued": 10,
-  "sent": 92,
+  "sent": 93,
   "replied": 1,
   "bounced": 7
  },
@@ -102,13 +102,13 @@
   {
    "date": "2026-11-29",
    "email_prepared": 0,
-   "email_sent": 1,
+   "email_sent": 2,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 69,
+  "drafts_waiting_send": 68,
   "whatsapp_ready": 10,
   "replies": [
    {

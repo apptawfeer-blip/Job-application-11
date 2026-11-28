@@ -31,7 +31,8 @@
   "subject_ar": "",
   "to": "aamalqatar@gmail.com",
   "type": "مركز تربية خاصة",
+  "verify": "ok_on_site",
   "view_url": "",
-  "warn": "",
+  "warn": "الإيميل aamalqatar@gmail.com منشور في موقع المركز الرسمي (aamal-qa.com/contact)، فهو مقبول رغم أنه gmail.",
   "website": "https://aamal-qa.com/"
 }

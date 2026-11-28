@@ -1706,7 +1706,7 @@
   "date": "2026-11-27",
   "run": "2026-11-27_0745_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Qatar",
   "row": 36,
   "name": "Al Khor International School",
@@ -1718,13 +1718,15 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-11-29"
+  "sent_date": "2026-11-29",
+  "reply_date": "2026-11-28",
+  "reply_subject": "Automatic reply: Application | Inclusion and Learning Support, AKIS | Amer AlSaaideh"
  },
  {
   "date": "2026-11-27",
   "run": "2026-11-27_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 174,
   "name": "Qatar International School - Doha",
@@ -1735,7 +1737,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-11-29"
  },
  {
   "date": "2026-11-27",

@@ -1888,7 +1888,7 @@
   "date": "2026-11-27",
   "run": "2026-11-27_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 157,
   "name": "Cambridge School Doha - Qatar",
@@ -1899,7 +1899,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-11-29"
  },
  {
   "date": "2026-11-27",
@@ -2597,7 +2598,7 @@
   "date": "2026-11-28",
   "run": "2026-11-26-1030-email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Qatar",
   "row": 679,
   "name": "Lycee Bonaparte School",
@@ -2609,7 +2610,9 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 0,
-  "sent_date": "2026-11-28"
+  "sent_date": "2026-11-28",
+  "reply_date": "2026-11-29",
+  "reply_subject": "RE: Application | Special Education Teacher, Lycée Bonaparte | Amer AlSaaideh"
  },
  {
   "date": "2026-11-28",

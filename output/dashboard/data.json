@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 09:59",
+ "generated": "2026-11-29 10:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,19 +14,19 @@
  },
  "today": {
   "email_drafted": 29,
-  "email_sent": 11,
+  "email_sent": 12,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 11,
+  "email_sent": 12,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 88,
+  "drafted": 87,
   "queued": 10,
   "sent": 101,
-  "replied": 2,
+  "replied": 3,
   "bounced": 7
  },
  "remaining": {
@@ -102,13 +102,13 @@
   {
    "date": "2026-11-29",
    "email_prepared": 29,
-   "email_sent": 11,
+   "email_sent": 12,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 88,
+  "drafts_waiting_send": 87,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -151,6 +151,26 @@
     "sent_date": "2026-11-29",
     "reply_date": "2026-11-28",
     "reply_subject": "Automatic reply: Application | Inclusion and Learning Support, AKIS | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-11-28",
+    "run": "2026-11-26-1030-email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Qatar",
+    "row": 679,
+    "name": "Lycee Bonaparte School",
+    "email": "secretariat@lycee-bonaparte.fr",
+    "phone": "",
+    "subject": "Application | Special Education Teacher, Lycée Bonaparte | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 0,
+    "sent_date": "2026-11-28",
+    "reply_date": "2026-11-29",
+    "reply_subject": "RE: Application | Special Education Teacher, Lycée Bonaparte | Amer AlSaaideh"
    }
   ]
  },

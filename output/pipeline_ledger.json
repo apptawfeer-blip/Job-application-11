@@ -1998,7 +1998,7 @@
   "date": "2026-11-27",
   "run": "2026-11-27_0745_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Saudi",
   "row": 54,
   "name": "American International School-Riyadh",
@@ -2010,13 +2010,15 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-11-29"
+  "sent_date": "2026-11-29",
+  "reply_date": "2026-11-29",
+  "reply_subject": "Re: Application | Learning Support Teacher, AIS-R | Amer AlSaaideh"
  },
  {
   "date": "2026-11-27",
   "run": "2026-11-27_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 3314,
   "name": "إثراء السلوك – البرشاء",
@@ -2027,7 +2029,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-11-29"
  },
  {
   "date": "2026-11-27",

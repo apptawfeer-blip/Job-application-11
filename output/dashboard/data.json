@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 16:04",
+ "generated": "2026-11-29 17:01",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,19 +14,19 @@
  },
  "today": {
   "email_drafted": 29,
-  "email_sent": 18,
+  "email_sent": 19,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 18,
+  "email_sent": 19,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 81,
+  "drafted": 80,
   "queued": 10,
   "sent": 106,
-  "replied": 4,
+  "replied": 5,
   "bounced": 7
  },
  "remaining": {
@@ -41,8 +41,8 @@
    "whatsapp_ready": 285
   },
   "Saudi": {
-   "remaining": 4441,
-   "email_ready": 415,
+   "remaining": 4439,
+   "email_ready": 414,
    "whatsapp_ready": 540
   },
   "UAE": {
@@ -102,13 +102,13 @@
   {
    "date": "2026-11-29",
    "email_prepared": 29,
-   "email_sent": 18,
+   "email_sent": 19,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 81,
+  "drafts_waiting_send": 80,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -171,6 +171,26 @@
     "sent_date": "2026-11-29",
     "reply_date": "2026-11-28",
     "reply_subject": "Automatic reply: Application | Inclusion and Learning Support, AKIS | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-11-27",
+    "run": "2026-11-27_0745_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Saudi",
+    "row": 54,
+    "name": "American International School-Riyadh",
+    "email": "join_us@aisr.org",
+    "phone": "+966114597500",
+    "subject": "Application | Learning Support Teacher, AIS-R | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-11-29",
+    "reply_date": "2026-11-29",
+    "reply_subject": "Re: Application | Learning Support Teacher, AIS-R | Amer AlSaaideh"
    },
    {
     "date": "2026-11-28",

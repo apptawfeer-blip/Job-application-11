@@ -2742,7 +2742,7 @@
   "date": "2026-11-28",
   "run": "2026-11-28_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 612,
   "name": "Brilliant Indian International School",
@@ -2753,13 +2753,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-11-29"
  },
  {
   "date": "2026-11-28",
   "run": "2026-11-28_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 11,
   "name": "Nord Anglia International School Al Khor",
@@ -2770,7 +2771,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-11-30"
  },
  {
   "date": "2026-11-28",

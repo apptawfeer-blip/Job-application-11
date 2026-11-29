@@ -137,6 +137,7 @@ python3 scripts/pipeline.py wa-queue --run <run>
 1. `python3 scripts/pipeline.py reply-query --dir output/runs/_sync/desk` ← يطبع استعلام Gmail للردود من الجهات التي أُرسل لها (الإيميل نفسه، أو نطاق الجهة إن لم يكن بريداً عاماً)، ويستبعد إشعارات الارتداد.
 2. `mcp__Gmail__search_threads` بالاستعلام (`THREAD_VIEW_SUMMARY`)، ولكل محادثة جديدة `mcp__Gmail__get_thread` لقراءة نص الرد (رسائل الجهة فقط، لا رسائلنا). إشعار Undeliverable/postmaster = **ارتداد** لا رد ← عالجه كارتداد.
 3. اكتب `output/runs/_sync/replies_found.json` = `[{thread_id, message_id, from, date, subject, text}]` ← `python3 scripts/pipeline.py replies-export --dir output/runs/_sync/desk --file output/runs/_sync/replies_found.json` (يطابق الرد مع الرسالة المرسلة، ويحدّث الدفتر وملف الدولة وسجل الإرسال "Replied").
+4. **ردود تطلب التقديم عبر الموقع (بطلب المستخدم 29/11):** `replies-export` يكتشف الردود التي تحيل لموقع/منصة (TES، بوابة، صفحة وظائف، "لا وظائف الآن، تابع الصفحة") ويكتب `output/desk/replies/_careers_index.json` ← `ArtifactData batch set` على collection `careers` (الحقل `from_reply: true`) فتظهر في قسم "ردود تطلب التقديم عبر الموقع" بالمكتب. أضف `web_note` بالعربية (ما المطلوب بالضبط) ورابط المنصة إن ذُكر.
 4. `ArtifactData batch` على collection `replies` بالمكتب من `output/desk/replies/_index.json` (`set` للجديد فقط؛ لا تعيد كتابة رد موجود حتى لا يضيع "قرأته")، ثم `update queue/<queue_id> {replied: true}`.
 5. **أي رد جديد = أولوية:** أخبر المستخدم فوراً بسطر: اسم الجهة + ملخص الرد بكلمات قليلة. لا ترد نيابة عنه أبداً (الرد والتحويل محظوران).
 

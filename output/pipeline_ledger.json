@@ -1562,7 +1562,7 @@
   "date": "2026-11-26",
   "run": "2026-11-26_0755_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Kuwait",
   "row": 2,
   "name": "The British School of Kuwait",
@@ -1574,7 +1574,9 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-11-27"
+  "sent_date": "2026-11-27",
+  "reply_date": "2026-11-27",
+  "reply_subject": "Re: Application | Learning Support Teacher, BSK | Amer AlSaaideh"
  },
  {
   "date": "2026-11-26",

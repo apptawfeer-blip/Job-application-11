@@ -976,6 +976,27 @@ def replies_export(a):
         fp = os.path.join(out_dir, did + ".json"); json.dump(doc, open(fp, "w", encoding="utf-8"), ensure_ascii=False)
         idx.append({"doc_id": did, "file_path": fp, "queue_id": d["_id"]}); matched.append({"from": d.get("to"), "date": doc["date"], "subject": doc["subject"]})
     json.dump(idx, open(os.path.join(out_dir, "_index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # user 29/11: replies that send us to a web page / portal (TES, careers page, "apply online", "no vacancies, check our page")
+    # become a careers doc with from_reply=true -> own section "ردود تطلب التقديم عبر الموقع" in the desk
+    WEB = re.compile(r"\bTES\b|portal|careers? page|job openings|apply (?:online|through|via)|submitted through|website|work at|"
+                     r"عبر الموقع|المنصة|البوابة|رابط التقديم|صفحة الوظائف", re.I)
+    cdir = os.path.join(DESK, "careers"); os.makedirs(cdir, exist_ok=True); cidx = []
+    for r in found:
+        fr = log_tool.norm_email(re.sub(r".*<([^>]+)>.*", r"\1", str(r.get("from", ""))))
+        d = sent.get(fr) or sent.get("@" + fr.split("@")[-1]); txt = str(r.get("text", ""))
+        if not d or not WEB.search(txt): continue
+        urls = [u.rstrip(".,)>") for u in re.findall(r"https?://[^\s<>\"]+", txt) if "linkedin" not in u and "google.com/url" not in u]
+        url = re.sub(r"[?&]utm_[^&]*", "", urls[0]) if urls else (d.get("careers_url") or d.get("website") or "")
+        cid = "reply-" + d["_id"]
+        doc = {"country": d.get("country"), "name": d.get("name"), "type": d.get("type", ""), "city": d.get("city", ""),
+               "url": url, "website": d.get("website", ""), "email": d.get("to", ""), "lang": d.get("lang", ""),
+               "cv_url": d.get("cv_url", ""), "send_name": d.get("send_name", ""), "note": d.get("body", ""),
+               "from_reply": True, "reply_date": str(r.get("date", ""))[:10], "reply_from": r.get("from"),
+               "reply_text": txt[:1500], "reply_id": "r-" + str(r.get("message_id") or r.get("thread_id")), "rank": 0}
+        fp = os.path.join(cdir, cid + ".json"); json.dump(doc, open(fp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        cidx.append({"doc_id": cid, "file_path": fp})
+    json.dump(cidx, open(os.path.join(out_dir, "_careers_index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if cidx: print("replies needing web application:", len(cidx), "-> output/desk/replies/_careers_index.json")
     # logs: ledger + country file + applications_log status "Replied"
     if matched:
         mf = os.path.join(out_dir, "_matched.json"); json.dump(matched, open(mf, "w", encoding="utf-8"), ensure_ascii=False)

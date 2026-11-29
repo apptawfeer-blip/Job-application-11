@@ -183,6 +183,12 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     <div class="replies" id="repList"><p class="muted">لا توجد ردود بعد. الردود تحتاج عادة من أيام إلى أسابيع، وستظهر هنا فور وصولها.</p></div>
   </section>
 
+  <section class="panel" id="replyWebPanel">
+    <div class="meta"><h2>ردود تطلب التقديم عبر الموقع</h2><span class="st st-approved" id="rwCount">0</span></div>
+    <p class="muted">جهات ردّت على إيميلك وطلبت التقديم عبر موقعها أو منصة مثل TES، أو قالت إنه لا وظائف الآن وطلبت متابعة صفحة الوظائف. افتح الرابط وقدّم، ثم اضغط "قدّمت عبر الموقع".</p>
+    <div class="replies" id="rwList"><p class="muted">لا توجد ردود من هذا النوع.</p></div>
+  </section>
+
   <section class="panel" id="needPanel">
     <div class="meta"><h2>تحتاجك أنت</h2><span class="st st-approved" id="needCount">0</span></div>
     <p class="muted">صفحات توظيف لم أستطع إكمالها لأنها تطلب شيئاً لا أملكه أو لا أفعله نيابة عنك: صورة الجواز، بيانات شخصية غير موجودة في السيرة، إنشاء حساب، أو "لست روبوتاً". كل جهة معها ما ينقصها بالضبط. ارجع لها متى شئت، وبعد التقديم اضغط "قدّمت عبر الموقع".</p>
@@ -541,7 +547,32 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       S.careers_all = cs;
       renderJobs(cs.filter((c) => c.priority), db);
       const needs = cs.filter((c) => c.needs && !c.applied); renderNeeds(needs, db);
-      const list = $("carList"); S.careers = cs.filter((c) => !(c.needs && !c.applied)); $("carCount").textContent = S.careers.length;
+      // user 29/11: replies that ask to apply via a website/portal get their own section
+      const rw = cs.filter((c) => c.from_reply); $("rwCount").textContent = rw.filter((c) => !c.applied).length;
+      const rl = $("rwList"); rl.replaceChildren();
+      if (!rw.length) rl.innerHTML = '<p class="muted">لا توجد ردود من هذا النوع.</p>';
+      rw.forEach((c) => {
+        const box = document.createElement("div"); box.className = "reply" + (c.applied ? "" : " new"); if (c.applied) box.style.opacity = ".75";
+        const h = document.createElement("div"); h.className = "rh";
+        const t = document.createElement("b"); t.textContent = `${c.name} · ${COUNTRY[c.country] || c.country || ""}`;
+        const st = document.createElement("span"); st.className = "muted"; st.textContent = "ردّت " + String(c.reply_date || "").replace(/^(\d{4})-(\d\d)-(\d\d)$/, "$3/$2");
+        h.append(t, st); box.append(h);
+        if (c.web_note) { const wn = document.createElement("div"); wn.textContent = c.web_note; box.append(wn); }
+        if (c.reply_text) { const q = document.createElement("div"); q.className = "muted"; q.style.whiteSpace = "pre-wrap"; q.textContent = c.reply_text.slice(0, 400); box.append(q); }
+        const act = document.createElement("div"); act.className = "actions";
+        if (/^https?:\/\//.test(c.url || "")) { const a = document.createElement("a"); a.href = c.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "افتح صفحة التقديم"; act.append(a); }
+        if (c.applied) {
+          const ok = document.createElement("span"); ok.className = "st st-sent"; ok.textContent = "✓ قدّمت " + String(c.applied_at || "").slice(0, 10); act.append(ok);
+          const u = document.createElement("button"); u.type = "button"; u.className = "mini"; u.textContent = "تراجع";
+          u.addEventListener("click", () => db.doc("careers/" + c.id).update({ applied: false, applied_at: "" }).catch(() => {})); act.append(u);
+        } else {
+          const go = document.createElement("button"); go.type = "button"; go.className = "btn b-sun"; go.textContent = "ابدأ التقديم"; go.addEventListener("click", () => startApply(c)); act.append(go);
+          const b = document.createElement("button"); b.type = "button"; b.className = "mini"; b.textContent = "قدّمت عبر الموقع";
+          b.addEventListener("click", () => db.doc("careers/" + c.id).update({ applied: true, applied_at: new Date().toISOString().slice(0, 16), applied_by: "user" }).catch(() => {})); act.append(b);
+        }
+        box.append(act); rl.append(box);
+      });
+      const list = $("carList"); S.careers = cs.filter((c) => !(c.needs && !c.applied) && !c.from_reply); $("carCount").textContent = S.careers.length;
       const done = cs.filter((c) => c.applied).length;
       // counter: applied first, then what is waiting on an email approval and what needs the user
       const byEmail = cs.filter((c) => !c.applied && (c.email_only || c.queue_doc)).length;

@@ -87,6 +87,9 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
 .chip-rep{color:#fff;text-decoration:none;cursor:pointer}
 .chip-rep.has{background:#fff;color:var(--sea-deep);border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.35)}
 .replies{display:flex;flex-direction:column;gap:10px}
+.sugg{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--sugg-bg,#eef6ee);border-inline-start:3px solid #2e7d32;font-size:14px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sugg{background:#1e2b1f}}
+:root[data-theme="dark"] .sugg{background:#1e2b1f}
 .reply{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
 .reply.new{border-color:var(--sun);box-shadow:0 0 0 3px var(--soft-sun)}
 .reply .rh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
@@ -179,7 +182,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
 
   <section class="panel" id="repliesPanel">
     <div class="meta"><h2>ردود الجهات</h2><span class="st st-sent" id="repCount">0</span><span class="st st-approved" id="repNew" hidden></span></div>
-    <p class="muted" id="repInfo">أفحص بريدك كل ساعة بحثاً عن ردود من الجهات التي راسلتها، وأضعها هنا مع نص الرد ورابط المحادثة في Gmail.</p>
+    <p class="muted" id="repInfo">أفحص بريدك كل ساعة بحثاً عن ردود من الجهات التي راسلتها، وأضعها هنا مع نص الرد ورابط المحادثة في Gmail ومقترح بما يجب فعله. اضغط "قرأته" فيختفي الرد من هنا (يبقى محفوظاً في السجل).</p>
     <div class="replies" id="repList"><p class="muted">لا توجد ردود بعد. الردود تحتاج عادة من أيام إلى أسابيع، وستظهر هنا فور وصولها.</p></div>
   </section>
 
@@ -516,13 +519,16 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     db.doc("config/settings").onSnapshot((s) => { if (s.exists) { Object.assign(S.cfg, s.data()); renderStats(); } });
     db.collection("replies").onSnapshot((snap) => {
       const reps = snap.docs.map((d) => Object.assign({ id: d.id }, d.data())).sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
-      const list = $("repList"); $("repCount").textContent = reps.length;
+      // user 29/11: a reply marked "read" leaves the page (kept in the db); each reply shows Claude's suggested next step
+      const list = $("repList"); const readN = reps.filter((r) => r.read).length; $("repCount").textContent = reps.length - readN;
       $("sReplies").textContent = reps.length; const unread = reps.filter((r) => !r.read).length;
       $("sRepChip").classList.toggle("has", unread > 0); $("sRepLbl").textContent = unread ? `ردود (${unread} جديد)` : "ردود الجهات";
       const fresh = reps.filter((r) => !r.read).length; const rn = $("repNew"); rn.hidden = !fresh; rn.textContent = fresh + " جديد";
       if (!reps.length) return;
       list.replaceChildren();
-      reps.forEach((r) => {
+      const shown = reps.filter((r) => !r.read);
+      if (!shown.length) { const p = document.createElement("p"); p.className = "muted"; p.textContent = `لا ردود جديدة. ${readN} رد قرأته (مخفية من هنا ومحفوظة في السجل).`; list.append(p); }
+      shown.forEach((r) => {
         const box = document.createElement("div"); box.className = "reply" + (r.read ? "" : " new");
         const h = document.createElement("div"); h.className = "rh";
         const t = document.createElement("b"); t.textContent = `${r.name || r.from} · ${COUNTRY[r.country] || r.country || ""}`;
@@ -530,10 +536,12 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
         h.append(t, dt);
         const sub = document.createElement("div"); sub.className = "muted"; sub.textContent = (r.from || "") + (r.subject ? " — " + r.subject : "");
         const tx = document.createElement("div"); tx.className = "rt"; tx.textContent = r.text || "";
+        const sg = document.createElement("div"); sg.className = "sugg";
+        if (r.suggestion) { const sb = document.createElement("b"); sb.textContent = "المقترح: "; sg.append(sb, document.createTextNode(r.suggestion)); } else sg.hidden = true;
         const act = document.createElement("div"); act.className = "actions";
         if (/^https:\/\//.test(r.gmail_url || "")) { const a = document.createElement("a"); a.href = r.gmail_url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "افتح المحادثة في Gmail وردّ عليها"; act.append(a); }
-        if (!r.read) { const b = document.createElement("button"); b.type = "button"; b.className = "mini"; b.textContent = "قرأته"; b.addEventListener("click", () => db.doc("replies/" + r.id).update({ read: true }).catch(() => {})); act.append(b); }
-        box.append(h, sub, tx, act); list.append(box);
+        if (!r.read) { const b = document.createElement("button"); b.type = "button"; b.className = "mini"; b.textContent = "قرأته (إخفاء)"; b.addEventListener("click", () => { box.remove(); db.doc("replies/" + r.id).update({ read: true, read_at: new Date().toISOString().slice(0, 16) }).catch(() => {}); }); act.append(b); }
+        box.append(h, sub, tx, sg, act); list.append(box);
       });
     }, () => {});
     db.doc("config/web_apply").onSnapshot((d) => {

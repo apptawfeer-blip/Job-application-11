@@ -950,6 +950,26 @@ def reply_query(a):
     open(os.path.join(DESK, "reply_query.txt"), "w", encoding="utf-8").write(q); print(q)
 
 
+def reply_suggestion(text):
+    """user 29/11: a short Arabic 'what we should do' line shown under each reply in the desk.
+    Default by rule; Claude may write a better one in replies_found.json ('suggestion') during the round."""
+    t = str(text or ""); urls = [u.rstrip(".,)>") for u in re.findall(r"https?://[^\s<>\"]+", t) if "google.com/url" not in u]
+    em = re.findall(r"(?:share|send|forward|email)[^.@]{0,40}?([\w.+-]+@[\w-]+\.[\w.]+)", t, re.I)
+    if re.search(r"regret|not been successful|unsuccessful|unfortunately|not (?:be )?(?:moving|progress)|لم يتم قبول|نعتذر", t, re.I):
+        return "رفض مهذب. لا شيء مطلوب منك؛ سُجّل في السجل Rejected، ونكمل مع الجهات الأخرى."
+    if em:
+        return f"طلبوا إرسال السيرة إلى {em[0]}. جهّزت رسالة متابعة بأولوية في المكتب (إن لم تكن موجودة سأجهّزها في الجولة القادمة): راجعها واضغط أضف لطابور الإرسال."
+    if re.search(r"no (?:current )?vacanc|not hiring|لا توجد وظائف|لا يوجد شواغر", t, re.I):
+        return "لا وظائف مناسبة الآن. تابع صفحة الوظائف عندهم" + (f" ({urls[0]})" if urls else "") + " وقدّم عندما تُعلن وظيفة؛ الرابط محفوظ في قسم \"ردود تطلب التقديم عبر الموقع\"."
+    if re.search(r"\bTES\b|portal|apply (?:online|through|via)|submitted through|website|عبر الموقع|البوابة", t, re.I):
+        return "الإيميل لا يكفي عندهم: التقديم فقط عبر موقعهم" + (f" ({urls[0]})" if urls else "") + ". قدّم من هناك ثم اضغط \"قدّمت عبر الموقع\" في القسم التالي."
+    if re.search(r"interview|مقابلة", t, re.I):
+        return "دعوة/سؤال عن مقابلة: أولوية قصوى. ردّ عليهم بنفسك من Gmail بأقرب وقت (لا أرد نيابة عنك)، وأخبرني لأساعدك بالتحضير."
+    if re.search(r"received|thank you for your (?:email|application|interest)|تم استلام", t, re.I):
+        return "تأكيد استلام فقط. لا شيء مطلوب الآن؛ ننتظر ردهم."
+    return "اقرأ الرد وقرّر الخطوة؛ أخبرني إن أردت رسالة متابعة (لا أرد نيابة عنك)."
+
+
 def replies_export(a):
     """a.file: [{thread_id, message_id, from, date, subject, text}] from Gmail -> desk 'replies' docs + logs.
     Matches each reply to the sent desk message by sender address or domain."""
@@ -972,6 +992,7 @@ def replies_export(a):
                "subject": r.get("subject", ""), "text": str(r.get("text", ""))[:4000], "queue_id": d["_id"], "name": d.get("name"),
                "country": d.get("country"), "sent_at": d.get("sent_at", ""),
                "gmail_url": f"https://mail.google.com/mail/u/0/#all/{r.get('thread_id')}", "read": False}
+        doc["suggestion"] = r.get("suggestion") or reply_suggestion(doc["text"])
         did = "r-" + str(r.get("message_id") or r.get("thread_id"))
         fp = os.path.join(out_dir, did + ".json"); json.dump(doc, open(fp, "w", encoding="utf-8"), ensure_ascii=False)
         idx.append({"doc_id": did, "file_path": fp, "queue_id": d["_id"]}); matched.append({"from": d.get("to"), "date": doc["date"], "subject": doc["subject"]})

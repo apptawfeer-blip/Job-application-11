@@ -1,0 +1,227 @@
+[
+ {
+  "id": 23,
+  "fact": "تأسست مدرسة يارا العالمية في الرياض عام 2003، وتدرّس منهاج CBSE الهندي.",
+  "about": "مدرسة يارا العالمية مدرسة خاصة في حي الديرة بالرياض، بدأت عام 2003 بـ79 طالباً لخدمة الجالية الهندية، وتضم اليوم نحو 2500 طالب. تتبع منهاج CBSE.",
+  "facts": [
+   "تأسست 2003 في الرياض",
+   "منهاج CBSE (الهندي)",
+   "نحو 2500 طالب بحسب Edarabia"
+  ],
+  "url": "https://www.edarabia.com/yara-international-school-riyadh-saudi-arabia/",
+  "limited": false,
+  "warn": "الإيميل في الملف support@yaraschool.net غير منشور في موقع المدرسة؛ الموقع ينشر admissions@yaraschool.net فقط (إيميل القبول، ليس توظيفاً) فاستخدمته. سجل MX للنطاق يشير إلى النطاق نفسه (yaraschool.net) وهو إعداد غير معتاد. صفحة /careers في الموقع لا تعرض وظائف. مدارس CBSE في الخليج غالباً تفضّل مؤهلات هندية للمعلمين. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "admissions@yaraschool.net",
+  "better_email_src": "https://yaraschool.net/contact",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "يعمل النور في دبي منذ أكثر من 40 عاماً، وأصبح منذ 2020 جمعية النور للتأهيل والرعاية لأصحاب الهمم.",
+  "about": "النور (Al Noor) في دبي جهة لأصحاب الهمم بدأت مركزاً للتدريب، وأكملت 40 عاماً في 2021، وتحولت عام 2020 بموافقة وزارة تنمية المجتمع إلى جمعية نفع عام. تقدّم مركز تدريب وبرنامج تدريب الوالدين والطفل والتدريب المهني وبرنامج التدخل الفردي (IIP).",
+  "facts": [
+   "أكثر من 40 عاماً في دبي، جمعية نفع عام منذ 2020",
+   "مركز تدريب، برنامج الوالدين والطفل، Work Placement، برنامج التدخل الفردي IIP",
+   "خدم أكثر من 500 طالب بحسب الموقع",
+   "صفحة الوظائف: السيرة إلى hr@alnoorpod.ae للفرص القادمة"
+  ],
+  "url": "https://alnoorpod.ae/",
+  "limited": false,
+  "warn": "نطاق alnooruae.org في الملف بلا خادم بريد (لا MX). الموقع alnoorspneeds.ae ينقل إلى alnoorpod.ae، وصفحة Career الرسمية تطلب إرسال السيرة إلى hr@alnoorpod.ae (النطاق له خادم بريد Outlook)، فاستخدمته. الوظيفة المعلنة الوحيدة Senior AI Specialist ولا تناسب. ملاحظة: الرقم 24 موجود أيضاً في research_p2.json/texts_p2.json بنفس الإيميل، فلا يُصدَّر مرتين.",
+  "careers_url": "https://alnoorpod.ae/career/",
+  "vacancy": "",
+  "better_email": "hr@alnoorpod.ae",
+  "better_email_src": "https://alnoorpod.ae/career/",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "افتُتح مركز راشد عام 1994، ويقدّم التعليم والعلاج للأطفال ذوي الاحتياجات الخاصة ببرنامج مصمم لكل طفل.",
+  "about": "مركز راشد للعلاج (Rashid Paediatric Therapy Centre) في البرشاء بدبي جهة إنسانية افتُتحت عام 1994، تقدم التعليم والعلاج للأطفال ذوي الاحتياجات الخاصة بنهج متعدد التخصصات، ولكل طفل برنامج مصمم لاحتياجاته مع إشراك الأهل.",
+  "facts": [
+   "افتُتح 1994، البرشاء خلف مول الإمارات",
+   "تعليم وعلاج للأطفال ذوي الاحتياجات الخاصة، نهج متعدد التخصصات",
+   "برنامج فردي لكل طفل ومشاركة الأهل",
+   "المديرة: السيدة مريم عثمان (بحسب Edarabia)"
+  ],
+  "url": "https://www.edarabia.com/137465/rashid-paediatric-therapy-centre-dubai-uae/",
+  "limited": false,
+  "warn": "موقع rashidc.ae حالياً متوقف للصيانة، والصفحة تنشر info@rashidc.ae (النطاق له خادم بريد Google)، فاستخدمته بدل الإيميل القديم rashidce@emirates.net.ae غير الموجود في الموقع. المعلومات من Edarabia. الجهة مركز تربية خاصة وعلاج (مصنفة مدرسة في الملف)، أبقيت NoPhD كما في الاختيار.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@rashidc.ae",
+  "better_email_src": "https://www.rashidc.ae/",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "تكيّف المدرسة منهاجها للطلبة ذوي الاحتياجات التعليمية الخاصة بنهج Quality First Teaching، وفق إطار سياسة التعليم الدامج في دبي (2017).",
+  "about": "مدرسة هورايزن الدولية في أم الشيف بجميرا، دبي، مدرسة بريطانية من مجموعة Cognita لأعمار 3 إلى 18 سنة (FS1 حتى Year 13). لها صفحة للتعليم الدامج تذكر قبول الطلبة أصحاب الهمم وتكييف المنهاج لهم.",
+  "facts": [
+   "منهاج بريطاني، FS1 حتى Year 13",
+   "ضمن مجموعة مدارس Cognita",
+   "صفحة تعليم دامج: Quality First Teaching وإطار دبي للتعليم الدامج 2017",
+   "الوظائف تُعلن على TES"
+  ],
+  "url": "https://hisdubai.ae/inclusive-education/",
+  "limited": false,
+  "warn": "reception@hisdubai.ae إيميل الاستقبال العام (منشور في صفحة التواصل، النطاق له خادم Outlook). صفحة Careers تحيل الوظائف إلى TES ومجموعة Cognita، والتقديم الرسمي عادة عبر TES؛ لم أستطع فتح صفحة TES للتحقق من وظيفة دعم تعلم معلنة.",
+  "careers_url": "https://hisdubai.ae/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "تتبع المدرسة المنهاج الوطني البريطاني بمراحل EYFS والابتدائي والثانوي.",
+  "about": "مدرسة نوتنغهام البريطانية في الكويت جزء من مجموعة مدارس خاصة تأسست عام 2015، ووصل عدد طلابها إلى 2150 في العام 2025-2026. تتبع المنهاج الوطني البريطاني بمراحله EYFS والابتدائي والثانوي.",
+  "facts": [
+   "مجموعة مدارس تأسست 2015",
+   "2150 طالباً في 2025-2026",
+   "المنهاج الوطني البريطاني، EYFS حتى الثانوي",
+   "الوظائف تُعلن على TES بعقود لسنتين قابلة للتجديد"
+  ],
+  "url": "https://nbs.edu.kw/",
+  "limited": false,
+  "warn": "GM@NBS.EDU.KW منشور في الموقع لكنه إيميل المدير العام (يوجد أيضاً INFO@NBS.EDU.KW). صفحة Employment FAQs تقول إن كل الوظائف تُعلن على TES وهو أفضل مكان للتقديم.",
+  "careers_url": "https://nbs.edu.kw/employment-faqs/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "المدرسة معتمدة من مجلس المدارس الدولية (CIS) وجمعية نيو إنجلاند (NEASC)، وتخدم الطلبة من مرحلة ما قبل المدرسة حتى الصف الثاني عشر.",
+  "about": "المدرسة الأمريكية العالمية (UAS) في الكويت مدرسة خاصة غير ربحية مختلطة تعدّ للجامعة، تخدم طلبة من جنسيات متعددة من Preschool حتى Grade 12، ويزيد عدد طلابها على 1800. معتمدة من CIS وNEASC.",
+  "facts": [
+   "غير ربحية، Preschool حتى Grade 12",
+   "أكثر من 1800 طالب ونحو 380 موظفاً",
+   "معتمدة من CIS وNEASC"
+  ],
+  "url": "https://www.edarabia.com/122610/universal-american-school-kuwait-city-kuwait/",
+  "limited": true,
+  "warn": "تعذر فتح موقع المدرسة uas.edu.kw (لا يستجيب عبر الشبكة هنا)، فلم أتحقق من ظهور eagles@uas.edu.kw فيه. الإيميل من Edarabia، والنطاق له خادم بريد Outlook. المعلومات من Edarabia. لم أجد صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "تدرّس المدرسة المنهاج العُماني ثنائي اللغة ومسار كامبردج (IGCSE وAS وA Level) من الحضانة حتى الصف الثاني عشر.",
+  "about": "مدرسة الجيل الحديث الدولية الخاصة (MGIS) في المعبيلة الجنوبية بمسقط، تجمع المنهاج الوطني العُماني ثنائي اللغة ومسار كامبردج (IGCSE وAS وAL) من الحضانة حتى الصف الثاني عشر، ولها حضانة للأطفال من 3 أشهر إلى 3 سنوات.",
+  "facts": [
+   "المعبيلة الجنوبية، مسقط",
+   "منهاج عُماني ثنائي اللغة + مسار كامبردج",
+   "من الحضانة (3 أشهر) حتى الصف 12"
+  ],
+  "url": "https://moderngps.edu.om/",
+  "limited": false,
+  "warn": "الإيميل contact@moderngps.edu.om منشور في الموقع (عام، ليس توظيفاً)، والنطاق له خادم Google. لا صفحة توظيف ولا قسم دعم تعلم ظاهر في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "تأسست المدرسة الهندية في دارسيت بمسقط عام 1992، وتتبع منهاج CBSE.",
+  "about": "المدرسة الهندية دارسيت (ISD) في مسقط مدرسة للجالية الهندية تأسست عام 1992، تتبع منهاج CBSE من الروضة حتى الصف الثاني عشر.",
+  "facts": [
+   "تأسست 1992 في دارسيت، مسقط",
+   "منهاج CBSE، من KG حتى الصف 12",
+   "صفحة Careers فيها نموذج تسجيل ورفع السيرة"
+  ],
+  "url": "https://www.isdoman.com/",
+  "limited": false,
+  "warn": "صفحة Careers تقول حالياً: لا وظائف متاحة، وفيها نموذج تسجيل برفع السيرة. office@isdoman.com منشور في الموقع (عام)، والنطاق له خادم Google. مدارس CBSE غالباً تشترط مؤهلات معترفاً بها هندياً.",
+  "careers_url": "https://www.isdoman.com/careers.php",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "يضم قسم السعادة والرفاه في المدرسة خدمة التربية الخاصة والدعم متعدد التخصصات.",
+  "about": "المدرسة الهندية في صلالة مدرسة CBSE للجالية الهندية في ظفار. لها قسم السعادة والرفاه (Happiness and Wellness) يقدم الإرشاد الفردي والجماعي، والتوجيه المهني، والتربية الخاصة والدعم متعدد التخصصات.",
+  "facts": [
+   "منهاج CBSE، صلالة",
+   "قسم Happiness and Wellness: إرشاد، توجيه، تربية خاصة ودعم متعدد التخصصات",
+   "تنشر إعلانات توظيف دورية في صفحة Vacancy"
+  ],
+  "url": "https://indianschoolsalalah.com/",
+  "limited": false,
+  "warn": "إعلان التوظيف للعام 2027-2028 تضمّن وظيفة Special Educator وBehavioural Therapist، لكن آخر موعد كان 30/09/2026 (انتهى)، والتقديم كان عبر Google Form، ويشترط مؤهلاً معترفاً به من RCI الهندي وخبرة سنتين في مدارس CBSE ويُفضَّل عمر أقل من 45. contactus@indianschoolsalalah.com منشور في الموقع، والنطاق له خادم Google.",
+  "careers_url": "https://indianschoolsalalah.com/vacancy/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "يدعم قسم دعم التعلم في المدرسة الطلبة من الصف الأول حتى الثاني عشر في اللغة الإنجليزية والرياضيات واللغة العربية.",
+  "about": "المدرسة الكندية في البحرين (ديار المحرق) أول مدرسة معتمدة لمنهاج كولومبيا البريطانية (BC) في البحرين، من الحضانة حتى الصف الثاني عشر. لها قسم دعم تعلم (Learning Support Department) يقدم الدعم الفردي والمجموعات الصغيرة والتدخل الموجّه.",
+  "facts": [
+   "أول مدرسة بمنهاج BC الكندي في البحرين",
+   "قسم دعم التعلم للصفوف 1–12: الإنجليزية والرياضيات والعربية",
+   "صفحة Working With Us تطلب السيرة على careers@canadianschoolbh.com"
+  ],
+  "url": "https://canadianschoolbh.com/academics-curriculum/learning-support-department/",
+  "limited": false,
+  "warn": "صفحة Working With Us تعلن وظائف (رياضيات، إنجليزي، علوم، Homeroom، ADST، عربي) ولا تشمل دعم التعلم، وتطلب إرسال السيرة إلى careers@canadianschoolbh.com مع ذكر الوظيفة، فاستخدمته وحده (النطاق له خادم Google).",
+  "careers_url": "https://canadianschoolbh.com/about-us/working-with-us/",
+  "vacancy": "",
+  "better_email": "careers@canadianschoolbh.com",
+  "better_email_src": "https://canadianschoolbh.com/about-us/working-with-us/",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "تأسست المدرسة الهندية في البحرين عام 1950، وهي مدرسة تابعة لمنهاج CBSE بنحو 12,000 طالب.",
+  "about": "المدرسة الهندية في البحرين (ISB) تأسست عام 1950 بجهود الجالية الهندية، وهي من أكبر المدارس المختلطة في الخليج بنحو 12,000 طالب، ولها حرمان في مدينة عيسى والرفاع. تتبع منهاج CBSE.",
+  "facts": [
+   "تأسست 1950",
+   "نحو 12,000 طالب، حرما مدينة عيسى والرفاع",
+   "منهاج CBSE",
+   "صفحة Careers فيها الوظائف المتاحة ونموذج إرسال السيرة"
+  ],
+  "url": "https://www.indianschool.bh/",
+  "limited": false,
+  "warn": "الوظائف المعلنة حالياً لمواد دراسية (آخر موعد 30/07/2026) وتشترط B.Ed وتصديق الشهادات؛ لا وظيفة تربية خاصة. recruit@indianschool.bh منشور في صفحة التواصل الرسمية، فاستخدمته وحده بدل الإيميلين (النطاق له خادم Outlook).",
+  "careers_url": "https://www.indianschool.bh/careers.php",
+  "vacancy": "",
+  "better_email": "recruit@indianschool.bh",
+  "better_email_src": "https://www.indianschool.bh/contact.php",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

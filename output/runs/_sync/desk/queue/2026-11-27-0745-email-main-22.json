@@ -24,6 +24,7 @@
   "n": 142,
   "name": "American International School-Riyadh",
   "priority": false,
+  "replied": true,
   "row": 54,
   "run": "2026-11-27-0745-email-main",
   "send_name": "Amer_AlSaaideh_CV_English.pdf",
@@ -39,6 +40,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الإيميل في الملف admissions@aisr.org (قبول)، واستبدلته بـ join_us@aisr.org المنشور في صفحة أسئلة التوظيف. المدرسة توظف غالباً معلمين بشهادات تدريس عبر معارض التوظيف.",
-  "website": "http://www.aisr.org/",
-  "replied": true
+  "website": "http://www.aisr.org/"
 }

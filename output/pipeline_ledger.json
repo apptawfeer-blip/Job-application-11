@@ -2832,7 +2832,7 @@
   "date": "2026-11-28",
   "run": "2026-11-28_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 331,
   "name": "General Secretariat for Special Education",
@@ -2843,7 +2843,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "أخرى",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-11-30"
  },
  {
   "date": "2026-11-28",

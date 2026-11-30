@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 20:02",
+ "generated": "2026-11-30 21:00",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 35,
-  "email_sent": 24,
+  "email_sent": 25,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 53,
+  "email_sent": 54,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 78,
+  "drafted": 77,
   "queued": 10,
-  "sent": 138,
+  "sent": 139,
   "replied": 6,
   "bounced": 11
  },
@@ -36,7 +36,7 @@
    "whatsapp_ready": 399
   },
   "Qatar": {
-   "remaining": 731,
+   "remaining": 730,
    "email_ready": 319,
    "whatsapp_ready": 267
   },
@@ -109,13 +109,13 @@
   {
    "date": "2026-11-30",
    "email_prepared": 35,
-   "email_sent": 24,
+   "email_sent": 25,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 78,
+  "drafts_waiting_send": 77,
   "whatsapp_ready": 10,
   "replies": [
    {

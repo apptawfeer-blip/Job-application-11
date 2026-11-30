@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 15:01",
+ "generated": "2026-11-30 16:04",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,20 +14,20 @@
  },
  "today": {
   "email_drafted": 35,
-  "email_sent": 16,
+  "email_sent": 18,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 45,
+  "email_sent": 47,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 86,
+  "drafted": 84,
   "queued": 10,
-  "sent": 131,
+  "sent": 132,
   "replied": 6,
-  "bounced": 10
+  "bounced": 11
  },
  "remaining": {
   "Jordan": {
@@ -109,13 +109,13 @@
   {
    "date": "2026-11-30",
    "email_prepared": 35,
-   "email_sent": 16,
+   "email_sent": 18,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 86,
+  "drafts_waiting_send": 84,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -241,7 +241,9 @@
    }
   ]
  },
- "alerts": [],
+ "alerts": [
+  "نسبة الارتداد 6% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف"
+ ],
  "open_issues": [
   {
    "row": 3,
@@ -421,6 +423,12 @@
    "row": 40,
    "kind": "خطأ",
    "op": "ارتداد إيميل: Talent International and the Infant School (admin.riffa@talentschools.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 41,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Redwood Montessori International Nursery (careers@theredwoodnursery.com)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
   }
  ]

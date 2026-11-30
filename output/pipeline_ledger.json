@@ -2850,7 +2850,7 @@
   "date": "2026-11-28",
   "run": "2026-11-28_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 998,
   "name": "Emirates Down Syndrome Association- Abu Dhabi",
@@ -2861,7 +2861,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-11-30"
  },
  {
   "date": "2026-11-28",

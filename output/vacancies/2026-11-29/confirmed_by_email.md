@@ -18,3 +18,4 @@
 | 36 | Aldar Education | Teacher - Inclusion Aug 2027 (3089) | talent@aldareducation.com | 29/11 |
 | 37 | Aldar – Yasmina British Academy | Teacher - Inclusion (3148) | talent@aldareducation.com | 29/11 |
 | 40 | PlaySchool، عمّان | ABA Therapist / Shadow Teacher | LinkedIn: application sent | 29/11 |
+| 29 | University of Doha for Science and Technology (UDST) | Head, Accessibility Services | udst@talent.icims.eu: Application Received | 30/11 |

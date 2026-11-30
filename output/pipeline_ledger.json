@@ -4295,5 +4295,23 @@
   "type": "مركز تربية خاصة",
   "send_day": 0,
   "sent_date": "2026-11-30"
+ },
+ {
+  "date": "2026-11-30",
+  "run": "b01",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 955,
+  "name": "Doris Duan Young Autism Center",
+  "email": "info@ddydubai.com",
+  "phone": "",
+  "subject": "أخصائي تربية خاصة | طلب عمل في مركز DDY",
+  "draft_id": "r1817584748810091491",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مركز تربية خاصة",
+  "send_day": 0,
+  "sent_date": "2026-11-30"
  }
 ]

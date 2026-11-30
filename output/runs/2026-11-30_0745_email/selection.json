@@ -14,7 +14,7 @@
    "website": "http://vfaqatar.com/",
    "careers": "",
    "source": "https://www.edarabia.com/valley-forge-academy-doha-qatar/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 1
@@ -31,7 +31,7 @@
    "website": "http://www.dess.org",
    "careers": "",
    "source": "https://www.qataryello.com/company/327719/Doha_English_Speaking_School",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 2
@@ -41,51 +41,54 @@
    "row": 177,
    "name": "The Gulf English School",
    "type": "مدرسة",
-   "email": "hrhead@gulfenglishschool.com, Alumni@gulfenglishschool.com",
+   "email": "hrhead@gulfenglishschool.com",
    "whatsapp": "",
    "phone": "44578777",
    "city": "Doha",
    "website": "http://www.gulfenglishschool.com",
    "careers": "",
    "source": "https://www.qataryello.com/company/324060/The_Gulf_English_School",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 3
+   "id": 3,
+   "email_orig": "hrhead@gulfenglishschool.com, Alumni@gulfenglishschool.com"
   },
   {
    "country": "Qatar",
    "row": 273,
    "name": "Star Fish Lane Kids",
    "type": "مدرسة",
-   "email": "sf1@starfishlanekids.com, enquiries@starfishlanekids.com",
+   "email": "recruitment@starfishlanekids.com",
    "whatsapp": "",
    "phone": "(00974) 44875939",
    "city": "Doha",
    "website": "http://www.starfishlanekids.com/",
    "careers": "",
    "source": "https://www.qataryello.com/company/326658/Star_Fish_Lane_Kids",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 4
+   "id": 4,
+   "email_orig": "sf1@starfishlanekids.com, enquiries@starfishlanekids.com"
   },
   {
    "country": "Qatar",
    "row": 629,
    "name": "Rajagiri Public School",
    "type": "مدرسة",
-   "email": "hr@rajagiridoha.com, info@rajagiridoha.com",
+   "email": "hr@rajagiridoha.com",
    "whatsapp": "",
    "phone": "0097444885440, 0097444885441",
    "city": null,
    "website": "https://www.rajagiridoha.com/",
    "careers": "",
    "source": "https://en.wikipedia.org/wiki/List_of_schools_in_Qatar",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 5
+   "id": 5,
+   "email_orig": "hr@rajagiridoha.com, info@rajagiridoha.com"
   },
   {
    "country": "Qatar",
@@ -99,7 +102,7 @@
    "website": "https://www.thirdassalam.sch.qa/",
    "careers": "",
    "source": "https://mdares.ai/qa-en/schools/the-third-assalam-school",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 6
@@ -109,34 +112,36 @@
    "row": 25,
    "name": "Belgravia High School Doha",
    "type": "مدرسة",
-   "email": "reception@belgraviadoha.com, info@belgravia.sch.qa",
+   "email": "info@belgravia.sch.qa",
    "whatsapp": "",
    "phone": "+97460088825",
    "city": "الدوحة",
    "website": "http://belgravia.sch.qa/",
    "careers": "",
    "source": "https://www.edarabia.com/belgravia-british-school-doha-qatar/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 7
+   "id": 7,
+   "email_orig": "reception@belgraviadoha.com, info@belgravia.sch.qa"
   },
   {
    "country": "Qatar",
    "row": 45,
    "name": "Al Maha Academy",
    "type": "مدرسة",
-   "email": "almaha.boys@education.qa, infoboys@almahaacademy.com.qa",
+   "email": "infoboys@almahaacademy.com.qa",
    "whatsapp": "",
    "phone": "+97444280777",
    "city": "الدوحة",
    "website": "http://www.boys.almahaacademy.com.qa/",
    "careers": "",
    "source": "https://www.edarabia.com/122352/al-maha-academy-doha-qatar/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 8
+   "id": 8,
+   "email_orig": "almaha.boys@education.qa, infoboys@almahaacademy.com.qa"
   },
   {
    "country": "Qatar",
@@ -150,7 +155,7 @@
    "website": "http://www.mis.qp.qa/",
    "careers": "",
    "source": "https://www.edarabia.com/mesaieed-interantional-school-doha-qatar/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 9
@@ -167,7 +172,7 @@
    "website": "http://pakshamaa.com/",
    "careers": "",
    "source": "https://www.edarabia.com/122438/pak-shama-school-doha-qatar/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 10
@@ -184,7 +189,7 @@
    "website": "http://www.qak.edu.qa/",
    "careers": "",
    "source": "https://www.edarabia.com/122442/qatar-academy-al-khor-doha-qatar/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 11
@@ -201,7 +206,7 @@
    "website": "http://www.qasidra.com.qa/",
    "careers": "",
    "source": "https://www.edarabia.com/122452/qatar-academy-sidra-doha-qatar/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 12
@@ -218,7 +223,7 @@
    "website": "http://westvirginia.academy/",
    "careers": "",
    "source": "https://www.edarabia.com/al-hammad-international-developed-school-doha-qatar/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 13
@@ -235,7 +240,7 @@
    "website": "http://www.qaw.edu.qa/",
    "careers": "",
    "source": "https://www.edarabia.com/122449/qatar-academy-al-wakra-doha-qatar/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 14
@@ -245,17 +250,18 @@
    "row": 158,
    "name": "Qatar Leadership Academy - Doha",
    "type": "مدرسة",
-   "email": "qla@qf.org.qa, qlapr@qf.org.qa",
+   "email": "qlapr@qf.org.qa",
    "whatsapp": "",
    "phone": "(00974) 44742222, +974 4043 9293",
    "city": "Doha",
    "website": "http://www.qla.edu.qa",
    "careers": "",
    "source": "https://www.qataryello.com/company/324038/Qatar_Leadership_Academy",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 15
+   "id": 15,
+   "email_orig": "qla@qf.org.qa, qlapr@qf.org.qa"
   },
   {
    "country": "Qatar",
@@ -269,7 +275,7 @@
    "website": "https://qast/qa",
    "careers": "",
    "source": "https://gludo.org/en/business-directory/356-qatar-academy-for-science-and-technology",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 16
@@ -286,7 +292,7 @@
    "website": null,
    "careers": "",
    "source": "https://madaresonajo.com/en/institutions/Greek-Orthodox-Patriarchate-of-Jerusalem-International-School",
-   "lang": "EN",
+   "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 17
@@ -347,7 +353,7 @@
    "row": 26,
    "name": "SEK International School Riyadh",
    "type": "مدرسة",
-   "email": "admissions@sek.sa, admin@sek.sa",
+   "email": "recruitment-sekriyadh@sek.sa",
    "whatsapp": "",
    "phone": "+966530633295 / +9660115206170",
    "city": "الرياض",
@@ -357,7 +363,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 21
+   "id": 21,
+   "email_orig": "admissions@sek.sa, admin@sek.sa"
   },
   {
    "country": "Saudi",
@@ -381,7 +388,7 @@
    "row": 15,
    "name": "Ajyal International School MBZ",
    "type": "مدرسة",
-   "email": "registrar@ajyal.sch.ae",
+   "email": "hr.manager@ajyal.sch.ae",
    "whatsapp": "",
    "phone": "+97126968500",
    "city": "أبوظبي",
@@ -391,14 +398,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 23
+   "id": 23,
+   "email_orig": "registrar@ajyal.sch.ae"
   },
   {
    "country": "UAE",
    "row": 22,
    "name": "Belvedere International School",
    "type": "مدرسة",
-   "email": "marketing@belvedereinternationalschool.com",
+   "email": "hr@belvedereinternationalschool.com",
    "whatsapp": "",
    "phone": "+97137190000",
    "city": "العين",
@@ -408,7 +416,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 24
+   "id": 24,
+   "email_orig": "marketing@belvedereinternationalschool.com"
   },
   {
    "country": "UAE",
@@ -432,7 +441,7 @@
    "row": 7,
    "name": "Cambridge English School Kuwait",
    "type": "مدرسة",
-   "email": "enquiries@cambridge-kw.com",
+   "email": "recruitment@cambridge-kw.com",
    "whatsapp": "",
    "phone": "+96523700000",
    "city": null,
@@ -442,7 +451,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 26
+   "id": 26,
+   "email_orig": "enquiries@cambridge-kw.com"
   },
   {
    "country": "Kuwait",
@@ -466,7 +476,7 @@
    "row": 51,
    "name": "Indian Public School Kuwait",
    "type": "مدرسة",
-   "email": "webmaster@ipskuwait.com",
+   "email": "ipskwt@gmail.com",
    "whatsapp": "",
    "phone": "+96525630249",
    "city": null,
@@ -476,14 +486,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 28
+   "id": 28,
+   "email_orig": "webmaster@ipskuwait.com"
   },
   {
    "country": "Oman",
    "row": 30,
    "name": "Indian School Sohar",
    "type": "مدرسة",
-   "email": "office@indianschoolsohar.com, inscohar@omantel.net.om",
+   "email": "office@indianschoolsohar.com",
    "whatsapp": "",
    "phone": "+96826841885",
    "city": "صحار",
@@ -493,14 +504,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 29
+   "id": 29,
+   "email_orig": "office@indianschoolsohar.com, inscohar@omantel.net.om"
   },
   {
    "country": "Oman",
    "row": 608,
    "name": "Indian School Bousher",
    "type": "مدرسة",
-   "email": "career@isboman.com, Avp.grades1and2@isboman.com",
+   "email": "career@isboman.com",
    "whatsapp": "",
    "phone": null,
    "city": null,
@@ -510,7 +522,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 30
+   "id": 30,
+   "email_orig": "career@isboman.com, Avp.grades1and2@isboman.com"
   },
   {
    "country": "Oman",
@@ -531,27 +544,10 @@
   },
   {
    "country": "Bahrain",
-   "row": 5,
-   "name": "Canadian School Bahrain",
-   "type": "مدرسة",
-   "email": "amber@rabahrain.com, manmeet@rabahrain.com",
-   "whatsapp": "",
-   "phone": "+97313691111",
-   "city": "المحرق",
-   "website": "http://www.canadianschoolbh.com/",
-   "careers": "",
-   "source": "https://www.edarabia.com/canadian-school-muharraq-bahrain/",
-   "lang": "EN",
-   "cv": "NoPhD",
-   "relevance": "متوسطة",
-   "id": 32
-  },
-  {
-   "country": "Bahrain",
    "row": 7,
    "name": "The International School of Choueifat – Manama",
    "type": "مدرسة",
-   "email": "iscmanama@sabis.net, iscmanama@iscmanama.sabis.net",
+   "email": "info@iscmanama.sabis.net",
    "whatsapp": "",
    "phone": "+97316033333",
    "city": "المنامة",
@@ -561,7 +557,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 33
+   "id": 33,
+   "email_orig": "iscmanama@sabis.net, iscmanama@iscmanama.sabis.net"
   }
  ]
 }

@@ -4277,5 +4277,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-11-30",
+  "run": "b01",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": 874,
+  "name": "مركز سكاد للتوحد",
+  "email": "admissions@scadd.jo",
+  "phone": "",
+  "subject": "أخصائي تربية خاصة ومدرب معلمين | طلب انضمام لفريق سكاد",
+  "draft_id": "r5463693722252752529",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مركز تربية خاصة",
+  "send_day": 0,
+  "sent_date": "2026-11-30"
  }
 ]

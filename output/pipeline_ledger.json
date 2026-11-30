@@ -3533,7 +3533,7 @@
   "date": "2026-11-29",
   "run": "2026-11-29_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 407,
   "name": "Choueifat International School",
@@ -3544,13 +3544,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-01"
  },
  {
   "date": "2026-11-29",
   "run": "2026-11-29_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 4283,
   "name": "مركز الأمير ناصر بن عبدالعزيز للتوحد",
@@ -3561,7 +3562,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-01"
  },
  {
   "date": "2026-11-29",

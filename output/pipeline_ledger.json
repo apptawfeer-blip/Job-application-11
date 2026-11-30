@@ -3245,7 +3245,7 @@
   "date": "2026-11-29",
   "run": "2026-11-29_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 839,
   "name": "Little Cambridge Nursery",
@@ -3256,7 +3256,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-11-30"
  },
  {
   "date": "2026-11-29",
@@ -4311,6 +4312,24 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
+  "send_day": 0,
+  "sent_date": "2026-11-30"
+ },
+ {
+  "date": "2026-11-30",
+  "run": "2026-11-26-1130-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": 27,
+  "name": "Queen's Qatar",
+  "email": "info@queensqatar.school",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, Queen's Qatar | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-11-30"
  }

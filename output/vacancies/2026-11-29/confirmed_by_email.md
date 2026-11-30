@@ -19,3 +19,5 @@
 | 37 | Aldar – Yasmina British Academy | Teacher - Inclusion (3148) | talent@aldareducation.com | 29/11 |
 | 40 | PlaySchool، عمّان | ABA Therapist / Shadow Teacher | LinkedIn: application sent | 29/11 |
 | 29 | University of Doha for Science and Technology (UDST) | Head, Accessibility Services | udst@talent.icims.eu: Application Received | 30/11 |
+| 1 | Al Rabeeh School، أبوظبي | SENDCO - January Start | TES: application received (يُغلق 17/12) | 30/11 |
+| — | Repton Al Barsha، دبي (خارج القائمة) | Individual Learning Support Assistant | TES: application received (يُغلق 9/12) | 30/11 |

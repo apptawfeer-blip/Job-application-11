@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 10:00",
+ "generated": "2026-11-30 11:00",
  "quota": {
   "email": {
    "allowed": 30,
@@ -23,11 +23,11 @@
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 89,
+  "drafted": 88,
   "queued": 10,
   "sent": 127,
   "replied": 5,
-  "bounced": 9
+  "bounced": 10
  },
  "remaining": {
   "Jordan": {
@@ -115,7 +115,7 @@
   }
  ],
  "pending": {
-  "drafts_waiting_send": 89,
+  "drafts_waiting_send": 88,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -221,7 +221,9 @@
    }
   ]
  },
- "alerts": [],
+ "alerts": [
+  "نسبة الارتداد 6% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف"
+ ],
  "open_issues": [
   {
    "row": 3,
@@ -395,6 +397,12 @@
    "row": 39,
    "kind": "خطأ",
    "op": "ارتداد إيميل: Al Shomoukh International Private School (hr@alshomoukh.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 40,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Talent International and the Infant School (admin.riffa@talentschools.com)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
   }
  ]

@@ -1,0 +1,200 @@
+[
+ {
+  "id": 1,
+  "fact": "",
+  "about": "English Modern School مدرسة خاصة في الدوحة تأسست عام 1991 ولها فروع في الدوحة والوكرة والخور.",
+  "facts": [
+   "تأسست 1991",
+   "فروع: الدوحة، الوكرة، الخور"
+  ],
+  "url": "https://www.ems.sch.qa/doha-campus/",
+  "limited": true,
+  "warn": "الإيميل في الملف john@doe.com وهمي (نموذج قالب في الموقع). الجهة نفسها أُرسل لها في 30/11 على hello@englishmodernschool.net.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": true,
+  "drop_reason": "مكرر: English Modern School أُرسل لها 30/11 (hello@englishmodernschool.net)، والإيميل في الملف وهمي john@doe.com"
+ },
+ {
+  "id": 2,
+  "fact": "الليسيه الفرنسية القطرية فولتير تأسست عام 2007 وتقدم تعليماً فرنكوفونياً في الدوحة (المصدر: https://www.lyceevoltaire.org/).",
+  "about": "Lycée Franco-Qatarien Voltaire مدرسة فرنسية المنهج في الدوحة تأسست عام 2007، ولها فروع في الوعب والخليج الغربي (West Bay) والسلوى.",
+  "facts": [
+   "منهج فرنسي، تأسست 2007",
+   "ثلاثة فروع في الدوحة",
+   "التوظيف عبر recrutement@voltairedoha.com"
+  ],
+  "url": "https://www.lyceevoltaire.org/recrutement",
+  "limited": false,
+  "warn": "الإيميلات في الملف animascol-* للأنشطة المدرسية. صفحة التوظيف تطلب معلمي المرحلة الابتدائية فقط مع معرفة إلزامية بالنظام الفرنسي وسيرة بالفرنسية وعمر أقل من 50 (آخر موعد 05/01/2027). لا وظائف تربية خاصة أو دمج.",
+  "careers_url": "https://www.lyceevoltaire.org/recrutement",
+  "vacancy": "",
+  "better_email": "recrutement@voltairedoha.com",
+  "better_email_src": "https://www.lyceevoltaire.org/recrutement",
+  "kind": "international_school",
+  "drop": true,
+  "drop_reason": "مدرسة فرنسية المنهج: التوظيف المعلن لمعلمي الابتدائي بشرط معرفة النظام الفرنسي وسيرة بالفرنسية، ولا أدوار تربية خاصة/دمج"
+ },
+ {
+  "id": 3,
+  "fact": "",
+  "about": "Philippine School Doha مدرسة فلبينية المنهج في مسيعيد بالدوحة من الروضة حتى الثانوية العليا.",
+  "facts": [
+   "منهج فلبيني",
+   "التوظيف عبر hr@psdqatar.com ونموذج إلكتروني"
+  ],
+  "url": "https://psd.sch.qa/careers/",
+  "limited": false,
+  "warn": "صفحة التوظيف تشترط للمعلمين رخصة معلم فلبينية سارية (PRC) وشهادة LET/PBET، وعامر لا يحملها.",
+  "careers_url": "https://psd.sch.qa/careers/",
+  "vacancy": "",
+  "better_email": "hr@psdqatar.com",
+  "better_email_src": "https://psd.sch.qa/careers/",
+  "kind": "international_school",
+  "drop": true,
+  "drop_reason": "تشترط للمعلمين رخصة PRC فلبينية وشهادة LET/PBET (غير متوفرة لعامر)"
+ },
+ {
+  "id": 4,
+  "fact": "أكاديمية قطر الدوحة مدرسة عالمية للبكالوريا الدولية (IB) معتمدة من NEASC ومجلس المدارس الدولية، تقدم برامج PYP وMYP والدبلوما (المصدر: https://qad.edu.qa/).",
+  "about": "أكاديمية قطر الدوحة (Qatar Academy Doha) من مدارس مؤسسة قطر في المدينة التعليمية، وهي مدرسة عالمية للبكالوريا الدولية من الروضة (مركز جذور للتعليم المبكر) حتى الثانوية. معتمدة من NEASC ومجلس المدارس الدولية (CIS).",
+  "facts": [
+   "من مدارس مؤسسة قطر",
+   "برامج IB: PYP وMYP والدبلوما",
+   "معتمدة من NEASC وCIS",
+   "تضم مركز جذور للتعليم المبكر"
+  ],
+  "url": "https://qad.edu.qa/",
+  "limited": false,
+  "warn": "إيميل الملف qasidra@qf.org.qa يخص أكاديمية قطر سدرة (موجودة في طابور المكتب 30/11)، فاستُبدل بالإيميل الرسمي لأكاديمية قطر الدوحة من موقعها. موقع الملف qak.edu.qa لم يعد يخص المدرسة. فروع أخرى لأكاديمية قطر تواصلنا معها (مشيرب أُرسل 28/11، سدرة والخور والوكرة في الطابور). selection.json وضع AR وهي مدرسة IB تابعة لمؤسسة قطر ← EN. لا صفحة توظيف في الموقع (توظيف مؤسسة قطر عبر بوابتها).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "qataracademy@qf.org.qa",
+  "better_email_src": "https://qad.edu.qa/",
+  "kind": "qf_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "أكاديمياتي مدرسة تقدمية أطلقتها مؤسسة قطر عام 2019 في المدينة التعليمية، ومنهجها مبني على اهتمامات كل طالب (المصدر: https://www.zawya.com/en/press-release/qatar-foundation-launches-academyati-a-new-progressive-school-for-qatar-nl8k414p).",
+  "about": "أكاديمياتي (Academyati) مدرسة تقدمية تابعة لمؤسسة قطر في المدينة التعليمية، أُطلقت عام 2019 بنهج غير تقليدي يكتشف مواهب كل طفل ويبني التعلم على اهتماماته. افتتحت في ديسمبر 2025 التسجيل في المرحلة الثانوية.",
+  "facts": [
+   "تابعة لمؤسسة قطر، تأسست 2019",
+   "منهج مبني على اهتمامات الطالب",
+   "من الروضة حتى الثانوية"
+  ],
+  "url": "https://academyati.qa/",
+  "limited": true,
+  "warn": "موقع academyati.qa لا يفتح (حماية/خطأ خادم). الإيميل ail@qf.org.qa منشور في بيان مؤسسة قطر عند الإطلاق 2019 وفي دليل mdares، وللنطاق خادم بريد، لكن لم يُتحقق منه في الموقع الحالي. selection.json وضع AR وهي مدرسة مؤسسة قطر ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "qf_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "مدرسة الفتاة المسلمة الخاصة للبنات في المرخية بالدوحة تضم المرحلتين الابتدائية والإعدادية وتعتمد المنهج القطري (المصدر: https://mdares.ai/qa-en/schools/al-fatat-al-muslima-school-for-girls).",
+  "about": "مدرسة الفتاة المسلمة الابتدائية والإعدادية الخاصة للبنات في منطقة المرخية بالدوحة، تعتمد المنهج القطري وتركز على القيم الإسلامية وحفظ القرآن الكريم.",
+  "facts": [
+   "مدرسة خاصة للبنات، ابتدائي وإعدادي",
+   "المنهج القطري",
+   "المرخية، الدوحة"
+  ],
+  "url": "https://63077d377a4ac.site123.me/",
+  "limited": false,
+  "warn": "الإيميل من دليل mdares ونطاق education.qa (بريد وزارة التربية للمدارس، له خادم بريد)، والموقع الرسمي يعرض فقط alfatahschool@outlook.sa (نطاق غير معتاد) فبقي إيميل الوزارة. مدرسة بنات: قد تفضّل معلمات.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "local_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "مدرسة الفرقان الابتدائية للبنين في منطقة اللقطة بالدوحة وتعتمد المنهج الوطني القطري (المصدر: https://mdares.ai/qa-en/schools/al-furqan-primary-school-for-boys).",
+  "about": "مدرسة الفرقان الابتدائية الخاصة للبنين في اللقطة بالدوحة، ضمن مدارس الفرقان (ابتدائي وإعدادي وثانوي). تعتمد المنهج الوطني القطري وحاصلة على الاعتماد المدرسي الوطني بحسب دليل mdares، ولها مشروع للقيم معروض في موقعها.",
+  "facts": [
+   "مدرسة خاصة للبنين، ابتدائي",
+   "المنهج الوطني القطري",
+   "مشروع القيم في الموقع"
+  ],
+  "url": "https://www.alforqanschools.sch.qa/",
+  "limited": false,
+  "warn": "الموقع الرسمي لا يعرض إيميلاً؛ الإيميل alfurqan.pri@education.qa من دليل mdares (نطاق وزارة التربية، له خادم بريد).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "local_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 8,
+  "fact": "مدرسة الفلاح الابتدائية الخاصة للبنين في منطقة الهلال بالدوحة وتعتمد المنهج القطري (المصدر: https://alfalah.qa/contacts/).",
+  "about": "مدرسة الفلاح الابتدائية الخاصة للبنين في منطقة الهلال بالدوحة، تعتمد المنهج القطري. يذكر موقعها رؤية تنشئة جيل ريادي مبدع متمسك بقيم مجتمعه.",
+  "facts": [
+   "مدرسة خاصة للبنين، ابتدائي",
+   "المنهج القطري",
+   "الهلال، الدوحة"
+  ],
+  "url": "https://alfalah.qa/contacts/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "local_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 9,
+  "fact": "مدرسة طارق بن زياد من مدارس مؤسسة قطر، ثنائية اللغة تدرّس كل المواد بالعربية والإنجليزية وتطبق برنامج البكالوريا الدولية (المصدر: https://tbz.qa/).",
+  "about": "مدرسة طارق بن زياد في منطقة السد بالدوحة، عضو في مؤسسة قطر، تضم المرحلتين الابتدائية والإعدادية. مدرسة ثنائية اللغة (عربي وإنجليزي) تطبق برنامجي PYP وMYP للبكالوريا الدولية مع التركيز على الهوية والتراث القطري.",
+  "facts": [
+   "عضو مؤسسة قطر",
+   "ثنائية اللغة، برامج IB PYP وMYP",
+   "ابتدائي وإعدادي، السد"
+  ],
+  "url": "https://tbz.qa/about-us/",
+  "limited": false,
+  "warn": "tbz@qf.org.qa هو الإيميل العام في الموقع (لا إيميل توظيف). صفحة careers في الموقع غير موجودة (404). selection.json وضع AR؛ مدارس مؤسسة قطر ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "qf_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 10,
+  "fact": "",
+  "about": "École Internationale Charlemagne مدرسة فرنسية المنهج في الدوحة من الروضة حتى الثانوية مع تعليم الإنجليزية والعربية.",
+  "facts": [
+   "منهج فرنسي",
+   "التوظيف عبر recrutement@ecolecharlemagne.com"
+  ],
+  "url": "https://www.ecolecharlemagne.org/recrutement",
+  "limited": false,
+  "warn": "صفحة التوظيف تعلن لـ2026/2027: معلم مدرسة، فرنسية، موسيقى، تاريخ وجغرافيا، أخصائية اجتماعية؛ وتطلب سيرة بلغة التدريس (الفرنسية). لا وظائف تربية خاصة.",
+  "careers_url": "https://www.ecolecharlemagne.org/recrutement",
+  "vacancy": "",
+  "better_email": "recrutement@ecolecharlemagne.com",
+  "better_email_src": "https://www.ecolecharlemagne.org/recrutement",
+  "kind": "international_school",
+  "drop": true,
+  "drop_reason": "مدرسة فرنسية المنهج، الوظائف المعلنة ليست تربية خاصة وتطلب سيرة بالفرنسية"
+ }
+]

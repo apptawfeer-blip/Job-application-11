@@ -4624,7 +4624,7 @@
   "date": "2026-12-01",
   "run": "2026-12-01_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 50,
   "name": "American International School of Jeddah",
@@ -4635,7 +4635,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-01"
  },
  {
   "date": "2026-12-01",
@@ -4801,6 +4802,24 @@
   "email": "careers@queensqatar.school",
   "phone": "",
   "subject": "Application | Learning Support Teacher, Queen's Qatar | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-01"
+ },
+ {
+  "date": "2026-12-01",
+  "run": "web-2026-11-29",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "The Arbor School (Dubai)",
+  "email": "recruitment@thearborschool.ae",
+  "phone": "",
+  "subject": "Application | Inclusion Teacher roles (August 2027) and LSA Inclusion, The Arbor School | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

@@ -272,6 +272,7 @@ def wa_queue(a):
 
 # ---------------- mark ----------------
 def set_col14(country, row, value):
+    if not row: return  # desk-only entries (e.g. web-* follow-ups) have no Targets row
     p = targets_tool.path(country); wb = load_workbook(p); ws = wb["الجهات"]; ws.cell(row, 14).value = value; wb.save(p)
 
 

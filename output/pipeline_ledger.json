@@ -4789,5 +4789,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-01",
+  "run": "followup-2026-11-30",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": 27,
+  "name": "Queen's Qatar",
+  "email": "careers@queensqatar.school",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, Queen's Qatar | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-01"
  }
 ]

@@ -1,8 +1,400 @@
 [
  {
-  "doc_id": "2026-11-25-2102-email-02",
-  "to": "info@tamakon.org",
-  "name": "Al Tamakon for Comprehensive Education",
+  "doc_id": "2026-11-30-0745-email-28",
+  "to": "ipskwt@gmail.com",
+  "name": "Indian Public School Kuwait",
+  "verdict": "risky",
+  "reason": "قد لا يكون هذا الإيميل موجوداً: إيميل مجاني (gmail/yahoo/hotmail) وجدناه في دليل فقط وليس في موقع الجهة"
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-06",
+  "to": "alfatathmuslima.pri@education.qa",
+  "name": "AL Fatat Al Muslima School for Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-29",
+  "to": "jobs1@nisbah.com",
+  "name": "Naseem International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-12",
+  "to": "iranian.sec.boys@education.qa",
+  "name": "Iranian School Preparatory and Secondary For Boys",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-15",
+  "to": "roqayya@edu.gov.qa",
+  "name": "Roqayya Preparatory School for Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-01",
+  "to": "admissions@vfaqatar.com",
+  "name": "Valley Forge Academy, Qatar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-16",
+  "to": "info@ahliyyahmutran.edu.jo",
+  "name": "Ahliyyah & Mutran School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-25",
+  "to": "newindianschool@marefa-kw.com",
+  "name": "New Indian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-09",
+  "to": "Mis-admin@mis.qpschools.qa",
+  "name": "Mesaieed Interantional School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-31",
+  "to": "school@americanlyceum.com",
+  "name": "American Lyceum International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-08",
+  "to": "infoboys@almahaacademy.com.qa",
+  "name": "Al Maha Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-23",
+  "to": "info@reachbritishschool.com",
+  "name": "Reach British School Abu Dhabi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-17",
+  "to": "ahss@ahss.edu.jo",
+  "name": "Abdul Hamid Sharaf School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "web-1129-arbor",
+  "to": "recruitment@thearborschool.ae",
+  "name": "The Arbor School (Dubai)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-11",
+  "to": "qaalkhor@qf.org.qa",
+  "name": "Qatar Academy - Al Khor",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-24",
+  "to": "info@bips.ae",
+  "name": "Brilliant International Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-26",
+  "to": "recruitment@cambridge-kw.com",
+  "name": "Cambridge English School Kuwait",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-33",
+  "to": "info@iscmanama.sabis.net",
+  "name": "The International School of Choueifat – Manama",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-04",
+  "to": "qataracademy@qf.org.qa",
+  "name": "Qatar Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-21",
+  "to": "contact@aisj.edu.sa",
+  "name": "American International School of Jeddah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-18",
+  "to": "ans@ans.edu.jo",
+  "name": "Amman National School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-07",
+  "to": "info@belgravia.sch.qa",
+  "name": "Belgravia High School Doha",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-17",
+  "to": "fuheisscl.intr@gops.education",
+  "name": "Greek Orthodox Patriarchate of Jerusalem International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-10",
+  "to": "pss@qatar.net.qa",
+  "name": "Pak Shamaa School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-25",
+  "to": "admissions@nasabudhabi.ae",
+  "name": "Nord Anglia International School Abu Dhabi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-28",
+  "to": "hr@isooman.com",
+  "name": "International School of Oman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-19",
+  "to": "hr@lords.academy",
+  "name": "The Lords International Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-19",
+  "to": "hr@jks.edu.sa",
+  "name": "Jeddah Knowledge International School (JKS)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-09",
+  "to": "tbz@qf.org.qa",
+  "name": "Tariq Bin Ziad School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-18",
+  "to": "administration@mashrek.edu.jo",
+  "name": "Mashrek International schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-04",
+  "to": "recruitment@starfishlanekids.com",
+  "name": "Star Fish Lane Kids",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-22",
+  "to": "info@aspamiis.com",
+  "name": "ASPAM Indian International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-26",
+  "to": "jobs@tea.edu.kw",
+  "name": "The English Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-30",
+  "to": "careers@britus.edu.bh",
+  "name": "Britus International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-02",
+  "to": "secretary@dess.org",
+  "name": "Doha English Speaking School - Qatar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-21",
+  "to": "recruitment-sekriyadh@sek.sa",
+  "name": "SEK International School Riyadh",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-06",
+  "to": "tasinfo@thirdassalam.sch.qa",
+  "name": "The Third Assalam School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-08",
+  "to": "alfallah@education.qa",
+  "name": "Al Fallah Primary Private School for Boys",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-07",
+  "to": "alfurqan.pri@education.qa",
+  "name": "Al Furqan Primary School for Boys",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-retry-shomoukh",
+  "to": "info@alshomoukh.com",
+  "name": "Al Shomoukh International Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-24",
+  "to": "hr@belvedereinternationalschool.com",
+  "name": "Belvedere International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-27",
+  "to": "icskt@icskwt.com",
+  "name": "New Indian Central School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-13",
+  "to": "wv-academy@education.qa",
+  "name": "West Virginia Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-12",
+  "to": "qasidra@qf.org.qa",
+  "name": "Qatar Academy Sidra",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-30",
+  "to": "career@isboman.com",
+  "name": "Indian School Bousher",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-05",
+  "to": "hr@rajagiridoha.com",
+  "name": "Rajagiri Public School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-followup-queens",
+  "to": "careers@queensqatar.school",
+  "name": "Queen's Qatar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-22",
+  "to": "contactus@alorubaschools.com",
+  "name": "Al Oruba International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-05",
+  "to": "ail@qf.org.qa",
+  "name": "Academyati school",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-23",
+  "to": "hr.manager@ajyal.sch.ae",
+  "name": "Ajyal International School MBZ",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-20",
+  "to": "information@education-school.edu.sa",
+  "name": "Education International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-27",
+  "to": "recruitment@indianschoolseeb.com",
+  "name": "Indian School Al-Seeb",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-03",
+  "to": "hrhead@gulfenglishschool.com",
+  "name": "The Gulf English School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-retry-ibtisama",
+  "to": "mail@alibtisama.com",
+  "name": "مركز الابتسامة- AL IBTISAMA CENTER",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-29",
+  "to": "office@indianschoolsohar.com",
+  "name": "Indian School Sohar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-01-0744-email-13",
+  "to": "cairo.kg@education.qa",
+  "name": "Cairo Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-11-30-0745-email-14",
+  "to": "qataracademyal-wakra@qf.org.qa",
+  "name": "Qatar Academy Al Wakra",
   "verdict": "ok",
   "reason": ""
  }

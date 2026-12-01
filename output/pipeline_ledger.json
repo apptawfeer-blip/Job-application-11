@@ -4071,7 +4071,7 @@
   "date": "2026-11-30",
   "run": "2026-11-30_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 570,
   "name": "Mashrek International schools",
@@ -4082,13 +4082,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-01"
  },
  {
   "date": "2026-11-30",
   "run": "2026-11-30_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 826,
   "name": "The Lords International Academy",
@@ -4099,7 +4100,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-01"
  },
  {
   "date": "2026-11-30",

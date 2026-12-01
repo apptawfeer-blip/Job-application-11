@@ -19,6 +19,7 @@
   "cv_url": "/_blob/b0783bd3efacba2f16e3141aa542680a",
   "draft_id": "",
   "edited": false,
+  "error": "bounce: message blocked by recipient server (recruitment-sekriyadh@sek.sa)",
   "gmail_id": "1a23367ab9cb0410",
   "lang": "EN",
   "n": 224,
@@ -39,6 +40,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "إيميلات الملف (admissions/admin) للقبول والإدارة؛ صفحة Work with us الرسمية تطلب إرسال السيرة إلى recruitment-sekriyadh@sek.sa فاستخدمته. أُرسل سابقاً لمدرسة SEK قطر (admissions@sek.qa) وهي مدرسة أخرى في المجموعة نفسها.",
-  "website": "http://sek.sa/",
-  "error": "bounce: message blocked by recipient server (recruitment-sekriyadh@sek.sa)"
+  "website": "http://sek.sa/"
 }

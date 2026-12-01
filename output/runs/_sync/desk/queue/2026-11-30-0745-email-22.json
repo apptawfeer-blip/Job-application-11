@@ -19,6 +19,7 @@
   "cv_url": "/_blob/b0783bd3efacba2f16e3141aa542680a",
   "draft_id": "",
   "edited": false,
+  "error": "bounce: 550 5.2.1 address not found (contactus@alorubaschools.com)",
   "gmail_id": "1a2336a84df634fa",
   "lang": "EN",
   "n": 225,
@@ -39,6 +40,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الإيميل contactus@alorubaschools.com من دليل Edarabia وغير ظاهر في موقع المدرسة (صفحة التواصل نموذج فقط)، ونطاقه له خادم بريد (Google). لا صفحة توظيف.",
-  "website": "http://alorubaschools.com/",
-  "error": "bounce: 550 5.2.1 address not found (contactus@alorubaschools.com)"
+  "website": "http://alorubaschools.com/"
 }

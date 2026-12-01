@@ -4197,7 +4197,7 @@
   "date": "2026-11-30",
   "run": "2026-11-30_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 28,
   "name": "Nord Anglia International School Abu Dhabi",
@@ -4208,13 +4208,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-02"
  },
  {
   "date": "2026-11-30",
   "run": "2026-11-30_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 7,
   "name": "Cambridge English School Kuwait",
@@ -4225,7 +4226,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-02"
  },
  {
   "date": "2026-11-30",

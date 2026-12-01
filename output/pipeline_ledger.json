@@ -3857,7 +3857,7 @@
   "date": "2026-11-30",
   "run": "2026-11-30_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 762,
   "name": "The Third Assalam School",
@@ -3868,7 +3868,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-01"
  },
  {
   "date": "2026-11-30",

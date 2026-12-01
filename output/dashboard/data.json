@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 00:02",
+ "generated": "2026-12-02 01:03",
  "quota": {
   "email": {
    "allowed": 40,
@@ -14,20 +14,20 @@
  },
  "today": {
   "email_drafted": 0,
-  "email_sent": 2,
+  "email_sent": 4,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 98,
+  "email_sent": 100,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 61,
+  "drafted": 59,
   "queued": 10,
   "sent": 183,
   "replied": 6,
-  "bounced": 11
+  "bounced": 13
  },
  "remaining": {
   "Jordan": {
@@ -123,13 +123,13 @@
   {
    "date": "2026-12-02",
    "email_prepared": 0,
-   "email_sent": 2,
+   "email_sent": 4,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 61,
+  "drafts_waiting_send": 59,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -441,6 +441,18 @@
    "row": 41,
    "kind": "خطأ",
    "op": "ارتداد إيميل: Redwood Montessori International Nursery (careers@theredwoodnursery.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 42,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: SEK International School Riyadh (recruitment-sekriyadh@sek.sa)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 43,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Al Oruba International Schools (contactus@alorubaschools.com)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
   }
  ]

@@ -3677,7 +3677,7 @@
   "date": "2026-11-29",
   "run": "2026-11-29_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Oman",
   "row": 12,
   "name": "Modern Generation International Private School",
@@ -3688,13 +3688,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-01"
  },
  {
   "date": "2026-11-29",
   "run": "2026-11-29_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Oman",
   "row": 19,
   "name": "Indian School Darsait",
@@ -3705,7 +3706,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-01"
  },
  {
   "date": "2026-11-29",

@@ -19,6 +19,7 @@
   "cv_url": "/_blob/12240c9ce2a628e1d0abb223896eb968",
   "draft_id": "",
   "edited": false,
+  "gmail_id": "1a22eb1dc626d3fe",
   "lang": "AR",
   "n": 194,
   "name": "Al Noor – Centre for Children with Special Needs",
@@ -38,6 +39,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "نطاق alnooruae.org في الملف بلا خادم بريد (لا MX). الموقع alnoorspneeds.ae ينقل إلى alnoorpod.ae، وصفحة Career الرسمية تطلب إرسال السيرة إلى hr@alnoorpod.ae (النطاق له خادم بريد Outlook)، فاستخدمته. الوظيفة المعلنة الوحيدة Senior AI Specialist ولا تناسب. ملاحظة: الرقم 24 موجود أيضاً في research_p2.json/texts_p2.json بنفس الإيميل، فلا يُصدَّر مرتين.",
-  "website": "www.alnoorspneeds.ae",
-  "gmail_id": "1a22eb1dc626d3fe"
+  "website": "www.alnoorspneeds.ae"
 }

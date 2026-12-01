@@ -851,6 +851,72 @@ def careers(a):
     print(f"careers: {len(rows)} pages ({len(found)} from research), +{added} new rows -> {out}")
 
 
+def _norm_name(s):
+    s = re.sub(r"[^\w؀-ۿ ]+", " ", str(s or "").lower())
+    s = re.sub(r"\b(the|school|international|private|academy|centre|center|llc|w\.?l\.?l)\b", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def careers_status(a):
+    """User 1/12: a careers page is COMPLETE when every route it offers is done:
+    email + link -> both; email only -> email sent; link only -> applied through the link. Complete pages are hidden on the desk.
+    Per careers doc: ch_email = sent|waiting|none|failed|no_email, ch_link = done|todo|na, complete (bool).
+    Reads the desk copy (careers + queue) and the ledger; writes output/desk/careers_status/status.json
+    The desk computes the same thing live in the page (no writes needed); this command is the report for Claude/the user."""
+    L = load_ledger()
+    sent_em, sent_dom, sent_name, bounced = set(), set(), set(), set()
+    for e in L:
+        if e.get("channel") != "email": continue
+        ems = [x.strip().lower() for x in str(e.get("email") or "").split(",") if "@" in x]
+        if e.get("status") in ("sent", "replied"):
+            for em in ems:
+                sent_em.add(em); dom = em.split("@")[1]
+                if dom not in FREE_MAIL: sent_dom.add(dom)
+            if e.get("name"): sent_name.add((e.get("country"), _norm_name(e["name"])))
+        elif e.get("status") == "bounced":
+            bounced.update(ems)
+    Q = {}
+    for f in glob.glob(os.path.join(a.dir, "queue", "*.json")):
+        d = json.load(open(f, encoding="utf-8")); d = d.get("data", d); Q[os.path.basename(f)[:-5]] = d
+    q_by_em, q_by_dom = {}, {}
+    for qid, d in Q.items():
+        em = str(d.get("to") or "").lower().strip()
+        if "@" not in em: continue
+        q_by_em.setdefault(em, []).append(d)
+        dom = em.split("@")[1]
+        if dom not in FREE_MAIL: q_by_dom.setdefault(dom, []).append(d)
+    rows, counts = [], {"complete": 0, "open": 0}
+    for f in glob.glob(os.path.join(a.dir, "careers", "*.json")):
+        raw = json.load(open(f, encoding="utf-8")); c = raw.get("data", raw)
+        cid = os.path.basename(f)[:-5]
+        em = str(c.get("email") or "").split(",")[0].strip().lower()
+        dom = em.split("@")[1] if "@" in em else ""
+        qd = Q.get(c.get("queue_doc") or "")
+        related = ([qd] if qd else []) + q_by_em.get(em, []) + (q_by_dom.get(dom, []) if dom and dom not in FREE_MAIL else [])
+        sent = bool(c.get("from_reply")) or (em in sent_em) or (dom and dom in sent_dom) \
+            or ((c.get("country"), _norm_name(c.get("name"))) in sent_name) or any(r.get("status") == "sent" for r in related)
+        if sent: ch_email = "sent"
+        elif any(r.get("status") in ("ready", "approved", "reserve", "waiting") for r in related): ch_email = "waiting"
+        elif em and em in bounced: ch_email = "failed"
+        elif em: ch_email = "none"
+        else: ch_email = "no_email"
+        link_req = bool(re.match(r"^https?://", str(c.get("url") or ""))) and not c.get("email_only")
+        ch_link = "done" if c.get("applied") and link_req else ("todo" if link_req else "na")
+        email_req = ch_email in ("sent", "waiting", "none")
+        complete = (ch_link != "todo") and (not email_req or ch_email == "sent") and (ch_link == "done" or ch_email == "sent")
+        counts["complete" if complete else "open"] += 1
+        rows.append({"id": cid, "name": c.get("name"), "country": c.get("country"), "url": c.get("url"), "email": em,
+                     "ch_email": ch_email, "ch_link": ch_link, "complete": complete, "priority": bool(c.get("priority")),
+                     "needs": c.get("needs") or "", "rank": c.get("rank") or 0})
+    rows.sort(key=lambda r: (r["complete"], not r["priority"], r["country"] != "Qatar", r["rank"]))
+    out = os.path.join(DESK, "careers_status"); os.makedirs(out, exist_ok=True)
+    json.dump(rows, open(os.path.join(out, "status.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    todo_link = [r for r in rows if not r["complete"] and r["ch_link"] == "todo"]
+    todo_mail = [r for r in rows if not r["complete"] and r["ch_email"] in ("none", "waiting")]
+    print(f"careers-status: {counts['complete']} complete (hidden on desk), {counts['open']} open | link to apply: {len(todo_link)} | "
+          f"email not sent yet: {len(todo_mail)} -> {out}/status.json")
+
+
 def desk_saved(a):
     """output/saved_for_later.xlsx (kept on GitHub, the user edits it freely).
     Append-only: rows already in the file are never rewritten or removed, extra columns/notes the user adds are kept.
@@ -1066,6 +1132,7 @@ def main():
     x = sp.add_parser("ramp"); x.add_argument("--no-update", action="store_true")
     x = sp.add_parser("desk-saved"); x.add_argument("--dir", required=True)
     x = sp.add_parser("careers"); x.add_argument("--dir", help="desk copy (ArtifactData list careers out_dir) to read the applied flags")
+    x = sp.add_parser("careers-status"); x.add_argument("--dir", required=True, help="desk copy with careers/ and queue/")
     x = sp.add_parser("desk-edits"); x.add_argument("--dir", required=True)
     x = sp.add_parser("reply-query"); x.add_argument("--dir", required=True); x.add_argument("--days", type=int, default=14)
     x = sp.add_parser("replies-export"); x.add_argument("--dir", required=True); x.add_argument("--file", required=True)
@@ -1074,7 +1141,7 @@ def main():
     a = ap.parse_args()
     {"quota": quota, "select": select, "build": build, "record": record, "wa-queue": wa_queue, "mark": mark,
      "sync-sent": sync_sent, "sync-wa": sync_wa, "sync-bounces": sync_bounces, "sync-replies": sync_replies,
-     "stats": stats, "migrate-batch01": migrate_batch01, "desk-export": desk_export, "sync-desk": sync_desk, "send-plan": send_plan, "verify-emails": verify_emails, "ramp": lambda a: print(json.dumps(ramp_state(update=not a.no_update), ensure_ascii=False)), "desk-saved": desk_saved, "careers": careers, "desk-edits": desk_edits, "reply-query": reply_query, "replies-export": replies_export}[a.cmd](a)
+     "stats": stats, "migrate-batch01": migrate_batch01, "desk-export": desk_export, "sync-desk": sync_desk, "send-plan": send_plan, "verify-emails": verify_emails, "ramp": lambda a: print(json.dumps(ramp_state(update=not a.no_update), ensure_ascii=False)), "desk-saved": desk_saved, "careers": careers, "careers-status": careers_status, "desk-edits": desk_edits, "reply-query": reply_query, "replies-export": replies_export}[a.cmd](a)
 
 
 if __name__ == "__main__":

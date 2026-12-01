@@ -200,7 +200,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
 
   <section class="panel" id="careersPanel">
     <div class="meta"><h2>صفحات التوظيف</h2><span class="st st-sent" id="carCount">0</span><span class="st st-approved" id="carDone" hidden></span></div>
-    <p class="muted">جهات لها صفحة توظيف على موقعها، مرتبة حسب احتمال التوظيف (قطر أولاً). افتح الرابط وقدّم عبر الموقع، ثم اضغط "قدّمت عبر الموقع" حتى أسجّلها. الملف نفسه في output/careers_pages.xlsx في المشروع.</p>
+    <p class="muted">جهات لها صفحة توظيف على موقعها، مرتبة حسب احتمال التوظيف (قطر أولاً). تحت كل جهة حالة الطريقتين: الإيميل والرابط. افتح الرابط وقدّم، ثم اضغط "قدّمت عبر الموقع". الجهة التي اكتمل تقديمها بكل طرقها (إيميل ورابط، أو إيميل فقط، أو رابط فقط) تختفي من هنا تلقائياً وتبقى محفوظة. الملف نفسه في output/careers_pages.xlsx في المشروع.</p>
     <div class="actions"><button class="btn b-leaf" id="carAuto" type="button">قدّم عني (Claude + Chrome)</button><button class="btn b-sun" id="carNext" type="button">ابدأ التقديم على الجهة التالية</button></div>
     <p class="muted" id="carAutoInfo">زر "قدّم عني" يطلب من Claude أن يفتح صفحات التوظيف في Chrome على جهازك ويعبّئ النماذج ويرفع سيرتك. يعمل عندما تكون جلسة Claude مفتوحة على جهازك مع إضافة Claude in Chrome، واكتب لها: "تقديم ويب".</p>
     <div class="note n-ok" id="carMsg" hidden></div>
@@ -229,6 +229,33 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
   const S = { db: null, mcp: null, rows: [], cfg: { daily_max: 30, gap_min: 2, gap_max: 5, window: ["08:30", "14:00"] },
               current: null };
   const COUNTRY = { Jordan: "الأردن", Qatar: "قطر", Saudi: "السعودية", UAE: "الإمارات", Kuwait: "الكويت", Oman: "عُمان", Bahrain: "البحرين" };
+  // user 1/12: a careers page is COMPLETE when every route it offers is done (email + link -> both; email only -> sent; link only -> applied).
+  // Complete pages are hidden from every careers list. Computed live from the queue, so nothing has to be written to mark them.
+  const FREE = /@(gmail|hotmail|yahoo|outlook|live|icloud|msn|aol|maktoob)\./i;
+  const nname = (x) => String(x || "").toLowerCase().replace(/[^\w؀-ۿ ]+/g, " ").replace(/\b(the|school|international|private|academy|centre|center)\b/g, " ").replace(/\s+/g, " ").trim();
+  function chStatus(c) {
+    const em = String(c.email || "").split(",")[0].trim().toLowerCase(), dom = em.includes("@") ? em.split("@")[1] : "";
+    const rel = (S.rows || []).filter((r) => { const t = String(r.to || "").toLowerCase().trim(); return (c.queue_doc && r.id === c.queue_doc) || (em && t === em) || (dom && !FREE.test(em) && t.endsWith("@" + dom)) || (nname(r.name) && nname(r.name) === nname(c.name) && r.country === c.country); });
+    const es = String(c.email_status || "");
+    let e;
+    if (c.from_reply || rel.some((r) => r.status === "sent") || /^نعم/.test(es) || c.ch_email === "sent") e = "sent";
+    else if (rel.some((r) => ["ready", "approved", "reserve", "waiting"].includes(r.status))) e = "waiting";
+    else if (rel.some((r) => r.status === "failed") || c.ch_email === "failed") e = "failed";
+    else if (em) e = "none"; else e = "no_email";
+    const linkReq = /^https?:\/\//.test(c.url || "") && !c.email_only;
+    const l = linkReq ? (c.applied ? "done" : "todo") : "na";
+    const emailReq = e === "sent" || e === "waiting" || e === "none";
+    const complete = l !== "todo" && (!emailReq || e === "sent") && (l === "done" || e === "sent");
+    return { e, l, complete };
+  }
+  const E_LBL = { sent: "✓ الإيميل أُرسل", waiting: "⏳ الإيميل بانتظار موافقتك", none: "✗ الإيميل لم يُرسل بعد", failed: "✗ الإيميل ارتد", no_email: "لا إيميل" };
+  const L_LBL = { done: "✓ قدّمت عبر الرابط", todo: "✗ التقديم عبر الرابط لم يتم", na: "لا يلزم رابط" };
+  function chChips(c) {
+    const s = chStatus(c), w = document.createElement("div"); w.className = "actions";
+    [[E_LBL[s.e], s.e === "sent" ? "st-sent" : s.e === "waiting" ? "st-approved" : s.e === "no_email" ? "" : "st-failed"],
+     [L_LBL[s.l], s.l === "done" ? "st-sent" : s.l === "todo" ? "st-failed" : ""]].forEach(([t, k]) => { const b = document.createElement("span"); b.className = "st " + k; b.textContent = t; w.append(b); });
+    return w;
+  }
   const todayKey = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
   const lsGet = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const lsSet = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
@@ -550,9 +577,14 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       i.textContent = `طلب "قدّم عني": ${st}` + (w.current ? ` · الآن: ${w.current}` : "") + (w.done_count != null ? ` · قدّم على ${w.done_count}` : "") + (w.note ? ` · ${w.note}` : "");
     }, () => {});
     db.collection("careers").onSnapshot((snap) => {
-      const cs = snap.docs.map((d) => Object.assign({ id: d.id }, d.data())).sort((a, b) => (a.applied ? 1 : 0) - (b.applied ? 1 : 0) || (a.rank || 0) - (b.rank || 0));
+      S.careers_raw = snap.docs.map((d) => Object.assign({ id: d.id }, d.data())); renderCareers(db);
+    }, () => {});
+    function renderCareers(db) {
+      if (!S.careers_raw) return;
+      const all = S.careers_raw.slice().sort((a, b) => (a.applied ? 1 : 0) - (b.applied ? 1 : 0) || (a.rank || 0) - (b.rank || 0));
+      const cs = all.filter((c) => !chStatus(c).complete); const hiddenN = all.length - cs.length;
       // "needs you": pages Claude could not finish (passport, personal data, account, CAPTCHA) get their own section
-      S.careers_all = cs;
+      S.careers_all = all;
       renderJobs(cs.filter((c) => c.priority), db);
       const needs = cs.filter((c) => c.needs && !c.applied); renderNeeds(needs, db);
       // user 29/11: replies that ask to apply via a website/portal get their own section
@@ -585,8 +617,9 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       // counter: applied first, then what is waiting on an email approval and what needs the user
       const byEmail = cs.filter((c) => !c.applied && (c.email_only || c.queue_doc)).length;
       const needYou = cs.filter((c) => !c.applied && c.needs && !(c.email_only || c.queue_doc)).length;
-      $("sCareers").textContent = done; $("sCarLbl").textContent = `قدّمت من ${cs.length} صفحة توظيف · ${byEmail} بالإيميل تنتظر موافقتك · ${needYou} تحتاجك`;
-      const cd = $("carDone"); cd.hidden = !done; cd.textContent = `${done} قدّمت · ${byEmail} بالإيميل · ${needYou} تحتاجك`;
+      const linkTodo = cs.filter((c) => chStatus(c).l === "todo").length;
+      $("sCareers").textContent = linkTodo; $("sCarLbl").textContent = `صفحة توظيف تنتظر التقديم عبر الرابط · ${hiddenN} اكتمل تقديمها وأُخفيت`;
+      const cd = $("carDone"); cd.hidden = !hiddenN; cd.textContent = `${hiddenN} اكتمل (مخفية) · ${linkTodo} تنتظر الرابط · ${byEmail} بالإيميل`;
       if (!S.careers.length) { list.innerHTML = '<p class="muted">لا توجد صفحات توظيف أخرى.</p>'; return; }
       list.replaceChildren();
       S.careers.forEach((c) => {
@@ -614,11 +647,11 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
           const b = document.createElement("button"); b.type = "button"; b.className = "mini"; b.textContent = "قدّمت عبر الموقع";
           b.addEventListener("click", () => db.doc("careers/" + c.id).update({ applied: true, applied_at: new Date().toISOString().slice(0, 16), applied_by: "user" }).catch(() => {}));
           act.append(b);
-        } if (!box.contains(h)) box.append(h); box.append(act); list.append(box);
+        } if (!box.contains(h)) box.append(h); box.append(chChips(c), act); list.append(box);
       });
-    }, () => {});
+    }
     db.collection("queue").onSnapshot((snap) => {
-      S.rows = snap.docs.map((d) => Object.assign({ id: d.id }, d.data()));
+      S.rows = snap.docs.map((d) => Object.assign({ id: d.id }, d.data())); renderCareers(db);
       // when the open message changes on the server (e.g. Claude rewrote it), show the new version unless the user is mid-edit
       if (S.current) { const old = S.current, fresh = S.rows.find((x) => x.id === old.id); const clean = $("mBody").value === old.body && $("mSubject").value === old.subject && $("mTo").value === old.to; S.current = fresh && (S.pinned || fresh.status === "ready") ? fresh : null; if (S.current && clean) { const p = S.pinned; nextMessage(S.current, true); S.pinned = p; } }
       renderStats(); if (!S.current) nextMessage();

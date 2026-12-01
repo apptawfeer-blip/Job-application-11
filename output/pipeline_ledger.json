@@ -4125,7 +4125,7 @@
   "date": "2026-11-30",
   "run": "2026-11-30_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 26,
   "name": "SEK International School Riyadh",
@@ -4136,13 +4136,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-02"
  },
  {
   "date": "2026-11-30",
   "run": "2026-11-30_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 36,
   "name": "Al Oruba International Schools",
@@ -4153,7 +4154,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-02"
  },
  {
   "date": "2026-11-30",

@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-02 08:02",
+ "generated": "2026-12-02 08:11",
  "quota": {
   "email": {
    "allowed": 40,
    "week": 1,
-   "used": 1
+   "used": 38
   },
   "whatsapp": {
    "allowed": 10,
@@ -13,7 +13,7 @@
   }
  },
  "today": {
-  "email_drafted": 1,
+  "email_drafted": 38,
   "email_sent": 16,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
@@ -23,7 +23,7 @@
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 48,
+  "drafted": 85,
   "queued": 10,
   "sent": 195,
   "replied": 6,
@@ -31,44 +31,44 @@
  },
  "remaining": {
   "Jordan": {
-   "remaining": 3434,
-   "email_ready": 894,
-   "whatsapp_ready": 394
+   "remaining": 3429,
+   "email_ready": 889,
+   "whatsapp_ready": 393
   },
   "Qatar": {
-   "remaining": 711,
-   "email_ready": 303,
-   "whatsapp_ready": 259
+   "remaining": 686,
+   "email_ready": 278,
+   "whatsapp_ready": 242
   },
   "Saudi": {
-   "remaining": 4426,
-   "email_ready": 404,
-   "whatsapp_ready": 536
+   "remaining": 4422,
+   "email_ready": 400,
+   "whatsapp_ready": 534
   },
   "UAE": {
-   "remaining": 3447,
-   "email_ready": 1563,
-   "whatsapp_ready": 972
+   "remaining": 3443,
+   "email_ready": 1559,
+   "whatsapp_ready": 969
   },
   "Kuwait": {
-   "remaining": 1610,
-   "email_ready": 116,
+   "remaining": 1606,
+   "email_ready": 112,
    "whatsapp_ready": 75
   },
   "Oman": {
-   "remaining": 584,
-   "email_ready": 121,
+   "remaining": 580,
+   "email_ready": 117,
    "whatsapp_ready": 69
   },
   "Bahrain": {
-   "remaining": 853,
-   "email_ready": 121,
-   "whatsapp_ready": 66
+   "remaining": 849,
+   "email_ready": 117,
+   "whatsapp_ready": 65
   }
  },
  "weeks_left": {
-  "email": 17.9,
-  "whatsapp": 24.1
+  "email": 17.3,
+  "whatsapp": 24.0
  },
  "daily": [
   {
@@ -122,14 +122,14 @@
   },
   {
    "date": "2026-12-02",
-   "email_prepared": 1,
+   "email_prepared": 38,
    "email_sent": 16,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 48,
+  "drafts_waiting_send": 85,
   "whatsapp_ready": 10,
   "replies": [
    {

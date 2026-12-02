@@ -4323,7 +4323,7 @@
   "date": "2026-11-30",
   "run": "2026-11-30_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 7,
   "name": "The International School of Choueifat – Manama",
@@ -4334,7 +4334,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-02"
  },
  {
   "date": "2026-11-30",
@@ -4873,5 +4874,23 @@
   "type": "مركز تربية خاصة",
   "send_day": 0,
   "sent_date": "2026-12-01"
+ },
+ {
+  "date": "2026-12-02",
+  "run": "retry-2026-11-30",
+  "channel": "email",
+  "status": "sent",
+  "country": "Oman",
+  "row": 2,
+  "name": "Al Shomoukh International Private School",
+  "email": "info@alshomoukh.com",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, Al Shomoukh | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-02"
  }
 ]

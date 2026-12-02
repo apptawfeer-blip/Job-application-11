@@ -724,6 +724,7 @@ def send_plan(a):
         # optional extra CVs (e.g. English as well, when the organization replied in English)
         for u, nm in zip(d.get("extra_cv_urls") or [], d.get("extra_send_names") or []):
             ef = os.path.join(ROOT, "cv", rev[u]); atts.append({"content": f"sha256:{hashlib.sha256(open(ef, 'rb').read()).hexdigest()}:{ef}", "filename": nm, "mimeType": "application/pdf"})
+        if d.get("no_cv"): atts = []   # e.g. a withdrawal note (user 2/12): no CV attached
         out.append({"doc_id": d["_id"], "to": d["to"], "subject": d["subject"], "htmlBody": html_, "body": text,
                     "attachment": f"sha256:{sha}:{cvf}", "filename": d["send_name"], "attachments": atts, "old_draft_id": d.get("draft_id", ""),
                     "name": d["name"], "country": d["country"]})

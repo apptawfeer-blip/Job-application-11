@@ -4811,7 +4811,7 @@
   "date": "2026-12-01",
   "run": "2026-12-01_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 9,
   "name": "Naseem International School",
@@ -4822,13 +4822,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-02"
  },
  {
   "date": "2026-12-01",
   "run": "2026-12-01_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 26,
   "name": "Britus International School",
@@ -4839,7 +4840,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-02"
  },
  {
   "date": "2026-12-01",

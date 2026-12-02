@@ -5320,7 +5320,7 @@
   "date": "2026-12-02",
   "run": "2026-12-02_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 75,
   "name": "International Indian School, Abu Dhabi",
@@ -5331,7 +5331,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-02"
  },
  {
   "date": "2026-12-02",

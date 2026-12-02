@@ -19,6 +19,7 @@
   "cv_url": "/_blob/b0783bd3efacba2f16e3141aa542680a",
   "draft_id": "",
   "edited": false,
+  "error": "bounce: 550 address not found (maeve@appletreedoha.com)",
   "gmail_id": "1a238918be1f42ed",
   "lang": "EN",
   "n": 263,
@@ -39,6 +40,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الإيميل maeve@appletreedoha.com هو الإيميل الوحيد المنشور في الموقع، ويخص Maeve Galvin الشريكة المؤسسة والمديرة العامة (صفحة الفريق)، وللنطاق خادم بريد. لا صفحة توظيف. selection.json وضع AR وهي حضانة بريطانية ← EN.",
-  "website": "http://www.appletreedoha.com",
-  "error": "bounce: 550 address not found (maeve@appletreedoha.com)"
+  "website": "http://www.appletreedoha.com"
 }

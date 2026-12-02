@@ -4919,7 +4919,7 @@
   "date": "2026-12-02",
   "run": "2026-12-02_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 152,
   "name": "Acorn Nursery - Ain Khalid",
@@ -4930,13 +4930,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-03"
  },
  {
   "date": "2026-12-02",
   "run": "2026-12-02_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 181,
   "name": "Apple Tree Nursery",
@@ -4947,7 +4948,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-03"
  },
  {
   "date": "2026-12-02",

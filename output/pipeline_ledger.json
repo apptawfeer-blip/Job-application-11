@@ -5587,7 +5587,7 @@
   "date": "2026-12-02",
   "run": "2026-12-02_0811_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 662,
   "name": "Al Faisal Private Kindergarten",
@@ -5598,13 +5598,14 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-03"
  },
  {
   "date": "2026-12-02",
   "run": "2026-12-02_0811_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 690,
   "name": "Al Khazamaa Private Kindergarten - AlKhor branch",
@@ -5615,7 +5616,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-02",

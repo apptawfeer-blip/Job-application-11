@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-03 08:03",
+ "generated": "2026-12-03 08:11",
  "quota": {
   "email": {
    "allowed": 40,
    "week": 2,
-   "used": 0
+   "used": 42
   },
   "whatsapp": {
    "allowed": 15,
@@ -13,7 +13,7 @@
   }
  },
  "today": {
-  "email_drafted": 0,
+  "email_drafted": 42,
   "email_sent": 16,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
@@ -23,7 +23,7 @@
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 54,
+  "drafted": 96,
   "queued": 10,
   "sent": 230,
   "replied": 7,
@@ -31,44 +31,44 @@
  },
  "remaining": {
   "Jordan": {
-   "remaining": 3426,
-   "email_ready": 888,
+   "remaining": 3420,
+   "email_ready": 882,
    "whatsapp_ready": 393
   },
   "Qatar": {
-   "remaining": 655,
-   "email_ready": 250,
-   "whatsapp_ready": 231
+   "remaining": 641,
+   "email_ready": 236,
+   "whatsapp_ready": 223
   },
   "Saudi": {
-   "remaining": 4417,
-   "email_ready": 399,
-   "whatsapp_ready": 533
+   "remaining": 4411,
+   "email_ready": 393,
+   "whatsapp_ready": 529
   },
   "UAE": {
-   "remaining": 3430,
-   "email_ready": 1557,
-   "whatsapp_ready": 967
+   "remaining": 3424,
+   "email_ready": 1551,
+   "whatsapp_ready": 963
   },
   "Kuwait": {
-   "remaining": 1600,
-   "email_ready": 111,
-   "whatsapp_ready": 74
+   "remaining": 1594,
+   "email_ready": 105,
+   "whatsapp_ready": 72
   },
   "Oman": {
-   "remaining": 580,
-   "email_ready": 117,
-   "whatsapp_ready": 69
+   "remaining": 574,
+   "email_ready": 111,
+   "whatsapp_ready": 64
   },
   "Bahrain": {
-   "remaining": 848,
-   "email_ready": 117,
-   "whatsapp_ready": 65
+   "remaining": 842,
+   "email_ready": 111,
+   "whatsapp_ready": 63
   }
  },
  "weeks_left": {
-  "email": 17.1,
-  "whatsapp": 23.7
+  "email": 17.0,
+  "whatsapp": 23.6
  },
  "daily": [
   {
@@ -129,14 +129,14 @@
   },
   {
    "date": "2026-12-03",
-   "email_prepared": 0,
+   "email_prepared": 42,
    "email_sent": 16,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 54,
+  "drafts_waiting_send": 96,
   "whatsapp_ready": 10,
   "replies": [
    {

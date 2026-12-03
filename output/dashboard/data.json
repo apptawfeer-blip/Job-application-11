@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 03:02",
+ "generated": "2026-12-03 04:06",
  "quota": {
   "email": {
    "allowed": 40,
@@ -14,24 +14,24 @@
  },
  "today": {
   "email_drafted": 0,
-  "email_sent": 8,
+  "email_sent": 10,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 141,
+  "email_sent": 143,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 62,
+  "drafted": 60,
   "queued": 10,
-  "sent": 223,
+  "sent": 225,
   "replied": 6,
   "bounced": 14
  },
  "remaining": {
   "Jordan": {
-   "remaining": 3427,
+   "remaining": 3426,
    "email_ready": 888,
    "whatsapp_ready": 393
   },
@@ -130,13 +130,13 @@
   {
    "date": "2026-12-03",
    "email_prepared": 0,
-   "email_sent": 8,
+   "email_sent": 10,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 62,
+  "drafts_waiting_send": 60,
   "whatsapp_ready": 10,
   "replies": [
    {

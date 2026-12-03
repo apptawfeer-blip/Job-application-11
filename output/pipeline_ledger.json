@@ -5335,7 +5335,7 @@
   "date": "2026-12-02",
   "run": "2026-12-02_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 59,
   "name": "Ambassador International Academy",
@@ -5346,7 +5346,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-03"
  },
  {
   "date": "2026-12-02",
@@ -5370,7 +5371,7 @@
   "date": "2026-12-02",
   "run": "2026-12-02_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 76,
   "name": "Shining Star International School Abu Dhabi",
@@ -5381,7 +5382,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-03"
  },
  {
   "date": "2026-12-02",

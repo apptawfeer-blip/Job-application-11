@@ -5209,7 +5209,7 @@
   "date": "2026-12-02",
   "run": "2026-12-02_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 2,
   "name": "Amman Academy Jordan",
@@ -5220,7 +5220,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-03"
  },
  {
   "date": "2026-12-02",

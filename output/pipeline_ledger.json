@@ -5659,7 +5659,7 @@
   "date": "2026-12-02",
   "run": "2026-12-02_0811_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 83,
   "name": "JSS International School, Dubai",
@@ -5670,13 +5670,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-02",
   "run": "2026-12-02_0811_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 60,
   "name": "Kuwait Bilingual School",
@@ -5687,7 +5688,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-03",

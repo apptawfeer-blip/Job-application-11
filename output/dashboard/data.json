@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 06:59",
+ "generated": "2026-12-03 08:03",
  "quota": {
   "email": {
    "allowed": 40,
@@ -14,19 +14,19 @@
  },
  "today": {
   "email_drafted": 0,
-  "email_sent": 14,
+  "email_sent": 16,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 147,
+  "email_sent": 149,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 56,
+  "drafted": 54,
   "queued": 10,
-  "sent": 229,
-  "replied": 6,
+  "sent": 230,
+  "replied": 7,
   "bounced": 14
  },
  "remaining": {
@@ -36,9 +36,9 @@
    "whatsapp_ready": 393
   },
   "Qatar": {
-   "remaining": 679,
-   "email_ready": 274,
-   "whatsapp_ready": 241
+   "remaining": 655,
+   "email_ready": 250,
+   "whatsapp_ready": 231
   },
   "Saudi": {
    "remaining": 4417,
@@ -67,8 +67,8 @@
   }
  },
  "weeks_left": {
-  "email": 17.6,
-  "whatsapp": 23.9
+  "email": 17.1,
+  "whatsapp": 23.7
  },
  "daily": [
   {
@@ -130,13 +130,13 @@
   {
    "date": "2026-12-03",
    "email_prepared": 0,
-   "email_sent": 14,
+   "email_sent": 16,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 56,
+  "drafts_waiting_send": 54,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -259,6 +259,26 @@
     "sent_date": "2026-11-30",
     "reply_date": "2026-11-30",
     "reply_subject": "Re: Application | Learning Support Teacher, Queen's Qatar | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-12-01",
+    "run": "2026-12-01_0744_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Saudi",
+    "row": 42,
+    "name": "Jeddah Knowledge International School (JKS)",
+    "email": "hr@jks.edu.sa",
+    "phone": "+966122568231",
+    "subject": "Application | Learning Support Teacher, JKS | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-12-02",
+    "reply_date": "2026-12-03",
+    "reply_subject": "RE: Application | Learning Support Teacher, JKS | Amer AlSaaideh"
    }
   ]
  },

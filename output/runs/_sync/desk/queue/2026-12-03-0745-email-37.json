@@ -24,6 +24,7 @@
   "n": 335,
   "name": "Kuwait National English School",
   "priority": false,
+  "replied": true,
   "row": 106,
   "run": "2026-12-03-0745-email",
   "send_name": "Amer_AlSaaideh_CV_English.pdf",
@@ -39,7 +40,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "صفحة الوظائف تنشر HR@knes.edu.kw فاستُخدم بدل knes@. الإعلان العام يطلب مؤهلاً تعليمياً معترفاً به في بريطانيا (QTS)، وعامر لا يحمله حسب السيرة. لغة الملف AR غُيّرت إلى EN.",
-  "website": "www.knes.edu.kw",
-  "replied": true,
-  "version": 4
+  "website": "www.knes.edu.kw"
 }

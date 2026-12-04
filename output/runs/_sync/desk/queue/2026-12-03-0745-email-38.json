@@ -19,6 +19,7 @@
   "cv_url": "/_blob/b0783bd3efacba2f16e3141aa542680a",
   "draft_id": "",
   "edited": false,
+  "error": "bounce: 550 5.1.1 address does not exist (hrhelpdesk@epg.edu.kw)",
   "gmail_id": "1a24201adb66e626",
   "lang": "EN",
   "n": 336,
@@ -39,7 +40,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الملف فيه إيميلان؛ اخترت hrhelpdesk@epg.edu.kw المنشور في صفحة الوظائف. الوظائف المعلنة حالياً: Teaching Assistant (دعم فردي ومجموعات صغيرة) ووظائف مواد، ولا وظيفة تربية خاصة صريحة. لغة الملف AR غُيّرت إلى EN.",
-  "website": "http://epg.edu.kw/",
-  "error": "bounce: 550 5.1.1 address does not exist (hrhelpdesk@epg.edu.kw)",
-  "version": 4
+  "website": "http://epg.edu.kw/"
 }

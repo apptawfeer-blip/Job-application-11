@@ -19,6 +19,7 @@
   "cv_url": "/_blob/b0783bd3efacba2f16e3141aa542680a",
   "draft_id": "",
   "edited": false,
+  "gmail_id": "1a24348bb42f9a45",
   "lang": "EN",
   "n": 346,
   "name": "Nadeen School",
@@ -38,7 +39,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الموقع يحيل كل الوظائف إلى صفحة المدرسة على TES (https://www.tes.com/jobs/employer/nadeen-school-1062752، لم تُفتح من هنا). الإيميلات في الموقع admissions@ وinfo@ فقط؛ استُخدم info@nadeenschool.com بدل admissions@. للنطاق خادم بريد. selection.json وضع AR وهي بريطانية ← EN.",
-  "website": "http://nadeenschool.com/",
-  "gmail_id": "1a24348bb42f9a45",
-  "version": 3
+  "website": "http://nadeenschool.com/"
 }

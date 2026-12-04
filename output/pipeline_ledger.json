@@ -6219,7 +6219,7 @@
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Kuwait",
   "row": 106,
   "name": "Kuwait National English School",
@@ -6231,13 +6231,15 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-12-04"
+  "sent_date": "2026-12-04",
+  "reply_date": "2026-12-04",
+  "reply_subject": "Automatic reply: Application | Special Needs Teacher | Amer AlSaaideh"
  },
  {
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "Kuwait",
   "row": 109,
   "name": "EPG Kuwait - Salwa",
@@ -6255,7 +6257,7 @@
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Oman",
   "row": 37,
   "name": "Royal Flight School",
@@ -6266,7 +6268,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-03",

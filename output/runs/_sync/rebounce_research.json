@@ -93,5 +93,17 @@
   "source_url": "https://www.alshomoukh.com/contact",
   "mx_ok": true,
   "note": "info@alshomoukh.com منشور في صفحة التواصل الرسمية (General Inquiries)، وصفحة About تذكره مع hr@ (الذي ارتد) لبرامج التدريب. النطاق على Google Workspace. لا توجد صفحة وظائف (/careers تعطي 404). البديل الآخر admission@ للقبول فقط."
+ },
+ {
+  "date": "2026-12-04",
+  "name": "EPG Kuwait - Salwa",
+  "bounced": "hrhelpdesk@epg.edu.kw",
+  "queue_id": "2026-12-03-0745-email-38",
+  "official_site": "https://epg.edu.kw/careers/ lists only hrhelpdesk@ (bounced) and nvq@ (NVQ courses only)",
+  "candidates": [
+   "recruitment@epg.edu.kw (search summary, not seen on the site)",
+   "recruitment7@epg.edu.kw (EPG Salwa Early Years ad on TES)"
+  ],
+  "decision": "لا إيميل بديل مؤكد في الموقع الرسمي؛ لم تُجهز رسالة إعادة. بانتظار رأي المستخدم."
  }
 ]

@@ -6165,7 +6165,7 @@
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 63,
   "name": "Manarat School – Kuwait",
@@ -6176,13 +6176,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 81,
   "name": "The Oxford Academy",
@@ -6193,7 +6194,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-03",

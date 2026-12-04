@@ -24,6 +24,7 @@
   "n": 329,
   "name": "Greenfield International School",
   "priority": false,
+  "replied": true,
   "row": 107,
   "run": "2026-12-03-0745-email",
   "send_name": "Amer_AlSaaideh_CV_English.pdf",
@@ -39,7 +40,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "صفحة Working With Us الرسمية تطلب إرسال السيرة إلى careers@gischool.ae، فاستُخدم بدل admissions@/enquiry@ الموجودين في الملف. النطاق على Outlook. الوظائف تُعرض أيضاً في بوابة Taaleem (لم تُفتح لأنها تعمل بجافاسكربت).",
-  "website": "http://gischool.ae/",
-  "replied": true,
-  "version": 4
+  "website": "http://gischool.ae/"
 }

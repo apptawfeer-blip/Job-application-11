@@ -5857,7 +5857,7 @@
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 924,
   "name": "Lusail University",
@@ -5868,13 +5868,14 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "جامعة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 928,
   "name": "University of Doha for Science and Technology (UDST) - Accessibility Services",
@@ -5885,7 +5886,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "جامعة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-03",

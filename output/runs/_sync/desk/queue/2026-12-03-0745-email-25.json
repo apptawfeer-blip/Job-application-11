@@ -19,6 +19,8 @@
   "cv_url": "/_blob/b0783bd3efacba2f16e3141aa542680a",
   "draft_id": "",
   "edited": false,
+  "error": "bounce: Undeliverable (postmaster@etonhousegroup.onmicrosoft.com) for enquiries@etonhouse.edu.sa, 2026-12-04 14:00",
+  "gmail_id": "1a240b59aded858b",
   "lang": "EN",
   "n": 324,
   "name": "EtonHouse International Education KSA",
@@ -38,7 +40,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "enquiries@etonhouse.edu.sa غير ظاهر في الموقع (صفحة الاتصال تعرض إيميلات سنغافورة فقط)، لكن للنطاق خادم بريد (Outlook). التوظيف عبر بوابة Teamtailor، والوظائف الحالية (معلم صف ابتدائي، Atelierista، تسويق، عمليات) ليست تربية خاصة.",
-  "website": "http://etonhouse.edu.sa/",
-  "gmail_id": "1a240b59aded858b",
-  "error": "bounce: Undeliverable (etonhousegroup postmaster)"
+  "website": "http://etonhouse.edu.sa/"
 }

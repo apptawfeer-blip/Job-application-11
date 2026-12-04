@@ -6383,7 +6383,7 @@
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 22,
   "name": "Al Raja School",
@@ -6394,13 +6394,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-05"
  },
  {
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 28,
   "name": "KG Kids Pre School",
@@ -6411,7 +6412,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-05"
  },
  {
   "date": "2026-12-03",

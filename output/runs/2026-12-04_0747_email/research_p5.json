@@ -1,0 +1,201 @@
+[
+ {
+  "id": 41,
+  "fact": "كلية التقنية بعبري في سلطنة عُمان كلية تقنية حكومية (المصدر: https://www.edarabia.com/ibri-college-technology-ibri-oman/).",
+  "about": "كلية التقنية بعبري كلية تقنية حكومية في ولاية عبري بسلطنة عُمان، أصبحت ضمن جامعة التقنية والعلوم التطبيقية. تخصصاتها هندسية وتقنية وإدارية، ولا يظهر فيها برنامج تربية أو إعداد معلمين.",
+  "facts": [
+   "كلية تقنية حكومية في عبري",
+   "تخصصات هندسة وتقنية معلومات وإدارة",
+   "لا برنامج تربية خاصة أو إعداد معلمين"
+  ],
+  "url": "https://www.edarabia.com/ibri-college-technology-ibri-oman/",
+  "limited": true,
+  "warn": "موقع ibrict.edu.om لا يستجيب (الكلية دُمجت في جامعة التقنية والعلوم التطبيقية). النطاق له خادم بريد لكن الجهة ليست ضمن مجال التربية الخاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "college_technology",
+  "drop": true,
+  "drop_reason": "كلية تقنية (هندسة/تقنية معلومات/إدارة) بلا برنامج تربية أو إعداد معلمين أو مكتب دعم ذوي الإعاقة معلن، وموقعها متوقف بعد الدمج في جامعة التقنية والعلوم التطبيقية."
+ },
+ {
+  "id": 42,
+  "fact": "مدرسة البيان البحرينية مدرسة مستقلة غير ربحية ثنائية اللغة تقدم المنهجين الأمريكي والعربي من الروضة حتى الصف الثاني عشر (المصدر: https://www.bayanschool.edu.bh/).",
+  "about": "مدرسة البيان البحرينية في مدينة عيسى مدرسة مستقلة غير ربحية مختلطة ثنائية اللغة (عربي وإنجليزي)، تقدم المنهجين الأمريكي والعربي من الروضة حتى الصف الثاني عشر، ولديها برنامج IB. مرخصة ومعتمدة من وزارة التربية والتعليم البحرينية، ولديها قسم إرشاد يعمل مع المعلمين والأسر.",
+  "facts": [
+   "ثنائية اللغة، منهج أمريكي وعربي",
+   "من الروضة حتى الصف 12 مع برنامج IB",
+   "صفحة توظيف وتوظيف على مدار العام عبر recruitment@"
+  ],
+  "url": "https://www.bayanschool.edu.bh/",
+  "limited": false,
+  "warn": "الوظائف المعلنة حالياً (رياضيات، صفوف أولى، إنجليزي، عربي IB، رياضة) ليست تربية خاصة. صفحة التوظيف تطلب إرسال السيرة إلى recruitment@bayanschool.edu.bh (بدل helpdesk@). اختيرت الإنجليزية لأن المدرسة ثنائية اللغة بمنهج أمريكي وIB، وselection كان AR.",
+  "careers_url": "https://www.bayanschool.edu.bh/page/view/92",
+  "vacancy": "",
+  "better_email": "recruitment@bayanschool.edu.bh",
+  "better_email_src": "https://www.bayanschool.edu.bh/page/view/92",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 43,
+  "fact": "مدرسة APG في البحرين تدرّس من الروضة حتى برنامجي IB للسنوات المتوسطة والدبلوم (المصدر: https://apgschool.com/).",
+  "about": "مدرسة الخليج العربي اللؤلؤي (APG) مدرسة خاصة في البحرين تتجه لتكون مدرسة IB بالكامل، وتضم روضة ومرحلة ابتدائية ومتوسطة وبرنامجي IB MYP وIB DP. يذكر موقعها أن عدد طلابها 1251.",
+  "facts": [
+   "روضة حتى IB Diploma",
+   "تتحول إلى IB بالكامل",
+   "صفحة توظيف تستقبل السير عبر careers@"
+  ],
+  "url": "https://apgschool.com/",
+  "limited": false,
+  "warn": "لا وظيفة تربية خاصة معلنة؛ صفحة التوظيف تدعو لإرسال السيرة إلى careers@apgschool.com لبنك المواهب. اختيرت الإنجليزية (مدرسة IB)، وselection كان AR.",
+  "careers_url": "https://apgschool.com/careers/",
+  "vacancy": "",
+  "better_email": "careers@apgschool.com",
+  "better_email_src": "https://apgschool.com/careers/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 44,
+  "fact": "مدرسة Multinational في البحرين مدرسة بريطانية معتمدة من BSO في العدلية، ولديها قسم Learning Enrichment يدعم الطلاب ذوي الاحتياجات التعليمية المختلفة (المصدر: https://mns-bahrain.com/).",
+  "about": "مدرسة Multinational School Bahrain مدرسة خاصة بالمنهج البريطاني في العدلية بالمنامة، معتمدة من BSO، وتستقبل الطلاب من الحضانة حتى Year 13. تصف نفسها بأنها مدرسة دامجة بالكامل، ولديها قسم Learning Enrichment لدعم الطلاب ذوي الاحتياجات التعليمية المختلفة.",
+  "facts": [
+   "منهج بريطاني، معتمدة من BSO",
+   "من الحضانة حتى Year 13",
+   "قسم Learning Enrichment ومدرسة دامجة بالكامل"
+  ],
+  "url": "https://mns-bahrain.com/",
+  "limited": false,
+  "warn": "الوظيفة المعلنة حالياً (IGCSE Humanities Teacher) ليست تربية خاصة. صفحة التوظيف تطلب إرسال السيرة إلى hr@mns-bahrain.com. اختيرت الإنجليزية، وselection كان AR.",
+  "careers_url": "https://mns-bahrain.com/career.php",
+  "vacancy": "",
+  "better_email": "hr@mns-bahrain.com",
+  "better_email_src": "https://mns-bahrain.com/career.php",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 45,
+  "fact": "مدرسة Palms في الرفاع الغربي تجمع منهج كامبردج الدولي مع المنهج الوطني البحريني في برنامج ثنائي اللغة (المصدر: https://www.palms.school/learning1).",
+  "about": "مدرسة Palms مدرسة خاصة ثنائية اللغة في الرفاع الغربي بالبحرين، تجمع منهج كامبردج الدولي مع المنهج الوطني البحريني. من مبادئها المعلنة الدمج وتكييف التعلم حسب نقاط قوة كل طفل واحتياجاته.",
+  "facts": [
+   "ثنائية اللغة: كامبردج + المنهج البحريني",
+   "في الرفاع الغربي",
+   "صفحة توظيف تطلب المراسلة بالإيميل"
+  ],
+  "url": "https://www.palms.school/",
+  "limited": false,
+  "warn": "accounts@ قسم الحسابات وليس للتوظيف. زر EMAIL US في صفحة التوظيف يشير إلى hello@palms.school.com (خطأ مطبعي في الموقع)، والعنوان الصحيح المنشور للاستفسارات العامة hello@palms.school، فاستُخدم بدلاً من admissions@. اختيرت الإنجليزية، وselection كان AR.",
+  "careers_url": "https://www.palms.school/careers-1",
+  "vacancy": "",
+  "better_email": "hello@palms.school",
+  "better_email_src": "https://www.palms.school/careers-1",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 46,
+  "fact": "مدرسة البحرين (Bahrain School) تتبع المنهج الأمريكي وكل الحصص بالإنجليزية، وحرمها على 28 فداناً في الجفير (المصدر: https://thebahrainschool.com/about-us/bahrain-school-at-a-glance/).",
+  "about": "مدرسة البحرين مدرسة بمنهج أمريكي في الجفير، كل حصصها بالإنجليزية وطلابها من جنسيات متعددة، ولها صلة بنظام مدارس DoDEA الأمريكية. تقدم برامج AP Capstone وتعليم مهني وتقني، ولديها سكن داخلي للطلاب.",
+  "facts": [
+   "منهج أمريكي بالإنجليزية",
+   "حرم 28 فداناً في الجفير",
+   "أول مدرسة في البحرين تقدم AP Capstone"
+  ],
+  "url": "https://thebahrainschool.com/",
+  "limited": false,
+  "warn": "الموقع لا ينشر إيميل توظيف أو HR؛ الوحيد المنشور admissions@thebahrainschool.com (قسم القبول). لا وظيفة معلنة. اختيرت الإنجليزية، وselection كان AR.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 47,
+  "fact": "مدرسة Capital School في البحرين تدرّس المنهج البريطاني من مرحلة EYFS حتى Sixth Form (المصدر: https://www.capitalschoolbahrain.com/en/).",
+  "about": "Capital School Bahrain مدرسة خاصة بالمنهج البريطاني في البحرين، تبدأ من مرحلة الطفولة المبكرة (EYFS) وتمر بالابتدائي والثانوي حتى Sixth Form. صفحة التوظيف تستقبل الطلبات المفتوحة إلى جانب الوظائف المعلنة.",
+  "facts": [
+   "منهج بريطاني من EYFS حتى Sixth Form",
+   "صفحة توظيف تقبل الطلبات المفتوحة",
+   "career@ للتوظيف"
+  ],
+  "url": "https://www.capitalschoolbahrain.com/en/",
+  "limited": false,
+  "warn": "الوظائف المعلنة حالياً (ICT Teacher، Secondary School Counsellor) ليست تربية خاصة؛ الصفحة ترحب بالطلبات المفتوحة على career@capitalschoolbahrain.com. اختيرت الإنجليزية، وselection كان AR.",
+  "careers_url": "https://www.capitalschoolbahrain.com/en/careers/",
+  "vacancy": "",
+  "better_email": "career@capitalschoolbahrain.com",
+  "better_email_src": "https://www.capitalschoolbahrain.com/en/careers/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 48,
+  "fact": "الثانوية الفرنسية MLF في البحرين تأسست عام 1976، وهي المدرسة الوحيدة في البحرين المعتمدة من وزارة التربية الوطنية الفرنسية (المصدر: https://www.edarabia.com/lycee-francais-mlf-muharraq-bahrain/).",
+  "about": "الثانوية الفرنسية MLF في البسيتين بالمحرق مدرسة تتبع البعثة العلمانية الفرنسية (MLF)، تأسست عام 1976 وتدرّس المناهج الفرنسية من الروضة حتى الثانوية العامة. يذكر الدليل أنها المدرسة الوحيدة المعتمدة من وزارة التربية الوطنية الفرنسية في البحرين، وشعارها \"ثقافتان وثلاث لغات\".",
+  "facts": [
+   "تأسست 1976 في البسيتين",
+   "مناهج فرنسية من الروضة حتى Terminale",
+   "معتمدة من وزارة التربية الفرنسية"
+  ],
+  "url": "https://www.edarabia.com/lycee-francais-mlf-muharraq-bahrain/",
+  "limited": true,
+  "warn": "موقع المدرسة يرفض الاتصال (429/403)، فالمعلومات من دليل Edarabia. لغة التدريس الفرنسية، وعامر لا يذكر الفرنسية في سيرته، ففرصة التوظيف ضعيفة. الإيميل على نطاق mlfmonde.org الرسمي (له خادم بريد) وهو سكرتارية الإدارة. اختيرت الإنجليزية، وselection كان AR.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 49,
+  "fact": "مدرسة القلب المقدس في مدينة عيسى تأسست في أربعينيات القرن الماضي وتقدم برامج IGCSE وIAL من Edexcel (المصدر: https://www.shsbahrain.com/index.php/academics).",
+  "about": "مدرسة القلب المقدس (Sacred Heart School) مدرسة خاصة في مدينة عيسى بالبحرين تأسست في أربعينيات القرن الماضي، وتقدم برامج International GCSE وIAL من Edexcel البريطانية. تدرّس العربية والفرنسية والهندية والفلبينية لغاتٍ ثانية.",
+  "facts": [
+   "تأسست في الأربعينيات في مدينة عيسى",
+   "منهج Edexcel IGCSE وIAL",
+   "طلاب من جنسيات متعددة"
+  ],
+  "url": "https://www.shsbahrain.com/",
+  "limited": false,
+  "warn": "لا صفحة توظيف ولا إيميل HR؛ الإيميل المستخدم shsbhr@shsbahrain.edu.bh هو العام المنشور في الموقع (له خادم بريد). اختيرت الإنجليزية، وselection كان AR.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 50,
+  "fact": "Berlitz البحرين معهد لتعليم اللغات (المصدر: https://www.bahrainyellow.com/company/488/Berlitz_Bahrain).",
+  "about": "Berlitz البحرين فرع لشبكة Berlitz العالمية لتعليم اللغات والتدريب اللغوي للكبار والشركات. ليست مدرسة نظامية ولا تقدم خدمات تربية خاصة.",
+  "facts": [
+   "معهد لغات",
+   "تدريب لغوي للكبار والشركات"
+  ],
+  "url": "https://www.bahrainyellow.com/company/488/Berlitz_Bahrain",
+  "limited": true,
+  "warn": "الإيميل على نطاق Berlitz الإمارات وليس البحرين. الجهة ليست ضمن مجال التربية الخاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "language_institute",
+  "drop": true,
+  "drop_reason": "معهد لغات (Berlitz) وليس جهة توظيف في التربية الخاصة، والإيميل لفرع الإمارات."
+ }
+]

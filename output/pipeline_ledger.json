@@ -6109,7 +6109,7 @@
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "UAE",
   "row": 107,
   "name": "Greenfield International School",
@@ -6121,7 +6121,9 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-12-04"
+  "sent_date": "2026-12-04",
+  "reply_date": "2026-12-04",
+  "reply_subject": "Automatic reply: Application | Learning Support Teacher, Greenfield International School | Amer AlSaaideh"
  },
  {
   "date": "2026-12-03",
@@ -6145,7 +6147,7 @@
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 121,
   "name": "Aspen Heights British School (AHBS)",
@@ -6156,7 +6158,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-03",

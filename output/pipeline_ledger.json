@@ -5803,7 +5803,7 @@
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 927,
   "name": "Qatar Foundation - Ability Friendly Program",
@@ -5814,13 +5814,14 @@
   "lang": "EN",
   "cv": "Full",
   "type": "منظمة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 289,
   "name": "Leaders Training Centre",
@@ -5831,7 +5832,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تدريب",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-04"
  },
  {
   "date": "2026-12-03",

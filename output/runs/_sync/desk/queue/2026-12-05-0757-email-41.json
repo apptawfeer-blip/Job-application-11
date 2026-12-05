@@ -24,6 +24,7 @@
   "n": 6,
   "name": "Kings College Riyadh, Sedra",
   "priority": false,
+  "replied": true,
   "row": 7,
   "run": "2026-12-05-0757-email",
   "send_name": "Amer_AlSaaideh_CV_English.pdf",
@@ -39,7 +40,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الإيميل في الملف للقبول؛ صفحة التوظيف تنشر HR@kingscollegeriyadh.com. الوظائف الشاغرة على صفحة المدرسة في TES. جهة مختلفة عن Kings College Doha التي أُرسل لها سابقاً.",
-  "website": "http://kingscollegeriyadh.com/sedra/",
-  "replied": true,
-  "version": 4
+  "website": "http://kingscollegeriyadh.com/sedra/"
 }

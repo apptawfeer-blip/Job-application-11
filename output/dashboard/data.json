@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-05 11:04",
+ "generated": "2026-12-05 12:02",
  "quota": {
   "email": {
    "allowed": 40,
    "week": 2,
-   "used": 53
+   "used": 55
   },
   "whatsapp": {
    "allowed": 15,
@@ -13,20 +13,20 @@
   }
  },
  "today": {
-  "email_drafted": 53,
-  "email_sent": 8,
+  "email_drafted": 55,
+  "email_sent": 10,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 218,
+  "email_sent": 220,
   "whatsapp_sent": 0
  },
  "totals": {
   "drafted": 125,
   "queued": 10,
-  "sent": 295,
-  "replied": 9,
+  "sent": 296,
+  "replied": 10,
   "bounced": 16
  },
  "remaining": {
@@ -41,8 +41,8 @@
    "whatsapp_ready": 223
   },
   "Saudi": {
-   "remaining": 4368,
-   "email_ready": 350,
+   "remaining": 4366,
+   "email_ready": 349,
    "whatsapp_ready": 506
   },
   "UAE": {
@@ -143,8 +143,8 @@
   },
   {
    "date": "2026-12-05",
-   "email_prepared": 53,
-   "email_sent": 8,
+   "email_prepared": 55,
+   "email_sent": 10,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
@@ -333,6 +333,26 @@
     "sent_date": "2026-12-04",
     "reply_date": "2026-12-04",
     "reply_subject": "Automatic reply: Application | Special Needs Teacher | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-12-04",
+    "run": "2026-12-04_0809_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "UAE",
+    "row": 156,
+    "name": "Dubai International Academy, Al Barsha",
+    "email": "diab.careers@diabarsha.com",
+    "phone": "+97145244800 / +97145244900",
+    "subject": "Learning Support Teacher | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-12-05",
+    "reply_date": "2026-12-05",
+    "reply_subject": "Automatic reply: Learning Support Teacher | Amer AlSaaideh"
    }
   ]
  },

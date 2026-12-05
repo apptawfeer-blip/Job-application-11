@@ -18,6 +18,8 @@
   "cv_url": "/_blob/f0792c8801f8e5b3784a5446a1421f9b",
   "draft_id": "",
   "edited": false,
+  "error": "bounce: schools@sagoworld.com address not found (5/12)",
+  "gmail_id": "1a245dbdda25dc26",
   "lang": "AR",
   "n": 1,
   "name": "Sago School",
@@ -37,8 +39,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "موقع sagoworld.com صفحة \"قريباً\" بلا محتوى، والإيميل schools@sagoworld.com منشور في دليل مدارسنا فقط (لا في موقع رسمي). النطاق له خادم بريد (Google). لا خدمات تربية خاصة مذكورة. لا وظيفة معلنة.",
-  "website": "",
-  "gmail_id": "1a245dbdda25dc26",
-  "version": 4,
-  "error": "bounce: schools@sagoworld.com address not found (5/12)"
+  "website": ""
 }

@@ -6473,7 +6473,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 463,
   "name": "Greek Orthodox kindergarten and school",
@@ -6484,7 +6484,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-05"
  },
  {
   "date": "2026-12-04",
@@ -7788,7 +7789,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0757_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 46,
   "name": "Al-Zaytoonah University of Jordan",
@@ -7799,7 +7800,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "جامعة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-05"
  },
  {
   "date": "2026-12-05",

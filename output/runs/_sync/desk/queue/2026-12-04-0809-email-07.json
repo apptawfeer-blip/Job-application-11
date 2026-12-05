@@ -24,6 +24,7 @@
   "n": 5,
   "name": "Dubai International Academy, Al Barsha",
   "priority": true,
+  "replied": true,
   "row": 156,
   "run": "2026-12-04-0809-email",
   "send_name": "Amer_AlSaaideh_CV_English.pdf",
@@ -39,7 +40,5 @@
   "vacancy": "Learning Support Teacher | https://www.diabarsha.com/careers-dia-ab | ",
   "view_url": "",
   "warn": "صفحة التوظيف تقول إن التقديم عبر TES.com أو بإرسال السيرة إلى diab.careers@diabarsha.com، ويجب كتابة المسمى في موضوع الإيميل. لا موعد نهائي مذكور.",
-  "website": "http://www.diabarsha.com/",
-  "replied": true,
-  "version": 4
+  "website": "http://www.diabarsha.com/"
 }

@@ -7106,7 +7106,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0809_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 4490,
   "name": "Pakistan International School Jeddah - English Section)",
@@ -7117,7 +7117,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-05"
  },
  {
   "date": "2026-12-04",
@@ -7263,7 +7264,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 2772,
   "name": "Partners - Jordan - Amman",
@@ -7274,7 +7275,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "جمعية",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-05"
  },
  {
   "date": "2026-12-05",

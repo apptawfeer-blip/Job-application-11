@@ -1,0 +1,212 @@
+[
+ {
+  "limited": false,
+  "warn": "GHS-Reg@Maarif.com.sa منشور في صفحة التواصل لكنه إيميل التسجيل وعلاقات أولياء الأمور (بنين). الموقع ينشر info@maarif.com.sa كإيميل عام للمدارس، ونطاقه له MX. صفحة الوظائف بلا وظائف أو إيميل توظيف، ولا ذكر لخدمات تربية خاصة في الموقع.",
+  "careers_url": "https://www.maarif.sa/greenhillsinternational/careers",
+  "vacancy": "",
+  "better_email": "info@maarif.com.sa",
+  "better_email_src": "https://www.maarif.sa/greenhillsinternational/contact-us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": "",
+  "id": 19,
+  "fact": "تدرّس مدارس جرين هلز العالمية في جدة المنهج الأمريكي من الروضة حتى الصف الثاني عشر (المصدر: https://www.maarif.sa/greenhillsinternational/our-academic-program).",
+  "about": "مدارس جرين هلز العالمية في جدة تتبع مجموعة مدارس المعارف، وتدرّس المنهج الأمريكي من الروضة حتى الصف الثاني عشر بقسمين للبنين والبنات. في موقعها صفحة وظائف عامة بلا وظائف معلنة.",
+  "facts": [
+   "جدة، تابعة لمدارس المعارف",
+   "المنهج الأمريكي من الروضة حتى الصف 12",
+   "قسمان للبنين والبنات",
+   "صفحة وظائف في الموقع"
+  ],
+  "url": "https://www.maarif.sa/greenhillsinternational/our-academic-program"
+ },
+ {
+  "limited": false,
+  "warn": "marketing@alkhaleej.com.sa من الدليل وهو إيميل تسويق، غير منشور في الموقع (نطاقه له MX). الموقع لا ينشر إيميل توظيف: التقديم برفع السيرة في صفحة الوظائف أو بوابة careers.alkhaleej.com.sa (الوظيفة المعلنة الوحيدة: Teacher عامة). مدرسة التربية الخاصة في الرياض لا في فرع الزهور بالدمام.",
+  "careers_url": "https://careers.alkhaleej.com.sa/jobs/Careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": "",
+  "id": 20,
+  "fact": "لمدارس رواد الخليج العالمية مدرسة للتربية الخاصة لفئة التوحد واضطراب فرط الحركة، مسجلة في القسائم التعليمية لبرنامج «مَعين» التابع لوزارة التعليم (المصدر: https://www.rowad-alkhaleej.edu.sa/%d9%85%d9%86%d8%a7%d9%87%d8%ac%d9%86%d8%a7/%d8%a8%d8%b1%d8%a7%d9%85%d8%ac%d9%86%d8%a7/%d8%a7%d9%84%d9%82%d8%b3%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85%d9%8a%d8%a9-%d9%84%d9%84%d8%aa%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5%d8%a9/).",
+  "about": "مدارس رواد الخليج العالمية مجموعة مدارس سعودية بدأت في الدمام عام 2010، ولها مجمعات في الرياض والمنطقة الشرقية وجدة، ومعتمدة من Cognia. لها مدرسة للتربية الخاصة في الرياض لفئة التوحد واضطراب فرط الحركة ضمن برنامج «مَعين» لوزارة التعليم.",
+  "facts": [
+   "بدأت في الدمام عام 2010",
+   "معتمدة من Cognia",
+   "مدرسة تربية خاصة (توحد وفرط حركة) في الرياض ضمن برنامج معين",
+   "بوابة وظائف إلكترونية"
+  ],
+  "url": "https://www.rowad-alkhaleej.edu.sa/%d9%85%d9%86%d8%a7%d9%87%d8%ac%d9%86%d8%a7/%d8%a8%d8%b1%d8%a7%d9%85%d8%ac%d9%86%d8%a7/%d8%a7%d9%84%d9%82%d8%b3%d8%a7%d8%a6%d9%85-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85%d9%8a%d8%a9-%d9%84%d9%84%d8%aa%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5%d8%a9/"
+ },
+ {
+  "limited": false,
+  "warn": "الإيميل ahisjbl@alhussan.edu.sa منشور في صفحة المدرسة الرسمية ونطاقه له MX. رابط بوابة الوظائف في الموقع (jobs.alhussan.edu.sa) معطّل 404، ولا ذكر لخدمات تربية خاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": "",
+  "id": 21,
+  "fact": "تأسست مدرسة الجبيل العالمية (مدارس الحصان) عام 1999، ومعتمدة من مجلس المدارس الدولية CIS ومن Cognia (المصدر: https://international.alhussan.edu.sa/Pages/InnerPageDetails/?pageID=4).",
+  "about": "مدرسة الجبيل العالمية من مدارس الحصان العالمية في حي الحويلات بمدينة الجبيل الصناعية، تأسست عام 1999 ولها مبنيان منفصلان للبنين والبنات ويتسع حرمها الحالي لنحو 1,300 طالب. معتمدة من CIS وCognia، ولديها فريق لحماية الطفل والرفاه.",
+  "facts": [
+   "الجبيل الصناعية، تأسست 1999",
+   "قسمان للبنين والبنات، الحرم يتسع لنحو 1,300 طالب",
+   "معتمدة من CIS وCognia",
+   "مناهج كامبريدج وإدكسل وCollege Board"
+  ],
+  "url": "https://international.alhussan.edu.sa/Pages/InnerPageDetails/?pageID=4"
+ },
+ {
+  "limited": false,
+  "warn": "الإيميل في الملف ahisk@alhussan.edu.sa غير منشور في صفحة المدرسة؛ الصفحة الرسمية تنشر hia@alhussan.edu.sa (نفس النطاق وله MX). رابط بوابة الوظائف معطّل 404، ولا ذكر لخدمات تربية خاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "hia@alhussan.edu.sa",
+  "better_email_src": "https://international.alhussan.edu.sa/Pages/InnerPageDetails/?pageID=2",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": "",
+  "id": 22,
+  "fact": "تأسست أكاديمية الحصان العالمية في الخبر عام 1998، وحصلت على اعتماد برنامج دبلوم البكالوريا الدولية (IBDP) عام 2011 (المصدر: https://international.alhussan.edu.sa/Pages/InnerPageDetails/?pageID=2).",
+  "about": "أكاديمية الحصان العالمية (HIA) في الخبر تأسست عام 1998 وتضم قسم الروضة وقسمي البنين والبنات. تدرّس المنهج الأمريكي في الروضة ثم كامبردج وIGCSE، وتتيح في الصفين 11 و12 مسار A-Level أو دبلوم البكالوريا الدولية، ومعتمدة من CIS وCognia.",
+  "facts": [
+   "الخبر، تأسست 1998",
+   "روضة وقسما بنين وبنات",
+   "كامبردج وIGCSE وA-Level وIBDP",
+   "معتمدة من CIS وCognia"
+  ],
+  "url": "https://international.alhussan.edu.sa/Pages/InnerPageDetails/?pageID=2"
+ },
+ {
+  "limited": false,
+  "warn": "الإيميلان من الدليل (dammam-help-desk@ وdammam.admissions@) غير منشورين في الموقع، ونطاق isg.edu.sa له MX. help-desk غالباً للدعم الفني، والأفضل dammam.admissions@isg.edu.sa. توظيف ISG عبر بوابة skoolspotrecruit المركزية. فيها وظيفة معلنة Learning Support Teacher لكن في مدرسة شقيقة (British School Dhahran في الخبر)، آخر موعد 8/12/2026، تقديم عبر الموقع فقط: https://international-schools-group.skoolspotrecruit.com/job/1074258/learning-support-teacher",
+  "careers_url": "https://www.isg.edu.sa/careers/available-positions",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": "",
+  "id": 23,
+  "fact": "تعتمد مدارس مجموعة المدارس الدولية (ISG) ومنها ISG الدمام إطار الدعم متعدد المستويات (MTSS) لدعم التعلم (المصدر: https://www.isg.edu.sa/about/student-support).",
+  "about": "ISG الدمام مدرسة غير ربحية بمنهج أمريكي معتمد في الدمام، من مرحلة ما قبل الروضة حتى الصف الثاني عشر، وطلاب الثانوية يدرسون مساقات AP Capstone. تتبع مجموعة المدارس الدولية (ISG) التي تعتمد إطار MTSS لدعم التعلم ولها مستشارون في كل مدرسة.",
+  "facts": [
+   "الدمام، غير ربحية، منهج أمريكي",
+   "من ما قبل الروضة حتى الصف 12",
+   "دعم التعلم بإطار MTSS",
+   "التوظيف عبر بوابة ISG الإلكترونية"
+  ],
+  "url": "https://www.isg.edu.sa/about/student-support"
+ },
+ {
+  "limited": false,
+  "warn": "المدرسة غيّرت اسمها من GEMS إلى Saudi International School for the Sciences and Arts. الإيميل في الملف admissions@gsis.com.sa (قبول) غير منشور في الموقع الحالي؛ الموقع ينشر info@sissa.sa ونطاقه له MX. نطاق الموقع القديم saudiinternationalschool-dhahran.com.sa بلا MX.",
+  "careers_url": "https://www.saudiinternationalschool-dhahran.com.sa/careers",
+  "vacancy": "",
+  "better_email": "info@sissa.sa",
+  "better_email_src": "https://www.saudiinternationalschool-dhahran.com.sa/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": "",
+  "id": 26,
+  "fact": "تدرّس المدرسة السعودية العالمية للعلوم والفنون في الظهران منهجاً أمريكياً قائماً على معايير Common Core من الروضة الأولى حتى الصف الثاني عشر (المصدر: https://www.saudiinternationalschool-dhahran.com.sa/).",
+  "about": "المدرسة السعودية العالمية للعلوم والفنون (الاسم الحالي لمدارس GEMS السعودية العالمية في الظهران) تقع في حي المنتزه بالدمام، وتدرّس منهجاً أمريكياً قائماً على معايير Common Core من KG1 حتى الصف 12، مع أنشطة إثرائية تعزز الثقافة والقيم السعودية.",
+  "facts": [
+   "حي المنتزه، الدمام (سابقاً GEMS)",
+   "منهج أمريكي Common Core",
+   "من KG1 حتى الصف 12",
+   "صفحة وظائف في الموقع بلا وظائف معلنة"
+  ],
+  "url": "https://www.saudiinternationalschool-dhahran.com.sa/"
+ },
+ {
+  "limited": false,
+  "warn": "الإيميلان من الدليل (headofschool.05@ لمدير المدرسة وjubail.admissions@) غير منشورين في الموقع، ونطاق isg.edu.sa له MX. توظيف ISG عبر بوابة skoolspotrecruit المركزية، ولا وظيفة دعم تعلم معلنة لهذه المدرسة (الوظيفة المعلنة Learning Support Teacher في British School Dhahran، آخر موعد 8/12/2026).",
+  "careers_url": "https://www.isg.edu.sa/careers/available-positions",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": "",
+  "id": 27,
+  "fact": "ISG الجبيل مدرسة دولية غير ربحية من الروضة حتى الصف 12 بمنهج أمريكي يُختم بدبلوم البكالوريا الدولية، ويدرس فيها أكثر من 400 طالب من 33 جنسية (المصدر: https://jubail.isg.edu.sa/).",
+  "about": "ISG الجبيل مدرسة دولية غير ربحية من مجموعة المدارس الدولية (ISG)، تخدم المجتمع الأمريكي والجاليات الدولية في الجبيل. تدرّس منهجاً أمريكياً يُختم بدبلوم البكالوريا الدولية، وفيها أكثر من 400 طالب من 33 جنسية.",
+  "facts": [
+   "الجبيل، غير ربحية",
+   "منهج أمريكي + دبلوم IB",
+   "أكثر من 400 طالب من 33 جنسية",
+   "التوظيف عبر بوابة ISG"
+  ],
+  "url": "https://jubail.isg.edu.sa/"
+ },
+ {
+  "limited": false,
+  "warn": "الإيميل admissions.redsea@sek.sa منشور في الموقع الرسمي (إيميل قبول، ونطاقه له MX)، ولا إيميل توظيف ولا صفحة وظائف. رقم الواتساب في الموقع 966559419762 (الرقم في الملف فيه خطأ).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": "",
+  "id": 28,
+  "fact": "سياسة الدمج في مدرسة تيرتل باي العالمية (يناير 2026) تنص على خطط تربوية فردية (IEP) للطلبة ذوي الاحتياجات التعليمية الخاصة (المصدر: https://turtlebay.sek.sa/pdfs/TBIS-Inclusion-Policy.pdf).",
+  "about": "مدرسة تيرتل باي العالمية تتبع مجموعة SEK التعليمية في مشروع البحر الأحمر، ولغة التدريس الإنجليزية مع العربية والإسبانية. مرشحة لبرنامجي PYP وMYP من البكالوريا الدولية، ولها سياسة دمج منشورة تشمل الخطط التربوية الفردية للطلبة ذوي الاحتياجات الخاصة.",
+  "facts": [
+   "البحر الأحمر، مجموعة SEK",
+   "مرشحة لبرنامجي IB PYP وMYP",
+   "سياسة دمج منشورة مع IEP",
+   "الإنجليزية والعربية والإسبانية"
+  ],
+  "url": "https://turtlebay.sek.sa/pdfs/TBIS-Inclusion-Policy.pdf"
+ },
+ {
+  "limited": false,
+  "warn": "الإيميل في الملف enquiries@ للاستفسارات؛ صفحة التوظيف الرسمية تطلب إرسال السيرة إلى careers@rafflesis.com (نطاقه له MX). شروط المعلمين: رخصة تدريس (QTS أو ما يعادلها) وIELTS 7 لغير الناطقين بالإنجليزية.",
+  "careers_url": "https://www.rafflesis.com/employment-opportunities-ris",
+  "vacancy": "",
+  "better_email": "careers@rafflesis.com",
+  "better_email_src": "https://www.rafflesis.com/employment-opportunities-ris",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": "",
+  "id": 29,
+  "fact": "فريق RISE للدمج في مدرسة رافلز العالمية يقدّم الدعم داخل الصف ودعم المجموعات الصغيرة في مراكز RISE (المصدر: https://www.rafflesis.com/inclusion-ris).",
+  "about": "مدرسة رافلز العالمية في دبي (قرب برج العرب) من مجموعة Innoventures Education، تدرّس المنهج الوطني الإنجليزي من FS1 حتى Year 13 لطلاب من أكثر من 80 جنسية. لديها فريق RISE للدمج يدعم الطلبة داخل الصف وفي مجموعات صغيرة، وتستقبل الطلبة أصحاب الهمم.",
+  "facts": [
+   "دبي، منهج بريطاني FS1 حتى Year 13",
+   "فريق RISE للدمج ودعم التعلم",
+   "صفحة توظيف تطلب السيرة إلى careers@",
+   "ترحب بخبرة Inclusion/SEND"
+  ],
+  "url": "https://www.rafflesis.com/inclusion-ris"
+ },
+ {
+  "limited": false,
+  "warn": "enquiry@psa.sch.ae منشور في الموقع الرسمي ونطاقه له MX. صفحة الوظائف نموذج إلكتروني (\"نوظف لكل الوظائف\")، ولا وظيفة تربية خاصة معلنة. مدرسة بالمنهج الباكستاني.",
+  "careers_url": "https://teachers.psa.sch.ae/jobs",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": "",
+  "id": 30,
+  "fact": "تأسست مدرسة باكستان في عجمان عام 1979 لخدمة الجالية الباكستانية، واعترف بها المجلس الاتحادي للتعليم المتوسط والثانوي في إسلام آباد عام 1987 (المصدر: https://psa.sch.ae/).",
+  "about": "مدرسة باكستان في عجمان تأسست عام 1979 لخدمة الجالية الباكستانية، وتتبع المجلس الاتحادي للتعليم المتوسط والثانوي (FBISE) في إسلام آباد منذ 1987. لديها فريق للدمج والرفاه، وصفحة وظائف بنموذج إلكتروني.",
+  "facts": [
+   "عجمان، تأسست 1979",
+   "منهج FBISE الباكستاني",
+   "فريق للدمج والرفاه",
+   "نموذج وظائف إلكتروني"
+  ],
+  "url": "https://psa.sch.ae/"
+ }
+]

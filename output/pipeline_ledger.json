@@ -6563,7 +6563,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 107,
   "name": "Pakistan International School",
@@ -6574,7 +6574,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-04",
@@ -7182,7 +7183,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0809_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 176,
   "name": "Dubai British School Jumeirah Park",
@@ -7193,7 +7194,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-04",
@@ -8249,7 +8251,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05-0757-email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Saudi",
   "row": 7,
   "name": "Kings College Riyadh, Sedra",
@@ -8261,7 +8263,9 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 0,
-  "sent_date": "2026-12-05"
+  "sent_date": "2026-12-05",
+  "reply_date": "2026-12-05",
+  "reply_subject": "Automatic reply: Application | Learning Support Teacher, King's College Riyadh SEDRA | Amer AlSaaideh"
  },
  {
   "date": "2026-12-05",

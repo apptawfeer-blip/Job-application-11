@@ -113,5 +113,14 @@
     "date": "2026-12-05",
     "alt_email": "",
     "result": "لا يوجد إيميل رسمي بديل: sagoworld.com صفحة 'قريباً' بلا محتوى، والإيميل المرتد كان من دليل مدارسنا فقط. لا رقم جوال معروف."
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Sri Lanka International School (Jeddah)",
+    "bounced": "slisjoffice@slisj.com",
+    "new_email": "registrar@slisj.com",
+    "source": "https://slisj.edu.sa/contact-us/",
+    "note": "registrar = admissions; only other address on official site",
+    "doc": "2026-12-05-retry-slisj"
   }
 ]

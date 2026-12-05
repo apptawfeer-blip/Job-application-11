@@ -6545,7 +6545,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 598,
   "name": "National Orthodox School",
@@ -6556,7 +6556,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-05"
  },
  {
   "date": "2026-12-04",
@@ -7163,7 +7164,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0809_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 160,
   "name": "Ajyal International School - Al Falah",
@@ -7174,7 +7175,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-05"
  },
  {
   "date": "2026-12-04",
@@ -8229,7 +8231,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05-0757-email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "Saudi",
   "row": 436,
   "name": "Sri Lanka International School",

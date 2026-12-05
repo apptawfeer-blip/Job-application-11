@@ -25,10 +25,10 @@
   "row": 4047,
   "run": "2026-12-04-0809-email",
   "send_name": "Amer_AlSaaideh_CV_Arabic.pdf",
-  "sent_at": "",
+  "sent_at": "2026-12-05 16:00",
   "sig_html": "<p style=\"margin:18px 0 10px 0;\">مع خالص التقدير،</p><div style=\"border-right:3px solid #1f3a5f;padding-right:12px;margin-top:4px;\"><div style=\"font-weight:bold;color:#1f3a5f;font-size:16px;\">عامر عبد الجليل السعايدة</div><div style=\"color:#444;font-size:13px;margin-top:2px;\">أخصائي تربية خاصة | منسق تعليم دامج</div><div style=\"color:#666;font-size:12px;margin-top:2px;\">ماجستير تربية خاصة (امتياز) | خبرة +5 سنوات في الأردن وقطر</div><table cellpadding=\"0\" cellspacing=\"0\" style=\"margin-top:8px;border-collapse:collapse;\"><tr><td style=\"color:#888;font-size:12px;padding:1px 0 1px 10px;white-space:nowrap;\">الهاتف / واتساب</td><td style=\"font-size:13px;padding:1px 0;\" dir=\"ltr\"><span>+962 78 018 9766</span></td></tr><tr><td style=\"color:#888;font-size:12px;padding:1px 0 1px 10px;white-space:nowrap;\">الإيميل</td><td style=\"font-size:13px;padding:1px 0;\" dir=\"ltr\"><span>amer.abdeljalil77@gmail.com</span></td></tr><tr><td style=\"color:#888;font-size:12px;padding:1px 0 1px 10px;white-space:nowrap;\">LinkedIn</td><td style=\"font-size:13px;padding:1px 0;\" dir=\"ltr\"><a href=\"https://www.linkedin.com/in/%D8%B9%D8%A7%D9%85%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D9%8A%D8%AF%D9%87-4b1235445/\" style=\"color:#1f5fa8;text-decoration:none;\">ملفي على LinkedIn</a></td></tr></table><div style=\"color:#1f7a3f;font-size:12px;font-weight:bold;margin-top:8px;\">متاح للعمل فوراً | مستعد للانتقال</div></div>",
   "sig_text": "مع خالص التقدير،\nعامر عبد الجليل السعايدة\nأخصائي تربية خاصة | منسق تعليم دامج\nماجستير تربية خاصة (امتياز) | خبرة +5 سنوات في الأردن وقطر\nالهاتف / واتساب: +962 78 018 9766\nالإيميل: amer.abdeljalil77@gmail.com\nLinkedIn: https://www.linkedin.com/in/%D8%B9%D8%A7%D9%85%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D9%8A%D8%AF%D9%87-4b1235445/\nمتاح للعمل فوراً | مستعد للانتقال",
-  "status": "approved",
+  "status": "sent",
   "subject": "طلب توظيف | معلم تربية خاصة | عامر السعايدة",
   "subject_ar": "",
   "subject_orig": "طلب توظيف | معلم تربية خاصة | عامر السعايدة",
@@ -37,5 +37,7 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الموقع qhs.edu.sa لا يفتح (403). الإيميل info@qhs.edu.sa منشور في صفحة المدارس الرسمية على Linktree، والنطاق له خادم بريد (Google). press@linktr.ee حُذف لأنه إيميل Linktree وليس المدرسة. اللغة: عربي (مدارس سعودية أهلية تتواصل بالعربية) رغم أن الاختيار وضع EN. لا وظيفة تربية خاصة معلنة.",
-  "website": "https://linktr.ee/QHschools0"
+  "website": "https://linktr.ee/QHschools0",
+  "gmail_id": "1a24649e3294aec5",
+  "version": 3
 }

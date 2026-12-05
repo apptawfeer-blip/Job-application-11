@@ -18,6 +18,7 @@
   "cv_url": "/_blob/b0783bd3efacba2f16e3141aa542680a",
   "draft_id": "",
   "edited": false,
+  "error": "bounce: slisjoffice@slisj.com – Recipient not found (Office 365, postmaster@slisj.edu.sa)",
   "gmail_id": "1a2475f12f355512",
   "lang": "EN",
   "n": 5,
@@ -38,7 +39,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "لا ذكر لقسم دعم تعلم أو دمج في الموقع (صلة ضعيفة). الملف فيه إيميلان؛ registrar@ للتسجيل، فاختير slisjoffice@slisj.com المنشور في الموقع (MX يعمل).",
-  "website": "http://slisj.edu.sa/",
-  "error": "bounce: slisjoffice@slisj.com – Recipient not found",
-  "version": 3
+  "website": "http://slisj.edu.sa/"
 }

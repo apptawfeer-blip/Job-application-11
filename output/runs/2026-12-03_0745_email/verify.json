@@ -1,0 +1,296 @@
+[
+ {
+  "doc_id": 1,
+  "to": "danatalshamal.kg@education.qa",
+  "name": "Danat Al Shamal Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 2,
+  "to": "qataralhadeetha.kg@education.qa",
+  "name": "Qatar Modern Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "admissions@tlcecd.com",
+  "name": "The TLC Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "contact@balzac-nursery.com",
+  "name": "Honoré de Balzac Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 6,
+  "to": "manager@thenestnursery.life",
+  "name": "The Nest Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "minimiracles@education.qa",
+  "name": "Mini Miracles Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "abilityfriendly@qf.org.qa",
+  "name": "Qatar Foundation - Ability Friendly Program",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "hr@leaders.qa",
+  "name": "Leaders Training Centre",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "eventspd@qf.org.qa",
+  "name": "Education Development Institute (EDI)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "jobs@lu.edu.qa",
+  "name": "Lusail University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "accessibility@udst.edu.qa",
+  "name": "University of Doha for Science and Technology (UDST) - Accessibility Services",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 15,
+  "to": "info@ittihad.edu.jo",
+  "name": "Al Itihad schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "school1-g@juico.com",
+  "name": "Al Jamaa Schools Group",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "info@qmas.edu.jo",
+  "name": "AlQimma schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 20,
+  "to": "info@alfaridsas.edu.jo",
+  "name": "Alfarid Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "principalb@iisriyadh.com",
+  "name": "International Indian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "jps@jps.edu.sa",
+  "name": "Jeddah Private International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "principal@slisr.org",
+  "name": "Sri Lankan International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "enquiries@etonhouse.edu.sa",
+  "name": "EtonHouse International Education KSA",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "scc@iipsr.edu.sa",
+  "name": "International Indian Public School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "ris.sharjah@ryangroup.org",
+  "name": "Ryan International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "PRE@yasamericanacademy.ae",
+  "name": "Yas American Academy, Aldar Academies",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "admissions@noya.sch.ae",
+  "name": "Noya British School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "careers@gischool.ae",
+  "name": "Greenfield International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 31,
+  "to": "PRE@mamourabritishacademy.ae",
+  "name": "Mamoura British Academy, Aldar Academies",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 32,
+  "to": "humanresources@ahbs.ae",
+  "name": "Aspen Heights British School (AHBS)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "msk@manaratschool.com",
+  "name": "Manarat School – Kuwait",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 35,
+  "to": "info@oxford-alshayaschools.com",
+  "name": "The Oxford Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 36,
+  "to": "ies@ies-kw.com",
+  "name": "Ideal Education School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "HR@knes.edu.kw",
+  "name": "Kuwait National English School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 38,
+  "to": "hrhelpdesk@epg.edu.kw",
+  "name": "EPG Kuwait - Salwa",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "office@royalflightschool.org",
+  "name": "Royal Flight School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 40,
+  "to": "alraneem@alraneem.edu.om",
+  "name": "Al Raneem Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 41,
+  "to": "info@dps.edu.om",
+  "name": "Digital Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 42,
+  "to": "careers@omanprivateschool.com",
+  "name": "Oman Private School - Bawshar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 43,
+  "to": "principal.psm@pakistanschool.edu.om",
+  "name": "Pakistan School Muscat - Oman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 45,
+  "to": "info@ihisbahrain.com",
+  "name": "Ibn Al Hytham Islamic School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 46,
+  "to": "nmsedu@nms.edu.bh",
+  "name": "New Millennium School Bahrain (DPS)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 47,
+  "to": "hr@alrajabahrain.org",
+  "name": "Al Raja School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 48,
+  "to": "operations.manager@kgkids.com",
+  "name": "KG Kids Pre School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 49,
+  "to": "info@nadeenschool.com",
+  "name": "Nadeen School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 50,
+  "to": "admissions@questschoolbh.com",
+  "name": "Quest School Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

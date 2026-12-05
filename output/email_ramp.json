@@ -1,0 +1,13 @@
+{
+ "stage": 1,
+ "since": "2026-12-01",
+ "changed": "2026-12-01",
+ "history": [
+  {
+   "date": "2026-12-01",
+   "stage": 1,
+   "cap": 40,
+   "why": "up: 5 days, bounce 2%, replies 5%"
+  }
+ ]
+}

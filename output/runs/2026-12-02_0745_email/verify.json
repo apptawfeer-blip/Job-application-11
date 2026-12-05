@@ -1,0 +1,352 @@
+[
+ {
+  "doc_id": 1,
+  "to": "ainkhalid@acornqatar.com",
+  "name": "Acorn Nursery - Ain Khalid",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 2,
+  "to": "maeve@appletreedoha.com",
+  "name": "Apple Tree Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 3,
+  "to": "hr@iqraenglishschool.com",
+  "name": "Iqraa English Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "admissions@kidnaroundkg.com",
+  "name": "Kid'n Around Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "info1@carebearsnurseryqatar.com",
+  "name": "Care Bears Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 6,
+  "to": "admin10@tsnqatar.com",
+  "name": "The Springfield Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "enquiry@littlechampions.qa",
+  "name": "Little Champions Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "hello@kangaspouch.com",
+  "name": "Kanga’s Pouch Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "info2@blossomnurseryqatar.com",
+  "name": "Blossom Nursery",
+  "verdict": "risky",
+  "reason": "النطاق blossomnurseryqatar.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 10,
+  "to": "info.dafna@theredwoodnursery.com",
+  "name": "Redwood Montessori Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "contact@dreamlandnursery.qa",
+  "name": "Dreamland Nursery",
+  "verdict": "risky",
+  "reason": "النطاق dreamlandnursery.qa لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 12,
+  "to": "admissions@gulfenglishnursery.com",
+  "name": "Gulf English Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "contact@tsd.education",
+  "name": "Tunisian Kindergarten - Al Maamoura",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "aljeelaljadeed.kg@education.qa",
+  "name": "New Generation Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 15,
+  "to": "Alsalam.kg@education.qa",
+  "name": "Al-Salam Private Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "altalaa.kg@education.qa",
+  "name": "Altala Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "Awfaz.pri@education.qa",
+  "name": "Awfaz Global Kindergarten - Duhail",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "Mueidharhadeethakg@education.qa",
+  "name": "Mu'eidhar Al-Hadeetha Private Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 19,
+  "to": "info1@bambinosnurseryqatar.com",
+  "name": "Bambinos Nursery",
+  "verdict": "risky",
+  "reason": "النطاق bambinosnurseryqatar.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 20,
+  "to": "honeypot-oldairport@education.qa",
+  "name": "Honey Pot Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "reception@lifetimenursery.com",
+  "name": "Waqt Al Hayat Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "abcwakra@education.qa",
+  "name": "Qemam Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "souhaila.alhadidi@kcthepearl.com",
+  "name": "kiddy Corner Daycare Nursery",
+  "verdict": "risky",
+  "reason": "النطاق kcthepearl.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 24,
+  "to": "cloverleaf@education.qa",
+  "name": "Clover Leaf Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "alsanafer@education.qa",
+  "name": "Smurfs Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "hr@aa.edu.jo",
+  "name": "Amman Academy Jordan",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "relation@islamic-ec.edu.jo",
+  "name": "Islamic Educational College Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "hr@aa.edu.jo",
+  "name": "Amman Academy School - Jordan",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "nm.school@ymail.com",
+  "name": "مــدارس وروضـــــة الألفيـــة الجــديـــدة",
+  "verdict": "risky",
+  "reason": "قد لا يكون هذا الإيميل موجوداً: إيميل مجاني (gmail/yahoo/hotmail) وجدناه في دليل فقط وليس في موقع الجهة"
+ },
+ {
+  "doc_id": 30,
+  "to": "areens688@gmial.com",
+  "name": "Al Areen Schools and kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 31,
+  "to": "admin1@meis.sch.sa",
+  "name": "Middle East International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 32,
+  "to": "syed@jawahirschool.com",
+  "name": "Jawahir Al Riyadh International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "sis@sis.sch.sa",
+  "name": "Sands International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 34,
+  "to": "office@disj.school",
+  "name": "German International School Jeddah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 35,
+  "to": "alison.roberts@sisd.ae",
+  "name": "Swiss International Scientific School in Dubai (SISD)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 36,
+  "to": "admissions@aiadubai.com",
+  "name": "Ambassador International Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "contact@iischoolabudhabi.com",
+  "name": "International Indian School, Abu Dhabi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 38,
+  "to": "admissions@ssis.ae",
+  "name": "Shining Star International School Abu Dhabi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "bbsadmin@bbs.edu.kw",
+  "name": "Al-Bayan Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 40,
+  "to": "support@alruya.edu.kw",
+  "name": "Al Ru'ya Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 41,
+  "to": "keschool@kes.edu.kw",
+  "name": "English School Kuwait",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 42,
+  "to": "g.b.s@gharsschool.com",
+  "name": "Ghars bilingual school",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 43,
+  "to": "admissions@cheltenhammuscat.com",
+  "name": "Cheltenham Muscat",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 44,
+  "to": "admissions@downehousemuscat.com",
+  "name": "Downe House Muscat",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 45,
+  "to": "fos@fos.edu.om",
+  "name": "Finland Oman School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 46,
+  "to": "comms.akc@beaconhouse.edu.om",
+  "name": "Beaconhouse School Al Khuwair",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 47,
+  "to": "nischool@batelco.com.bh",
+  "name": "The New Indian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 48,
+  "to": "recruitment@sep-ksa.com",
+  "name": "Al Noor International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 49,
+  "to": "admissions@school.st-chris.net",
+  "name": "St Christopher's School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 50,
+  "to": "admissions@ngisbahrain.com",
+  "name": "New Generation Private School",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

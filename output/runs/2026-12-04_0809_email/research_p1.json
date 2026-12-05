@@ -1,0 +1,141 @@
+[
+ {
+  "id": 1,
+  "fact": "",
+  "about": "مدارس حضارة الشرق مدرسة خاصة في عمّان على طريق المطار (حي الأمير علي) تدرّس المنهج الوطني، بحسب دليل مدارسنا.",
+  "facts": [
+   "مدرسة خاصة، عمّان، طريق المطار",
+   "المنهج الوطني"
+  ],
+  "url": "https://madaresonajo.com/en/institutions/Orient-Civilization-Schools",
+  "limited": true,
+  "warn": "الإيميل hadeel1@madaresonajo.com عنوان موظفة في دليل مدارسنا وليس إيميل المدرسة. لا موقع رسمي، وصفحة فيسبوك فقط بلا إيميل منشور.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "لا إيميل رسمي للمدرسة: الإيميل الموجود تابع لدليل مدارسنا (hadeel1@madaresonajo.com)، ولا موقع رسمي منشور فيه إيميل."
+ },
+ {
+  "id": 2,
+  "fact": "",
+  "about": "مدرسة ورياض رماس النموذجية مدرسة خاصة في ضواحي عجلون تأسست عام 2016، بحسب دليل مدارسنا.",
+  "facts": [
+   "مدرسة خاصة، عجلون",
+   "تأسست 2016"
+  ],
+  "url": "https://madaresonajo.com/en/institutions/Ramas-School-and-Kindergarten",
+  "limited": true,
+  "warn": "الإيميل ramas@gmsil.com خطأ مطبعي (gmsil بدل gmail) ولا يمكن تخمين الصحيح. لا موقع رسمي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "الإيميل الوحيد ramas@gmsil.com خطأ مطبعي، ولا يوجد موقع رسمي أو إيميل منشور للمدرسة."
+ },
+ {
+  "id": 3,
+  "fact": "مدارس ورياض Sago على طريق حوارة في إربد، وهي أحد قطاعات مجموعة Sago الدولية (المصدر: https://madaresonajo.com/en/institutions/Sago-School).",
+  "about": "مدارس ورياض Sago مدرسة خاصة على طريق حوارة في إربد، تتبع مجموعة Sago الدولية. يذكر الدليل برامج مثل الحساب الذهني ونظام Sago الدولي للتعليم الذكي والتدريب (SSS) وبرنامج اليوم الطويل للمتابعة.",
+  "facts": [
+   "مدرسة ورياض أطفال خاصة، إربد",
+   "تتبع مجموعة Sago الدولية",
+   "برامج: الحساب الذهني، اليوم الطويل"
+  ],
+  "url": "https://madaresonajo.com/en/institutions/Sago-School",
+  "limited": true,
+  "warn": "موقع sagoworld.com صفحة \"قريباً\" بلا محتوى، والإيميل schools@sagoworld.com منشور في دليل مدارسنا فقط (لا في موقع رسمي). النطاق له خادم بريد (Google). لا خدمات تربية خاصة مذكورة. لا وظيفة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 4,
+  "fact": "مدارس القلعة الحجازية مدارس أهلية ودولية للبنين في المدينة المنورة (المصدر: https://linktr.ee/QHschools0).",
+  "about": "مدارس القلعة الحجازية الأهلية والدولية مدارس للبنين في حي القبلتين بالمدينة المنورة، لها قسم أهلي وقسم عالمي. تنشر إعلانات وظائف تعليمية وإدارية في أدلة التوظيف السعودية.",
+  "facts": [
+   "مدارس بنين، المدينة المنورة (القبلتين)",
+   "قسم أهلي وقسم عالمي",
+   "التسجيل ودفع الرسوم إلكترونياً"
+  ],
+  "url": "https://linktr.ee/QHschools0",
+  "limited": true,
+  "warn": "الموقع qhs.edu.sa لا يفتح (403). الإيميل info@qhs.edu.sa منشور في صفحة المدارس الرسمية على Linktree، والنطاق له خادم بريد (Google). press@linktr.ee حُذف لأنه إيميل Linktree وليس المدرسة. اللغة: عربي (مدارس سعودية أهلية تتواصل بالعربية) رغم أن الاختيار وضع EN. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@qhs.edu.sa",
+  "better_email_src": "https://linktr.ee/QHschools0",
+  "kind": "school_local_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "Pakistan International School Jeddah English Section تدرّس منهج كامبردج من مرحلة الطفولة المبكرة حتى AS وA Level (المصدر: https://pisjes.edu.sa/).",
+  "about": "المدرسة الباكستانية الدولية بجدة (القسم الإنجليزي) مدرسة دولية في حي الصفا الشمالية بجدة، تدرّس منهج كامبردج من Early Years حتى IGCSE وO Level وAS/A Level (K-12). لها بوابة توظيف إلكترونية.",
+  "facts": [
+   "مدرسة دولية بمنهج كامبردج، جدة",
+   "من الطفولة المبكرة حتى A Level",
+   "بوابة توظيف: portal.pisjes.edu.sa/career"
+  ],
+  "url": "https://pisjes.edu.sa/",
+  "limited": false,
+  "warn": "بوابة التوظيف تعرض الآن وظيفتين غير تعليميتين فقط (كهربائي، عاملة). استُخدم إيميل الإدارة principal@ المنشور في صفحة التواصل بدل career.counsellor@ (إرشاد الطلبة) وaccounts@. ليست نفس المدرسة الباكستانية بالرياض (pisr.org) الموجودة في الدفتر.",
+  "careers_url": "https://portal.pisjes.edu.sa/career",
+  "vacancy": "",
+  "better_email": "principal@pisjes.edu.sa",
+  "better_email_src": "https://pisjes.edu.sa/contact/",
+  "kind": "school_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "Andalus International School في جدة تدرّس المنهج الأمريكي والمنهج الوطني من الصف الأول حتى الثاني عشر منذ 2007 (المصدر: https://www.edarabia.com/andalus-international-schools-jeddah-saudi-arabia/).",
+  "about": "مدارس الأندلس العالمية في شارع الكيال بحي الروضة في جدة، تأسست عام 2007 وتدرّس المنهجين الأمريكي والوطني للطلاب من الصف الأول حتى الثاني عشر، بحسب دليل Edarabia.",
+  "facts": [
+   "مدرسة عالمية، جدة (الروضة)",
+   "المنهج الأمريكي والوطني، الصفوف 1-12",
+   "تأسست 2007"
+  ],
+  "url": "https://www.edarabia.com/andalus-international-schools-jeddah-saudi-arabia/",
+  "limited": true,
+  "warn": "الموقع الرسمي aais.edu.sa يعرض صفحة خادم افتراضية فقط (لا محتوى ولا إيميل توظيف). الإيميل agomaa@as.sch.sa إيميل موظف شخصي مذكور في Edarabia كإيميل القبول، ونطاق as.sch.sa له خادم بريد (Outlook) لكن بلا موقع. لم أجد إيميل HR رسمياً. احتمال ارتداد أو عدم وصول للجهة المختصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "DIA Al Barsha تقدّم برامج البكالوريا الدولية الأربعة (PYP وMYP وDP وCP) من Pre-KG حتى الصف الثاني عشر منذ افتتاحها عام 2018 (المصدر: https://www.diabarsha.com/).",
+  "about": "أكاديمية دبي الدولية – البرشاء مدرسة IB في دبي تتبع مجموعة Innoventures Education، افتُتحت عام 2018 وتقدّم برامج البكالوريا الدولية الأربعة من Pre-KG حتى الصف 12. لديها فريق دمج يضم معلمي ومساعدي دعم التعلم ومرشدين، ويدعم الطلبة ذوي الاحتياجات الخاصة والإعاقات (SEND).",
+  "facts": [
+   "مدرسة IB، البرشاء، دبي (افتتحت 2018)",
+   "فريق دمج: Learning Support Teachers وAssistants",
+   "صفحة التوظيف تطلب Learning Support Teachers للعام القادم",
+   "التقديم عبر TES أو diab.careers@diabarsha.com مع المسمى في الموضوع"
+  ],
+  "url": "https://www.diabarsha.com/",
+  "limited": false,
+  "warn": "صفحة التوظيف تقول إن التقديم عبر TES.com أو بإرسال السيرة إلى diab.careers@diabarsha.com، ويجب كتابة المسمى في موضوع الإيميل. لا موعد نهائي مذكور.",
+  "careers_url": "https://www.diabarsha.com/careers-dia-ab",
+  "vacancy": "Learning Support Teacher | https://www.diabarsha.com/careers-dia-ab | ",
+  "better_email": "diab.careers@diabarsha.com",
+  "better_email_src": "https://www.diabarsha.com/careers-dia-ab",
+  "kind": "school_international",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "doc_id": 1,
+  "to": "john@doe.com",
+  "name": "English Modern School - Doha",
+  "verdict": "risky",
+  "reason": "النطاق doe.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 2,
+  "to": "animascol-salwa@voltairedoha.com",
+  "name": "Lycée Franco-Qatarien Voltaire",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 3,
+  "to": "hr@psdqatar.com",
+  "name": "Philippine School Doha",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "qasidra@qf.org.qa",
+  "name": "Qatar Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "ail@qf.org.qa",
+  "name": "Academyati school",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 6,
+  "to": "alfatathmuslima.pri@education.qa",
+  "name": "AL Fatat Al Muslima School for Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "alfurqan.pri@education.qa",
+  "name": "Al Furqan Primary School for Boys",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "alfallah@education.qa",
+  "name": "Al Fallah Primary Private School for Boys",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "tbz@qf.org.qa",
+  "name": "Tariq Bin Ziad School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "communication@ecolecharlemagne.com",
+  "name": "Ecole Charlemagne (Maternelle)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "vcuqinfo@vcu.edu",
+  "name": "10 Amazing Summer Camps in Qatar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "iranian.sec.boys@education.qa",
+  "name": "Iranian School Preparatory and Secondary For Boys",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "cairo.kg@education.qa",
+  "name": "Cairo Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "adminw@tskqatar.com",
+  "name": "The Springfield Primary School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 15,
+  "to": "roqayya@edu.gov.qa",
+  "name": "Roqayya Preparatory School for Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "alice.abboud@ahliyyahmutran.edu.jo",
+  "name": "Ahliyyah & Mutran School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "ahss@ahss.edu.jo",
+  "name": "Abdul Hamid Sharaf School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "ans@ans.edu.jo",
+  "name": "Amman National School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 19,
+  "to": "jksinfo@jks.edu.sa",
+  "name": "Jeddah Knowledge International School (JKS)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 20,
+  "to": "kbisksa@kbisksa.com",
+  "name": "The Knowledge Bridges International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "advancement@aisj.edu.sa",
+  "name": "American International School of Jeddah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "admissions@aspamiis.com",
+  "name": "ASPAM Indian International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "admissions@reachbritishschool.com",
+  "name": "Reach British School Abu Dhabi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 24,
+  "to": "enquiries@bips.ae",
+  "name": "Brilliant International Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "contact@mysite.com",
+  "name": "New Indian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "enquiries@tea.edu.kw",
+  "name": "The English Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "indsseeb@omantel.net.om",
+  "name": "Indian School Al-Seeb",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "isoman5@omantel.net.om",
+  "name": "International School of Oman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "naseem@batelco.com.bh",
+  "name": "Naseem International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "admission@amais.edu.bh",
+  "name": "Britus International School",
+  "verdict": "risky",
+  "reason": "النطاق amais.edu.bh لا يستقبل بريداً (لا يوجد خادم بريد)"
+ }
+]

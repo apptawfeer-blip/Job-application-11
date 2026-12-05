@@ -1,0 +1,63 @@
+[
+ {
+  "id": 82,
+  "fact": "تأسست مدرسة الأنصار الدولية في الشارقة عام 2001، وتدرّس المنهج البريطاني من FS1 حتى Year 13 مع شهادات IGCSE وAS وA Level (المصدر: https://alansarschool.net/).",
+  "about": "مدرسة الأنصار الدولية مدرسة خاصة في الشارقة تأسست عام 2001، وتدرّس المنهج البريطاني من مرحلة FS1 حتى Year 13. تقدّم شهادات IGCSE وAS وA Level عبر Cambridge International وPearson Edexcel وOxford AQA.",
+  "facts": [
+   "الشارقة، تأسست 2001",
+   "منهج بريطاني من FS1 حتى Year 13",
+   "IGCSE وAS وA Level (Cambridge وEdexcel وOxford AQA)"
+  ],
+  "url": "https://alansarschool.net/",
+  "limited": false,
+  "warn": "الإيميلات في الملف acc@ (حسابات) وadmissions@ (قبول)، والموقع الرسمي ينشر info@alansarschool.net فاستُخدم بدلاً منها. لا صفحة توظيف في الموقع. النطاق عليه خادم بريد Google (MX سليم).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@alansarschool.net",
+  "better_email_src": "https://alansarschool.net/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 83,
+  "fact": "تدرّس المدرسة الأكاديمية الدولية في مدينة شخبوط بأبوظبي منهجاً أمريكياً قائماً على معايير ولاية فرجينيا (Virginia Standards of Learning) من الروضة حتى الثانوية (المصدر: https://ias.sch.ae/index.php/virginia-state-standards-of-learning/).",
+  "about": "المدرسة الأكاديمية الدولية (IAS) مدرسة خاصة في مدينة شخبوط بأبوظبي، تدرّس المنهج الأمريكي وفق معايير ولاية فرجينيا في مراحل الروضة والابتدائية والمتوسطة والثانوية. يصف موقعها نهجها بأنه متمركز حول الطالب ودامج ومتكيف مع احتياجات كل طفل.",
+  "facts": [
+   "مدينة شخبوط، أبوظبي",
+   "منهج أمريكي بمعايير فرجينيا",
+   "من الروضة حتى الصف الثاني عشر"
+  ],
+  "url": "https://ias.sch.ae/index.php/virginia-state-standards-of-learning/",
+  "limited": false,
+  "warn": "الإيميل الوحيد المنشور في الموقع registration@ias.sch.ae (التسجيل)، ولا إيميل موارد بشرية ولا صفحة توظيف. MX سليم (Google).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 84,
+  "fact": "مدرسة رحة الدولية في أبوظبي مدرسة IB تابعة لمجموعة تعليم (Taaleem)، ولها حرمان: رحة جاردنز ومدينة خليفة (المصدر: https://www.ris.ae/about-us/).",
+  "about": "مدرسة رحة الدولية مدرسة IB في أبوظبي تابعة لمجموعة تعليم، تقدّم برامج PYP وMYP وDP في حرمين (رحة جاردنز ومدينة خليفة). صفحة العمل لديها تقول إن المدرسة لا تقبل طلبات التوظيف غير المطلوبة ولا ترد عليها، والتقديم عبر بوابة تعليم أو TES فقط.",
+  "facts": [
+   "مدرسة IB في أبوظبي (PYP وMYP وDP)",
+   "تابعة لمجموعة تعليم Taaleem",
+   "حرمان: رحة جاردنز ومدينة خليفة",
+   "لا تقبل طلبات التوظيف غير المطلوبة"
+  ],
+  "url": "https://www.ris.ae/why-work-with-us/",
+  "limited": false,
+  "warn": "الإيميلات المنشورة للقبول فقط (gcadmissionsadmin@ وkccadmissionsadmin@)، وfrontdesk@ غير منشور في الموقع. الموقع يصرّح: The school does not accept and will not respond to unsolicited job applications. لا وظائف حالياً لرحة في بوابة تعليم (5/12).",
+  "careers_url": "https://careers.taaleem.ae/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "المدرسة تصرّح في صفحة العمل أنها لا تقبل طلبات التوظيف غير المطلوبة ولا ترد عليها، والإيميلات المنشورة للقبول فقط؛ التقديم عبر https://careers.taaleem.ae/ أو صفحتها على TES عند نشر وظيفة مناسبة"
+ }
+]

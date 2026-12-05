@@ -1,0 +1,190 @@
+[
+ {
+  "id": 13,
+  "fact": "تضم كلية الآداب في جامعة الزيتونة الأردنية برنامج معلم صف وماجستير المناهج والتعليم الإلكتروني (المصدر: https://www.zuj.edu.jo/ar/FAC/Default.aspx?ID=204).",
+  "about": "جامعة الزيتونة الأردنية جامعة خاصة في عمّان تأسست عام 1993. لا توجد فيها كلية تربية مستقلة، لكن كلية الآداب تطرح برنامج معلم صف وماجستير المناهج والتعليم الإلكتروني، وطلبات التوظيف عبر بوابة إلكترونية.",
+  "facts": [
+   "جامعة خاصة في عمّان، تأسست 1993",
+   "برنامج معلم صف في كلية الآداب",
+   "ماجستير المناهج والتعليم الإلكتروني",
+   "طلبات التوظيف عبر بوابة jobs.zuj.edu.jo"
+  ],
+  "url": "https://www.zuj.edu.jo/ar/FAC/Default.aspx?ID=204",
+  "limited": false,
+  "warn": "لا قسم تربية خاصة؛ الصلة عبر برنامج معلم صف (صلة متوسطة). الإيميل president@ مكتب الرئيس (منشور في الموقع، MX يعمل)، ولا إيميل موارد بشرية منشور؛ التوظيف عبر بوابة jobs.zuj.edu.jo.",
+  "careers_url": "https://jobs.zuj.edu.jo",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 15,
+  "fact": "كلية الآداب والعلوم التربوية في جامعة الشرق الأوسط تطرح بكالوريوس تكنولوجيا التعليم (المصدر: https://www.meu.edu.jo/admission/bachelor-programmes/university-faculties-and-majors-for-undergraduate-studies/).",
+  "about": "جامعة الشرق الأوسط جامعة خاصة في عمّان تأسست عام 2005، وتضم تسع كليات منها كلية الآداب والعلوم التربوية. تطرح الكلية بكالوريوس تكنولوجيا التعليم، وللجامعة صفحة طلب توظيف وإيميل لدائرة الموارد البشرية.",
+  "facts": [
+   "جامعة خاصة في عمّان، تأسست 2005",
+   "كلية الآداب والعلوم التربوية",
+   "بكالوريوس تكنولوجيا التعليم",
+   "صفحة طلب توظيف + hrdepart@meu.edu.jo"
+  ],
+  "url": "https://www.meu.edu.jo/admission/bachelor-programmes/university-faculties-and-majors-for-undergraduate-studies/",
+  "limited": false,
+  "warn": "لا قسم تربية خاصة ظاهر؛ الصلة عبر كلية الآداب والعلوم التربوية (صلة متوسطة). استُبدل enquiry@ بإيميل الموارد البشرية المنشور. صفحة الوظائف الشاغرة بلا إعلانات حالياً.",
+  "careers_url": "https://www.meu.edu.jo/job-application-2/",
+  "vacancy": "",
+  "better_email": "hrdepart@meu.edu.jo",
+  "better_email_src": "https://www.meu.edu.jo/job-application-2/",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "تطرح كلية العلوم التربوية في جامعة الطفيلة التقنية بكالوريوس التربية الخاصة ودبلوماً عالياً في صعوبات التعلم (المصدر: https://www.ttu.edu.jo/en/academics/college-of-educational-sciences/about/).",
+  "about": "كلية العلوم التربوية في جامعة الطفيلة التقنية تأسست مع تأسيس الجامعة عام 2005، وتضم قسمي علم النفس التربوي والمناهج والتدريس. تطرح بكالوريوس التربية الخاصة ومعلم الصف، وماجستير المناهج وعلم النفس التربوي، ودبلومات عالية منها صعوبات التعلم.",
+  "facts": [
+   "تأسست مع الجامعة 2005",
+   "بكالوريوس التربية الخاصة",
+   "دبلوم عالٍ في صعوبات التعلم",
+   "بوابة وظائف careers.ttu.edu.jo (فترة التقدم منتهية حالياً)"
+  ],
+  "url": "https://www.ttu.edu.jo/en/academics/college-of-educational-sciences/about/",
+  "limited": false,
+  "warn": "الإيميل education@ttu.edu.jo منشور في صفحة الكلية (MX يعمل). بوابة الوظائف تقول إن فترة التقدم انتهت.",
+  "careers_url": "https://careers.ttu.edu.jo/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 21,
+  "fact": "في كلية العلوم التربوية والنفسية بجامعة عمان العربية قسم للتربية الخاصة (المصدر: https://www.aau.edu.jo/ar/academics/faculty-educational-and-psychological-sciences/n-alklyt).",
+  "about": "جامعة عمان العربية جامعة خاصة في عمّان تضم إحدى عشرة كلية، منها كلية العلوم التربوية والنفسية وفيها قسم التربية الخاصة. طلبات التوظيف لأعضاء الهيئة التدريسية عبر نموذج إلكتروني في بوابة الموارد البشرية.",
+  "facts": [
+   "جامعة خاصة في عمّان",
+   "كلية العلوم التربوية والنفسية",
+   "قسم التربية الخاصة",
+   "نموذج توظيف إلكتروني aau-jobs.aau.edu.jo"
+  ],
+  "url": "https://www.aau.edu.jo/ar/academics/faculty-educational-and-psychological-sciences/n-alklyt",
+  "limited": false,
+  "warn": "الإيميل في الملف reg@ للقبول والتسجيل؛ استُبدل بالإيميل العام aau@aau.edu.jo المنشور في صفحة الموارد البشرية. الجامعة تطلب التقديم عبر النموذج الإلكتروني أيضاً. المدينة في الملف (السلط) غير دقيقة: الجامعة في عمّان.",
+  "careers_url": "https://aau-jobs.aau.edu.jo/",
+  "vacancy": "",
+  "better_email": "aau@aau.edu.jo",
+  "better_email_src": "https://www.aau.edu.jo/ar/administrative/human-resources-department/mn-nhn",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "تأسست مدرسة سريلانكا الدولية في جدة عام 1998، ويقدّم طلبتها امتحانات كامبردج الدولية (المصدر: https://slisj.edu.sa/).",
+  "about": "مدرسة سريلانكا الدولية في جدة تأسست عام 1998 وتخدم الجالية السريلانكية في المنطقة الغربية، من مرحلة الروضة حتى المرحلة الثانوية. تقدّم منهجاً دولياً، ويقدّم طلبتها امتحانات كامبردج الدولية.",
+  "facts": [
+   "مدرسة دولية في جدة، تأسست 1998",
+   "تخدم الجالية السريلانكية",
+   "امتحانات كامبردج الدولية"
+  ],
+  "url": "https://slisj.edu.sa/",
+  "limited": false,
+  "warn": "لا ذكر لقسم دعم تعلم أو دمج في الموقع (صلة ضعيفة). الملف فيه إيميلان؛ registrar@ للتسجيل، فاختير slisjoffice@slisj.com المنشور في الموقع (MX يعمل).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "slisjoffice@slisj.com",
+  "better_email_src": "https://slisj.edu.sa/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 41,
+  "fact": "تفتتح كينغز كوليدج الرياض حرم سدرة الجديد للتعليم البريطاني من مرحلة ما قبل المدرسة حتى Year 13 (المصدر: https://kingscollegeriyadh.com/sedra/).",
+  "about": "كينغز كوليدج الرياض مدرسة بريطانية تتبع مجموعة Cognita، لها حرم في الدرعية وتفتتح حرم سدرة الجديد من مرحلة ما قبل المدرسة حتى Year 13، والقبول مفتوح للالتحاق قبل أغسطس 2027. في المدرسة قسم EAL ودعم التعلم.",
+  "facts": [
+   "مدرسة بريطانية ضمن مجموعة Cognita",
+   "حرم سدرة الجديد: ما قبل المدرسة حتى Year 13",
+   "قسم EAL ودعم التعلم",
+   "الوظائف عبر صفحة TES أو HR@"
+  ],
+  "url": "https://kingscollegeriyadh.com/sedra/",
+  "limited": false,
+  "warn": "الإيميل في الملف للقبول؛ صفحة التوظيف تنشر HR@kingscollegeriyadh.com. الوظائف الشاغرة على صفحة المدرسة في TES. جهة مختلفة عن Kings College Doha التي أُرسل لها سابقاً.",
+  "careers_url": "https://kingscollegeriyadh.com/careers/",
+  "vacancy": "",
+  "better_email": "HR@kingscollegeriyadh.com",
+  "better_email_src": "https://kingscollegeriyadh.com/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 42,
+  "fact": "لدى مدارس دلتا برنامج للتربية الخاصة يعتمد الخطط التربوية الفردية ويقدّم برنامج تدخل مبكر (المصدر: https://www.delta.edu.sa/special-needs).",
+  "about": "مدارس دلتا في حي المروج بالرياض لها أربعة مسارات: دولي بالمنهج الأمريكي، ووطني، ومصري، وبرنامج للتربية الخاصة. يعتمد برنامج التربية الخاصة الدمج والخطط التربوية الفردية (IEP) والعمل مع أخصائيي النطق والعلاج الوظيفي والسلوك، ويقدّم تدخلاً مبكراً.",
+  "facts": [
+   "مسار دولي (أمريكي) ووطني ومصري",
+   "برنامج تربية خاصة بخطط IEP",
+   "تدخل مبكر وفريق متعدد التخصصات",
+   "صفحة وظائف في الموقع"
+  ],
+  "url": "https://www.delta.edu.sa/special-needs",
+  "limited": false,
+  "warn": "صلة عالية (برنامج تربية خاصة). hello@delta.edu.sa منشور في الموقع (MX يعمل).",
+  "careers_url": "https://www.delta.edu.sa/jobs",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 43,
+  "fact": "قسم SEN في أكاديمية وعد يقدّم دمجاً كلياً وجزئياً للطلبة ذوي صعوبات التعلم وADHD والتوحد (المصدر: https://waadacademy.edu.sa/sen/).",
+  "about": "أكاديمية وعد مدرسة دولية في جدة من KG1 حتى الصف 12، بمسارين بريطاني وأمريكي مع المنهج الوطني، ومعتمدة من NEASC وCambridge. لديها قسم SEN يقدّم دمجاً كلياً وجزئياً للطلبة ذوي صعوبات التعلم وADHD والتوحد بنموذج دعم من ثلاث مستويات.",
+  "facts": [
+   "مدرسة دولية في جدة KG1 حتى الصف 12",
+   "مسار بريطاني وأمريكي",
+   "قسم SEN: دمج كلي وجزئي",
+   "صفحة توظيف: لا وظائف حالياً"
+  ],
+  "url": "https://waadacademy.edu.sa/sen/",
+  "limited": false,
+  "warn": "صلة عالية (قسم SEN). اللغة غُيّرت من AR إلى EN لأنها مدرسة دولية بمسارين بريطاني وأمريكي. customer@ إيميل خدمة العملاء المنشور (MX يعمل)، ولا إيميل موارد بشرية منشور.",
+  "careers_url": "https://waadacademy.edu.sa/waad-academy-careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 45,
+  "fact": "تقدّم مدرسة بيتش هول الرياض تعليماً على الأسس البريطانية حتى الصف التاسع، ثم مسار الدبلوم الأمريكي أو دبلوم IB (المصدر: https://www.beechhallschoolriyadh.com/).",
+  "about": "مدرسة بيتش هول الرياض مدرسة دولية من الطفولة المبكرة حتى المرحلة الثانوية. تبدأ بمنهج بريطاني، وبعد الصف العاشر يختار الطالب بين الدبلوم الأمريكي ودبلوم IB. صفحة التوظيف تطلب الإرسال إلى hr@.",
+  "facts": [
+   "مدرسة دولية في الرياض",
+   "منهج بريطاني حتى الصف التاسع",
+   "مسار الدبلوم الأمريكي أو IB",
+   "التوظيف عبر hr@beechhallschoolriyadh.com"
+  ],
+  "url": "https://www.beechhallschoolriyadh.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف للقبول؛ صفحة التوظيف تطلب hr@. الوظائف المعلنة مواد دراسية ومساعد معلم، لا وظيفة دعم تعلم.",
+  "careers_url": "https://beechhallschoolriyadh.com/careers/",
+  "vacancy": "",
+  "better_email": "hr@beechhallschoolriyadh.com",
+  "better_email_src": "https://beechhallschoolriyadh.com/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

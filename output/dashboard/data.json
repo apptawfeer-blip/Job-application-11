@@ -1,0 +1,586 @@
+{
+ "generated": "2026-12-05 20:02",
+ "quota": {
+  "email": {
+   "allowed": 40,
+   "week": 2,
+   "used": 58
+  },
+  "whatsapp": {
+   "allowed": 15,
+   "week": 2,
+   "used": 0
+  }
+ },
+ "today": {
+  "email_drafted": 58,
+  "email_sent": 26,
+  "whatsapp_queued": 0,
+  "whatsapp_sent": 0
+ },
+ "week": {
+  "email_sent": 236,
+  "whatsapp_sent": 0
+ },
+ "totals": {
+  "drafted": 112,
+  "queued": 10,
+  "sent": 311,
+  "replied": 10,
+  "bounced": 17
+ },
+ "remaining": {
+  "Jordan": {
+   "remaining": 3373,
+   "email_ready": 836,
+   "whatsapp_ready": 381
+  },
+  "Qatar": {
+   "remaining": 640,
+   "email_ready": 235,
+   "whatsapp_ready": 223
+  },
+  "Saudi": {
+   "remaining": 4366,
+   "email_ready": 349,
+   "whatsapp_ready": 506
+  },
+  "UAE": {
+   "remaining": 3374,
+   "email_ready": 1509,
+   "whatsapp_ready": 934
+  },
+  "Kuwait": {
+   "remaining": 1556,
+   "email_ready": 68,
+   "whatsapp_ready": 52
+  },
+  "Oman": {
+   "remaining": 523,
+   "email_ready": 60,
+   "whatsapp_ready": 34
+  },
+  "Bahrain": {
+   "remaining": 775,
+   "email_ready": 48,
+   "whatsapp_ready": 31
+  }
+ },
+ "weeks_left": {
+  "email": 15.6,
+  "whatsapp": 21.9
+ },
+ "daily": [
+  {
+   "date": "2026-11-25",
+   "email_prepared": 60,
+   "email_sent": 11,
+   "whatsapp_prepared": 0,
+   "whatsapp_sent": 0
+  },
+  {
+   "date": "2026-11-26",
+   "email_prepared": 28,
+   "email_sent": 30,
+   "whatsapp_prepared": 0,
+   "whatsapp_sent": 0
+  },
+  {
+   "date": "2026-11-27",
+   "email_prepared": 41,
+   "email_sent": 29,
+   "whatsapp_prepared": 10,
+   "whatsapp_sent": 0
+  },
+  {
+   "date": "2026-11-28",
+   "email_prepared": 40,
+   "email_sent": 29,
+   "whatsapp_prepared": 0,
+   "whatsapp_sent": 0
+  },
+  {
+   "date": "2026-11-29",
+   "email_prepared": 29,
+   "email_sent": 29,
+   "whatsapp_prepared": 0,
+   "whatsapp_sent": 0
+  },
+  {
+   "date": "2026-11-30",
+   "email_prepared": 35,
+   "email_sent": 29,
+   "whatsapp_prepared": 0,
+   "whatsapp_sent": 0
+  },
+  {
+   "date": "2026-12-01",
+   "email_prepared": 28,
+   "email_sent": 38,
+   "whatsapp_prepared": 0,
+   "whatsapp_sent": 0
+  },
+  {
+   "date": "2026-12-02",
+   "email_prepared": 44,
+   "email_sent": 37,
+   "whatsapp_prepared": 0,
+   "whatsapp_sent": 0
+  },
+  {
+   "date": "2026-12-03",
+   "email_prepared": 42,
+   "email_sent": 39,
+   "whatsapp_prepared": 0,
+   "whatsapp_sent": 0
+  },
+  {
+   "date": "2026-12-04",
+   "email_prepared": 45,
+   "email_sent": 38,
+   "whatsapp_prepared": 0,
+   "whatsapp_sent": 0
+  },
+  {
+   "date": "2026-12-05",
+   "email_prepared": 58,
+   "email_sent": 26,
+   "whatsapp_prepared": 0,
+   "whatsapp_sent": 0
+  }
+ ],
+ "pending": {
+  "drafts_waiting_send": 112,
+  "whatsapp_ready": 10,
+  "replies": [
+   {
+    "date": "2026-11-25",
+    "run": "batch_01",
+    "channel": "email",
+    "status": "replied",
+    "country": "Qatar",
+    "row": 577,
+    "name": "مركز أوميجا لتعليم ذوي الاحتياجات الخاصة- Omega",
+    "email": "info@omegaqatar.org",
+    "phone": "",
+    "subject": "معلم تربية خاصة | طلب عمل في مركز أوميغا",
+    "draft_id": "r-8280119291359182211",
+    "lang": "AR",
+    "cv": "Full",
+    "type": "مركز تربية خاصة",
+    "send_day": 2,
+    "migrated": true,
+    "sent_date": "2026-11-26",
+    "reply_date": "2026-11-26",
+    "reply_subject": "Re: معلم تربية خاصة | طلب عمل في مركز أوميغا"
+   },
+   {
+    "date": "2026-11-26",
+    "run": "2026-11-26_0755_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Kuwait",
+    "row": 2,
+    "name": "The British School of Kuwait",
+    "email": "hr@bie.com.kw",
+    "phone": "+9651830456",
+    "subject": "Application | Learning Support Teacher, BSK | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-11-27",
+    "reply_date": "2026-11-27",
+    "reply_subject": "Re: Application | Learning Support Teacher, BSK | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-11-27",
+    "run": "2026-11-27_0745_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Qatar",
+    "row": 36,
+    "name": "Al Khor International School",
+    "email": "recruitment@akis.sch.qa",
+    "phone": "+97444733688",
+    "subject": "Application | Inclusion and Learning Support, AKIS | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-11-29",
+    "reply_date": "2026-11-28",
+    "reply_subject": "Automatic reply: Application | Inclusion and Learning Support, AKIS | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-11-27",
+    "run": "2026-11-27_0745_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Saudi",
+    "row": 54,
+    "name": "American International School-Riyadh",
+    "email": "join_us@aisr.org",
+    "phone": "+966114597500",
+    "subject": "Application | Learning Support Teacher, AIS-R | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-11-29",
+    "reply_date": "2026-11-29",
+    "reply_subject": "Re: Application | Learning Support Teacher, AIS-R | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-11-28",
+    "run": "2026-11-26-1030-email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Qatar",
+    "row": 679,
+    "name": "Lycee Bonaparte School",
+    "email": "secretariat@lycee-bonaparte.fr",
+    "phone": "",
+    "subject": "Application | Special Education Teacher, Lycée Bonaparte | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 0,
+    "sent_date": "2026-11-28",
+    "reply_date": "2026-11-29",
+    "reply_subject": "RE: Application | Special Education Teacher, Lycée Bonaparte | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-11-30",
+    "run": "2026-11-26-1130-email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Qatar",
+    "row": 27,
+    "name": "Queen's Qatar",
+    "email": "info@queensqatar.school",
+    "phone": "",
+    "subject": "Application | Learning Support Teacher, Queen's Qatar | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 0,
+    "sent_date": "2026-11-30",
+    "reply_date": "2026-11-30",
+    "reply_subject": "Re: Application | Learning Support Teacher, Queen's Qatar | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-12-01",
+    "run": "2026-12-01_0744_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Saudi",
+    "row": 42,
+    "name": "Jeddah Knowledge International School (JKS)",
+    "email": "hr@jks.edu.sa",
+    "phone": "+966122568231",
+    "subject": "Application | Learning Support Teacher, JKS | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-12-02",
+    "reply_date": "2026-12-03",
+    "reply_subject": "RE: Application | Learning Support Teacher, JKS | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-12-03",
+    "run": "2026-12-03_0745_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "UAE",
+    "row": 107,
+    "name": "Greenfield International School",
+    "email": "careers@gischool.ae",
+    "phone": "+97148856600",
+    "subject": "Application | Learning Support Teacher, Greenfield International School | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-12-04",
+    "reply_date": "2026-12-04",
+    "reply_subject": "Automatic reply: Application | Learning Support Teacher, Greenfield International School | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-12-03",
+    "run": "2026-12-03_0745_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Kuwait",
+    "row": 106,
+    "name": "Kuwait National English School",
+    "email": "HR@knes.edu.kw",
+    "phone": "00965 22656904/5/6",
+    "subject": "Application | Special Needs Teacher | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-12-04",
+    "reply_date": "2026-12-04",
+    "reply_subject": "Automatic reply: Application | Special Needs Teacher | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-12-04",
+    "run": "2026-12-04_0809_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "UAE",
+    "row": 156,
+    "name": "Dubai International Academy, Al Barsha",
+    "email": "diab.careers@diabarsha.com",
+    "phone": "+97145244800 / +97145244900",
+    "subject": "Learning Support Teacher | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-12-05",
+    "reply_date": "2026-12-05",
+    "reply_subject": "Automatic reply: Learning Support Teacher | Amer AlSaaideh"
+   }
+  ]
+ },
+ "alerts": [
+  "نسبة الارتداد 6% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف"
+ ],
+ "open_issues": [
+  {
+   "row": 3,
+   "kind": "خطأ",
+   "op": "قائمة اعتماد مؤسسات التربية الخاصة + الكتيب الإرشادي – المجلس الأعلى لحقوق الأشخاص ذوي الإعاقة (الأردن)",
+   "need": "تحميل الملفين من موقع المجلس ورفعهما هنا: قائمة_الاعتماد_لمؤسسات_التربية_الخاصة_.pdf و الكتيّب_الإرشادي_للمؤسسات_التي_تعنى_بالأشخاص_ذوي_الإعاقة.pdf"
+  },
+  {
+   "row": 4,
+   "kind": "خطأ",
+   "op": "جدول مراكز التربية الخاصة المرخصة – وزارة التنمية الاجتماعية (الأردن)",
+   "need": "رابط الصفحة الحالية أو ملف القائمة إن وجد"
+  },
+  {
+   "row": 5,
+   "kind": "خطأ",
+   "op": "قوائم المدارس المعتمدة والشريكة – British Council الأردن (PDF)",
+   "need": "تحميل list_of_accredited_schools_0.pdf و britishcouncil_partnerschools_2022_1.pdf ورفعهما"
+  },
+  {
+   "row": 6,
+   "kind": "خطأ",
+   "op": "قائمة الحضانات والمدارس ومراكز التأهيل لذوي الإعاقة – بوابة الكويت e.gov.kw",
+   "need": "فتح الصفحة وحفظها (Ctrl+S) أو لقطة شاشة ورفعها"
+  },
+  {
+   "row": 7,
+   "kind": "خطأ",
+   "op": "مدارس الهداية لذوي الاحتياجات – وزارة التعليم قطر edu.gov.qa",
+   "need": "حفظ صفحة SpecialNeedsEducation ورفعها"
+  },
+  {
+   "row": 8,
+   "kind": "خطأ",
+   "op": "أدلة QatarLiving / WhichSchoolAdvisor / KHDA",
+   "need": "لا شيء الآن – سأحاول عبر متصفح آلي (Playwright)"
+  },
+  {
+   "row": 9,
+   "kind": "خطأ",
+   "op": "Phenix Center – دليل منظمات الأشخاص ذوي الإعاقة (الأردن)",
+   "need": "لا شيء الآن – سأعيد المحاولة"
+  },
+  {
+   "row": 10,
+   "kind": "خطأ",
+   "op": "إيميلات الجهات في أدلة الصفحات الصفراء (yello/omanyp/jordanyp...)",
+   "need": "لا شيء – أستخدم الهاتف/الواتساب أو موقع الجهة"
+  },
+  {
+   "row": 12,
+   "kind": "خطأ",
+   "op": "قراءة صفحات فيسبوك/إنستغرام للجهات مباشرة لاستخراج أرقام الواتساب",
+   "need": "لا شيء – البديل: البحث عن الصفحة في محركات البحث (تظهر الأرقام في المقتطفات) + روابط الصفحات تُحفظ في عمود صفحات التواصل الاجتماعي لتفتحها بنفسك عند الحاجة"
+  },
+  {
+   "row": 13,
+   "kind": "خطأ",
+   "op": "البحث في محركات البحث عن رقم واتساب لكل جهة بالاسم (تجربة على 6 مراكز توحد في الأردن)",
+   "need": "اختياري: لو لديك حساب Google Maps/فيسبوك يمكنك فتح صفحات الجهات ذات الصلة العالية من عمود 'صفحات التواصل الاجتماعي' – أو نوافق على الاكتفاء بالهاتف الأرضي/الإيميل لهذه الجهات"
+  },
+  {
+   "row": 14,
+   "kind": "خطأ",
+   "op": "سحب بيانات OpenStreetMap (Overpass API) للمدارس والمراكز في الدول السبع",
+   "need": "لا شيء الآن – سأعيد المحاولة لاحقاً باستعلامات أصغر"
+  },
+  {
+   "row": 15,
+   "kind": "خطأ",
+   "op": "إعادة محاولة المصادر المحجوبة بمتصفح آلي (Playwright): بوابة الكويت، وزارة التعليم قطر، British Council، WhichSchoolAdvisor",
+   "need": "تحميل يدوي للصفحات/الملفات ورفعها (نفس البنود 3–7)"
+  },
+  {
+   "row": 19,
+   "kind": "خطأ",
+   "op": "ربط جهاز المستخدم (DESKTOP-VTCKJ6G) بالجلسة عبر Remote Control لاستخدام Chrome",
+   "need": "تحديث تطبيق Claude على Windows، أو نقل المجلد لمكان عادي مثل Documents، أو العمل من جلسة محلية: claude --chrome داخل مجلد المشروع"
+  },
+  {
+   "row": 20,
+   "kind": "موافقة",
+   "op": "التذكير الصباحي 10:00 – قراءة Gmail (المرسل/الردود/الارتدادات)",
+   "need": "افتح claude.ai ← المهام المجدولة ← (تذكير التقديم الصباحي) وأضف موصل Gmail، أو اكتب (تقديم حالة) هنا عند الحاجة"
+  },
+  {
+   "row": 22,
+   "kind": "موافقة",
+   "op": "batch_01: إيميلات مشكوك فيها (مواقع معروضة للبيع أو متوقفة أو نطاق إيميل لا يستجيب) – الرسائل 2، 7، 21، 22، 23، 24، 28، 29، 30، 43، 45، 50؛ والرسالتان 4 و44 ليستا تربية خاصة",
+   "need": "في مكتب الإرسال يظهر تنبيه أحمر على هذه الرسائل؛ قرر: استبعاد أو إرسال"
+  },
+  {
+   "row": 23,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: مركز سكاد للتوحد (info@scadd-center.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 24,
+   "kind": "خطأ",
+   "op": "بحث قطر: مصادر محجوبة (qatarliving.com، edu.gov.qa، iloveqatar.net، goodschoolsguide، tabeebak.qa، disability-hub)",
+   "need": "اختياري: لو فتحت صفحة دليل QatarLiving لمدارس الاحتياجات الخاصة أو قائمة المدارس الخاصة من وزارة التعليم وحفظتها (Ctrl+S) أو أرسلت الرابط، أضيف جهاتها"
+  },
+  {
+   "row": 25,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Handicap International (hi.jobs@hi.org)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 26,
+   "kind": "موافقة",
+   "op": "حذف مسودات Gmail القديمة لرسائل أُرسلت: b01-14 (r1703925567583440091), b01-15 (r-7097681114220139611), b01-16 (r-3391451972497029205)",
+   "need": "اضغط موافقة على حذف المسودات عند الطلب التالي، أو احذفها يدوياً من مجلد المسودات"
+  },
+  {
+   "row": 27,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: مركز التميز لصعوبات التعلم (wafa_alasmar@yahoo.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 29,
+   "kind": "موافقة",
+   "op": "حذف مسودة Gmail القديمة b01-16 (r-3391451972497029205) وb01-17 (r3193405079595574392)",
+   "need": "لا شيء عاجل؛ احذفها يدوياً أو وافق لاحقاً"
+  },
+  {
+   "row": 30,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Sanabel center for Autism (sanabelautism@gmail.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 31,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Awj Centrer (awj_cen@yahoo.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 32,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Doris Duan Young Autism Center (admin@ddydubai.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 34,
+   "kind": "خطأ",
+   "op": "تقديم بحث قطر 27/11",
+   "need": "إن أمكن: فتح QatarLiving/Tabeebak يدوياً أو السماح بنطاقاتها، وإرسال حسابات إنستغرام/فيسبوك لمنصة أهالي التوحد والجمعية القطرية للتوحد ومركز لافندر (ورقة تعذر الوصول)"
+  },
+  {
+   "row": 35,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Queen's Qatar (recruitment@queensqatar.school)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 37,
+   "kind": "خطأ",
+   "op": "بحث أرقام الأردن من دليل المجلس الأعلى لحقوق الأشخاص ذوي الإعاقة",
+   "need": "إن أمكن: نزّل قائمة المراكز المعتمدة من hcd.gov.jo وارفعها هنا"
+  },
+  {
+   "row": 38,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: مركز الابتسامة- AL IBTISAMA CENTER (career@alibtisama.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 39,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Al Shomoukh International Private School (hr@alshomoukh.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 40,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Talent International and the Infant School (admin.riffa@talentschools.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 41,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Redwood Montessori International Nursery (careers@theredwoodnursery.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 42,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: SEK International School Riyadh (recruitment-sekriyadh@sek.sa)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 43,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Al Oruba International Schools (contactus@alorubaschools.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 44,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Apple Tree Nursery (maeve@appletreedoha.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 45,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: EtonHouse International Education KSA (enquiries@etonhouse.edu.sa)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 46,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: EPG Kuwait - Salwa (hrhelpdesk@epg.edu.kw)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 47,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Sago School (schools@sagoworld.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  }
+ ]
+}

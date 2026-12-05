@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-05 02:02",
+ "generated": "2026-12-05 08:17",
  "quota": {
   "email": {
    "allowed": 40,
    "week": 2,
-   "used": 0
+   "used": 53
   },
   "whatsapp": {
    "allowed": 15,
@@ -13,7 +13,7 @@
   }
  },
  "today": {
-  "email_drafted": 0,
+  "email_drafted": 53,
   "email_sent": 6,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
@@ -23,7 +23,7 @@
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 74,
+  "drafted": 127,
   "queued": 10,
   "sent": 293,
   "replied": 9,
@@ -31,9 +31,9 @@
  },
  "remaining": {
   "Jordan": {
-   "remaining": 3404,
-   "email_ready": 866,
-   "whatsapp_ready": 392
+   "remaining": 3375,
+   "email_ready": 837,
+   "whatsapp_ready": 381
   },
   "Qatar": {
    "remaining": 640,
@@ -41,14 +41,14 @@
    "whatsapp_ready": 223
   },
   "Saudi": {
-   "remaining": 4400,
-   "email_ready": 382,
-   "whatsapp_ready": 523
+   "remaining": 4368,
+   "email_ready": 350,
+   "whatsapp_ready": 506
   },
   "UAE": {
-   "remaining": 3398,
-   "email_ready": 1533,
-   "whatsapp_ready": 948
+   "remaining": 3374,
+   "email_ready": 1509,
+   "whatsapp_ready": 934
   },
   "Kuwait": {
    "remaining": 1556,
@@ -56,19 +56,19 @@
    "whatsapp_ready": 52
   },
   "Oman": {
-   "remaining": 537,
-   "email_ready": 74,
-   "whatsapp_ready": 39
+   "remaining": 523,
+   "email_ready": 60,
+   "whatsapp_ready": 34
   },
   "Bahrain": {
-   "remaining": 792,
-   "email_ready": 63,
-   "whatsapp_ready": 39
+   "remaining": 775,
+   "email_ready": 48,
+   "whatsapp_ready": 31
   }
  },
  "weeks_left": {
-  "email": 16.3,
-  "whatsapp": 22.4
+  "email": 15.6,
+  "whatsapp": 21.9
  },
  "daily": [
   {
@@ -143,14 +143,14 @@
   },
   {
    "date": "2026-12-05",
-   "email_prepared": 0,
+   "email_prepared": 53,
    "email_sent": 6,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 74,
+  "drafts_waiting_send": 127,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -336,7 +336,9 @@
    }
   ]
  },
- "alerts": [],
+ "alerts": [
+  "127 مسودة إيميل جاهزة لم تُرسل بعد (≈ 3.2 يوم إرسال بالحصة الحالية)"
+ ],
  "open_issues": [
   {
    "row": 3,

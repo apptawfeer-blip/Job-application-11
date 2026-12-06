@@ -8326,5 +8326,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-06"
+ },
+ {
+  "date": "2026-12-06",
+  "run": "2026-12-05-0757-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 55,
+  "name": "Beech Hall School Riyadh",
+  "email": "hr@beechhallschoolriyadh.com",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, Beech Hall Riyadh | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-06"
  }
 ]

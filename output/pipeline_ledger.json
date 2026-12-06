@@ -9144,5 +9144,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-06"
+ },
+ {
+  "date": "2026-12-06",
+  "run": "2026-12-05-0757-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 121,
+  "name": "Dhahran Ahliyya Schools",
+  "email": "employment@das.sch.sa",
+  "phone": "",
+  "subject": "طلب توظيف | معلم تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-06"
  }
 ]

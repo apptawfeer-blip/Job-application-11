@@ -7512,7 +7512,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0745_email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "Saudi",
   "row": 160,
   "name": "ISG International School Group Jubail",
@@ -8081,7 +8081,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0757_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1094,
   "name": "British Orchard Nursery - Mankhool",
@@ -8092,7 +8092,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-05",

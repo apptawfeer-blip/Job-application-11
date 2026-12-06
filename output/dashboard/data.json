@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 21:00",
+ "generated": "2026-12-06 22:02",
  "quota": {
   "email": {
    "allowed": 40,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 52,
-  "email_sent": 35,
+  "email_sent": 37,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 35,
+  "email_sent": 37,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 126,
+  "drafted": 124,
   "queued": 10,
-  "sent": 347,
+  "sent": 349,
   "replied": 13,
   "bounced": 19
  },
@@ -46,9 +46,9 @@
    "whatsapp_ready": 482
   },
   "UAE": {
-   "remaining": 3339,
-   "email_ready": 1477,
-   "whatsapp_ready": 923
+   "remaining": 3338,
+   "email_ready": 1476,
+   "whatsapp_ready": 922
   },
   "Kuwait": {
    "remaining": 1556,
@@ -151,13 +151,13 @@
   {
    "date": "2026-12-06",
    "email_prepared": 52,
-   "email_sent": 35,
+   "email_sent": 37,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 126,
+  "drafts_waiting_send": 124,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -425,7 +425,7 @@
  },
  "alerts": [
   "نسبة الارتداد 6% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "126 مسودة إيميل جاهزة لم تُرسل بعد (≈ 3.1 يوم إرسال بالحصة الحالية)"
+  "124 مسودة إيميل جاهزة لم تُرسل بعد (≈ 3.1 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -685,6 +685,12 @@
    "kind": "خطأ",
    "op": "ارتداد إيميل: ISG International School Group Jubail (headofschool.05@isg.edu.sa)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 55,
+   "kind": "موافقة",
+   "op": "ISG Jubail: البحث عن إيميل بديل بعد الارتداد",
+   "need": "إن رغبت: التقديم عبر https://www.isg.edu.sa/contact. وعاجل: وظيفة Learning Support Teacher في British School Dhahran (الخبر) آخر موعد 8/12/2026، عبر البوابة فقط: https://international-schools-group.skoolspotrecruit.com/job/1074258/learning-support-teacher"
   }
  ]
 }

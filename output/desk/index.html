@@ -582,7 +582,8 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
     function renderCareers(db) {
       if (!S.careers_raw) return;
       const all = S.careers_raw.slice().sort((a, b) => (a.applied ? 1 : 0) - (b.applied ? 1 : 0) || (a.rank || 0) - (b.rank || 0));
-      const cs = all.filter((c) => !chStatus(c).complete); const hiddenN = all.length - cs.length;
+      const cs = all.filter((c) => !chStatus(c).complete && !c.closed); // closed = checked, no suitable vacancy, or skipped by the user
+      const hiddenN = all.length - cs.length;
       // "needs you": pages Claude could not finish (passport, personal data, account, CAPTCHA) get their own section
       S.careers_all = all;
       renderJobs(cs.filter((c) => c.priority && !c.applied), db); // user 6/12: anything finished leaves the desk

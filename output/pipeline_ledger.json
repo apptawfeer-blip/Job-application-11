@@ -8101,7 +8101,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0757_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "bounced",
   "country": "UAE",
   "row": 1107,
   "name": "Emirates International School - Jumeirah",
@@ -8112,7 +8112,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-05",

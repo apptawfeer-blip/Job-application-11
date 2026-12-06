@@ -7416,7 +7416,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 127,
   "name": "Rowad Al Khaleej International School - Al Zohor Neighborhood",
@@ -7427,7 +7427,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-05",
@@ -7981,7 +7982,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0757_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 105,
   "name": "Misk Schools",
@@ -7992,7 +7993,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-05",

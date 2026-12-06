@@ -7925,7 +7925,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0757_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 19,
   "name": "Waad Academy",
@@ -7936,7 +7936,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-05",
@@ -8299,6 +8300,24 @@
   "email": "office@alwahaschool.org",
   "phone": "",
   "subject": "Application | Learning Support Teacher, Al Waha | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-06"
+ },
+ {
+  "date": "2026-12-06",
+  "run": "2026-12-05-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 106,
+  "name": "Modern Global International Schools, Digital City Campus",
+  "email": "global-dc@menadev.edu.sa",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, MGIS | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

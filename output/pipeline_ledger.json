@@ -9044,7 +9044,7 @@
   "date": "2026-12-06",
   "run": "2026-12-06_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1745,
   "name": "Bright Riders School Dubai",
@@ -9055,7 +9055,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-06",
@@ -9121,6 +9122,24 @@
   "subject": "طلب توظيف | معلم تربية خاصة | عامر السعايدة",
   "draft_id": "",
   "lang": "AR",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-06"
+ },
+ {
+  "date": "2026-12-06",
+  "run": "2026-12-05-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 146,
+  "name": "Al Hussan International School - Al Khobar",
+  "email": "hia@alhussan.edu.sa",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, HIA Khobar | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 0,

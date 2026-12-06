@@ -6729,7 +6729,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 139,
   "name": "Ryan International School, Masdar",
@@ -6740,7 +6740,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-04",
@@ -7511,7 +7512,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 160,
   "name": "ISG International School Group Jubail",
@@ -7522,7 +7523,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-05",

@@ -6711,7 +6711,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 138,
   "name": "Hartland International School",
@@ -6722,7 +6722,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-04",
@@ -9176,6 +9177,24 @@
   "email": "dammam.admissions@isg.edu.sa",
   "phone": "",
   "subject": "Application | Learning Support Teacher, ISG Dammam | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-06"
+ },
+ {
+  "date": "2026-12-06",
+  "run": "2026-12-05-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 159,
+  "name": "GEMS Saudi International Schools, Dhahran",
+  "email": "info@sissa.sa",
+  "phone": "",
+  "subject": "Application | Special Education Teacher, Saudi International School | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

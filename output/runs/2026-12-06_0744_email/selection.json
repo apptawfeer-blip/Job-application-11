@@ -24,7 +24,7 @@
    "row": 832,
    "name": "Al-Balqa Applied University",
    "type": "جامعة",
-   "email": "ccenter@bau.edu.jo",
+   "email": "pers@bau.edu.jo",
    "whatsapp": "",
    "phone": "+962790452034",
    "city": "السلط",
@@ -34,7 +34,8 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 2
+   "id": 2,
+   "email_orig": "ccenter@bau.edu.jo"
   },
   {
    "country": "Jordan",
@@ -58,7 +59,7 @@
    "row": 834,
    "name": "Al alBayt University",
    "type": "جامعة",
-   "email": "relations@aabu.edu.jo",
+   "email": "hr@aabu.edu.jo",
    "whatsapp": "",
    "phone": "+96226297000",
    "city": "عمّان",
@@ -68,14 +69,15 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 4
+   "id": 4,
+   "email_orig": "relations@aabu.edu.jo"
   },
   {
    "country": "Jordan",
    "row": 841,
    "name": "Isra University",
    "type": "جامعة",
-   "email": "siu@iu.edu.jo",
+   "email": "Job@iu.edu.jo",
    "whatsapp": "",
    "phone": null,
    "city": "عمّان",
@@ -85,7 +87,8 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 5
+   "id": 5,
+   "email_orig": "siu@iu.edu.jo"
   },
   {
    "country": "Jordan",
@@ -109,7 +112,7 @@
    "row": 846,
    "name": "Mutah University",
    "type": "جامعة",
-   "email": "mutah.university@mutah.edu.jo",
+   "email": "unit_admin@mutah.edu.jo",
    "whatsapp": "",
    "phone": "+96232372380",
    "city": "عمّان",
@@ -119,14 +122,15 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 7
+   "id": 7,
+   "email_orig": "mutah.university@mutah.edu.jo"
   },
   {
    "country": "Jordan",
    "row": 849,
    "name": "The Hashemite University",
    "type": "جامعة",
-   "email": "huniv@hu.edu.jo",
+   "email": "AcadmicStaff@hu.edu.jo",
    "whatsapp": "",
    "phone": "+96253903333",
    "city": "الزرقاء",
@@ -136,14 +140,15 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 8
+   "id": 8,
+   "email_orig": "huniv@hu.edu.jo"
   },
   {
    "country": "Jordan",
    "row": 851,
    "name": "Yarmouk University",
    "type": "جامعة",
-   "email": "webmaster@yu.edu.jo",
+   "email": "yarmouk@yu.edu.jo",
    "whatsapp": "",
    "phone": "+96227211111",
    "city": "إربد",
@@ -153,14 +158,15 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 9
+   "id": 9,
+   "email_orig": "webmaster@yu.edu.jo"
   },
   {
    "country": "Saudi",
    "row": 6,
    "name": "Downe House Riyadh",
    "type": "مدرسة",
-   "email": "admissions@downehouseriyadh.com",
+   "email": "careers@downehouseriyadh.com",
    "whatsapp": "",
    "phone": "+966114879150",
    "city": "الرياض",
@@ -170,7 +176,8 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 10
+   "id": 10,
+   "email_orig": "admissions@downehouseriyadh.com"
   },
   {
    "country": "Saudi",
@@ -245,17 +252,18 @@
    "row": 62,
    "name": "Bayan Gardens School",
    "type": "مدرسة",
-   "email": "bgsannouncements@bgs.edu.sa",
+   "email": "info@bgs.edu.sa",
    "whatsapp": "",
    "phone": "+966138822645",
    "city": "الخبر",
    "website": "http://www.bayaan.com/",
    "careers": "",
    "source": "https://www.edarabia.com/bayan-gardens-school-al-khobar-saudi-arabia/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 15
+   "id": 15,
+   "email_orig": "bgsannouncements@bgs.edu.sa"
   },
   {
    "country": "Saudi",
@@ -347,7 +355,7 @@
    "row": 3991,
    "name": "روضة الأنجال الأهلية",
    "type": "مدرسة",
-   "email": "contacts@esbnyc.com",
+   "email": "info@alanjal.com",
    "whatsapp": "",
    "phone": "+966598055522",
    "city": "جدة",
@@ -357,14 +365,15 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 21
+   "id": 21,
+   "email_orig": "contacts@esbnyc.com"
   },
   {
    "country": "Saudi",
    "row": 4491,
-   "name": "^",
+   "name": "Dar Jana International Schools",
    "type": "مدرسة",
-   "email": "admissions@djis.edu.sa, info@djis.edu.sa",
+   "email": "info@djis.edu.sa",
    "whatsapp": "",
    "phone": "920002347",
    "city": null,
@@ -374,7 +383,9 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 22
+   "id": 22,
+   "email_orig": "admissions@djis.edu.sa, info@djis.edu.sa",
+   "name_orig": "^"
   },
   {
    "country": "Saudi",
@@ -405,7 +416,7 @@
    "website": null,
    "careers": "",
    "source": "https://www.edarabia.com/126812/jeddah-campus-nursery-jeddah-saudi-arabia/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 24
@@ -432,7 +443,7 @@
    "row": 1054,
    "name": "Canadian International School",
    "type": "مدرسة",
-   "email": "hr@cisabudhabi.com,  admissions@cisabudhabi.com",
+   "email": "hr@cisabudhabi.com",
    "whatsapp": "",
    "phone": "+971 2 556 4206",
    "city": "abu-dhabi",
@@ -442,7 +453,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 26
+   "id": 26,
+   "email_orig": "hr@cisabudhabi.com,  admissions@cisabudhabi.com"
   },
   {
    "country": "UAE",
@@ -466,7 +478,7 @@
    "row": 1089,
    "name": "American School of Dubai - UAE",
    "type": "مدرسة",
-   "email": "admissionsteam@asdubai.org, alumni@asdubai.org",
+   "email": "asdadmin@asdubai.org",
    "whatsapp": "",
    "phone": "+971 4 395 0005",
    "city": "dubai",
@@ -476,14 +488,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 28
+   "id": 28,
+   "email_orig": "admissionsteam@asdubai.org, alumni@asdubai.org"
   },
   {
    "country": "UAE",
    "row": 1224,
    "name": "Abu Dhabi Indian School Br-1 Al Wathba - UAE",
    "type": "مدرسة",
-   "email": "accounts@adiswathba.com, admissions@adiswathba.com",
+   "email": "info@adiswathba.com",
    "whatsapp": "",
    "phone": "+971 2 583 1991",
    "city": "abu-dhabi",
@@ -493,7 +506,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 29
+   "id": 29,
+   "email_orig": "accounts@adiswathba.com, admissions@adiswathba.com"
   },
   {
    "country": "UAE",
@@ -517,7 +531,7 @@
    "row": 1385,
    "name": "The British School - Al Khubairat",
    "type": "مدرسة",
-   "email": "Headmaster@britishschool.sch.ae, Oaks@britishschool.sch.ae",
+   "email": "HRAdmin@britishschool.sch.ae",
    "whatsapp": "",
    "phone": "+971 2 446 2280",
    "city": "abu-dhabi",
@@ -527,7 +541,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 31
+   "id": 31,
+   "email_orig": "Headmaster@britishschool.sch.ae, Oaks@britishschool.sch.ae"
   },
   {
    "country": "UAE",
@@ -549,9 +564,9 @@
   {
    "country": "UAE",
    "row": 1474,
-   "name": "Best British Nursery Dubai-Children'sOasisNursery - UAE",
+   "name": "Forest Oasis Nursery (Children's Oasis Nursery)",
    "type": "مدرسة",
-   "email": "jennifer@childrensoasisnursery.com",
+   "email": "info.burj@childrensoasisnursery.com",
    "whatsapp": "",
    "phone": "+971 4 379 0790",
    "city": "dubai",
@@ -561,7 +576,9 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 33
+   "id": 33,
+   "email_orig": "jennifer@childrensoasisnursery.com",
+   "name_orig": "Best British Nursery Dubai-Children'sOasisNursery - UAE"
   },
   {
    "country": "UAE",
@@ -583,9 +600,9 @@
   {
    "country": "UAE",
    "row": 1745,
-   "name": "Indian Schools in dubai - UAE",
+   "name": "Bright Riders School Dubai",
    "type": "مدرسة",
-   "email": "hr@brightridersdubai.com, recruitment@brightridersdubai.com",
+   "email": "recruitment@brightridersdubai.com",
    "whatsapp": "",
    "phone": "+971 4 823 7444",
    "city": "dubai",
@@ -595,7 +612,9 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 35
+   "id": 35,
+   "email_orig": "hr@brightridersdubai.com, recruitment@brightridersdubai.com",
+   "name_orig": "Indian Schools in dubai - UAE"
   },
   {
    "country": "UAE",
@@ -636,7 +655,7 @@
    "row": 2322,
    "name": "The Indian Academy Dubai - UAE",
    "type": "مدرسة",
-   "email": "admission@indianacademydubai.com, info@indianacademydubai.com",
+   "email": "info@indianacademydubai.com",
    "whatsapp": "",
    "phone": "+971 4 264 6746",
    "city": "dubai",
@@ -646,14 +665,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 38
+   "id": 38,
+   "email_orig": "admission@indianacademydubai.com, info@indianacademydubai.com"
   },
   {
    "country": "UAE",
    "row": 2552,
    "name": "Dubai Arabian American Private School - UAE",
    "type": "مدرسة",
-   "email": "Mais.obaji@daaschool.com, finance@daaschool.com",
+   "email": "info@daaschool.com",
    "whatsapp": "",
    "phone": "+971 4 288 2222",
    "city": "dubai",
@@ -663,7 +683,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 39
+   "id": 39,
+   "email_orig": "Mais.obaji@daaschool.com, finance@daaschool.com"
   },
   {
    "country": "UAE",
@@ -721,7 +742,7 @@
    "row": 14,
    "name": "The British International School Abu Dhabi",
    "type": "مدرسة",
-   "email": "admissions@bisad.ae",
+   "email": "hr@bisad.ae",
    "whatsapp": "",
    "phone": "+97125100100",
    "city": "أبوظبي",
@@ -731,14 +752,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 43
+   "id": 43,
+   "email_orig": "admissions@bisad.ae"
   },
   {
    "country": "UAE",
    "row": 18,
    "name": "GEMS International School, Dubai Hills",
    "type": "مدرسة",
-   "email": "m.dinglasanari_gis@gemsedu.com, parents@gemseducation.com",
+   "email": "reception_gis@gemsedu.com",
    "whatsapp": "",
    "phone": "+97143396200",
    "city": "دبي",
@@ -748,7 +770,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 44
+   "id": 44,
+   "email_orig": "m.dinglasanari_gis@gemsedu.com, parents@gemseducation.com"
   },
   {
    "country": "UAE",
@@ -772,7 +795,7 @@
    "row": 49,
    "name": "Regent International School, Dubai",
    "type": "مدرسة",
-   "email": "j.eakins@forteseducation.com, i.pienaar@forteseducation.com",
+   "email": "info@forteseducation.com",
    "whatsapp": "",
    "phone": "+97143608830",
    "city": "دبي",
@@ -782,14 +805,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 46
+   "id": 46,
+   "email_orig": "j.eakins@forteseducation.com, i.pienaar@forteseducation.com"
   },
   {
    "country": "UAE",
    "row": 51,
    "name": "International School of Creative Science - Muwaileh",
    "type": "مدرسة",
-   "email": "admissions@beam.co.ae, info@iscs.sch.ae",
+   "email": "info@iscs.sch.ae",
    "whatsapp": "",
    "phone": "+97165344444",
    "city": "الشارقة",
@@ -799,7 +823,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 47
+   "id": 47,
+   "email_orig": "admissions@beam.co.ae, info@iscs.sch.ae"
   },
   {
    "country": "UAE",
@@ -840,7 +865,7 @@
    "row": 61,
    "name": "American School of Creative Science – Maliha",
    "type": "مدرسة",
-   "email": "admissions@beam.co.ae, info@ascs.sch.ae",
+   "email": "info@ascs.sch.ae",
    "whatsapp": "",
    "phone": "+97165055000",
    "city": "الشارقة",
@@ -850,14 +875,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 50
+   "id": 50,
+   "email_orig": "admissions@beam.co.ae, info@ascs.sch.ae"
   },
   {
    "country": "UAE",
    "row": 69,
    "name": "Global Indian International School Dubai",
    "type": "مدرسة",
-   "email": "admissions4.dxb@globalindianschool.org",
+   "email": "admission.dxb2@globalindianschool.org",
    "whatsapp": "",
    "phone": "+9718004447392",
    "city": "دبي",
@@ -867,14 +893,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 51
+   "id": 51,
+   "email_orig": "admissions4.dxb@globalindianschool.org"
   },
   {
    "country": "UAE",
    "row": 72,
    "name": "GEMS Cambridge International School, Abu Dhabi",
    "type": "مدرسة",
-   "email": "registrar_cia@gemsedu.com",
+   "email": "cia_info@gemsedu.com",
    "whatsapp": "",
    "phone": "+97125104343",
    "city": "أبوظبي",
@@ -884,14 +911,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 52
+   "id": 52,
+   "email_orig": "registrar_cia@gemsedu.com"
   },
   {
    "country": "UAE",
    "row": 81,
    "name": "Belvedere British School",
    "type": "مدرسة",
-   "email": "enquiries@belvederebritishschool.com, admissions@belvederebritishschool.com",
+   "email": "bbs.hr@belvederebritishschool.com",
    "whatsapp": "",
    "phone": "+97125090000",
    "city": "أبوظبي",
@@ -901,14 +929,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 53
+   "id": 53,
+   "email_orig": "enquiries@belvederebritishschool.com, admissions@belvederebritishschool.com"
   },
   {
    "country": "UAE",
    "row": 105,
    "name": "Collegiate International School",
    "type": "مدرسة",
-   "email": "admissions@casdubai.com, admissions@collegiate.sch.ae",
+   "email": "careers@collegiate.sch.ae",
    "whatsapp": "",
    "phone": "+97144271400 / +971559650416",
    "city": "دبي",
@@ -918,7 +947,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 54
+   "id": 54,
+   "email_orig": "admissions@casdubai.com, admissions@collegiate.sch.ae"
   }
  ]
 }

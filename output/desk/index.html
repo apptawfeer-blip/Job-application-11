@@ -585,7 +585,7 @@ input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:1px}
       const cs = all.filter((c) => !chStatus(c).complete); const hiddenN = all.length - cs.length;
       // "needs you": pages Claude could not finish (passport, personal data, account, CAPTCHA) get their own section
       S.careers_all = all;
-      renderJobs(cs.filter((c) => c.priority), db);
+      renderJobs(cs.filter((c) => c.priority && !c.applied), db); // user 6/12: anything finished leaves the desk
       const needs = cs.filter((c) => c.needs && !c.applied); renderNeeds(needs, db);
       // user 29/11: replies that ask to apply via a website/portal get their own section
       const rw = cs.filter((c) => c.from_reply); $("rwCount").textContent = rw.filter((c) => !c.applied).length;

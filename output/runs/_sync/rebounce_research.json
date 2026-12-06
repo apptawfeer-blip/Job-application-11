@@ -131,5 +131,15 @@
   "found": "",
   "result": "no official recruitment email; portal only (SkoolSpot) or https://www.isg.edu.sa/contact form; admissions@isg.edu.sa is parents-only, not used",
   "vacancy_alert": "Learning Support Teacher, British School Dhahran, deadline 2026-12-08, https://international-schools-group.skoolspotrecruit.com/job/1074258/learning-support-teacher"
+ },
+ {
+  "doc_id": "2026-12-05-0757-email-77",
+  "name": "Emirates International School - Jumeirah",
+  "bounced": "hr@eischools.ae",
+  "date": "2026-12-06",
+  "found": "laila@eischools.ae",
+  "source": "https://eischools.ae/jumeirah/careers",
+  "mx": "ok (Google)",
+  "new_doc": "2026-12-06-retry-eisj"
  }
 ]

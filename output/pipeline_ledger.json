@@ -6655,7 +6655,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Saudi",
   "row": 178,
   "name": "Saud International School (SIS)",
@@ -6667,7 +6667,9 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-12-06"
+  "sent_date": "2026-12-06",
+  "reply_date": "2026-12-06",
+  "reply_subject": "Your application J-P80HZN2E — complete your form | طلبك J-P80HZN2E — استكمل النموذج"
  },
  {
   "date": "2026-12-04",
@@ -7437,7 +7439,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 132,
   "name": "Al Hussan International Schools Jubail",
@@ -7448,7 +7450,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-05",
@@ -9100,5 +9103,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-06",
+  "run": "2026-12-05-0757-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 114,
+  "name": "Al Kifah Academy",
+  "email": "info@alkifah.edu.sa",
+  "phone": "",
+  "subject": "طلب توظيف | معلم تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-06"
  }
 ]

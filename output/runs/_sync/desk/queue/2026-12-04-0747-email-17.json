@@ -23,6 +23,7 @@
   "n": 12,
   "name": "Saud International School (SIS)",
   "priority": false,
+  "replied": true,
   "row": 178,
   "run": "2026-12-04-0747-email",
   "send_name": "Amer_AlSaaideh_CV_English.pdf",
@@ -38,6 +39,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "صفحة الوظائف تقول: لا وظائف مفتوحة الآن، وتطلب 'طلب عام' عبر نموذج في الموقع. enquiries@ إيميل استفسارات عام؛ يُفضّل التقديم أيضاً عبر الموقع.",
-  "website": "http://sis.edu.sa/",
-  "replied": true
+  "website": "http://sis.edu.sa/"
 }

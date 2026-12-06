@@ -8463,7 +8463,7 @@
   "date": "2026-12-06",
   "run": "2026-12-06_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 49,
   "name": "Regent International School, Dubai",
@@ -8474,7 +8474,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-06",
@@ -8582,7 +8583,7 @@
   "date": "2026-12-06",
   "run": "2026-12-06_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1422,
   "name": "American International School, The",
@@ -8593,7 +8594,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-06",

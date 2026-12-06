@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06 10:59",
+ "generated": "2026-12-06 12:03",
  "quota": {
   "email": {
    "allowed": 40,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 48,
-  "email_sent": 20,
+  "email_sent": 22,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 20,
+  "email_sent": 22,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 137,
+  "drafted": 135,
   "queued": 10,
-  "sent": 333,
+  "sent": 335,
   "replied": 13,
   "bounced": 18
  },
@@ -46,7 +46,7 @@
    "whatsapp_ready": 482
   },
   "UAE": {
-   "remaining": 3345,
+   "remaining": 3344,
    "email_ready": 1480,
    "whatsapp_ready": 925
   },
@@ -151,13 +151,13 @@
   {
    "date": "2026-12-06",
    "email_prepared": 48,
-   "email_sent": 20,
+   "email_sent": 22,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 137,
+  "drafts_waiting_send": 135,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -424,7 +424,7 @@
   ]
  },
  "alerts": [
-  "137 مسودة إيميل جاهزة لم تُرسل بعد (≈ 3.4 يوم إرسال بالحصة الحالية)"
+  "135 مسودة إيميل جاهزة لم تُرسل بعد (≈ 3.4 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -654,6 +654,24 @@
    "kind": "خطأ",
    "op": "ارتداد إيميل: Sri Lanka International School (slisjoffice@slisj.com)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 49,
+   "kind": "موافقة",
+   "op": "VIS Qatar SEN Teacher – website form",
+   "need": "User completes the form + robot check (text ready in desk)"
+  },
+  {
+   "row": 50,
+   "kind": "موافقة",
+   "op": "ACS Amman Learning Support Teacher – email to hr@acsamman.edu.jo",
+   "need": "User sends references (name, role, employer, phone, email)"
+  },
+  {
+   "row": 51,
+   "kind": "موافقة",
+   "op": "Sunmarke Primary Inclusion Teacher – Fortes portal (deadline 15/12)",
+   "need": "User registers on careers.forteseducation.com"
   }
  ]
 }

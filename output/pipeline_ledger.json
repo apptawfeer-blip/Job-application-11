@@ -5551,7 +5551,7 @@
   "date": "2026-12-02",
   "run": "2026-12-02_0745_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Bahrain",
   "row": 3,
   "name": "St Christopher's School",
@@ -5563,7 +5563,9 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-12-03"
+  "sent_date": "2026-12-03",
+  "reply_date": "2026-12-06",
+  "reply_subject": "Re: Application | Learning Support Teacher, St Christopher's School | Amer AlSaaideh"
  },
  {
   "date": "2026-12-02",
@@ -6653,7 +6655,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 178,
   "name": "Saud International School (SIS)",
@@ -6664,7 +6666,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-06"
  },
  {
   "date": "2026-12-04",

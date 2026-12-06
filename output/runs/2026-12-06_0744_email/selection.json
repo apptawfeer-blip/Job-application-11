@@ -225,10 +225,11 @@
    "website": "https://nunacademy.com/",
    "careers": "",
    "source": "https://en.wikipedia.org/wiki/List_of_schools_in_Saudi_Arabia",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 13
+   "id": 13,
+   "lang_orig": "AR"
   },
   {
    "country": "Saudi",

@@ -24,17 +24,18 @@
    "row": 6,
    "name": "Downe House Riyadh",
    "type": "مدرسة",
-   "email": "admissions@downehouseriyadh.com",
+   "email": "careers@downehouseriyadh.com",
    "whatsapp": "",
    "phone": "+966114879150",
    "city": "الرياض",
    "website": "http://downehouseriyadh.com/",
    "careers": "",
    "source": "https://www.edarabia.com/downe-house-riyadh-saudi-arabia/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 2
+   "id": 2,
+   "email_orig": "admissions@downehouseriyadh.com"
   },
   {
    "country": "Saudi",
@@ -75,7 +76,7 @@
    "row": 179,
    "name": "The KAUST School",
    "type": "مدرسة",
-   "email": "ey.tks@thekaustschool.org, tks.es@thekaustschool.org",
+   "email": "ey.tks@thekaustschool.org",
    "whatsapp": "",
    "phone": "+966128086703 / 128086703",
    "city": "مكة",
@@ -160,7 +161,7 @@
    "row": 3448,
    "name": "Stepping Stones Center",
    "type": "مركز تدريب",
-   "email": "Khobarinfo@steppingstonesca.com, khobarcareers@steppingstonesca.com",
+   "email": "khobarcareers@steppingstonesca.com",
    "whatsapp": "",
    "phone": "+966500802828",
    "city": "Al Khobar",
@@ -170,7 +171,8 @@
    "lang": "AR",
    "cv": "Full",
    "relevance": "منخفضة",
-   "id": 10
+   "id": 10,
+   "email_orig": "Khobarinfo@steppingstonesca.com, khobarcareers@steppingstonesca.com"
   },
   {
    "country": "Saudi",
@@ -279,7 +281,7 @@
    "row": 2791,
    "name": "Reza Hygiene Systems (A Div. of Reza Investment Co., Ltd.)",
    "type": "مركز تدريب",
-   "email": "ames@almullagroup.com, bilal.rezaindsol@rezagroup.com",
+   "email": "ames@almullagroup.com",
    "whatsapp": "",
    "phone": "+966 2 6572877, +966 -12-653-3424",
    "city": "Jeddah",
@@ -347,7 +349,7 @@
    "row": 195,
    "name": "Arab Open University, Saudi Arabia",
    "type": "جامعة",
-   "email": "support@arabou.edu.sa, admission@arabou.edu.sa",
+   "email": "info@arabou.edu.sa",
    "whatsapp": "",
    "phone": "+966114017878",
    "city": null,
@@ -357,14 +359,15 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 21
+   "id": 21,
+   "email_orig": "support@arabou.edu.sa, admission@arabou.edu.sa"
   },
   {
    "country": "UAE",
    "row": 1367,
    "name": "Raha International School",
    "type": "مدرسة",
-   "email": "frontdesk@ris.ae, gcadmissionsadmin@ris.ae",
+   "email": "frontdesk@ris.ae",
    "whatsapp": "",
    "phone": "+971 2 556 1567",
    "city": "abu-dhabi",
@@ -381,7 +384,7 @@
    "row": 116,
    "name": "SAMA International Schools (SIS)",
    "type": "مدرسة",
-   "email": "contact@iischool.ae, contact@sischools.ae",
+   "email": "careers@sischools.ae",
    "whatsapp": "",
    "phone": "+97122084100 / 504472466",
    "city": "أبوظبي",
@@ -391,14 +394,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 23
+   "id": 23,
+   "email_orig": "contact@iischool.ae, contact@sischools.ae"
   },
   {
    "country": "UAE",
    "row": 118,
    "name": "The International School of Choueifat - DIP",
    "type": "مدرسة",
-   "email": "iscdip@sabis.net, iscdip@iscdip.sabis.net",
+   "email": "iscdip@iscdip.sabis.net",
    "whatsapp": "",
    "phone": "+97148847884",
    "city": "دبي",
@@ -408,14 +412,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 24
+   "id": 24,
+   "email_orig": "iscdip@sabis.net, iscdip@iscdip.sabis.net"
   },
   {
    "country": "UAE",
    "row": 125,
    "name": "GEMS United Indian School, Abu Dhabi",
    "type": "مدرسة",
-   "email": "registrar_uis@gemsedu.com, info_uis@gemsedu.com",
+   "email": "hr_uis@gemsedu.com",
    "whatsapp": "",
    "phone": "+97122059777",
    "city": "أبوظبي",
@@ -425,14 +430,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 25
+   "id": 25,
+   "email_orig": "registrar_uis@gemsedu.com, info_uis@gemsedu.com"
   },
   {
    "country": "UAE",
    "row": 142,
    "name": "Uptown International School",
    "type": "مدرسة",
-   "email": "admissions@uptownschool.ae",
+   "email": "enquiries@uptownschool.ae",
    "whatsapp": "",
    "phone": "+97142515001",
    "city": "دبي",
@@ -442,14 +448,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 26
+   "id": 26,
+   "email_orig": "admissions@uptownschool.ae"
   },
   {
    "country": "UAE",
    "row": 153,
    "name": "American Academy for Girls",
    "type": "مدرسة",
-   "email": "admissions@aag.ae",
+   "email": "admissions@americanacademy.ae",
    "whatsapp": "",
    "phone": "+97142887250",
    "city": "دبي",
@@ -459,14 +466,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 27
+   "id": 27,
+   "email_orig": "admissions@aag.ae"
   },
   {
    "country": "UAE",
    "row": 161,
    "name": "Al Resalah American International School",
    "type": "مدرسة",
-   "email": "inforais@riss.ae, info@rais.ae",
+   "email": "info@rais.ae",
    "whatsapp": "",
    "phone": "+97165744400",
    "city": "الشارقة",
@@ -476,14 +484,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 28
+   "id": 28,
+   "email_orig": "inforais@riss.ae, info@rais.ae"
   },
   {
    "country": "UAE",
    "row": 169,
    "name": "Star International School Mirdif",
    "type": "مدرسة",
-   "email": "admissions@starmirdif.com",
+   "email": "reception@starmirdif.com",
    "whatsapp": "",
    "phone": "+971042884644 / 0502778083",
    "city": "دبي",
@@ -493,14 +502,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 29
+   "id": 29,
+   "email_orig": "admissions@starmirdif.com"
   },
   {
    "country": "UAE",
    "row": 210,
    "name": "The Indian International School (DSO)",
    "type": "مدرسة",
-   "email": "dso@ihsdubai.org, iis@iisdso.org",
+   "email": "h2h.dso@iisdso.org",
    "whatsapp": "",
    "phone": "+97143423909",
    "city": "دبي",
@@ -510,14 +520,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 30
+   "id": 30,
+   "email_orig": "dso@ihsdubai.org, iis@iisdso.org"
   },
   {
    "country": "UAE",
    "row": 259,
    "name": "Lycee Francais International Georges Pompidou",
    "type": "مدرسة",
-   "email": "accueil-ruw@lgp.ae, administration@lgp.ae",
+   "email": "accueil@lfigp.org",
    "whatsapp": "",
    "phone": "+97143260026",
    "city": "دبي",
@@ -527,14 +538,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 31
+   "id": 31,
+   "email_orig": "accueil-ruw@lgp.ae, administration@lgp.ae"
   },
   {
    "country": "UAE",
    "row": 260,
    "name": "Lycee Francais International Georges Pompidou Oud-Metha",
    "type": "مدرسة",
-   "email": "dir-oudmetha@lgp.ae, secretaire-om@lgp.ae",
+   "email": "secretaire-om@lfigp.org",
    "whatsapp": "",
    "phone": "+97143374161",
    "city": "دبي",
@@ -544,14 +556,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 32
+   "id": 32,
+   "email_orig": "dir-oudmetha@lgp.ae, secretaire-om@lgp.ae"
   },
   {
    "country": "UAE",
    "row": 291,
    "name": "Crown American Private School",
    "type": "مدرسة",
-   "email": "registrar@amschool.ae, info@amschool.ae",
+   "email": "careers@crownamerican.ae",
    "whatsapp": "",
    "phone": "+97167431168",
    "city": "عجمان",
@@ -561,14 +574,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 33
+   "id": 33,
+   "email_orig": "registrar@amschool.ae, info@amschool.ae"
   },
   {
    "country": "UAE",
    "row": 301,
    "name": "Future International Academy",
    "type": "مدرسة",
-   "email": "fia.info@fischools.com",
+   "email": "recruitment@fischools.com",
    "whatsapp": "",
    "phone": "+97137646888",
    "city": "العين",
@@ -578,7 +592,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 34
+   "id": 34,
+   "email_orig": "fia.info@fischools.com"
   },
   {
    "country": "UAE",
@@ -602,7 +617,7 @@
    "row": 1047,
    "name": "International Jubilee Private School",
    "type": "مدرسة",
-   "email": "Hana.omar@ijps.ae, Jubilee.career@ijps.ae",
+   "email": "Jubilee.career@ijps.ae",
    "whatsapp": "",
    "phone": "+971 2 633 5150",
    "city": "abu-dhabi",
@@ -612,14 +627,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 36
+   "id": 36,
+   "email_orig": "Hana.omar@ijps.ae, Jubilee.career@ijps.ae"
   },
   {
    "country": "UAE",
    "row": 1084,
    "name": "Academia Management Solutions International - AMSI",
    "type": "مدرسة",
-   "email": "academic@amsi.aePartnerships, excellence@amsi.aeInformation",
+   "email": "academic@amsi.ae",
    "whatsapp": "",
    "phone": "+971 4 341 7788",
    "city": "dubai",
@@ -629,14 +645,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 37
+   "id": 37,
+   "email_orig": "academic@amsi.aePartnerships, excellence@amsi.aeInformation"
   },
   {
    "country": "UAE",
    "row": 1108,
    "name": "Emirates British Nursery - Mirdif",
    "type": "مدرسة",
-   "email": "admin_dso@ebn.ae, admin_mirdif@ebn.ae",
+   "email": "admin_mirdif@ebn.ae",
    "whatsapp": "",
    "phone": "+971 4 288 9222",
    "city": "dubai",
@@ -646,14 +663,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 38
+   "id": 38,
+   "email_orig": "admin_dso@ebn.ae, admin_mirdif@ebn.ae"
   },
   {
    "country": "UAE",
    "row": 1123,
    "name": "Liwa International School",
    "type": "مدرسة",
-   "email": "careercounselor@liwaschool.com, Info@liwaschool.com",
+   "email": "info@liwaschool.com",
    "whatsapp": "",
    "phone": "+971 3 781 0444",
    "city": "al-ain",
@@ -663,14 +681,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 39
+   "id": 39,
+   "email_orig": "careercounselor@liwaschool.com, Info@liwaschool.com"
   },
   {
    "country": "UAE",
    "row": 1161,
    "name": "Dubai International School - UAE",
    "type": "مدرسة",
-   "email": "admissions@dischool.com, dischool@dischool.com",
+   "email": "office.superintendent@dischool.com",
    "whatsapp": "",
    "phone": "+971 4 282 3524, +971 4 282 3472",
    "city": "dubai",
@@ -680,7 +699,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 40
+   "id": 40,
+   "email_orig": "admissions@dischool.com, dischool@dischool.com"
   },
   {
    "country": "Oman",

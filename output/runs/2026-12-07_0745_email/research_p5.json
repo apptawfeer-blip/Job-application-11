@@ -1,0 +1,168 @@
+[
+ {
+  "id": 5,
+  "fact": "مدرسة KAUST (TKS) تقع في حرم جامعة الملك عبدالله للعلوم والتقنية في ثول، وتخدم مجتمع الجامعة من الروضة حتى الصف الثاني عشر بمنهج البكالوريا الدولية (المصدر: https://tks.kaust.edu.sa/join-tks/careers).",
+  "about": "مدرسة KAUST (TKS) مدرسة دولية بمنهج البكالوريا الدولية في حرم جامعة الملك عبدالله للعلوم والتقنية في ثول، تخدم مجتمع الجامعة من الروضة حتى الصف الثاني عشر. التوظيف عبر منصات Search Associates وISS وGRC فقط، والمدرسة لا تقبل الطلبات بالإيميل.",
+  "facts": [
+   "ثول، داخل حرم جامعة KAUST",
+   "منهج IB من الروضة حتى الصف 12",
+   "وظائف دعم تعلم معلنة الآن",
+   "لا تقبل طلبات التوظيف بالإيميل"
+  ],
+  "url": "https://tks.kaust.edu.sa/join-tks/careers",
+  "limited": false,
+  "warn": "فرصة عمل معلنة: Learning Support (intensive needs) وElementary Learning Support (2026-27) وHigh School Learning Support (2027-28)، تتطلب 5+ سنوات (IB) ويفضَّل سنتان في التربية الخاصة. الموقع يصرّح: All faculty applicants must apply through Search Associates, ISS, or GRC. We do not accept applications submitted directly by email. الإيميلان في الملف (ey.tks@ وtks.es@) لمكتبي الروضة والابتدائي ومصدرهما دليل edarabia (MX يعمل). استُبعدت بنفس السبب في تشغيل 6/12 (id 20). أخبر المستخدم ليقدّم عبر ISS أو Search Associates.",
+  "careers_url": "https://tks.kaust.edu.sa/join-tks/careers",
+  "vacancy": "Learning Support (intensive needs) / Elementary Learning Support (2026-27), High School Learning Support (2027-28) | https://tks.kaust.edu.sa/join-tks/careers | لا موعد محدد (تُملأ عند إيجاد المرشح، الموسم حتى يناير)؛ التقديم عبر ISS / Search Associates / GRC فقط",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "المدرسة لا تقبل طلبات التوظيف بالإيميل (التقديم عبر Search Associates أو ISS أو GRC فقط)، واستُبعدت بالسبب نفسه في 6/12. الوظائف المعلنة في دعم التعلم تُقدَّم عبر المنصات."
+ },
+ {
+  "id": 10,
+  "fact": "مركز Stepping Stones في الخبر حصل على اعتماد BHCOE لمدة سنتين لجودة خدمات تحليل السلوك التطبيقي (ABA)، وهو أول جهة في القطاع الخاص في السعودية تحصل عليه (المصدر: https://steppingstonesca.com/).",
+  "about": "مركز Stepping Stones مركز علاجي تربوي له فرعان في الخبر والرياض، يخدم الأطفال ذوي اضطراب طيف التوحد وتشتت الانتباه ومتلازمة داون واضطرابات النطق واللغة والتكامل الحسي. يقدم تحليل السلوك التطبيقي (ABA) والنطق والعلاج الوظيفي والتقييم النفسي بفريق متعدد التخصصات، وحصل فرع الخبر على اعتماد BHCOE.",
+  "facts": [
+   "فرعان: الخبر والرياض",
+   "توحد، ADHD، متلازمة داون، نطق ولغة",
+   "ABA ونطق وعلاج وظيفي بفريق متعدد التخصصات",
+   "اعتماد BHCOE لفرع الخبر"
+  ],
+  "url": "https://steppingstonesca.com/",
+  "limited": false,
+  "warn": "صفحة التوظيف تطلب إرسال السيرة وخطاب تقديم إلى khobarcareers@ لفرع الخبر (استُخدم بدلاً من Khobarinfo@). الوظائف المذكورة: معالج ABA ومشرف حالات، مع تدريب مدفوع نحو شهادات RBT/BCaBA/BCBA.",
+  "careers_url": "https://steppingstonesca.com/careers/",
+  "vacancy": "",
+  "better_email": "khobarcareers@steppingstonesca.com",
+  "better_email_src": "https://steppingstonesca.com/careers/",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 15,
+  "fact": "",
+  "about": "معهد قادة المستقبل للتدريب (FLTI) في الخبر معهد تدريب مهني واستشارات في السلامة والصحة المهنية وشهادات ISO والتدريب الإداري والفني للشركات.",
+  "facts": [
+   "تدريب السلامة والصحة المهنية (HSE)",
+   "استشارات ISO وتدقيق",
+   "دورات إدارية ومهارات للشركات"
+  ],
+  "url": "https://fltc.com.sa/",
+  "limited": false,
+  "warn": "الإيميل في الملف ameralaween@fltc.com.sa شخصي من دليل edarabia، والموقع الرسمي ينشر info@fltc.com.sa.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "غير ذي صلة: معهد تدريب في السلامة المهنية وISO والتدريب الإداري للشركات، بلا تربية خاصة أو تعليم أو إعداد معلمين."
+ },
+ {
+  "id": 20,
+  "fact": "تأسس قسم التربية الخاصة في كلية التربية بجامعة الباحة عام 2010، ويقدم بكالوريوس التربية الخاصة بمسارات صعوبات التعلم والإعاقة الفكرية واضطرابات النطق واللغة (المصدر: https://bu.edu.sa/en/web/faculty-of-education/bachelor-of-special-education-program).",
+  "about": "جامعة الباحة جامعة حكومية سعودية في منطقة الباحة. في كلية التربية قسم للتربية الخاصة تأسس عام 2010، ويقدم برنامج بكالوريوس التربية الخاصة (132 ساعة) بمسارات صعوبات التعلم والإعاقة الفكرية واضطرابات النطق واللغة.",
+  "facts": [
+   "جامعة حكومية في منطقة الباحة",
+   "قسم التربية الخاصة في كلية التربية منذ 2010",
+   "بكالوريوس 132 ساعة",
+   "مسارات: صعوبات التعلم، الإعاقة الفكرية، النطق واللغة"
+  ],
+  "url": "https://bu.edu.sa/en/web/faculty-of-education/bachelor-of-special-education-program",
+  "limited": false,
+  "warn": "موقع الجامعة لم يفتح وقت البحث (502/503)، والمعلومة من صفحات القسم الرسمية كما تظهر في نتائج البحث. الإيميل contact@bu.edu.sa عام من دليل edarabia (MX يعمل). صفحة القسم تذكر إيميلاً شخصياً لعضو هيئة تدريس (asaljbaar@bu.edu.sa) فلم يُستخدم. مقال منشور 2025 يذكر أن الوزارة أوقفت القبول في بكالوريوس التربية الخاصة بالجامعات السعودية منذ 2018، فقد تكون حاجة القسم للمحاضرين محدودة. توظيف أعضاء هيئة التدريس في الجامعات السعودية يشترط غالباً الدكتوراه للمحاضر الدائم.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "بدأت مدرسة GEMS United Indian School باسم Our Own English School التي افتُتحت في سبتمبر 1990، وتدرّس المنهج الهندي CBSE (المصدر: https://www.gemsunitedindianschool-abudhabi.com/).",
+  "about": "GEMS United Indian School مدرسة هندية خاصة في أبوظبي تتبع مجموعة GEMS للتعليم، وتدرّس منهج CBSE من مرحلة الطفولة المبكرة حتى الثانوية. بدأت باسم Our Own English School عام 1990، وصفحة التوظيف تدعو المعلمين للتواصل مع الموارد البشرية دون انتظار إعلان.",
+  "facts": [
+   "أبوظبي، مجموعة GEMS",
+   "منهج هندي CBSE من الروضة حتى الثانوية",
+   "بدأت عام 1990 باسم Our Own English School",
+   "صفحة Work With Us تطلب التواصل مع HR مباشرة"
+  ],
+  "url": "https://www.gemsunitedindianschool-abudhabi.com/About-Us/Work-With-Us",
+  "limited": false,
+  "warn": "الإيميلان في الملف (registrar_uis@ وinfo_uis@) للتسجيل والاستعلامات؛ استُخدم hr_uis@gemsedu.com المنشور في صفحة Work With Us (\"please do not wait for an advert, contact us at hr_uis@gemsedu.com\"). مدرسة هندية قد تفضّل خلفية المنهج الهندي. أُرسل سابقاً لمدارس GEMS أخرى بإيميلاتها الخاصة (نطاق gemsedu.com)، وهذه مدرسة مختلفة.",
+  "careers_url": "https://www.gemsunitedindianschool-abudhabi.com/About-Us/Work-With-Us",
+  "vacancy": "",
+  "better_email": "hr_uis@gemsedu.com",
+  "better_email_src": "https://www.gemsunitedindianschool-abudhabi.com/About-Us/Work-With-Us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "مدرسة IIS DSO تستقبل الطلبة أصحاب الهمم وتقدم لهم دعم التعلم وفق إطار دبي للتعليم الدامج ومتطلبات KHDA (المصدر: https://iisdso.ihsdubai.org/inclusion/).",
+  "about": "المدرسة الهندية الدولية (IIS) في واحة دبي للسيليكون جزء من مجموعة مدارس The Indian High School التي تأسست عام 1961 في دبي. تدرّس من الروضة حتى الصف الثاني عشر، ولها سياسة دمج معلنة تستقبل الطلبة أصحاب الهمم وتقدم دعم التعلم وفق إطار دبي للتعليم الدامج.",
+  "facts": [
+   "دبي، واحة دبي للسيليكون",
+   "مجموعة The Indian High School (منذ 1961)",
+   "من الروضة حتى الصف 12",
+   "سياسة دمج ودعم تعلم لأصحاب الهمم"
+  ],
+  "url": "https://iisdso.ihsdubai.org/inclusion/",
+  "limited": false,
+  "warn": "الإيميلان في الملف (dso@ihsdubai.org وiis@iisdso.org) من دليل edarabia ولا يظهران في الموقع؛ استُخدم h2h.dso@iisdso.org المنشور في صفحة التواصل الرسمية (MX يعمل). التوظيف للمجموعة عبر بوابة careers.ihsdubai.org (نموذج تقديم للمعلمين).",
+  "careers_url": "https://careers.ihsdubai.org/",
+  "vacancy": "",
+  "better_email": "h2h.dso@iisdso.org",
+  "better_email_src": "https://iisdso.ihsdubai.org/contact/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "",
+  "about": "أكاديمية رأس الخيمة (RAK Academy) مجموعة مدارس دولية في رأس الخيمة (خزام والحمرا والرمس) بالمنهج البريطاني والبكالوريا الدولية من الروضة حتى الصف 12. مدرسة IPK الابتدائية أصبحت ضمن حرم خزام.",
+  "facts": [
+   "رأس الخيمة: خزام، الحمرا، الرمس",
+   "منهج بريطاني وIB",
+   "إيميل قبول مركزي واحد للأكاديمية"
+  ],
+  "url": "https://www.rakacademy.org/",
+  "limited": false,
+  "warn": "نطاق rak-academy.org في الملف بلا MX، والإيميل admission@rakacademy.org هو إيميل القبول المركزي للأكاديمية كلها.",
+  "careers_url": "https://www.rakacademy.org/vacancies/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: نفس الجهة (RAK Academy) التي جُهزت لها رسالة في 5/12 (RAK Academy British Curriculum School، bc.admissions@rakacademy.org)، والإيميل هنا هو إيميل القبول المركزي للأكاديمية نفسها."
+ },
+ {
+  "id": 40,
+  "fact": "مدرسة دبي الدولية الخاصة في القرهود (DIPS-G) تأسست عام 1985، وتدرّس المنهج الأمريكي، ولها برنامج دمج للطلبة ذوي الاحتياجات التربوية الخاصة والإعاقة (SEND) (المصدر: https://www.dipschool.ae/about-our-school/).",
+  "about": "مدرسة دبي الدولية الخاصة (DIPS-G) مدرسة بالمنهج الأمريكي في القرهود بدبي تأسست عام 1985 وتتبع مجموعة بالهول، ولها فرع في القوز. معتمدة من NEASC وCognia، ولها برنامج دمج معلن للطلبة ذوي الاحتياجات التربوية الخاصة والإعاقة (SEND) بمستويات دعم لكل مرحلة.",
+  "facts": [
+   "دبي، القرهود (وفرع في القوز)",
+   "منهج أمريكي، تأسست 1985",
+   "اعتماد NEASC وCognia",
+   "برنامج دمج SEND بمستويات دعم"
+  ],
+  "url": "https://www.dipschool.ae/about-our-school/",
+  "limited": false,
+  "warn": "الموقع الرسمي dipschool.ae ينشر إيميلات نطاق dischool.com، فالجهة نفسها. صفحة الوظائف تطلب إرسال السير إلى office.superintendent@dischool.com (استُخدم بدلاً من admissions@). الوظائف المعلنة الآن: رئيس مناهج ومعلم رياضيات فقط. نطاق dischool.com له MX (Outlook) لكن موقعه لا يفتح. ليست Dubai International Academy (أُرسل لها سابقاً، جهة مختلفة).",
+  "careers_url": "https://dipschool.ae/new-job/",
+  "vacancy": "",
+  "better_email": "office.superintendent@dischool.com",
+  "better_email_src": "https://dipschool.ae/new-job/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

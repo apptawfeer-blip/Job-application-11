@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 06:59",
+ "generated": "2026-12-07 07:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,26 +14,26 @@
  },
  "today": {
   "email_drafted": 2,
-  "email_sent": 7,
+  "email_sent": 8,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 45,
+  "email_sent": 46,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 118,
+  "drafted": 117,
   "queued": 10,
-  "sent": 355,
+  "sent": 356,
   "replied": 13,
   "bounced": 21
  },
  "remaining": {
   "Jordan": {
-   "remaining": 3363,
-   "email_ready": 826,
-   "whatsapp_ready": 379
+   "remaining": 3362,
+   "email_ready": 825,
+   "whatsapp_ready": 378
   },
   "Qatar": {
    "remaining": 639,
@@ -41,14 +41,14 @@
    "whatsapp_ready": 223
   },
   "Saudi": {
-   "remaining": 4329,
-   "email_ready": 318,
-   "whatsapp_ready": 482
+   "remaining": 4301,
+   "email_ready": 290,
+   "whatsapp_ready": 466
   },
   "UAE": {
-   "remaining": 3336,
-   "email_ready": 1476,
-   "whatsapp_ready": 922
+   "remaining": 3329,
+   "email_ready": 1469,
+   "whatsapp_ready": 918
   },
   "Kuwait": {
    "remaining": 1556,
@@ -56,8 +56,8 @@
    "whatsapp_ready": 52
   },
   "Oman": {
-   "remaining": 523,
-   "email_ready": 60,
+   "remaining": 522,
+   "email_ready": 59,
    "whatsapp_ready": 34
   },
   "Bahrain": {
@@ -67,8 +67,8 @@
   }
  },
  "weeks_left": {
-  "email": 20.1,
-  "whatsapp": 21.3
+  "email": 20.0,
+  "whatsapp": 21.1
  },
  "daily": [
   {
@@ -158,13 +158,13 @@
   {
    "date": "2026-12-07",
    "email_prepared": 2,
-   "email_sent": 7,
+   "email_sent": 8,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 118,
+  "drafts_waiting_send": 117,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -432,7 +432,7 @@
  },
  "alerts": [
   "نسبة الارتداد 10% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "118 مسودة إيميل جاهزة لم تُرسل بعد (≈ 3.9 يوم إرسال بالحصة الحالية)"
+  "117 مسودة إيميل جاهزة لم تُرسل بعد (≈ 3.9 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

@@ -7,7 +7,7 @@
    "row": 205,
    "name": "King Saud University",
    "type": "جامعة",
-   "email": "rectoroffice@ksu.edu.sa, info@ksu.edu.sa",
+   "email": "sped@ksu.edu.sa",
    "whatsapp": "",
    "phone": "+96614670888",
    "city": "الرياض",
@@ -17,14 +17,15 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 16
+   "id": 16,
+   "email_orig": "rectoroffice@ksu.edu.sa, info@ksu.edu.sa"
   },
   {
    "country": "Saudi",
    "row": 206,
    "name": "Qassim University",
    "type": "جامعة",
-   "email": "admission@qu.edu.sa",
+   "email": "specialed@qu.edu.sa",
    "whatsapp": "",
    "phone": "+96663800050",
    "city": null,
@@ -34,14 +35,15 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 17
+   "id": 17,
+   "email_orig": "admission@qu.edu.sa"
   },
   {
    "country": "Saudi",
    "row": 207,
    "name": "Taibah University",
    "type": "جامعة",
-   "email": "dar@taibahu.edu.sa",
+   "email": "Hr-tu@taibahu.edu.sa",
    "whatsapp": "",
    "phone": "+96648460008",
    "city": null,
@@ -51,14 +53,15 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 18
+   "id": 18,
+   "email_orig": "dar@taibahu.edu.sa"
   },
   {
    "country": "Saudi",
    "row": 4466,
    "name": "King Abdulaziz University",
    "type": "جامعة",
-   "email": "cic@kau.edu.sa, cic@kau.edu.sa\\",
+   "email": "foe-sed@kau.edu.sa",
    "whatsapp": "",
    "phone": "8001169528, 0126952209",
    "city": null,
@@ -68,7 +71,8 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 32
+   "id": 32,
+   "email_orig": "cic@kau.edu.sa, cic@kau.edu.sa\\"
   },
   {
    "country": "UAE",
@@ -92,7 +96,7 @@
    "row": 1198,
    "name": "Nord Anglia International School Dubai - UAE",
    "type": "مدرسة",
-   "email": "enquiries@nordanglia.com",
+   "email": "communications@nasdubai.ae",
    "whatsapp": "",
    "phone": "+971 4 219 9999",
    "city": "dubai",
@@ -102,14 +106,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 60
+   "id": 60,
+   "email_orig": "enquiries@nordanglia.com"
   },
   {
    "country": "UAE",
    "row": 1221,
    "name": "Virginia International Private School",
    "type": "مدرسة",
-   "email": "PRE@virginia.sch.ae, info@virginia.sch.ae",
+   "email": "info@virginia.sch.ae",
    "whatsapp": "",
    "phone": "+971 2 555 4383",
    "city": "abu-dhabi",
@@ -119,14 +124,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 61
+   "id": 61,
+   "email_orig": "PRE@virginia.sch.ae, info@virginia.sch.ae"
   },
   {
    "country": "UAE",
    "row": 1222,
    "name": "Wesgreen International School - Sharjah - UAE",
    "type": "مدرسة",
-   "email": "hr.verma_wgp@gemsedu.com, R.BHARATH_WGP@gemsedu.com",
+   "email": "registrar_wgp@gemsedu.com",
    "whatsapp": "",
    "phone": "+971 6 506 2999",
    "city": "sharjah",
@@ -136,14 +142,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 62
+   "id": 62,
+   "email_orig": "hr.verma_wgp@gemsedu.com, R.BHARATH_WGP@gemsedu.com"
   },
   {
    "country": "UAE",
    "row": 1328,
    "name": "Future Leaders International Private School",
    "type": "مدرسة",
-   "email": "hr@futureleaders.sch, hr@futureleaders.sch.",
+   "email": "hr@futureleaders.sch.ae",
    "whatsapp": "",
    "phone": "+971 2 632 2213",
    "city": "abu-dhabi",
@@ -153,14 +160,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 64
+   "id": 64,
+   "email_orig": "hr@futureleaders.sch, hr@futureleaders.sch."
   },
   {
    "country": "UAE",
    "row": 1395,
    "name": "United International Private School",
    "type": "مدرسة",
-   "email": "alanozo@uips.ae, dcrances@uips.ae",
+   "email": "uips_careers@uips.ae",
    "whatsapp": "",
    "phone": "+971 4 254 3888",
    "city": "dubai",
@@ -170,75 +178,80 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 66
+   "id": 66,
+   "email_orig": "alanozo@uips.ae, dcrances@uips.ae"
   },
   {
    "country": "UAE",
    "row": 6,
    "name": "The Aquila School",
    "type": "مدرسة",
-   "email": "admissions@theaquilaschool.com",
+   "email": "info@theaquilaschool.com",
    "whatsapp": "",
    "phone": "+97145862700",
    "city": "دبي",
    "website": "http://www.theaquilaschool.com/",
    "careers": "",
    "source": "https://www.edarabia.com/aquila-school-dubai-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 69
+   "id": 69,
+   "email_orig": "admissions@theaquilaschool.com"
   },
   {
    "country": "UAE",
    "row": 23,
    "name": "The WellSpring Private School",
    "type": "مدرسة",
-   "email": "admissions@tws-rak.org",
+   "email": "info@tws-rak.org",
    "whatsapp": "",
    "phone": "+97172362446",
    "city": null,
    "website": "http://www.tws-rak.org/",
    "careers": "",
    "source": "https://www.edarabia.com/113726/the-wellspring-school-rak-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 70
+   "id": 70,
+   "email_orig": "admissions@tws-rak.org"
   },
   {
    "country": "UAE",
    "row": 26,
    "name": "The Royal Grammar School Guildford Dubai",
    "type": "مدرسة",
-   "email": "caterina.perlini@rgsgd.com, admissions@rgsgd.com",
+   "email": "admissions@rgsgd.com",
    "whatsapp": "",
    "phone": "+97144464333",
    "city": "دبي",
    "website": "http://www.rgsgd.com/",
    "careers": "",
    "source": "https://www.edarabia.com/royal-grammar-school-guildford-dubai-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 71
+   "id": 71,
+   "email_orig": "caterina.perlini@rgsgd.com, admissions@rgsgd.com"
   },
   {
    "country": "UAE",
    "row": 27,
    "name": "City Private School",
    "type": "مدرسة",
-   "email": "admissions@cityschool.ae",
+   "email": "careers@cityschool.ae",
    "whatsapp": "",
    "phone": "+97167147777",
    "city": "عجمان",
    "website": "http://cityschool.ae/",
    "careers": "",
    "source": "https://www.edarabia.com/city-school-ajman-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 72
+   "id": 72,
+   "email_orig": "admissions@cityschool.ae"
   },
   {
    "country": "UAE",
@@ -252,44 +265,47 @@
    "website": "http://scholarsschool.com/",
    "careers": "",
    "source": "https://www.edarabia.com/scholars-school-dubai-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 73
+   "id": 73,
+   "lang_orig": "AR"
   },
   {
    "country": "UAE",
    "row": 36,
    "name": "Queen Elizabeth's School, Dubai",
    "type": "مدرسة",
-   "email": "admissions@qedubaisportscity.com, info@qedubaisportscity.com",
+   "email": "careers@qedubaisportscity.com",
    "whatsapp": "",
    "phone": "+971588325609",
    "city": "دبي",
    "website": "http://www.qedubaisportscity.com/",
    "careers": "",
    "source": "https://www.edarabia.com/queen-elizabeths-school-dubai-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 74
+   "id": 74,
+   "email_orig": "admissions@qedubaisportscity.com, info@qedubaisportscity.com"
   },
   {
    "country": "UAE",
    "row": 42,
    "name": "Delta English School",
    "type": "مدرسة",
-   "email": "launchpad@deltasch.com",
+   "email": "careers@deltasch.com",
    "whatsapp": "",
    "phone": "+97165359244",
    "city": "الشارقة",
    "website": "http://www.deltasch.com/",
    "careers": "",
    "source": "https://www.edarabia.com/120486/delta-english-school-sharjah-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 75
+   "id": 75,
+   "email_orig": "launchpad@deltasch.com"
   }
  ]
 }

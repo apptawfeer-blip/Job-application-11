@@ -141,5 +141,15 @@
   "source": "https://eischools.ae/jumeirah/careers",
   "mx": "ok (Google)",
   "new_doc": "2026-12-06-retry-eisj"
+ },
+ {
+  "doc_id": "2026-12-05-0745-email-29",
+  "name": "Raffles International School, South Campus",
+  "bounced": "careers@rafflesis.com (mailbox full)",
+  "date": "2026-12-07",
+  "found": "careers@innoventureseducation.com",
+  "source": "https://www.innoventureseducation.com/careers-ive",
+  "mx": "ok (Microsoft 365)",
+  "new_doc": "2026-12-07-retry-raffles"
  }
 ]

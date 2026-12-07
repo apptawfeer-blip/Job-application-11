@@ -8120,7 +8120,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0757_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1133,
   "name": "Sharjah British Private School - UAE",
@@ -8131,7 +8131,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-07"
  },
  {
   "date": "2026-12-05",
@@ -9214,7 +9215,7 @@
   "date": "2026-12-07",
   "run": "2026-12-05-0745-email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "UAE",
   "row": 193,
   "name": "Raffles International School, South Campus",

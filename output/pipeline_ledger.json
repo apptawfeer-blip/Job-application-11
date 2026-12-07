@@ -9230,5 +9230,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-07"
+ },
+ {
+  "date": "2026-12-07",
+  "run": "2026-12-05-0757-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 1278,
+  "name": "Al Ansar International School",
+  "email": "info@alansarschool.net",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, Al Ansar | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-07"
  }
 ]

@@ -6839,7 +6839,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 1620,
   "name": "مدرسة دسمان-Dasman Bilingual School",
@@ -6850,7 +6850,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-08"
  },
  {
   "date": "2026-12-04",
@@ -9901,5 +9902,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-07"
+ },
+ {
+  "date": "2026-12-08",
+  "run": "2026-12-05-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 218,
+  "name": "Oasis International School, Al Ain",
+  "email": "careers@oasisalain.com",
+  "phone": "",
+  "subject": "Application | Special Educator, Oasis Al Ain | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-08"
  }
 ]

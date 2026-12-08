@@ -6874,7 +6874,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 828,
   "name": "American College of the Middle East",
@@ -6885,7 +6885,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "جامعة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-08"
  },
  {
   "date": "2026-12-04",
@@ -9914,6 +9915,24 @@
   "email": "careers@oasisalain.com",
   "phone": "",
   "subject": "Application | Special Educator, Oasis Al Ain | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-08"
+ },
+ {
+  "date": "2026-12-08",
+  "run": "2026-12-05-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 234,
+  "name": "Dubai British School Jumeira",
+  "email": "reception@dubaibritishschooljumeira.ae",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, DBSJ | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

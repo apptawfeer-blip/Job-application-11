@@ -6927,7 +6927,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Oman",
   "row": 47,
   "name": "Assafwah Schools",
@@ -6938,7 +6938,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-08"
  },
  {
   "date": "2026-12-04",
@@ -10381,6 +10382,24 @@
   "email": "reception@gardencityschool.ae",
   "phone": "",
   "subject": "Application | Special Education Teacher, Garden City | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-08"
+ },
+ {
+  "date": "2026-12-08",
+  "run": "2026-12-05-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 284,
+  "name": "Al Saad Indian School",
+  "email": "hr@bhavansalain.com",
+  "phone": "",
+  "subject": "Application | Special Educator, Al Saad Indian School | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

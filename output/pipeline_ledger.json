@@ -5805,7 +5805,7 @@
   "date": "2026-12-03",
   "run": "2026-12-03_0745_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Qatar",
   "row": 927,
   "name": "Qatar Foundation - Ability Friendly Program",
@@ -5817,7 +5817,9 @@
   "cv": "Full",
   "type": "منظمة",
   "send_day": 1,
-  "sent_date": "2026-12-04"
+  "sent_date": "2026-12-04",
+  "reply_date": "2026-12-08",
+  "reply_subject": "RE: Application | Special Education Specialist, Ability Friendly Program | Amer AlSaaideh"
  },
  {
   "date": "2026-12-03",

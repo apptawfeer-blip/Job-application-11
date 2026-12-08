@@ -10202,7 +10202,7 @@
   "date": "2026-12-08",
   "run": "2026-12-08_1849_email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "UAE",
   "row": 64,
   "name": "Kings School Al Barsha",

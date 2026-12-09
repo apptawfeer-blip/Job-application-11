@@ -1,16 +1,42 @@
 [
  {
-  "id": "kuwait-2",
-  "name": "The British School of Kuwait",
-  "country": "Kuwait",
-  "url": "http://careers.bsk.edu.kw/",
-  "email": "admissions@bsk.edu.kw",
+  "id": "qatar-vis-sen-teacher",
+  "name": "Vision International School (VIS) – Special Education/SEN Teacher",
+  "country": "Qatar",
+  "url": "https://vis.sch.qa/careers-apply/?job=2412",
+  "email": "",
+  "ch_email": "no_email",
+  "ch_link": "todo",
+  "complete": false,
+  "priority": true,
+  "needs": "وظيفة معلنة تناسبك تماماً: Special Education/SEN Teacher (Learning Support، IEPs، تبدأ 1/8/2026 حسب الإعلان). عبّأت النموذج كاملاً لكن الموقع يطلب علامة \"لست روبوتاً\" فرفض الإرسال. افتح الرابط وعبّئ الخانات ثم ضع علامة الروبوت واضغط Submit.",
+  "rank": 0
+ },
+ {
+  "id": "uae-sunmarke-inclusion",
+  "name": "Sunmarke School (Fortes Education) – Primary Inclusion Teacher",
+  "country": "UAE",
+  "url": "https://careers.forteseducation.com/CurrentOpening.aspx",
+  "email": "",
+  "ch_email": "no_email",
+  "ch_link": "todo",
+  "complete": false,
+  "priority": true,
+  "needs": "وظيفة Primary Inclusion Teacher تبدأ يناير 2027، آخر موعد 15/12/2026. التقديم فقط عبر بوابة Fortes ويلزم إنشاء حساب بكلمة مرور (لا أنشئ حسابات بكلمات مرور نيابة عنك). شروطهم: بكالوريوس تربية مع مؤهل SENCO أو ما يعادله، وخبرة في ASDAN (ليست في سيرتك).",
+  "rank": 0
+ },
+ {
+  "id": "jordan-22",
+  "name": "American Community School, Amman",
+  "country": "Jordan",
+  "url": "https://www.acsamman.edu.jo/employment/vacancies",
+  "email": "school@acsamman.edu.jo",
   "ch_email": "sent",
   "ch_link": "todo",
   "complete": false,
   "priority": true,
-  "needs": "",
-  "rank": 29
+  "needs": "وظيفة معلنة تناسبك: Middle School Learning Support Teacher (2027-2028). التقديم بإيميل إلى hr@acsamman.edu.jo بملف PDF واحد: رسالة تغطية + السيرة + قائمة 3–5 مراجع مع بيانات التواصل. ينقص: أسماء المراجع (لا أخترعها). أرسلها لي وأجهّز الرسالة في المكتب لاعتمادك.",
+  "rank": 54
  },
  {
   "id": "reply-2026-11-27-0745-email-main-06",
@@ -126,7 +152,7 @@
   "ch_link": "todo",
   "complete": false,
   "priority": false,
-  "needs": "",
+  "needs": "التقديم للمعلمين عبر منصة SchoolSpring (americandoha.schoolspring.com) وتحتاج حساباً بكلمة مرور.",
   "rank": 8
  },
  {
@@ -421,7 +447,7 @@
   "country": "Qatar",
   "url": "https://www.theredwoodnursery.com/careers/",
   "email": "info.alwaab@theredwoodnursery.com",
-  "ch_email": "none",
+  "ch_email": "sent",
   "ch_link": "todo",
   "complete": false,
   "priority": false,
@@ -564,7 +590,7 @@
   "country": "Qatar",
   "url": "https://www.dess.org/careers",
   "email": "secretary@dess.org",
-  "ch_email": "waiting",
+  "ch_email": "sent",
   "ch_link": "todo",
   "complete": false,
   "priority": false,
@@ -637,19 +663,6 @@
   "rank": 53
  },
  {
-  "id": "qatar-80",
-  "name": "Valley Forge Academy, Qatar",
-  "country": "Qatar",
-  "url": "https://vfaqatar.com/careers/",
-  "email": "admissions@vfaqatar.com",
-  "ch_email": "waiting",
-  "ch_link": "done",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 58
- },
- {
   "id": "qatar-73",
   "name": "Qatar Academy Msheireb",
   "country": "Qatar",
@@ -676,11 +689,11 @@
   "rank": 67
  },
  {
-  "id": "reply-2026-11-27-0745-email-main-22",
-  "name": "American International School-Riyadh",
-  "country": "Saudi",
-  "url": "https://www.aisr.org/employment/apply",
-  "email": "join_us@aisr.org",
+  "id": "reply-2026-12-07-0745-email-26",
+  "name": "Uptown International School",
+  "country": "UAE",
+  "url": "https://careers.taaleem.ae/en/login/",
+  "email": "enquiries@uptownschool.ae",
   "ch_email": "sent",
   "ch_link": "todo",
   "complete": false,
@@ -702,17 +715,30 @@
   "rank": 0
  },
  {
-  "id": "jordan-22",
-  "name": "American Community School, Amman",
-  "country": "Jordan",
-  "url": "https://www.acsamman.edu.jo/employment/vacancies",
-  "email": "school@acsamman.edu.jo",
+  "id": "reply-2026-12-05-0745-email-45",
+  "name": "Arab Open University",
+  "country": "Oman",
+  "url": "https://www.aou.edu.om/ar/media/pages/career.aspx",
+  "email": "info@aou.edu.om",
   "ch_email": "sent",
   "ch_link": "todo",
   "complete": false,
   "priority": false,
   "needs": "",
-  "rank": 54
+  "rank": 0
+ },
+ {
+  "id": "reply-2026-12-03-0745-email-30",
+  "name": "Greenfield International School",
+  "country": "UAE",
+  "url": "https://careers.taaleem.ae/en/home/",
+  "email": "careers@gischool.ae",
+  "ch_email": "sent",
+  "ch_link": "todo",
+  "complete": false,
+  "priority": false,
+  "needs": "",
+  "rank": 0
  },
  {
   "id": "jordan-17",
@@ -728,19 +754,6 @@
   "rank": 55
  },
  {
-  "id": "jordan-33",
-  "name": "Modern American School",
-  "country": "Jordan",
-  "url": "https://www.mas.edu.jo/employment-form",
-  "email": "admissions@mas.edu.jo",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 56
- },
- {
   "id": "jordan-279",
   "name": "Almaharat International Schools",
   "country": "Jordan",
@@ -754,32 +767,6 @@
   "rank": 57
  },
  {
-  "id": "jordan-401",
-  "name": "Canadian International School Amman",
-  "country": "Jordan",
-  "url": "https://cis.edu.jo/vacancies/",
-  "email": "registration@cis.edu.jo",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 58
- },
- {
-  "id": "jordan-407",
-  "name": "Choueifat International School",
-  "country": "Jordan",
-  "url": "https://careers.sabis.net/educational-services/asia/Jordan/Amman/The-International-School-of-Choueifat,-Amman",
-  "email": "iscamman@sabis.net",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 59
- },
- {
   "id": "saudi-4283",
   "name": "مركز الأمير ناصر بن عبدالعزيز للتوحد",
   "country": "Saudi",
@@ -791,19 +778,6 @@
   "priority": false,
   "needs": "",
   "rank": 60
- },
- {
-  "id": "saudi-54",
-  "name": "American International School-Riyadh",
-  "country": "Saudi",
-  "url": "https://www.aisr.org/",
-  "email": "admissions@aisr.org",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 61
  },
  {
   "id": "saudi-22",
@@ -863,25 +837,12 @@
   "country": "UAE",
   "url": "https://alibtisama.com/careers.php",
   "email": "career@alibtisama.com",
-  "ch_email": "waiting",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 66
- },
- {
-  "id": "uae-983",
-  "name": "Al Noor – Centre for Children with Special Needs",
-  "country": "UAE",
-  "url": "https://alnoorpod.ae/career/",
-  "email": "alnoorspneeds@alnooruae.org",
   "ch_email": "sent",
   "ch_link": "todo",
   "complete": false,
   "priority": false,
   "needs": "",
-  "rank": 67
+  "rank": 66
  },
  {
   "id": "uae-1001",
@@ -890,7 +851,7 @@
   "url": "https://future-centre.org/career/",
   "email": "futurecn@emirates.net.ae",
   "ch_email": "none",
-  "ch_link": "todo",
+  "ch_link": "done",
   "complete": false,
   "priority": false,
   "needs": "",
@@ -1025,19 +986,6 @@
   "priority": false,
   "needs": "",
   "rank": 79
- },
- {
-  "id": "oman-9",
-  "name": "The International School of Choueifat - Muscat",
-  "country": "Oman",
-  "url": "https://careers.sabis.net/educational-services/asia/oman/Muscat/the-international-school-of-choueifat-muscat",
-  "email": "iscmuscat@iscmuscat.sabis.net",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 80
  },
  {
   "id": "bahrain-857",
@@ -1194,6 +1142,32 @@
   "priority": true,
   "needs": "",
   "rank": -9
+ },
+ {
+  "id": "saudi-isg-dhahran-lst",
+  "name": "ISG British School Dhahran (International Schools Group)",
+  "country": "Saudi",
+  "url": "https://www.isg.edu.sa/careers/available-positions",
+  "email": "asd.admissions.esms@isg.edu.sa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": true,
+  "needs": "",
+  "rank": 0
+ },
+ {
+  "id": "job-1202-downe-house",
+  "name": "Downe House Muscat – Head of Learning Support (August 2027)",
+  "country": "Oman",
+  "url": "https://www.tes.com/jobs/vacancy/head-of-learning-support-august-2027-oman-2362009",
+  "email": "careers.me@cognita.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": true,
+  "needs": "",
+  "rank": 1
  },
  {
   "id": "job-1129-01",
@@ -1506,6 +1480,19 @@
   "priority": true,
   "needs": "",
   "rank": 28
+ },
+ {
+  "id": "kuwait-2",
+  "name": "The British School of Kuwait",
+  "country": "Kuwait",
+  "url": "http://careers.bsk.edu.kw/",
+  "email": "admissions@bsk.edu.kw",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": true,
+  "needs": "",
+  "rank": 29
  },
  {
   "id": "job-1129-30",
@@ -2132,6 +2119,19 @@
   "rank": 54
  },
  {
+  "id": "qatar-80",
+  "name": "Valley Forge Academy, Qatar",
+  "country": "Qatar",
+  "url": "https://vfaqatar.com/careers/",
+  "email": "admissions@vfaqatar.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 58
+ },
+ {
   "id": "qatar-150",
   "name": "Al Jazeera Academy",
   "country": "Qatar",
@@ -2169,5 +2169,135 @@
   "priority": false,
   "needs": "",
   "rank": 62
+ },
+ {
+  "id": "reply-2026-11-27-0745-email-main-22",
+  "name": "American International School-Riyadh",
+  "country": "Saudi",
+  "url": "https://www.aisr.org/employment/apply",
+  "email": "join_us@aisr.org",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 0
+ },
+ {
+  "id": "reply-2026-12-04-0747-email-17",
+  "name": "Saud International School (SIS)",
+  "country": "Saudi",
+  "url": "https://sis.edu.sa/jobs/complete/kVjAVxkX0bE2Rgzc2h3yKpAMTy9maz5ygM9MxAIedLAZ2Srb",
+  "email": "enquiries@sis.edu.sa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 0
+ },
+ {
+  "id": "reply-2026-12-05-0757-email-41",
+  "name": "Kings College Riyadh, Sedra",
+  "country": "Saudi",
+  "url": "https://kingscollegeriyadh.com/careers/",
+  "email": "hr@kingscollegeriyadh.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 0
+ },
+ {
+  "id": "reply-2026-12-02-0745-email-49",
+  "name": "St Christopher's School",
+  "country": "Bahrain",
+  "url": "https://st-chris.schoolrecruiter.com/",
+  "email": "admissions@school.st-chris.net",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 0
+ },
+ {
+  "id": "jordan-33",
+  "name": "Modern American School",
+  "country": "Jordan",
+  "url": "https://www.mas.edu.jo/employment-form",
+  "email": "admissions@mas.edu.jo",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "النموذج يطلب رفع صورة شخصية مهنية مع السيرة (أو إرسالهما إلى recruiting@mas.edu.jo). لا أملك صورتك ولا أرفعها نيابة عنك.",
+  "rank": 56
+ },
+ {
+  "id": "jordan-401",
+  "name": "Canadian International School Amman",
+  "country": "Jordan",
+  "url": "https://cis.edu.jo/vacancies/",
+  "email": "registration@cis.edu.jo",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 58
+ },
+ {
+  "id": "jordan-407",
+  "name": "Choueifat International School",
+  "country": "Jordan",
+  "url": "https://careers.sabis.net/educational-services/asia/Jordan/Amman/The-International-School-of-Choueifat,-Amman",
+  "email": "iscamman@sabis.net",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 59
+ },
+ {
+  "id": "saudi-54",
+  "name": "American International School-Riyadh",
+  "country": "Saudi",
+  "url": "https://www.aisr.org/",
+  "email": "admissions@aisr.org",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 61
+ },
+ {
+  "id": "uae-983",
+  "name": "Al Noor – Centre for Children with Special Needs",
+  "country": "UAE",
+  "url": "https://alnoorpod.ae/career/",
+  "email": "alnoorspneeds@alnooruae.org",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 67
+ },
+ {
+  "id": "oman-9",
+  "name": "The International School of Choueifat - Muscat",
+  "country": "Oman",
+  "url": "https://careers.sabis.net/educational-services/asia/oman/Muscat/the-international-school-of-choueifat-muscat",
+  "email": "iscmuscat@iscmuscat.sabis.net",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 80
  }
 ]

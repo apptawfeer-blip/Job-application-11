@@ -10412,5 +10412,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-08"
+ },
+ {
+  "date": "2026-12-09",
+  "run": "2026-12-05-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Oman",
+  "row": 594,
+  "name": "Arab Open University",
+  "email": "info@aou.edu.om",
+  "phone": "",
+  "subject": "طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "جامعة",
+  "send_day": 0,
+  "sent_date": "2026-12-09"
  }
 ]

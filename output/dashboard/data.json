@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 13:59",
+ "generated": "2026-12-09 14:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 36,
-  "email_sent": 16,
+  "email_sent": 17,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 77,
+  "email_sent": 78,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 189,
+  "drafted": 188,
   "queued": 10,
-  "sent": 383,
+  "sent": 384,
   "replied": 16,
   "bounced": 22
  },
@@ -172,13 +172,13 @@
   {
    "date": "2026-12-09",
    "email_prepared": 36,
-   "email_sent": 16,
+   "email_sent": 17,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 189,
+  "drafts_waiting_send": 188,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -506,7 +506,7 @@
  },
  "alerts": [
   "نسبة الارتداد 8% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "189 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.3 يوم إرسال بالحصة الحالية)"
+  "188 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.3 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

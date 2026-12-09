@@ -1,16 +1,16 @@
 {
- "now": "2026-12-10 00:59",
+ "now": "2026-12-10 01:59",
  "paused": false,
  "daily_max": 30,
- "sent_today": 0,
- "approved_waiting": 86,
+ "sent_today": 1,
+ "approved_waiting": 85,
  "send_now": 1,
  "ramp": {
   "stage": 1,
   "cap": 30,
   "bounce_rate": 0.08,
   "reply_rate": 0.04,
-  "days_at_stage": 4,
+  "days_at_stage": 5,
   "next_cap": 40,
   "days_needed": 5,
   "changed_now": ""
@@ -21,11 +21,11 @@
  ],
  "items": [
   {
-   "doc_id": "2026-12-06-0744-email-47",
-   "to": "info@iscs.sch.ae",
-   "subject": "Application | Learning Support Teacher, ISCS Muwaileh | Amer AlSaaideh",
-   "htmlBody": "<div style=\"font-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:1.7;color:#222;text-align:left;max-width:640px;\"><p style=\"margin:0 0 14px 0;\">Dear ISCS Muwaileh Hiring Team,</p><p style=\"margin:0 0 14px 0;\">I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. ISCS Muwaileh teaches the UK National Curriculum together with the MOE curriculum in Arabic, Islamic Education, Social Studies and Moral Education.</p><ul style=\"margin:0 0 14px 0;padding:0 0 0 22px;\"><li style=\"margin:0 0 8px 0;\">Achieved full inclusion of students with disabilities for the first time in a public school.</li><li style=\"margin:0 0 8px 0;\">Delivered courses on behavior modification and on dealing with people of determination at Al-Ahliyya Amman University and the University of Petra.</li></ul><p style=\"margin:0 0 14px 0;\">I am applying for a Learning Support Teacher, Inclusion Teacher or Shadow Teacher position. My CV is attached.</p><p style=\"margin:18px 0 10px 0;\">Kind regards,</p><div style=\"border-left:3px solid #1f3a5f;padding-left:12px;margin-top:4px;\"><div style=\"font-weight:bold;color:#1f3a5f;font-size:16px;\">Amer Abdeljalil AlSaaideh</div><div style=\"color:#444;font-size:13px;margin-top:2px;\">Special Education Specialist | Inclusive Education Coordinator</div><div style=\"color:#666;font-size:12px;margin-top:2px;\">MA in Special Education (Excellent) | 5+ years in Jordan and Qatar</div><table cellpadding=\"0\" cellspacing=\"0\" style=\"margin-top:8px;border-collapse:collapse;\"><tr><td style=\"color:#888;font-size:12px;padding:1px 10px 1px 0;white-space:nowrap;\">Phone / WhatsApp</td><td style=\"font-size:13px;padding:1px 0;\" dir=\"ltr\"><span>+962 78 018 9766</span></td></tr><tr><td style=\"color:#888;font-size:12px;padding:1px 10px 1px 0;white-space:nowrap;\">Email</td><td style=\"font-size:13px;padding:1px 0;\" dir=\"ltr\"><span>amer.abdeljalil77@gmail.com</span></td></tr><tr><td style=\"color:#888;font-size:12px;padding:1px 10px 1px 0;white-space:nowrap;\">LinkedIn</td><td style=\"font-size:13px;padding:1px 0;\" dir=\"ltr\"><a href=\"https://www.linkedin.com/in/%D8%B9%D8%A7%D9%85%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D9%8A%D8%AF%D9%87-4b1235445/\" style=\"color:#1f5fa8;text-decoration:none;\">View my LinkedIn profile</a></td></tr></table><div style=\"color:#1f7a3f;font-size:12px;font-weight:bold;margin-top:8px;\">Available immediately | Open to relocation</div></div></div>",
-   "body": "Dear ISCS Muwaileh Hiring Team,\n\nI am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. ISCS Muwaileh teaches the UK National Curriculum together with the MOE curriculum in Arabic, Islamic Education, Social Studies and Moral Education.\n\n- Achieved full inclusion of students with disabilities for the first time in a public school.\n- Delivered courses on behavior modification and on dealing with people of determination at Al-Ahliyya Amman University and the University of Petra.\n\nI am applying for a Learning Support Teacher, Inclusion Teacher or Shadow Teacher position. My CV is attached.\n\nKind regards,\nAmer Abdeljalil AlSaaideh\nSpecial Education Specialist | Inclusive Education Coordinator\nMA in Special Education (Excellent) | 5+ years in Jordan and Qatar\nPhone / WhatsApp: +962 78 018 9766\nEmail: amer.abdeljalil77@gmail.com\nLinkedIn: https://www.linkedin.com/in/%D8%B9%D8%A7%D9%85%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D9%8A%D8%AF%D9%87-4b1235445/\nAvailable immediately | Open to relocation",
+   "doc_id": "2026-12-06-0744-email-52",
+   "to": "cia_info@gemsedu.com",
+   "subject": "Application | SEN Teacher, GEMS CIA Abu Dhabi | Amer AlSaaideh",
+   "htmlBody": "<div style=\"font-family:Arial, Helvetica, sans-serif;font-size:15px;line-height:1.7;color:#222;text-align:left;max-width:640px;\"><p style=\"margin:0 0 14px 0;\">Dear GEMS Cambridge International School Hiring Team,</p><p style=\"margin:0 0 14px 0;\">I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. GEMS Cambridge International School in Abu Dhabi is a British curriculum school serving students from Foundation Stage 1 to Year 13.</p><ul style=\"margin:0 0 14px 0;padding:0 0 0 22px;\"><li style=\"margin:0 0 8px 0;\">Improved resource room teaching through alternative and creative methods, which reduced resource room enrollment by 10% between 2018 and 2022.</li><li style=\"margin:0 0 8px 0;\">Managed the lists of students eligible for resource room and inclusive education services, and built an Individualized Education Plan (IEP) for each student.</li></ul><p style=\"margin:0 0 14px 0;\">I am applying for an SEN Teacher or Learning Support Teacher position. My CV is attached.</p><p style=\"margin:18px 0 10px 0;\">Kind regards,</p><div style=\"border-left:3px solid #1f3a5f;padding-left:12px;margin-top:4px;\"><div style=\"font-weight:bold;color:#1f3a5f;font-size:16px;\">Amer Abdeljalil AlSaaideh</div><div style=\"color:#444;font-size:13px;margin-top:2px;\">Special Education Specialist | Inclusive Education Coordinator</div><div style=\"color:#666;font-size:12px;margin-top:2px;\">MA in Special Education (Excellent) | 5+ years in Jordan and Qatar</div><table cellpadding=\"0\" cellspacing=\"0\" style=\"margin-top:8px;border-collapse:collapse;\"><tr><td style=\"color:#888;font-size:12px;padding:1px 10px 1px 0;white-space:nowrap;\">Phone / WhatsApp</td><td style=\"font-size:13px;padding:1px 0;\" dir=\"ltr\"><span>+962 78 018 9766</span></td></tr><tr><td style=\"color:#888;font-size:12px;padding:1px 10px 1px 0;white-space:nowrap;\">Email</td><td style=\"font-size:13px;padding:1px 0;\" dir=\"ltr\"><span>amer.abdeljalil77@gmail.com</span></td></tr><tr><td style=\"color:#888;font-size:12px;padding:1px 10px 1px 0;white-space:nowrap;\">LinkedIn</td><td style=\"font-size:13px;padding:1px 0;\" dir=\"ltr\"><a href=\"https://www.linkedin.com/in/%D8%B9%D8%A7%D9%85%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D9%8A%D8%AF%D9%87-4b1235445/\" style=\"color:#1f5fa8;text-decoration:none;\">View my LinkedIn profile</a></td></tr></table><div style=\"color:#1f7a3f;font-size:12px;font-weight:bold;margin-top:8px;\">Available immediately | Open to relocation</div></div></div>",
+   "body": "Dear GEMS Cambridge International School Hiring Team,\n\nI am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. GEMS Cambridge International School in Abu Dhabi is a British curriculum school serving students from Foundation Stage 1 to Year 13.\n\n- Improved resource room teaching through alternative and creative methods, which reduced resource room enrollment by 10% between 2018 and 2022.\n- Managed the lists of students eligible for resource room and inclusive education services, and built an Individualized Education Plan (IEP) for each student.\n\nI am applying for an SEN Teacher or Learning Support Teacher position. My CV is attached.\n\nKind regards,\nAmer Abdeljalil AlSaaideh\nSpecial Education Specialist | Inclusive Education Coordinator\nMA in Special Education (Excellent) | 5+ years in Jordan and Qatar\nPhone / WhatsApp: +962 78 018 9766\nEmail: amer.abdeljalil77@gmail.com\nLinkedIn: https://www.linkedin.com/in/%D8%B9%D8%A7%D9%85%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D9%8A%D8%AF%D9%87-4b1235445/\nAvailable immediately | Open to relocation",
    "attachment": "sha256:9a5e4b33c05834762acd9ae874561868e547f59f8219c89c8edc98d914c57c9c:/home/user/Job-application-11/cv/Amer_AlSaaideh_CV_English_S.pdf",
    "filename": "Amer_AlSaaideh_CV_English.pdf",
    "attachments": [
@@ -36,7 +36,7 @@
     }
    ],
    "old_draft_id": "",
-   "name": "International School of Creative Science - Muwaileh",
+   "name": "GEMS Cambridge International School, Abu Dhabi",
    "country": "UAE"
   }
  ]

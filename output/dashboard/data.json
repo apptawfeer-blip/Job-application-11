@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-09 08:08",
+ "generated": "2026-12-09 09:00",
  "quota": {
   "email": {
    "allowed": 30,
    "week": 2,
-   "used": 30
+   "used": 35
   },
   "whatsapp": {
    "allowed": 15,
@@ -13,20 +13,20 @@
   }
  },
  "today": {
-  "email_drafted": 30,
-  "email_sent": 10,
+  "email_drafted": 36,
+  "email_sent": 11,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 71,
+  "email_sent": 72,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 189,
+  "drafted": 194,
   "queued": 10,
   "sent": 378,
-  "replied": 15,
+  "replied": 16,
   "bounced": 22
  },
  "remaining": {
@@ -46,9 +46,9 @@
    "whatsapp_ready": 453
   },
   "UAE": {
-   "remaining": 3240,
-   "email_ready": 1382,
-   "whatsapp_ready": 877
+   "remaining": 3234,
+   "email_ready": 1376,
+   "whatsapp_ready": 873
   },
   "Kuwait": {
    "remaining": 1555,
@@ -171,14 +171,14 @@
   },
   {
    "date": "2026-12-09",
-   "email_prepared": 30,
-   "email_sent": 10,
+   "email_prepared": 36,
+   "email_sent": 11,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 189,
+  "drafts_waiting_send": 194,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -481,12 +481,32 @@
     "sent_date": "2026-12-08",
     "reply_date": "2026-12-09",
     "reply_subject": "RE: Application | Learning Support Assistant (Inclusion), UIS | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-12-09",
+    "run": "2026-12-05-0745-email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Oman",
+    "row": 594,
+    "name": "Arab Open University",
+    "email": "info@aou.edu.om",
+    "phone": "",
+    "subject": "طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة",
+    "draft_id": "",
+    "lang": "AR",
+    "cv": "NoPhD",
+    "type": "جامعة",
+    "send_day": 0,
+    "sent_date": "2026-12-09",
+    "reply_date": "2026-12-09",
+    "reply_subject": "Re: طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة"
    }
   ]
  },
  "alerts": [
   "نسبة الارتداد 10% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "189 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.3 يوم إرسال بالحصة الحالية)"
+  "194 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.5 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

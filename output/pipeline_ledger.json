@@ -10421,7 +10421,7 @@
   "date": "2026-12-09",
   "run": "2026-12-05-0745-email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Oman",
   "row": 594,
   "name": "Arab Open University",
@@ -10433,7 +10433,9 @@
   "cv": "NoPhD",
   "type": "جامعة",
   "send_day": 0,
-  "sent_date": "2026-12-09"
+  "sent_date": "2026-12-09",
+  "reply_date": "2026-12-09",
+  "reply_subject": "Re: طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة"
  },
  {
   "date": "2026-12-09",
@@ -11013,5 +11015,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-09",
+  "run": "2026-12-05-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Bahrain",
+  "row": 46,
+  "name": "American University of Bahrain",
+  "email": "admissions@aubh.edu.bh",
+  "phone": "",
+  "subject": "Application | Special Needs Support Role, AUBH | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "جامعة",
+  "send_day": 0,
+  "sent_date": "2026-12-09"
  }
 ]

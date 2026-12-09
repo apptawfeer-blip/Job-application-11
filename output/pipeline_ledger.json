@@ -8613,7 +8613,7 @@
   "date": "2026-12-06",
   "run": "2026-12-06_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1088,
   "name": "American Community School",
@@ -8624,7 +8624,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-09"
  },
  {
   "date": "2026-12-06",
@@ -11049,5 +11050,24 @@
   "type": "جامعة",
   "send_day": 0,
   "sent_date": "2026-12-09"
+ },
+ {
+  "date": "2026-12-09",
+  "run": "manual-2026-12-09-aabu",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": 0,
+  "name": "جامعة آل البيت",
+  "email": "Hr_recruit@aabu.edu.jo",
+  "phone": "",
+  "subject": "كلية العلوم التربوية - قسم التربية الخاصة - محاضر متفرغ - عامر عبد الجليل السعايدة - 0780189766",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "جامعة",
+  "send_day": 0,
+  "sent_date": "2026-12-09",
+  "gmail_id": "1a25c3499792fa81"
  }
 ]

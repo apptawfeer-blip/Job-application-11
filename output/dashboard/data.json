@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 16:00",
+ "generated": "2026-12-09 16:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,25 +14,25 @@
  },
  "today": {
   "email_drafted": 36,
-  "email_sent": 18,
+  "email_sent": 19,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 79,
+  "email_sent": 80,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 187,
+  "drafted": 186,
   "queued": 10,
-  "sent": 385,
+  "sent": 386,
   "replied": 16,
   "bounced": 22
  },
  "remaining": {
   "Jordan": {
-   "remaining": 3362,
-   "email_ready": 825,
+   "remaining": 3361,
+   "email_ready": 824,
    "whatsapp_ready": 378
   },
   "Qatar": {
@@ -41,8 +41,8 @@
    "whatsapp_ready": 223
   },
   "Saudi": {
-   "remaining": 4267,
-   "email_ready": 256,
+   "remaining": 4266,
+   "email_ready": 255,
    "whatsapp_ready": 453
   },
   "UAE": {
@@ -172,13 +172,13 @@
   {
    "date": "2026-12-09",
    "email_prepared": 36,
-   "email_sent": 18,
+   "email_sent": 19,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 187,
+  "drafts_waiting_send": 186,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -506,7 +506,7 @@
  },
  "alerts": [
   "نسبة الارتداد 8% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "187 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.2 يوم إرسال بالحصة الحالية)"
+  "186 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.2 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

@@ -10431,5 +10431,23 @@
   "type": "جامعة",
   "send_day": 0,
   "sent_date": "2026-12-09"
+ },
+ {
+  "date": "2026-12-09",
+  "run": "2026-12-05-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Bahrain",
+  "row": 41,
+  "name": "Arabian Gulf University",
+  "email": "aguhr@agu.edu.bh",
+  "phone": "",
+  "subject": "طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "جامعة",
+  "send_day": 0,
+  "sent_date": "2026-12-09"
  }
 ]

@@ -7915,7 +7915,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0757_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 436,
   "name": "Sri Lanka International School",
@@ -7926,7 +7926,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-09"
  },
  {
   "date": "2026-12-05",
@@ -10943,7 +10944,7 @@
   "date": "2026-12-09",
   "run": "2026-12-09_0803_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "bounced",
   "country": "UAE",
   "row": 1109,
   "name": "Far Eastern Private School",
@@ -10954,7 +10955,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-09"
  },
  {
   "date": "2026-12-09",

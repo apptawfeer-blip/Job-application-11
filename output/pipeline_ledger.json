@@ -7825,7 +7825,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 310,
   "name": "Ahlia University",
@@ -7836,7 +7836,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "جامعة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-09"
  },
  {
   "date": "2026-12-05",

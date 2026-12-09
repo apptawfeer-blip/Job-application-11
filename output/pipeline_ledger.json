@@ -7752,7 +7752,7 @@
   "date": "2026-12-05",
   "run": "2026-12-05_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1011,
   "name": "RAK Academy British Curriculum School",
@@ -7763,7 +7763,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-09"
  },
  {
   "date": "2026-12-05",

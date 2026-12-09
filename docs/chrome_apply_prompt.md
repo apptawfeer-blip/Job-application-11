@@ -43,3 +43,9 @@ BLOCKED <id> | <what Amer still has to do>
 SKIP <id> | <reason: no suitable vacancy / site dead / requirement not met>
 REFS jordan-22 | <reference names, roles, emails/phones, if Amer gave them>
 ```
+
+---
+## نتيجة جلسة Chrome (9/12)
+- تم: qatar-vis-sen-teacher (Special Education/SEN Teacher).
+- أُغلقت (لا وظائف/الموقع لا يفتح): qatar-167، qatar-7، qatar-639، qatar-125، qatar-2، qatar-73، qatar-64.
+- ما زالت تحتاج عامر: qatar-633 (جواز)، qatar-131 و qatar-23 (بيانات شخصية)، uae-sunmarke-inclusion (حساب Fortes، آخر موعد 15/12)، qatar-608 (SchoolSpring)، qatar-36/47/12/14 (TES)، qatar-653 (OTP)، qatar-5 (بوابة)، jordan-22 (مراجع).

@@ -1,0 +1,23 @@
+{
+  "city": "الدوحة",
+  "closed": true,
+  "closed_reason": "جلسة Chrome 9/12: الموقع لا يفتح (خطأ شهادة)",
+  "country": "Qatar",
+  "cv_url": "/_blob/8aff0de1a3234163d4fdeeea21ff41a3",
+  "email": "wv-academy@education.qa",
+  "email_status": "",
+  "lang": "AR",
+  "name": "West Virginia Academy",
+  "needs": "موقع West Virginia Academy لا يستجيب الآن (انتهاء المهلة، 26/11). جرّبه لاحقاً من جهازك.",
+  "needs_fields": [
+    "افتح westvirginia.academy/careers لاحقاً"
+  ],
+  "needs_kind": "الموقع لا يفتح",
+  "note": "أنا عامر عبد الجليل، أخصائي تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة.\nأدرت غرف المصادر وبنيت خطة تربوية فردية (IEP) لكل طالب، وقدت تدريب المعلمين على التعليم الدامج، وحققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية.\nأتقدم للعمل لديكم معلم تربية خاصة أو معلم غرفة مصادر أو منسق تعليم دامج. سيرتي الذاتية مرفقة.",
+  "rank": 67,
+  "row": 64,
+  "send_name": "Amer_AlSaaideh_CV_Arabic.pdf",
+  "type": "مدرسة",
+  "url": "https://westvirginia.academy/careers/",
+  "website": "http://westvirginia.academy/"
+}

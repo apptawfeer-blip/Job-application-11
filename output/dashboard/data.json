@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 18:59",
+ "generated": "2026-12-09 20:03",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,20 +14,20 @@
  },
  "today": {
   "email_drafted": 36,
-  "email_sent": 22,
+  "email_sent": 24,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 83,
+  "email_sent": 85,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 183,
+  "drafted": 181,
   "queued": 10,
   "sent": 388,
   "replied": 16,
-  "bounced": 23
+  "bounced": 25
  },
  "remaining": {
   "Jordan": {
@@ -46,9 +46,9 @@
    "whatsapp_ready": 453
   },
   "UAE": {
-   "remaining": 3234,
-   "email_ready": 1376,
-   "whatsapp_ready": 873
+   "remaining": 3233,
+   "email_ready": 1375,
+   "whatsapp_ready": 872
   },
   "Kuwait": {
    "remaining": 1555,
@@ -172,13 +172,13 @@
   {
    "date": "2026-12-09",
    "email_prepared": 36,
-   "email_sent": 22,
+   "email_sent": 24,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 183,
+  "drafts_waiting_send": 181,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -505,8 +505,8 @@
   ]
  },
  "alerts": [
-  "نسبة الارتداد 10% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "183 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.1 يوم إرسال بالحصة الحالية)"
+  "نسبة الارتداد 14% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
+  "181 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.0 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -796,6 +796,24 @@
    "kind": "خطأ",
    "op": "ارتداد إيميل: Far Eastern Private School (jobs@feps.ae)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 61,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Global Indian International School Dubai (admission.dxb2@globalindianschool.org)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 62,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Al-Balqa Applied University (pers@bau.edu.jo)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 63,
+   "kind": "خطأ",
+   "op": "ارتداد GIIS Dubai (admission.dxb2@globalindianschool.org)",
+   "need": "التقديم عبر بوابة Global Schools Group: careers.globalschools.com/gsg (يحتاج حساباً)"
   }
  ]
 }

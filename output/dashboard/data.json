@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 06:59",
+ "generated": "2026-12-09 08:00",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,19 +14,19 @@
  },
  "today": {
   "email_drafted": 2,
-  "email_sent": 9,
+  "email_sent": 10,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 70,
+  "email_sent": 71,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 162,
+  "drafted": 161,
   "queued": 10,
   "sent": 378,
-  "replied": 14,
+  "replied": 15,
   "bounced": 22
  },
  "remaining": {
@@ -41,14 +41,14 @@
    "whatsapp_ready": 223
   },
   "Saudi": {
-   "remaining": 4283,
-   "email_ready": 272,
-   "whatsapp_ready": 459
+   "remaining": 4272,
+   "email_ready": 261,
+   "whatsapp_ready": 455
   },
   "UAE": {
-   "remaining": 3278,
-   "email_ready": 1420,
-   "whatsapp_ready": 891
+   "remaining": 3275,
+   "email_ready": 1417,
+   "whatsapp_ready": 890
   },
   "Kuwait": {
    "remaining": 1555,
@@ -67,7 +67,7 @@
   }
  },
  "weeks_left": {
-  "email": 19.7,
+  "email": 19.3,
   "whatsapp": 20.9
  },
  "daily": [
@@ -172,13 +172,13 @@
   {
    "date": "2026-12-09",
    "email_prepared": 2,
-   "email_sent": 9,
+   "email_sent": 10,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 162,
+  "drafts_waiting_send": 161,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -461,12 +461,32 @@
     "sent_date": "2026-12-05",
     "reply_date": "2026-12-05",
     "reply_subject": "Automatic reply: Application | Learning Support Teacher, King's College Riyadh SEDRA | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-12-07",
+    "run": "2026-12-07_0745_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "UAE",
+    "row": 142,
+    "name": "Uptown International School",
+    "email": "enquiries@uptownschool.ae",
+    "phone": "+97142515001",
+    "subject": "Application | Learning Support Assistant (Inclusion), UIS | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-12-08",
+    "reply_date": "2026-12-09",
+    "reply_subject": "RE: Application | Learning Support Assistant (Inclusion), UIS | Amer AlSaaideh"
    }
   ]
  },
  "alerts": [
-  "نسبة الارتداد 8% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "162 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.4 يوم إرسال بالحصة الحالية)"
+  "نسبة الارتداد 10% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
+  "161 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.4 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

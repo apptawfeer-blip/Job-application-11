@@ -7017,7 +7017,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 859,
   "name": "Palms School",
@@ -7028,7 +7028,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-09"
  },
  {
   "date": "2026-12-04",
@@ -9287,7 +9288,7 @@
   "date": "2026-12-07",
   "run": "2026-12-07_0745_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "UAE",
   "row": 142,
   "name": "Uptown International School",
@@ -9299,7 +9300,9 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-12-08"
+  "sent_date": "2026-12-08",
+  "reply_date": "2026-12-09",
+  "reply_subject": "RE: Application | Learning Support Assistant (Inclusion), UIS | Amer AlSaaideh"
  },
  {
   "date": "2026-12-07",

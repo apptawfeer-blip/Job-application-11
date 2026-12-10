@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 10:59",
+ "generated": "2026-12-10 12:00",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 40,
-  "email_sent": 11,
+  "email_sent": 12,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 102,
+  "email_sent": 103,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 205,
+  "drafted": 204,
   "queued": 10,
-  "sent": 403,
+  "sent": 404,
   "replied": 16,
   "bounced": 27
  },
@@ -179,13 +179,13 @@
   {
    "date": "2026-12-10",
    "email_prepared": 40,
-   "email_sent": 11,
+   "email_sent": 12,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 205,
+  "drafts_waiting_send": 204,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -513,7 +513,7 @@
  },
  "alerts": [
   "نسبة الارتداد 14% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "205 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.8 يوم إرسال بالحصة الحالية)"
+  "204 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.8 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -833,6 +833,12 @@
    "kind": "خطأ",
    "op": "ارتداد إيميل: Forest Oasis Nursery (Children's Oasis Nursery) (info.burj@childrensoasisnursery.com)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 66,
+   "kind": "موافقة",
+   "op": "إرسال رسالة معتمدة إلى hr@aabu.edu.jo (جامعة آل البيت، 2026-12-06-0744-email-04)",
+   "need": "هل ترسلها رغم الرد، أم تستبعدها من المكتب؟ (موقوفة حتى ردك)"
   }
  ]
 }

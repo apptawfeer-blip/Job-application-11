@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 12:59",
+ "generated": "2026-12-10 14:03",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 40,
-  "email_sent": 13,
+  "email_sent": 15,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 104,
+  "email_sent": 106,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 203,
+  "drafted": 201,
   "queued": 10,
-  "sent": 405,
+  "sent": 407,
   "replied": 16,
   "bounced": 27
  },
@@ -41,7 +41,7 @@
    "whatsapp_ready": 223
   },
   "Saudi": {
-   "remaining": 4263,
+   "remaining": 4262,
    "email_ready": 254,
    "whatsapp_ready": 452
   },
@@ -179,13 +179,13 @@
   {
    "date": "2026-12-10",
    "email_prepared": 40,
-   "email_sent": 13,
+   "email_sent": 15,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 203,
+  "drafts_waiting_send": 201,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -513,7 +513,7 @@
  },
  "alerts": [
   "نسبة الارتداد 14% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "203 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.8 يوم إرسال بالحصة الحالية)"
+  "201 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.7 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -839,6 +839,12 @@
    "kind": "موافقة",
    "op": "إرسال رسالة معتمدة إلى hr@aabu.edu.jo (جامعة آل البيت، 2026-12-06-0744-email-04)",
    "need": "هل ترسلها رغم الرد، أم تستبعدها من المكتب؟ (موقوفة حتى ردك)"
+  },
+  {
+   "row": 67,
+   "kind": "موافقة",
+   "op": "commit/push جولة 13:00 (10/12) إلى فرع GitHub",
+   "need": "اسمح بأوامر git push للفرع claude/job-application-profile-nj3oqj أو ادفع يدوياً"
   }
  ]
 }

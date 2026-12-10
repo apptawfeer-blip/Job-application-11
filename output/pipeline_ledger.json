@@ -8793,7 +8793,7 @@
   "date": "2026-12-06",
   "run": "2026-12-06_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1474,
   "name": "Forest Oasis Nursery (Children's Oasis Nursery)",
@@ -8804,7 +8804,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-10"
  },
  {
   "date": "2026-12-06",

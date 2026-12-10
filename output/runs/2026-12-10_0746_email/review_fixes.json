@@ -1,0 +1,9 @@
+[
+ {"id": 29, "field": "after", "index": 0, "old": "I am applying for a Inclusion Teacher, Learning Support Teacher or Shadow Teacher role.", "new": "I am applying for an Inclusion Teacher, Learning Support Teacher or Shadow Teacher role."},
+ {"id": 2, "field": "after", "index": 0, "old": "I am applying for a SEN Support Teacher,", "new": "I am applying for an SEN Support Teacher,"},
+ {"id": 9, "field": "after", "index": 0, "old": "I am applying for a SEN Teacher,", "new": "I am applying for an SEN Teacher,"},
+ {"id": 13, "field": "after", "index": 0, "old": "I am applying for a SEN Teacher,", "new": "I am applying for an SEN Teacher,"},
+ {"id": 17, "field": "after", "index": 0, "old": "I am applying for a SEN Support Teacher,", "new": "I am applying for an SEN Support Teacher,"},
+ {"id": 21, "field": "after", "index": 0, "old": "I am applying for a SEN Support Teacher,", "new": "I am applying for an SEN Support Teacher,"},
+ {"id": 38, "field": "after", "index": 0, "old": "I am applying for a SEN Teacher,", "new": "I am applying for an SEN Teacher,"}
+]

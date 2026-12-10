@@ -1,0 +1,254 @@
+[
+ {
+  "id": 1,
+  "fact": "افتُتحت مدرسة الاتحاد الخاصة في جميرا عام 1998 فرعاً ثانياً لمدارس الاتحاد الخاصة، وتدرّس المنهج الأمريكي من الروضة حتى الصف الثاني عشر (المصدر: https://arabian-edu.com/jumeirah/about).",
+  "about": "مدرسة الاتحاد الخاصة في جميرا بدبي هي الفرع الثاني لمدارس الاتحاد الخاصة التي تعود جذورها إلى سبعينيات القرن الماضي، وافتُتحت عام 1998. تدرّس المنهج الأمريكي من مرحلة ما قبل الروضة حتى الصف الثاني عشر، وفيها نحو 2434 طالباً و151 معلماً وتقييمها من KHDA \"جيد\". لها بوابة توظيف للمجموعة (الوظائف المعلنة الآن لا تشمل التربية الخاصة).",
+  "facts": [
+   "دبي، جميرا، افتُتحت 1998",
+   "المنهج الأمريكي من ما قبل الروضة حتى الصف 12",
+   "نحو 2434 طالباً و151 معلماً",
+   "تقييم KHDA: جيد"
+  ],
+  "url": "https://arabian-edu.com/jumeirah/about",
+  "limited": false,
+  "warn": "الموقع ipsjumeira.com يحوّل إلى arabian-edu.com/jumeirah. اختير info@ipsjumeira.com المنشور في الموقع بدلاً من admissions@ (MX يعمل). التوظيف أيضاً عبر بوابة careers.arabian-edu.com (الوظائف الحالية: مساعد معلم مواطن، تربية إسلامية، عربي، معلم صف، أحياء؛ لا شيء في التربية الخاصة).",
+  "careers_url": "https://arabian-edu.com/jumeirah/careers",
+  "vacancy": "",
+  "better_email": "info@ipsjumeira.com",
+  "better_email_src": "https://arabian-edu.com/jumeirah/careers",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "لدى مدرسة ريبتون أبوظبي قسم للدمج وقسم لدعم التعلم يعملان مع معلمي الصفوف والمعلمين المتخصصين (المصدر: https://www.reptonabudhabi.org/inclusion/).",
+  "about": "ريبتون أبوظبي مدرسة بريطانية للأعمار من 3 إلى 18 سنة تتبع مجموعة Cognita، وطلابها من أكثر من 85 جنسية. تقييمها \"متميز\" من دائرة التعليم والمعرفة (ADEK) ومن BSO. فيها قسم للدمج وقسم لدعم التعلم ومرشد لكل حرم.",
+  "facts": [
+   "منهج بريطاني، الأعمار 3–18",
+   "جزء من مجموعة Cognita",
+   "تقييم متميز من ADEK وBSO",
+   "قسم دمج وقسم دعم تعلم"
+  ],
+  "url": "https://www.reptonabudhabi.org/inclusion/",
+  "limited": false,
+  "warn": "لا يوجد إيميل توظيف في الموقع؛ المنشور فقط admissions@ وإيميلات الاستقبال، فاستُخدم admissions@reptonabudhabi.org (MX يعمل). الوظائف تُعلن عبر TES وصفحة Cognita (لم أتمكن من قراءة قائمة TES).",
+  "careers_url": "https://www.reptonabudhabi.org/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 9,
+  "fact": "مدرسة النخبة الخاصة في أبوظبي فيها أكثر من 1400 طالب وأكثر من 160 موظفاً (المصدر: https://eps.ae/job-openings/).",
+  "about": "مدرسة النخبة الخاصة (Elite Private School) في أبوظبي مدرسة بمنهج أمريكي يتبع معايير Common Core من الروضة حتى الصف الثاني عشر. فيها أكثر من 1400 طالب وأكثر من 160 موظفاً، ولها صفحة وظائف ونموذج لإرسال السيرة.",
+  "facts": [
+   "أبوظبي، منهج أمريكي (Common Core)",
+   "من الروضة حتى الصف 12",
+   "أكثر من 1400 طالب و160 موظفاً",
+   "صفحة وظائف ونموذج إرسال سيرة"
+  ],
+  "url": "https://eps.ae/job-openings/",
+  "limited": false,
+  "warn": "career.counselor@ للإرشاد المهني للطلبة، والعنوان الثاني رابط تقويم Google. استُخدم info@eps.ae المنشور في الموقع (MX يعمل). يمكن أيضاً إرسال السيرة عبر نموذج صفحة الوظائف.",
+  "careers_url": "https://eps.ae/job-openings/",
+  "vacancy": "",
+  "better_email": "info@eps.ae",
+  "better_email_src": "https://eps.ae/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 13,
+  "fact": "قسم الاحتياجات التعليمية الخاصة في مدرسة دبي كرمل يتبع المنهج البريطاني بمصادر معتمدة من كامبردج، ويدعم الطلبة بالخطط التعليمية الفردية (المصدر: https://dubaicarmelschool.com/special-educational-needs-curriculum-2/).",
+  "about": "مدرسة دبي كرمل في النهضة بدبي تأسست عام 1990، وتقدم منهجاً دولياً (كامبردج حتى AS Level) لطلاب من أكثر من 60 جنسية. فيها قسم للاحتياجات التعليمية الخاصة يخدم طلبة ADHD والتوحد وعسر القراءة وغيرهم بخطط تعليمية فردية ومنهج معدّل.",
+  "facts": [
+   "دبي، النهضة، تأسست 1990",
+   "منهج بريطاني/كامبردج",
+   "قسم SEN بخطط فردية (IEP)",
+   "طلاب من 60+ جنسية"
+  ],
+  "url": "https://dubaicarmelschool.com/special-educational-needs-curriculum-2/",
+  "limited": false,
+  "warn": "careercounselor@ للإرشاد المهني للطلبة؛ استُخدم info@dubaicarmelschool.com المنشور في الموقع (MX يعمل). لا صفحة وظائف في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@dubaicarmelschool.com",
+  "better_email_src": "https://dubaicarmelschool.com/special-educational-needs-curriculum-2/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "حضانة موزاييك في أبراج بحيرات جميرا تتبع منهج Creative Curriculum للأطفال من 18 شهراً إلى 5 سنوات (المصدر: https://www.mosaicnursery.com/).",
+  "about": "حضانة موزاييك في أبراج بحيرات جميرا (JLT) بدبي مرخّصة من KHDA ومنذ 2012، للأطفال من 18 شهراً إلى 5 سنوات، وفيها نحو 90 طفلاً. تتبع منهج Creative Curriculum بمجموعات صغيرة، ولها صفحة وظائف تطلب إرسال السيرة بالإيميل.",
+  "facts": [
+   "دبي، JLT، منذ 2012",
+   "الأعمار 18 شهراً – 5 سنوات",
+   "منهج Creative Curriculum",
+   "صفحة وظائف: السيرة إلى operations@"
+  ],
+  "url": "https://www.mosaicnursery.com/",
+  "limited": false,
+  "warn": "الرابط في الملف كان صفحة إيقاف قديمة، لكن الموقع يعمل الآن. webmaster@ غير منشور؛ صفحة الوظائف تطلب السيرة على operations@mosaicnursery.com (MX يعمل). في الموقع ملاحظات تحرير ظاهرة (EDIT) تدل على موقع جديد قيد المراجعة.",
+  "careers_url": "https://www.mosaicnursery.com/careers.html",
+  "vacancy": "",
+  "better_email": "operations@mosaicnursery.com",
+  "better_email_src": "https://www.mosaicnursery.com/careers.html",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 21,
+  "fact": "حضانات بلوم في أبوظبي تأسست عام 2017، وتتبع منهج المرحلة التأسيسية البريطاني (EYFS) مع تركيز على STEAM للأطفال من الولادة حتى 4 سنوات (المصدر: https://bloomnurseries.ae/).",
+  "about": "حضانات بلوم في بلوم جاردنز بأبوظبي تأسست عام 2017 وتتبع مجموعة Bloom Education. تستقبل الأطفال من الولادة حتى 4 سنوات بمنهج EYFS البريطاني مع تركيز على العلوم والتقنية والهندسة والفنون والرياضيات (STEAM). صفحة الوظائف تطلب إرسال السيرة على admissions@.",
+  "facts": [
+   "أبوظبي، بلوم جاردنز، تأسست 2017",
+   "الأعمار 0–4 سنوات",
+   "منهج EYFS البريطاني + STEAM",
+   "تتبع Bloom Education"
+  ],
+  "url": "https://bloomnurseries.ae/",
+  "limited": false,
+  "warn": "الإيميل admissions@bloomnurseries.ae هو نفسه الذي تطلب صفحة الوظائف إرسال السيرة إليه (MX يعمل).",
+  "careers_url": "https://bloomnurseries.ae/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "في مدرسة الربيع الخاصة يقدّم معلمون متخصصون ومساعدو تدريس تدخلات تعويضية خلال اليوم الدراسي لدعم الطلبة (المصدر: https://alrabeeh.sch.ae/pupil-welfare/).",
+  "about": "مدرسة الربيع الخاصة في هضبة الزعفرانة بأبوظبي مدرسة بمنهج بريطاني من FS1 وعضو في رابطة المدارس البريطانية في الشرق الأوسط (BSME). تقدم دعماً للتعلم بتدخلات تعويضية يقدمها معلمون متخصصون ومساعدو تدريس، مع ذكر أن الموارد المتخصصة محدودة.",
+  "facts": [
+   "أبوظبي، هضبة الزعفرانة",
+   "منهج بريطاني، عضو BSME",
+   "دعم تعلم وتدخلات تعويضية",
+   "لا وظائف معلنة الآن"
+  ],
+  "url": "https://alrabeeh.sch.ae/pupil-welfare/",
+  "limited": false,
+  "warn": "اللغة إنجليزية لا عربية: المدرسة بمنهج بريطاني وعضو BSME ومديرها غير عربي، مع أن الملف اقترح العربية. admins@alrabeeh.sch.ae منشور في الموقع (MX يعمل). صفحة الوظائف تقول \"No Vacancies\". ليست نفسها أكاديمية الربيع (alrabeehacademy.ae) التي أُرسل لها سابقاً.",
+  "careers_url": "https://alrabeeh.sch.ae/current-vacancy/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "في جيمس ولينغتون دبي هيلز يعمل فريق دمج من منسقي الاحتياجات الخاصة (SENCOs) والمعلمين المتخصصين ومعلمي اللغة الإنجليزية والمرشدين في المدرسة كلها (المصدر: https://www.gemswellington-dubaihills.com/en/inclusion).",
+  "about": "جيمس ولينغتون دبي هيلز مدرسة بريطانية تابعة لمجموعة GEMS في دبي هيلز، من FS1 حتى السادس الثانوي. تصف نفسها بمدرسة دامجة تقبل طلبة باحتياجات تعلم متنوعة، وفيها فريق دمج ومساعدو تدريس من FS1 حتى Year 6 ومساعدو دعم تعلم فردي.",
+  "facts": [
+   "دبي هيلز، منهج بريطاني",
+   "تتبع GEMS Education",
+   "فريق دمج: SENCOs ومعلمون متخصصون",
+   "مساعدو دعم تعلم (LSA)"
+  ],
+  "url": "https://www.gemswellington-dubaihills.com/en/inclusion",
+  "limited": false,
+  "warn": "الإيميل في الملف registrar_wek@ من دليل edarabia، والموقع الرسمي ينشر registrar_wdh@gemsedu.com (للتسجيل)، فاستُخدم بدلاً منه (MX يعمل). التوظيف الرسمي عبر بوابة GEMS (لا وظائف معلنة للمدرسة الآن).",
+  "careers_url": "https://careers.gemseducation.com/",
+  "vacancy": "",
+  "better_email": "registrar_wdh@gemsedu.com",
+  "better_email_src": "https://www.gemswellington-dubaihills.com/en/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "فريق الدمج في كلية برايتون دبي يضم رئيساً للدمج ومنسقي احتياجات خاصة ومعلمي دمج متخصصين ومساعدي دعم تعلم (المصدر: https://www.brightoncollegedubai.ae/life-at-brighton-college-dubai/inclusion-and-eal).",
+  "about": "كلية برايتون دبي مدرسة بريطانية في البرشاء جنوب، فرع لكلية برايتون البريطانية. لديها فريق دمج فيه رئيس للدمج ومنسقو احتياجات خاصة (SENCos) ومعلمو دمج متخصصون ومساعدو دعم تعلم، وتنشر إيميلاً خاصاً للتوظيف.",
+  "facts": [
+   "دبي، البرشاء جنوب، منهج بريطاني",
+   "فريق دمج وSENCos",
+   "مساعدو دعم تعلم",
+   "إيميل توظيف: careers@"
+  ],
+  "url": "https://www.brightoncollegedubai.ae/life-at-brighton-college-dubai/inclusion-and-eal",
+  "limited": false,
+  "warn": "استُخدم careers@brightoncollegedubai.ae المنشور في صفحة التواصل الرسمية بدلاً من registrar@/admissions@ (MX يعمل). الوظائف تُعلن أيضاً على TES. أُرسل سابقاً لمدرسة شقيقة (برايتون العين) بإيميلها الخاص.",
+  "careers_url": "https://www.tes.com/jobs/employer/brighton-college-dubai-1167203",
+  "vacancy": "",
+  "better_email": "careers@brightoncollegedubai.ae",
+  "better_email_src": "https://www.brightoncollegedubai.ae/contact-us/contact-information",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 37,
+  "fact": "تأسست مدرسة موديل الخاصة في أبوظبي عام 1987، واعتمدت منهج CBSE الهندي عام 2010 (المصدر: https://themodel.ae/).",
+  "about": "مدرسة موديل الخاصة في أبوظبي مدرسة هندية تأسست عام 1987 في فيلا صغيرة بـ400 طالب، وانتسبت لمجلس كيرالا عام 1989 ثم اعتمدت منهج CBSE عام 2010. تقدم التعليم من الروضة حتى الحلقة الثالثة، والتقديم للوظائف عبر نموذج Google في الموقع.",
+  "facts": [
+   "أبوظبي، تأسست 1987",
+   "منهج CBSE منذ 2010",
+   "من الروضة حتى الحلقة الثالثة",
+   "التوظيف عبر نموذج Google"
+  ],
+  "url": "https://themodel.ae/",
+  "limited": false,
+  "warn": "themodel@emirates.net.ae عنوان قديم غير منشور في الموقع؛ استُخدم info@themodel.ae المنشور (MX يعمل). التقديم أيضاً عبر نموذج Google في رابط Careers.",
+  "careers_url": "https://docs.google.com/forms/d/e/1FAIpQLScQBoEfCxdkGPYI0iQMEd5h0PEkua5OSVmrnJHhyiIpP6Zq-A/viewform",
+  "vacancy": "",
+  "better_email": "info@themodel.ae",
+  "better_email_src": "https://themodel.ae/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 41,
+  "fact": "تأسست مدرسة النهضة الوطنية للبنات في أبوظبي عام 1983، وتقدم المنهجين الأمريكي والبريطاني (المصدر: https://www.nahdaschools.com/girls.php).",
+  "about": "مدرسة النهضة الوطنية للبنات في أبوظبي تأسست عام 1983، وتقدم المنهج الأمريكي (من ما قبل الروضة حتى الصف 12) والبريطاني (من FS2 حتى Year 13) تحت إشراف دائرة التعليم والمعرفة. التعليم مختلط حتى الصف الثالث ثم تنتقل البنين لمدرسة النهضة للبنين.",
+  "facts": [
+   "أبوظبي، تأسست 1983",
+   "منهج أمريكي وبريطاني",
+   "مختلطة حتى الصف الثالث",
+   "الإدارة العامة تتولى التسجيل والموارد البشرية"
+  ],
+  "url": "https://www.nahdaschools.com/girls.php",
+  "limited": false,
+  "warn": "العنوانان في الملف على emirates.net.ae قديمان وغير منشورين في الموقع. استُخدم generaladmin@nahdaschools.com المنشور في صفحة الوظائف للإدارة العامة (التسجيل/الموارد البشرية/الحسابات) (MX يعمل). بديل: إيميل مدرسة البنات annsg@nahdaschools.com.",
+  "careers_url": "https://www.nahdaschools.com/careers.php",
+  "vacancy": "",
+  "better_email": "generaladmin@nahdaschools.com",
+  "better_email_src": "https://www.nahdaschools.com/careers.php",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 45,
+  "fact": "فريق الدمج في مدرسة دلهي الخاصة بدبي يقدم تدخلات في القراءة والكتابة والحساب، مع معلمي دعم ومساعدي دعم تعلم (المصدر: https://website.dpsdubai.com/inclusion/).",
+  "about": "مدرسة دلهي الخاصة في دبي (The Gardens) مدرسة هندية مختلطة تأسست عام 2003 للجاليات المقيمة، وتتبع منهج CBSE. لديها فريق دمج يقدم تدخلات في القراءة والحساب واستراتيجيات لإدارة السلوك ومعلمي دعم ومساعدي دعم تعلم، ولها بوابة وظائف بنموذج للوظائف المستقبلية.",
+  "facts": [
+   "دبي، The Gardens، تأسست 2003",
+   "منهج CBSE",
+   "فريق دمج ومساعدو دعم تعلم",
+   "بوابة وظائف ونموذج للوظائف المستقبلية"
+  ],
+  "url": "https://website.dpsdubai.com/inclusion/",
+  "limited": false,
+  "warn": "career.counsellor@ للإرشاد المهني للطلبة. لا إيميل موارد بشرية في الموقع؛ استُخدم principal@dpsdubai.com المنشور في صفحة التواصل (MX يعمل). بديل: admission@dpsdubai.com. الوظائف الحالية لغة إنجليزية فقط (حتى 11/12/2026)، ويمكن التسجيل للوظائف المستقبلية عبر البوابة.",
+  "careers_url": "https://dpsdubai.com/Vacancy/VacancyList",
+  "vacancy": "",
+  "better_email": "principal@dpsdubai.com",
+  "better_email_src": "https://website.dpsdubai.com/contact-us/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

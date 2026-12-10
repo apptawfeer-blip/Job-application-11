@@ -9132,7 +9132,7 @@
   "date": "2026-12-06",
   "run": "2026-12-06_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 9,
   "name": "GEMS Al Khaleej International School",
@@ -9143,13 +9143,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-10"
  },
  {
   "date": "2026-12-06",
   "run": "2026-12-06_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 20,
   "name": "GEMS Wellington International School",
@@ -9160,7 +9161,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-10"
  },
  {
   "date": "2026-12-06",

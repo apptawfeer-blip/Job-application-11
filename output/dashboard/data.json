@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 18:02",
+ "generated": "2026-12-10 20:02",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 40,
-  "email_sent": 21,
+  "email_sent": 23,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 112,
+  "email_sent": 114,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 195,
+  "drafted": 193,
   "queued": 10,
-  "sent": 413,
+  "sent": 415,
   "replied": 16,
   "bounced": 27
  },
@@ -41,7 +41,7 @@
    "whatsapp_ready": 223
   },
   "Saudi": {
-   "remaining": 4262,
+   "remaining": 4261,
    "email_ready": 254,
    "whatsapp_ready": 452
   },
@@ -179,13 +179,13 @@
   {
    "date": "2026-12-10",
    "email_prepared": 40,
-   "email_sent": 21,
+   "email_sent": 23,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 195,
+  "drafts_waiting_send": 193,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -512,8 +512,8 @@
   ]
  },
  "alerts": [
-  "نسبة الارتداد 14% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "195 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.5 يوم إرسال بالحصة الحالية)"
+  "نسبة الارتداد 10% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
+  "193 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.4 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -845,6 +845,12 @@
    "kind": "موافقة",
    "op": "commit/push جولة 13:00 (10/12) إلى فرع GitHub",
    "need": "اسمح بأوامر git push للفرع claude/job-application-profile-nj3oqj أو ادفع يدوياً"
+  },
+  {
+   "row": 68,
+   "kind": "موافقة",
+   "op": "إرسال Dubai British School Emirates Hills (admissions@dubaibritishschool.ae، 2026-12-06-0744-email-30)",
+   "need": "قرار المستخدم: إرسال لفرع Emirates Hills أم حذفه"
   }
  ]
 }

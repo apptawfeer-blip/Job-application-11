@@ -8703,7 +8703,7 @@
   "date": "2026-12-06",
   "run": "2026-12-06_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 831,
   "name": "AHU University",
@@ -8714,7 +8714,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "جامعة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-10"
  },
  {
   "date": "2026-12-06",

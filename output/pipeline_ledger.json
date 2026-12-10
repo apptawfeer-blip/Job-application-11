@@ -9007,7 +9007,7 @@
   "date": "2026-12-06",
   "run": "2026-12-06_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 18,
   "name": "GEMS International School, Dubai Hills",
@@ -9018,13 +9018,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-10"
  },
  {
   "date": "2026-12-06",
   "run": "2026-12-06_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 58,
   "name": "GEMS Cambridge International Private School - Sharjah",
@@ -9035,7 +9036,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-10"
  },
  {
   "date": "2026-12-06",

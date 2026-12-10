@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 21:02",
+ "generated": "2026-12-10 21:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 40,
-  "email_sent": 25,
+  "email_sent": 26,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 116,
+  "email_sent": 117,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 191,
+  "drafted": 190,
   "queued": 10,
-  "sent": 417,
+  "sent": 418,
   "replied": 16,
   "bounced": 27
  },
@@ -179,13 +179,13 @@
   {
    "date": "2026-12-10",
    "email_prepared": 40,
-   "email_sent": 25,
+   "email_sent": 26,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 191,
+  "drafts_waiting_send": 190,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -513,7 +513,7 @@
  },
  "alerts": [
   "نسبة الارتداد 10% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "191 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.4 يوم إرسال بالحصة الحالية)"
+  "190 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.3 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -851,6 +851,12 @@
    "kind": "موافقة",
    "op": "إرسال Dubai British School Emirates Hills (admissions@dubaibritishschool.ae، 2026-12-06-0744-email-30)",
    "need": "قرار المستخدم: إرسال لفرع Emirates Hills أم حذفه"
+  },
+  {
+   "row": 69,
+   "kind": "موافقة",
+   "op": "إرسال Arab Open University – السعودية (info@arabou.edu.sa، 2026-12-07-0745-email-21)",
+   "need": "قرار المستخدم: إرسال لفرع السعودية أم حذفه"
   }
  ]
 }

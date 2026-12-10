@@ -9707,7 +9707,7 @@
   "date": "2026-12-07",
   "run": "2026-12-07_0752_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1221,
   "name": "Virginia International Private School",
@@ -9718,7 +9718,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-10"
  },
  {
   "date": "2026-12-07",

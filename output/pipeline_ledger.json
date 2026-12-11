@@ -12213,5 +12213,39 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-11",
+  "run": "2026-12-11_0755_email",
+  "channel": "email",
+  "status": "drafted",
+  "country": "UAE",
+  "row": 1359,
+  "name": "New Dubai Nursery - UAE",
+  "email": "ndn@eim.ae",
+  "phone": "+971 4 398 4900",
+  "subject": "Application | Special Needs Educator, New Dubai Nursery | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 1
+ },
+ {
+  "date": "2026-12-11",
+  "run": "2026-12-11_0755_email",
+  "channel": "email",
+  "status": "drafted",
+  "country": "UAE",
+  "row": 1389,
+  "name": "The Winchester School - UAE",
+  "email": "principal_win@gemsedu.com",
+  "phone": "+971 4 882 0444",
+  "subject": "Application | Inclusion Teacher, Winchester School Jebel Ali | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 1
  }
 ]

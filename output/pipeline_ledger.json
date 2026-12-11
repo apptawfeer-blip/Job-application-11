@@ -9825,7 +9825,7 @@
   "date": "2026-12-07",
   "run": "2026-12-07_0752_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 6,
   "name": "The Aquila School",
@@ -9836,7 +9836,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-11"
  },
  {
   "date": "2026-12-07",

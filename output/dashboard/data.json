@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 08:59",
+ "generated": "2026-12-11 09:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,19 +14,19 @@
  },
  "today": {
   "email_drafted": 27,
-  "email_sent": 10,
+  "email_sent": 11,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 130,
+  "email_sent": 131,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 204,
+  "drafted": 203,
   "queued": 10,
   "sent": 430,
-  "replied": 16,
+  "replied": 17,
   "bounced": 28
  },
  "remaining": {
@@ -186,13 +186,13 @@
   {
    "date": "2026-12-11",
    "email_prepared": 27,
-   "email_sent": 10,
+   "email_sent": 11,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 204,
+  "drafts_waiting_send": 203,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -497,6 +497,26 @@
     "reply_subject": "RE: Application | Learning Support Assistant (Inclusion), UIS | Amer AlSaaideh"
    },
    {
+    "date": "2026-12-07",
+    "run": "2026-12-07_0752_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "UAE",
+    "row": 36,
+    "name": "Queen Elizabeth's School, Dubai",
+    "email": "careers@qedubaisportscity.com",
+    "phone": "+971588325609",
+    "subject": "Application | Learning Support Teacher, QE School Dubai | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-12-11",
+    "reply_date": "2026-12-11",
+    "reply_subject": "Automatic reply: Application | Learning Support Teacher, QE School Dubai | Amer AlSaaideh"
+   },
+   {
     "date": "2026-12-09",
     "run": "2026-12-05-0745-email",
     "channel": "email",
@@ -520,7 +540,7 @@
  },
  "alerts": [
   "نسبة الارتداد 8% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "204 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.8 يوم إرسال بالحصة الحالية)"
+  "203 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.8 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

@@ -9900,7 +9900,7 @@
   "date": "2026-12-07",
   "run": "2026-12-07_0752_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1198,
   "name": "Nord Anglia International School Dubai - UAE",
@@ -9911,7 +9911,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-12"
  },
  {
   "date": "2026-12-07",
@@ -10238,7 +10239,7 @@
   "date": "2026-12-08",
   "run": "2026-12-08_1849_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 57,
   "name": "Dwight School Dubai",
@@ -10249,7 +10250,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-12"
  },
  {
   "date": "2026-12-08",

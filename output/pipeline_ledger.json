@@ -9368,7 +9368,7 @@
   "date": "2026-12-07",
   "run": "2026-12-07_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1047,
   "name": "International Jubilee Private School",
@@ -9379,7 +9379,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-11"
  },
  {
   "date": "2026-12-07",

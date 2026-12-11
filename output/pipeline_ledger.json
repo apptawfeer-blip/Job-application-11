@@ -10201,7 +10201,7 @@
   "date": "2026-12-08",
   "run": "2026-12-08_1849_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 47,
   "name": "JSS Private School",
@@ -10212,7 +10212,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-11"
  },
  {
   "date": "2026-12-08",

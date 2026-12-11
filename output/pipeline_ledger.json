@@ -9512,7 +9512,7 @@
   "date": "2026-12-07",
   "run": "2026-12-07_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1108,
   "name": "Emirates British Nursery - Mirdif",
@@ -9523,7 +9523,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-11"
  },
  {
   "date": "2026-12-07",
@@ -9881,7 +9882,7 @@
   "date": "2026-12-07",
   "run": "2026-12-07_0752_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 207,
   "name": "Taibah University",
@@ -9892,7 +9893,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "جامعة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-11"
  },
  {
   "date": "2026-12-07",

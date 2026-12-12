@@ -10335,7 +10335,7 @@
   "date": "2026-12-08",
   "run": "2026-12-08_1849_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 80,
   "name": "Ambassador School",
@@ -10346,7 +10346,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-12"
  },
  {
   "date": "2026-12-08",

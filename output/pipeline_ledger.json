@@ -12472,5 +12472,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-12"
+ },
+ {
+  "date": "2026-12-12",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 1326,
+  "name": "Repton Al Barsha (Foremarke School سابقاً)",
+  "email": "info@reptonalbarsha.org",
+  "phone": "",
+  "subject": "Application | Learning Support Assistant - Immediate start, Repton Al Barsha | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-12"
  }
 ]

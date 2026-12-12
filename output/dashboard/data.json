@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 01:59",
+ "generated": "2026-12-12 03:00",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,20 +14,20 @@
  },
  "today": {
   "email_drafted": 0,
-  "email_sent": 4,
+  "email_sent": 5,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 151,
+  "email_sent": 152,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 183,
+  "drafted": 182,
   "queued": 10,
   "sent": 449,
   "replied": 17,
-  "bounced": 29
+  "bounced": 30
  },
  "remaining": {
   "Jordan": {
@@ -193,13 +193,13 @@
   {
    "date": "2026-12-12",
    "email_prepared": 0,
-   "email_sent": 4,
+   "email_sent": 5,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 183,
+  "drafts_waiting_send": 182,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -546,8 +546,8 @@
   ]
  },
  "alerts": [
-  "نسبة الارتداد 10% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "183 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.1 يوم إرسال بالحصة الحالية)"
+  "نسبة الارتداد 12% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
+  "182 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.1 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -927,6 +927,12 @@
    "kind": "موافقة",
    "op": "إرسال 2026-12-07-0745-email-24 (ISC Choueifat DIP دبي، iscdip@iscdip.sabis.net)",
    "need": "هل أرسل لفرع دبي أم أستبعدها؟"
+  },
+  {
+   "row": 76,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Future Leaders International Private School (hr@futureleaders.sch.ae)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
   }
  ]
 }

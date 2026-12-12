@@ -12490,5 +12490,41 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-12"
+ },
+ {
+  "date": "2026-12-12",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 3,
+  "name": "Pristine Private School",
+  "email": "careers@pristineschool.com",
+  "phone": "",
+  "subject": "Application | Learning Support Assistant, Pristine | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-12"
+ },
+ {
+  "date": "2026-12-12",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 2397,
+  "name": "Arcadia School",
+  "email": "info@arcadia.sch.ae",
+  "phone": "",
+  "subject": "Application | Teaching Assistant - Primary SEN Department, Arcadia School | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-12"
  }
 ]

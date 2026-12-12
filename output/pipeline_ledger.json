@@ -12454,5 +12454,23 @@
   "cv": "Full",
   "type": "مركز تدريب",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-12",
+  "run": "retry-2026-12-09",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 1109,
+  "name": "Far Eastern Private School",
+  "email": "info@feps.ae",
+  "phone": "",
+  "subject": "Application | Inclusion Head, FEPS | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-12"
  }
 ]

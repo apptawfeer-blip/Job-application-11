@@ -12275,5 +12275,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-12",
+  "run": "2026-12-06-retry-eisj",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 1107,
+  "name": "Emirates International School - Jumeirah",
+  "email": "laila@eischools.ae",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, EIS Jumeirah | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-12"
  }
 ]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": 18,
+  "fact": "كلية التربية بالمدينة المنورة في جامعة طيبة تضم قسماً للتربية الخاصة إلى جانب أقسام المناهج وعلم النفس التربوي وسياسات التعليم وعلوم الرياضة (المصدر: https://www.taibahu.edu.sa/college-of-education-in-al-madinah-al-munawwarah).",
+  "about": "جامعة طيبة جامعة حكومية سعودية مقرها المدينة المنورة ولها كليات في ينبع والعلا. تضم كلية التربية بالمدينة المنورة خمسة أقسام منها قسم التربية الخاصة، وتقدم الجامعة برنامج سنة تأهيلية للطلبة الصم وضعاف السمع لتهيئتهم للدراسة الجامعية.",
+  "facts": [
+   "جامعة حكومية في المدينة المنورة",
+   "كلية التربية فيها قسم للتربية الخاصة",
+   "سنة تأهيلية للطلبة الصم وضعاف السمع",
+   "التوظيف عبر منصة جدارات (عمادة الموارد البشرية)"
+  ],
+  "url": "https://www.taibahu.edu.sa/college-of-education-in-al-madinah-al-munawwarah",
+  "limited": false,
+  "warn": "الإيميل في الملف dar@taibahu.edu.sa من دليل edarabia ولم يظهر في الموقع الرسمي. استُخدم بدلاً منه إيميل عمادة الموارد البشرية Hr-tu@taibahu.edu.sa المنشور في صفحة التوظيف الإلكتروني (MX يعمل). التوظيف الرسمي في الجامعة عبر منصة جدارات الوطنية (موجهة غالباً للسعوديين)، ولم يظهر إيميل خاص بقسم التربية الخاصة.",
+  "careers_url": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
+  "vacancy": "",
+  "better_email": "Hr-tu@taibahu.edu.sa",
+  "better_email_src": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 60,
+  "fact": "Nord Anglia International School Dubai in Al Barsha follows the National Curriculum of England, leading to IGCSE in Year 11 and IBDP or A-Level pathways in Sixth Form (source: https://www.nordangliaeducation.com/nas-dubai).",
+  "about": "مدرسة نورد أنجليا الدولية في دبي (NAS Dubai) مدرسة بريطانية المنهج في البرشاء 3 تتبع مجموعة نورد أنجليا للتعليم، وتستقبل الطلبة من 3 إلى 18 سنة. تدرّس المنهج الوطني الإنجليزي حتى IGCSE ثم مساري البكالوريا الدولية وA-Level، وفيها نحو 1880 طالباً من أكثر من 90 جنسية.",
+  "facts": [
+   "دبي، البرشاء 3، من 3 إلى 18 سنة",
+   "المنهج الوطني الإنجليزي ثم IGCSE وIBDP وA-Level",
+   "نحو 1880 طالباً من أكثر من 90 جنسية",
+   "جزء من مجموعة نورد أنجليا للتعليم"
+  ],
+  "url": "https://www.nordangliaeducation.com/nas-dubai",
+  "limited": false,
+  "warn": "الإيميل في الملف enquiries@nordanglia.com عام لمجموعة نورد أنجليا (من دليل yello) لا للمدرسة. استُخدم إيميل المدرسة العام communications@nasdubai.ae المنشور في صفحتي التواصل والتوظيف (MX يعمل؛ لا يوجد إيميل HR منشور، والبدائل admissions@ وfinance@). التوظيف الرسمي عبر بوابة careers.nordangliaeducation.com، والوظائف المعلنة الآن للمدرسة بلا وظيفة تربية خاصة. مدارس شقيقة أُرسل لها سابقاً: Nord Anglia Al Khor (قطر 29/11) وNord Anglia Abu Dhabi (1/12)، وهذه مدرسة مختلفة.",
+  "careers_url": "https://www.nordangliaeducation.com/nas-dubai/careers",
+  "vacancy": "",
+  "better_email": "communications@nasdubai.ae",
+  "better_email_src": "https://www.nordangliaeducation.com/nas-dubai/contact-us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 64,
+  "fact": "Future Leaders International Private School in Abu Dhabi offers an American curriculum from KG1 to Grade 11 based on the Virginia Standards of Learning (source: https://futureleaders.sch.ae/).",
+  "about": "مدرسة قادة المستقبل الدولية الخاصة في أبوظبي مدرسة بمنهج أمريكي لها ثلاثة فروع (بني ياس والرابدان ومدينة زايد). تدرّس من الروضة الأولى حتى الصف الحادي عشر وفق معايير ولاية فرجينيا مع NGSS ومنهج وزارة التربية، وهي معتمدة من AAIA.",
+  "facts": [
+   "أبوظبي: بني ياس، الرابدان، مدينة زايد",
+   "منهج أمريكي من KG1 حتى الصف 11 (معايير فرجينيا)",
+   "معتمدة من AAIA",
+   "صفحة وظائف تطلب إرسال السيرة إلى hr@"
+  ],
+  "url": "https://futureleaders.sch.ae/",
+  "limited": false,
+  "warn": "الإيميل في الملف ناقص (hr@futureleaders.sch). صُحح إلى hr@futureleaders.sch.ae كما في صفحة الوظائف الرسمية (MX يعمل). صفحة الوظائف قديمة (وظائف 2023-2024، بلا تربية خاصة).",
+  "careers_url": "https://futureleaders.sch.ae/career/",
+  "vacancy": "",
+  "better_email": "hr@futureleaders.sch.ae",
+  "better_email_src": "https://futureleaders.sch.ae/career/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 70,
+  "fact": "The WellSpring Private School opened in Ras Al Khaimah in 2015 and has a dedicated program for People of Determination (source: https://tws-rak.org/about).",
+  "about": "مدرسة ويل سبرينغ الخاصة مدرسة دولية بمنهج أمريكي (AP) في رأس الخيمة، تدرّس من ما قبل الروضة حتى الصف الثاني عشر، وتتبع مجموعة LifePlus، وهي معتمدة بامتياز من Cognia. افتُتحت عام 2015، ولها برنامج مخصص لأصحاب الهمم.",
+  "facts": [
+   "رأس الخيمة، من Pre-K حتى الصف 12",
+   "منهج أمريكي AP، اعتماد Cognia",
+   "افتُتحت 2015، تتبع LifePlus",
+   "برنامج مخصص لأصحاب الهمم"
+  ],
+  "url": "https://tws-rak.org/about",
+  "limited": false,
+  "warn": "وظيفة معلنة الآن تناسب عامر: Lower Elementary Special Needs Teacher (التقديم الرسمي عبر نموذج LifePlus في رابط الإعلان، والمطلوب بكالوريوس أو رخصة في التربية الخاصة). الإيميل في الملف admissions@tws-rak.org للقبول (من دليل edarabia)؛ استُخدم info@tws-rak.org المنشور في الموقع (MX يعمل). الرسالة بالإنجليزية لأن الإعلان بالإنجليزية والمدرسة دولية أمريكية (الاختيار الأصلي كان عربي).",
+  "careers_url": "https://lifeplusworldwide.com/careers",
+  "vacancy": "Lower Elementary Special Needs Teacher | https://lifeplusworldwide.com/careers/445-twps-learning-support-teacher | مطلوب بحلول 2027-08-01",
+  "better_email": "info@tws-rak.org",
+  "better_email_src": "https://tws-rak.org/contact",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 73,
+  "fact": "مدرسة The Scholars School في القوز بدبي تدرّس المنهج الوطني البريطاني (المصدر: https://scholarsschool.com/).",
+  "about": "مدرسة The Scholars School مدرسة خاصة جديدة في القوز بدبي تدرّس المنهج الوطني البريطاني من الطفولة المبكرة حتى المرحلة الثانوية والسادس الثانوي (Sixth Form). يقودها مدير مؤسس هو Kyle Knott، وتعتمد برنامج High Performance Learning.",
+  "facts": [
+   "دبي، القوز",
+   "المنهج الوطني البريطاني حتى Sixth Form",
+   "مدرسة جديدة بمدير مؤسس",
+   "برنامج High Performance Learning"
+  ],
+  "url": "https://scholarsschool.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@scholarsschool.com للقبول ومصدره دليل edarabia ولا يظهر في الموقع (MX يعمل على Outlook، والهاتف مطابق للموقع). الموقع ينشر info@tss.ae وadmissions@tss.ae لكن نطاق tss.ae بلا خادم بريد صالح (MX وهمي .invalid)، لذلك لم يُستخدم. لا صفحة توظيف. مدرسة بمنهج بريطاني، قد تناسبها الإنجليزية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

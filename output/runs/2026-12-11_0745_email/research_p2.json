@@ -1,0 +1,191 @@
+[
+ {
+  "id": 10,
+  "fact": "تقدم مدرسة GEMS Founders School في دبي لطلبة المرحلتين الأساسيتين الثانية والثالثة دروساً في الرياضيات والإنجليزية في مجموعات صغيرة مع معلم متخصص لصف Flourish (المصدر: https://www.gemsfoundersschool-dubai.com/en/Our-School/Inclusion/Student-Support).",
+  "about": "مدرسة بريطانية المنهج تابعة لمجموعة GEMS في البرشاء جنوب بدبي، افتُتحت في سبتمبر 2016 وتدرّس المنهج الوطني الإنجليزي من FS1 حتى Year 13، ووصلت إلى أكثر من 6400 طالب عام 2022. لها قسم دمج يرأسه مساعد مدير للدمج، وبرنامج دعم للطلبة يتدرج من التدخل المبكر إلى صفوف Flourish ذات المجموعات الصغيرة.",
+  "facts": [
+   "مدرسة GEMS بريطانية المنهج في البرشاء جنوب، دبي",
+   "افتُتحت 2016، من FS1 حتى Year 13",
+   "قسم دمج وبرنامج دعم (Grow, Flourish, Succeed)",
+   "التوظيف عبر بوابة GEMS المركزية"
+  ],
+  "url": "https://www.gemsfoundersschool-dubai.com/en/Our-School/Inclusion/Student-Support",
+  "limited": false,
+  "warn": "الإيميل المختار registrar_gfs@ (المسجّل) هو الوحيد المنشور في الموقع الرسمي؛ admission_gfs@ في الملف من دليل إدارابيا. صفحة Work With Us تطلب التقديم عبر بوابة GEMS حيث تُعرض الوظائف (لا وظيفة دعم تعلم حالية للمدرسة؛ إعلان قديم 'Learning Support Assistant - SEN' رقم 4948120 يبدو منتهياً).",
+  "careers_url": "https://careers.gemseducation.com/",
+  "vacancy": "",
+  "better_email": "registrar_gfs@gemsedu.com",
+  "better_email_src": "https://www.gemsfoundersschool-dubai.com/en/Our-School/Work-With-Us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 11,
+  "fact": "مدرسة Our Own High School في الورقاء مدرسة تتبع منهج CBSE الهندي، أُنشئت عام 2005 لطلاب مدرسة Our Own English High School في دبي من الذكور (المصدر: https://www.gemsoo-alwarqa.com/About-Us/Our-School).",
+  "about": "مدرسة هندية المنهج (CBSE) تابعة لمجموعة GEMS في الورقاء بدبي، أُنشئت عام 2005 امتداداً للبنين من مدرسة Our Own English High School التي تأسست عام 1968. تضم نحو 4700 طالب و218 معلماً، ولها صفحة للدمج ضمن المنهج.",
+  "facts": [
+   "مدرسة GEMS بمنهج CBSE في الورقاء، دبي",
+   "أُنشئت 2005 للبنين",
+   "نحو 4700 طالب و218 معلماً",
+   "تقييم KHDA جيد 10 سنوات متتالية"
+  ],
+  "url": "https://www.gemsoo-alwarqa.com/About-Us/Our-School",
+  "limited": false,
+  "warn": "استُخدم info_oow@ المنشور في الموقع الرسمي بدلاً من communication_oow@ (للتواصل الإعلامي، من دليل إدارابيا). التوظيف عبر بوابة GEMS (الوظائف الحالية للمدرسة: فن، مشرفة روضة، معلمة روضة، مشرفة ابتدائي).",
+  "careers_url": "https://careers.gemseducation.com/",
+  "vacancy": "",
+  "better_email": "info_oow@gemsedu.com",
+  "better_email_src": "https://www.gemsoo-alwarqa.com/About-Us/Our-School",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 12,
+  "fact": "تقدم مدرسة GEMS Al Barsha National School تعليماً بريطانياً قائماً على المنهج الوطني الإنجليزي ومرتكزاً على القيم الإماراتية (المصدر: https://www.gemsnationalschool-barsha.com/en/about-us).",
+  "about": "مدرسة بريطانية المنهج تابعة لمجموعة GEMS في البرشاء بدبي، شعارها تعليم بريطاني مرتكز على القيم الإماراتية، وتدرّس المنهج الوطني الإنجليزي من مرحلة التأسيس. قيّمتها هيئة المدارس البريطانية في الخارج (BSO) بتقدير جيد، ولها صفحة للدمج.",
+  "facts": [
+   "مدرسة GEMS بريطانية المنهج في البرشاء، دبي",
+   "تعليم بريطاني مرتكز على القيم الإماراتية",
+   "تقييم BSO جيد",
+   "وظيفة مساعد دعم تعلم (دمج) معلنة الآن"
+  ],
+  "url": "https://www.gemsnationalschool-barsha.com/en/about-us",
+  "limited": false,
+  "warn": "وظيفة معلنة: Learning Support Assistant Inclusion (مساعد دعم تعلم للدمج، مستوى مساعد) عبر بوابة GEMS فقط، بلا موعد نهائي ظاهر؛ يُنصح بالتقديم عبر الرابط أيضاً. الإيميل registrar_gns@ هو الوحيد المنشور في الموقع.",
+  "careers_url": "https://careers.gemseducation.com/",
+  "vacancy": "Learning Support Assistant Inclusion | https://careers.gemseducation.com/en/uae/jobs/learning-support-assistant-inclusion-5507922/ | لا موعد نهائي معلن",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 13,
+  "fact": "تأسست مدرسة GEMS Winchester School في دبي عام 2011، وانتقلت إلى حرمها الجديد في دبي لاند عام 2020 (المصدر: https://www.gemswinchesterschool-dubai.com/About-Us/Our-School).",
+  "about": "مدرسة بريطانية المنهج تابعة لمجموعة GEMS، تأسست عام 2011 وانتقلت عام 2020 إلى حرم جديد في دبي لاند قرب IMG Worlds. تدرّس من مرحلة التأسيس حتى Year 13، ولها قسم دمج وإرشاد ضمن رعاية الطلبة.",
+  "facts": [
+   "مدرسة GEMS بريطانية المنهج في دبي لاند",
+   "تأسست 2011، والحرم الجديد منذ 2020",
+   "من FS حتى Year 13",
+   "إيميل توظيف خاص بالمدرسة منشور"
+  ],
+  "url": "https://www.gemswinchesterschool-dubai.com/About-Us/Our-School",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف careers_wsd@ المنشور في الموقع الرسمي بدلاً من enquiries_wsd@. الوظائف الحالية للمدرسة في بوابة GEMS لا تشمل دعم التعلم.",
+  "careers_url": "https://careers.gemseducation.com/",
+  "vacancy": "",
+  "better_email": "careers_wsd@gemsedu.com",
+  "better_email_src": "https://www.gemswinchesterschool-dubai.com/About-Us/Work-With-Us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 14,
+  "fact": "افتُتحت مدرسة GEMS Winchester School في أبوظبي عام 2013، وتدرّس المنهج الوطني الإنجليزي من مرحلة التأسيس حتى Year 9 (المصدر: https://www.gemswinchesterschool-abudhabi.com/About-Us/Our-School).",
+  "about": "مدرسة بريطانية المنهج تابعة لمجموعة GEMS في مدينة زايد بأبوظبي، افتُتحت عام 2013 على نموذج مدارس وينشستر في دبي، وتدرّس المنهج الوطني الإنجليزي من مرحلة التأسيس حتى Year 9. قيّمتها دائرة التعليم والمعرفة (ADEK) بتقدير جيد جداً منذ 2021.",
+  "facts": [
+   "مدرسة GEMS بريطانية المنهج في مدينة زايد، أبوظبي",
+   "افتُتحت 2013",
+   "من FS حتى Year 9",
+   "تقييم ADEK جيد جداً منذ 2021"
+  ],
+  "url": "https://www.gemswinchesterschool-abudhabi.com/About-Us/Our-School",
+  "limited": false,
+  "warn": "registrar_wsa@ (المسجّل) هو الإيميل الوحيد المنشور في الموقع. التوظيف عبر بوابة GEMS (الوظائف الحالية: معلم FS2 ومعلم دراسات اجتماعية).",
+  "careers_url": "https://careers.gemseducation.com/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 15,
+  "fact": "تنشر مدرسة GEMS Westminster School في الشارقة سياسة التعليم الدامج لهيئة الشارقة للتعليم الخاص (SPEA) وسياسة الدمج الخاصة بها للعام 2025/2026 بالإنجليزية والعربية (المصدر: https://www.gemswestminsterschool-sharjah.com/Curriculum/Student-Care-and-Support/Inclusion).",
+  "about": "مدرسة دولية تابعة لمجموعة GEMS في المويلح بالشارقة، تدرّس المنهج الوطني الإنجليزي وشهادات IGCSE وAS وA Level. تصف نفسها بأنها مدرسة دامجة تخدم الطلبة أصحاب الهمم والموهوبين ومتعلمي الإنجليزية في بيئة تعلم مشتركة.",
+  "facts": [
+   "مدرسة GEMS بريطانية المنهج في المويلح، الشارقة",
+   "IGCSE وAS وA Level",
+   "سياسة دمج منشورة بالعربية والإنجليزية",
+   "التوظيف عبر بوابة GEMS"
+  ],
+  "url": "https://www.gemswestminsterschool-sharjah.com/Curriculum/Student-Care-and-Support/Inclusion",
+  "limited": false,
+  "warn": "registrar_wss@ (المسجّل) هو الإيميل الوحيد المنشور في الموقع. الوظائف الحالية للمدرسة في بوابة GEMS: محاسبة، امتحانات، تربية إسلامية.",
+  "careers_url": "https://careers.gemseducation.com/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 16,
+  "fact": "مدرسة The Millennium School في دبي تتبع مجلس CBSE في نيودلهي، وهي عضو في شبكة مدارس Round Square (المصدر: https://www.themillenniumschool-dubai.com/About-Us/Our-School).",
+  "about": "مدرسة هندية المنهج (CBSE) تابعة لمجموعة GEMS في دبي، تستقبل الطلاب من 5 إلى 18 سنة، وعضو في شبكة Round Square. لها فريق دمج معروض في الموقع وقسم لرعاية الطلبة.",
+  "facts": [
+   "مدرسة GEMS بمنهج CBSE في دبي",
+   "للأعمار 5 إلى 18",
+   "عضو شبكة Round Square",
+   "فريق دمج في الموقع"
+  ],
+  "url": "https://www.themillenniumschool-dubai.com/About-Us/Our-School",
+  "limited": false,
+  "warn": "الموقع القديم gemsmillenniumschool.com يحوّل إلى themillenniumschool-dubai.com. tms@ هو الإيميل العام المنشور. الوظائف الحالية في بوابة GEMS لا تشمل دعم التعلم (يوجد School Counsellor).",
+  "careers_url": "https://careers.gemseducation.com/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "حصلت مدرسة GEMS Winchester School في الفجيرة على جائزة SENDIA (جائزة دمج ذوي الاحتياجات التربوية الخاصة) للعام 2022-2023 (المصدر: https://www.gemswinchesterschool-fujairah.com/en/Curriculum/Inclusion/SENDIA-Award-2022-2023).",
+  "about": "مدرسة بريطانية المنهج تابعة لمجموعة GEMS في وسط الفجيرة، تأسست في سبتمبر 2016 وتضم أكثر من 1700 طالب من Pre-KG حتى A Level، وتخدم مجتمعاً إماراتياً ووافداً. لها قسم دمج يخدم الطلبة ذوي التنوع العصبي، وحصلت على جائزة SENDIA 2022-2023.",
+  "facts": [
+   "مدرسة GEMS بريطانية المنهج في الفجيرة",
+   "تأسست 2016، أكثر من 1700 طالب",
+   "جائزة SENDIA للدمج 2022-2023",
+   "وظيفة مساعد دعم تعلم معلنة الآن"
+  ],
+  "url": "https://www.gemswinchesterschool-fujairah.com/en/Curriculum/Inclusion/SENDIA-Award-2022-2023",
+  "limited": false,
+  "warn": "وظيفة معلنة: Learning Support Assistant (مساعد دعم تعلم، مستوى مساعد، يفضَّل المقيم في الفجيرة) عبر بوابة GEMS فقط، بلا موعد نهائي ظاهر؛ يُنصح بالتقديم عبر الرابط أيضاً. استُخدم info_wsf@ المنشور بدلاً من registrar_wsf@ (Principal_wsf@ منشور أيضاً ولم يُستخدم).",
+  "careers_url": "https://careers.gemseducation.com/",
+  "vacancy": "Learning Support Assistant | https://careers.gemseducation.com/en/uae/jobs/learning-support-assistant-1100022037/ | لا موعد نهائي معلن",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "تجمع أكاديمية الشيخ زايد الخاصة للبنين بين منهج ماساتشوستس الأمريكي (Common Core) ومنهج وزارة التربية والتعليم الإماراتية (المصدر: https://www.szpa.ae/en/boys/boys_about).",
+  "about": "مدرسة خاصة في وسط أبوظبي افتُتحت عام 2015 امتداداً لأكاديمية الشيخ زايد الخاصة للبنات (2000)، تضم نحو 1300 طالب 95% منهم إماراتيون، بمنهج مدمج أمريكي ووزاري. معتمدة من CIS وNEASC، وتقييمها متميز في ADEK، ولها قسم للدمج في الموقع.",
+  "facts": [
+   "مدرسة خاصة للبنين في أبوظبي، افتُتحت 2015",
+   "منهج مدمج: أمريكي (ماساتشوستس) ووزاري إماراتي",
+   "نحو 1300 طالب، 95% إماراتيون",
+   "تعلن وظائفها على TES وترحب بإبداء الاهتمام"
+  ],
+  "url": "https://www.szpa.ae/en/boys/boys_about",
+  "limited": false,
+  "warn": "استُخدم الإيميل العام zayedacademyboys@ المنشور في صفحة الاتصال بدلاً من إيميل شخصي (genevieve.perreault@). المدرسة تعلن كل وظائفها على TES (لا وظائف معلنة الآن) وترحب بإبداء الاهتمام. اللغة إنجليزية لأن المنهج أمريكي والمدرسة تطلب معلمين متحدثين بالإنجليزية.",
+  "careers_url": "https://www.szpa.ae/boys/boys_careers",
+  "vacancy": "",
+  "better_email": "zayedacademyboys@zayedacademyboys.ae",
+  "better_email_src": "https://www.szpa.ae/boys/boys_contact_us",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

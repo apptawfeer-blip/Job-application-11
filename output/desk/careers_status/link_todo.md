@@ -1,0 +1,65 @@
+# صفحات توظيف تنتظر التقديم عبر الرابط (61)
+
+حُدّثت 09/12. المكتملة (قُدّم لها بكل طرقها) والمغلقة حُذفت من القائمة. الوظائف المعلنة أولاً، ثم قطر، ثم حسب احتمال التوظيف.
+
+1. Sunmarke School (Fortes Education) – Primary Inclusion Teacher | UAE | الإيميل: لا إيميل | https://careers.forteseducation.com/CurrentOpening.aspx | ينقص: وظيفة Primary Inclusion Teacher تبدأ يناير 2027، آخر موعد 15/12/2026. التقديم فقط عبر بواب
+2. American Community School, Amman | Jordan | الإيميل: أُرسل | https://www.acsamman.edu.jo/employment/vacancies | ينقص: وظيفة معلنة تناسبك: Middle School Learning Support Teacher (2027-2028). التقديم بإيميل إلى
+3. Al Khor International School | Qatar | الإيميل: أُرسل | https://www.tes.com/jobs
+4. Queen's Qatar | Qatar | الإيميل: أُرسل | https://www.tes.com/jobs/
+5. Sherborne Qatar | Qatar | الإيميل: أُرسل | https://www.sherborneqatar.org/our-story/employment-opportunities
+6. Lycee Bonaparte School | Qatar | الإيميل: أُرسل | https://lycee-bonaparte.fr/en/rejoindre-le-lycee-bonaparte/
+7. Al Waha Center for Gifted and Special Needs – مركز الواحة للمتميزين وذوي الاحتياجات الخاصة | Qatar | الإيميل: لم يُرسل | https://www.alwahaqa.com/en/join-us | ينقص: النموذج يشترط رفع صورة الجواز أو الهوية، وهذه لا أرفعها نيابة عنك.
+8. MADA-Qatar Assistive Technology Center | Qatar | الإيميل: أُرسل | https://mada.org.qa/join-our-team/ | ينقص: عبّأت نموذج مدى كاملاً مرة ثانية (26/11) وخادمهم رفض الإرسال (403 Forbidden). البديل الذي 
+9. American School of Doha | Qatar | الإيميل: أُرسل | https://asd.sch.qa/careers | ينقص: التقديم للمعلمين عبر منصة SchoolSpring (americandoha.schoolspring.com) وتحتاج حساباً بكلمة
+10. Al Hekma International School | Qatar | الإيميل: أُرسل | https://alhekma.com/job-openings/ | ينقص: المدرسة في البحرين، وصفحة الوظائف قديمة (محتوى 2019) وكل الوظائف المعلنة مواد عامة، لا ترب
+11. Brilliant Indian International School | Qatar | الإيميل: أُرسل | https://brilliantindianschool.com/vacancies/
+12. Al Khor International School | Qatar | الإيميل: أُرسل | https://www.akis.sch.qa/careers | ينقص: التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه
+13. Global Academy International - Muaither | Qatar | الإيميل: أُرسل | https://muaither.gaiqatar.com/vacancies/
+14. Ideal Indian School | Qatar | الإيميل: أُرسل | https://idealschoolqatar.com/careers/
+15. International School of London - Qatar | Qatar | الإيميل: أُرسل | https://www.islqatar.org/our-staff/recruitment
+16. Doha British School | Qatar | الإيميل: لم يُرسل | https://www.tes.com/jobs/employer/doha-british-school-1057808 | ينقص: التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه
+17. German International School Doha | Qatar | الإيميل: لم يُرسل | https://www.ds-doha.de/en/administration-2/jobs/ | ينقص: مدرسة ألمانية، أغلب وظائفها تتطلب الألمانية. النموذج يطلب مكان الميلاد، حالة التأشيرة، تار
+18. Oryx International School | Qatar | الإيميل: أُرسل | https://oryxschool.qa/vacancies
+19. Kingdom Kindrgarten | Qatar | الإيميل: لم يُرسل | https://kingdomqa.com/careers/ | ينقص: موقع الروضة kingdomqa.com صار يعرض صفحة صينية لا علاقة لها بالروضة، ونطاق الإيميل info@kin
+20. Podar Pearl School | Qatar | الإيميل: لم يُرسل | https://podarpearlschool.org/careers/ | ينقص: أجّلنا Podar بطلبك (26/11). التسجيل في بوابتهم يطلب كلمة مرور ورمز OTP على الإيميل.
+21. Step One International School | Qatar | الإيميل: بانتظار موافقتك | https://www.sis-qatar.com/
+22. The International School of Choueifat | Qatar | الإيميل: أُرسل | https://iscdoha.sabis.net/
+23. Vision International School | Qatar | الإيميل: أُرسل | https://vis.sch.qa/careers-hr/
+24. Northview International School | Qatar | الإيميل: لم يُرسل | https://www.northview.school/about-us/work-with-us/ | ينقص: التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه
+25. Newton British Academy - Barwa City | Qatar | الإيميل: أُرسل | https://careers.newtonschools.qa/jobs/list-job
+26. Redwood Montessori International Nursery | Qatar | الإيميل: أُرسل | https://www.theredwoodnursery.com/careers/
+27. Swiss International School (SISQ) | Qatar | الإيميل: أُرسل | https://www.sisq.qa/our-vacancies | ينقص: التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه
+28. Perfection International Kindergarten | Qatar | الإيميل: أُرسل | https://www.pips-qatar.com/career
+29. Birla Public School | Qatar | الإيميل: أُرسل | https://www.bpsdoha.com/vacancy
+30. English Modern School | Qatar | الإيميل: أُرسل | https://www.ems.sch.qa/about-us/careers/
+31. Hayat Universal School | Qatar | الإيميل: أُرسل | https://hayatschool.com/qatar/careers.htm
+32. Pakistan International School | Qatar | الإيميل: لم يُرسل | http://career.pisqdoha.com | ينقص: بوابة PISQ لا تعرض أي وظيفة منشورة ولا نموذجاً عاماً للسيرة (فحص 26/11). ارجع لها لاحقاً.
+33. Qatar International School - Doha | Qatar | الإيميل: أُرسل | https://webmaster.qis.org/careers/ | ينقص: تشترط شهادة جامعية بريطانية وQTS وخبرة في المنهج الإنجليزي، ولا وظيفة تربية خاصة معلنة. لم
+34. The Lebanese School - Qatar | Qatar | الإيميل: أُرسل | https://lsq.sch.qa/careers-lsq/
+35. Sherborne Qatar | Qatar | الإيميل: أُرسل | https://www.sherborneqatar.org/our-story/employment-opportunities | ينقص: التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه
+36. Uptown International School | UAE | الإيميل: أُرسل | https://careers.taaleem.ae/en/login/
+37. The British School of Kuwait | Kuwait | الإيميل: أُرسل | http://careers.bsk.edu.kw
+38. Arab Open University | Oman | الإيميل: أُرسل | https://www.aou.edu.om/ar/media/pages/career.aspx
+39. Greenfield International School | UAE | الإيميل: أُرسل | https://careers.taaleem.ae/en/home/
+40. Jordanian International School | Jordan | الإيميل: أُرسل | https://jis.edu.jo/join-our-team
+41. Almaharat International Schools | Jordan | الإيميل: أُرسل | https://almaharatis.edu.jo/jobs
+42. مركز الأمير ناصر بن عبدالعزيز للتوحد | Saudi | الإيميل: أُرسل | https://saautism.org.sa/1/%d9%88%d8%b8%d8%a7%d8%a6%d9%81-%d8%b4%d8%a7%d8%ba%d8%b1%d8%a9/
+43. Dome International Schools | Saudi | الإيميل: أُرسل | https://dome.edu.sa/about-us/careers/
+44. One World International School | Saudi | الإيميل: أُرسل | https://owis.org/sa/
+45. Dubai Center for Special Needs | UAE | الإيميل: أُرسل | https://www.dcsneeds.com/careersdcsn/
+46. إثراء السلوك – البرشاء | UAE | الإيميل: أُرسل | https://www.behaviourenrichment.com/careers/
+47. مركز الابتسامة- AL IBTISAMA CENTER | UAE | الإيميل: أُرسل | https://alibtisama.com/careers.php
+48. Horizon International School | UAE | الإيميل: أُرسل | https://hisdubai.ae/careers/
+49. Creative Children International School | Kuwait | الإيميل: أُرسل | https://www.cciskuwait.com/ccis-career-new
+50. Indian Education School | Kuwait | الإيميل: أُرسل | https://www.bhavanskuwait.com/wp-content/uploads/2025/10/17.-STAFF-RECRUITMENT-POLICY.pdf
+51. Kuwait American School | Kuwait | الإيميل: أُرسل | https://www.kas.edu.kw/career.html
+52. Nottingham British School | Kuwait | الإيميل: أُرسل | https://nbs.edu.kw/employment-faqs/
+53. The American School of Kuwait | Kuwait | الإيميل: أُرسل | https://www.ask.edu.kw/employment
+54. Indian School Darsait | Oman | الإيميل: أُرسل | https://www.isdoman.com/careers.php
+55. Indian School Nizwa | Oman | الإيميل: أُرسل | https://www.isnizwa.org/career/careers.php
+56. Indian School Salalah | Oman | الإيميل: أُرسل | https://indianschoolsalalah.com/vacancy/
+57. The International French School of Muscat (LFIM) | Oman | الإيميل: أُرسل | https://lfm.om/hr/
+58. Al Hekma International School | Bahrain | الإيميل: أُرسل | https://alhekma.com/job-openings/
+59. American School of Bahrain | Bahrain | الإيميل: أُرسل | https://www.asb.bh/about/careers/current-vacancies
+60. Indian School, Bahrain | Bahrain | الإيميل: أُرسل | https://www.indianschool.bh/careers.php
+61. The Canadian School Bahrain - Muharraq | Bahrain | الإيميل: أُرسل | https://canadianschoolbh.com/about-us/working-with-us/

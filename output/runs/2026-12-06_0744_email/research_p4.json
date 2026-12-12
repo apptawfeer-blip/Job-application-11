@@ -1,0 +1,232 @@
+[
+ {
+  "id": 4,
+  "fact": "جامعة آل البيت جامعة حكومية في المفرق، ومن كلياتها كلية العلوم التربوية (المصدر: https://www.aabu.edu.jo).",
+  "about": "جامعة آل البيت جامعة حكومية أردنية في المفرق، تضم كليات عدة منها كلية العلوم التربوية وكلية الدراسات العليا وكلية التربية البدنية وعلوم الرياضة. لها دائرة موارد بشرية فيها شعبة خاصة بأعضاء هيئة التدريس، وإيميل الدائرة منشور في موقعها.",
+  "facts": [
+   "جامعة حكومية في المفرق",
+   "من كلياتها كلية العلوم التربوية",
+   "دائرة موارد بشرية فيها شعبة لأعضاء هيئة التدريس",
+   "لا إعلانات وظائف حالياً في صفحة الدائرة"
+  ],
+  "url": "https://www.aabu.edu.jo",
+  "limited": false,
+  "warn": "الإيميل في الملف relations@aabu.edu.jo (العلاقات العامة، من دليل مدارسنا ولا يظهر في الموقع). استُخدم بدلاً منه إيميل دائرة الموارد البشرية hr@aabu.edu.jo المنشور في صفحة اتصل بنا للدائرة (MX يعمل). صفحة إعلانات الدائرة: لا يوجد إعلانات الآن. لم أجد في الموقع قسماً مستقلاً للتربية الخاصة.",
+  "careers_url": "https://www.aabu.edu.jo/AR/Departments/HR/Pages/Announcements.aspx",
+  "vacancy": "",
+  "better_email": "hr@aabu.edu.jo",
+  "better_email_src": "https://www.aabu.edu.jo/AR/Departments/HR/Pages/ContactUs.aspx",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 9,
+  "fact": "عقدت كلية العلوم التربوية في جامعة اليرموك مؤتمر التعليم الدامج في ظل التحول الرقمي، وتقدم برنامج الدبلوم العالي لإعداد المعلمين (المصدر: https://education.yu.edu.jo/).",
+  "about": "جامعة اليرموك جامعة حكومية في إربد. كلية العلوم التربوية فيها تضم أقسام المناهج وطرق التدريس وعلم النفس الإرشادي والتربوي والإدارة وأصول التربية، وتقدم برنامج الدبلوم العالي لإعداد المعلمين، وعقدت مؤتمراً عن التعليم الدامج في ظل التحول الرقمي. التوظيف عبر نظام إلكتروني (hr.yu.edu.jo/job).",
+  "facts": [
+   "جامعة حكومية في إربد",
+   "كلية العلوم التربوية: الدبلوم العالي لإعداد المعلمين",
+   "مؤتمر التعليم الدامج في ظل التحول الرقمي",
+   "التوظيف عبر نظام إلكتروني"
+  ],
+  "url": "https://education.yu.edu.jo/",
+  "limited": false,
+  "warn": "عمل عامر محاضراً في الدبلوم العالي لإعداد المعلمين في هذه الجامعة (10/2025 إلى 07/2026). الإيميل في الملف webmaster@yu.edu.jo (لمشرف الموقع، من دليل مدارسنا). استُخدم بدلاً منه الإيميل العام المنشور في الموقع الرسمي yarmouk@yu.edu.jo (MX يعمل)؛ لم أجد إيميلاً منشوراً للموارد البشرية أو لعميد كلية العلوم التربوية. الوظائف المعلنة الآن في نظام التوظيف للطب فقط، والتقديم الرسمي لأعضاء هيئة التدريس عبر https://hr.yu.edu.jo/job.",
+  "careers_url": "https://hr.yu.edu.jo/job",
+  "vacancy": "",
+  "better_email": "yarmouk@yu.edu.jo",
+  "better_email_src": "https://www.yu.edu.jo/",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 14,
+  "fact": "مدرسة منارات الرياض العالمية تتبع شركة المعارف للتعليم، ولديها فريق دعم الدمج لطلبة الاحتياجات التربوية الخاصة خاصة في الروضة والمرحلة الابتدائية (المصدر: https://www.maarif.sa/riyadhinternational/welcome-to-manarat-riyadh-schools).",
+  "about": "مدرسة منارات الرياض العالمية مدرسة خاصة في الرياض تتبع شركة المعارف للتعليم، ولها قسم بريطاني يتبع كامبردج وتعد طلابها لاختبارات NAFS وقدرات وتحصيلي وSAT وAP. في رسالة مديرها: تعزيز عمل فريق دعم الدمج لطلبة الاحتياجات التربوية الخاصة، خاصة في الروضة والابتدائي، ومسار للموهوبين.",
+  "facts": [
+   "مدرسة خاصة في الرياض، شبكة المعارف",
+   "قسم بريطاني (كامبردج)",
+   "فريق دعم الدمج للطلبة ذوي الاحتياجات الخاصة",
+   "مسار للموهوبين وبرنامج موهبة"
+  ],
+  "url": "https://www.maarif.sa/riyadhinternational/welcome-to-manarat-riyadh-schools",
+  "limited": false,
+  "warn": "الإيميل Mriyadhi-Reg@Maarif.com.sa منشور في صفحة اتصل بنا الرسمية لعلاقات أولياء الأمور (تسجيل، لا توظيف؛ MX يعمل). لم أستخدم info@maarif.com.sa لأنه أُرسل إليه 6/12 لمدرسة شقيقة (Green Hills). صفحة Join us في الموقع خاصة بمدربي الرياضة فقط.",
+  "careers_url": "https://www.maarif.sa/riyadhinternational/join-us",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 19,
+  "fact": "مدارس رياض نجد في الرياض تأسست عام 1995 وتقدم مساراً دولياً بالدبلوم الأمريكي وبرنامجاً وطنياً (المصدر: https://riyadhnajed.com/).",
+  "about": "مدارس رياض نجد مدارس خاصة في الرياض منذ 1995، لها ثلاثة فروع وتقدم مساراً دولياً بالدبلوم الأمريكي وبرنامجاً وطنياً.",
+  "facts": [
+   "الرياض، منذ 1995",
+   "مسار الدبلوم الأمريكي وبرنامج وطني",
+   "ثلاثة فروع"
+  ],
+  "url": "https://riyadhnajed.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف inquiries@riyadnajed.com فيه خطأ إملائي (النطاق بلا MX). الإيميل الرسمي inquiries@riyadhnajed.com سبق تجهيزه لنفس الجهة في تشغيل 2026-12-05_0757_email.",
+  "careers_url": "https://riyadhnajed.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "مكررة: نفس الجهة بالإيميل الرسمي inquiries@riyadhnajed.com جُهّزت لها رسالة في تشغيل 5/12 (2026-12-05_0757_email)، والإيميل الموجود في الملف نطاقه خاطئ بلا MX."
+ },
+ {
+  "id": 24,
+  "fact": "Jeddah Campus International School started as a private preschool and kindergarten in 2013 and opened its elementary section in 2016/2017 (source: https://jcs.edu.sa/about-us/).",
+  "about": "مدرسة جدة كامبس العالمية (JCS) روضة ومدرسة ابتدائية دولية في شمال جدة (الخالدية). بدأت روضة وتمهيدي خاصة عام 2013، ثم افتتحت المرحلة الابتدائية في 2016/2017 بترخيص من وزارة التعليم كمدرسة دولية، وهي معتمدة من Cognia. في موقعها صفحة توظيف لرفع السيرة.",
+  "facts": [
+   "روضة وابتدائي، جدة (الخالدية)",
+   "تأسست روضةً 2013، والابتدائي 2016/2017",
+   "مرخصة كمدرسة دولية ومعتمدة من Cognia",
+   "صفحة Career لرفع السيرة"
+  ],
+  "url": "https://jcs.edu.sa/about-us/",
+  "limited": false,
+  "warn": "اسم الجهة في الملف Jeddah Campus Nursery، والجهة الفعلية Jeddah Campus International School (روضة وابتدائي). الإيميل jcs@jcs.edu.sa منشور في الموقع الرسمي (MX يعمل). اللغة غُيّرت من AR إلى EN لأنها مدرسة دولية مرخصة (قاعدة اللغة في CLAUDE.md)؛ إن أردت العربية أخبرني. بعض صفحات الموقع فيها نصوص قالب جاهز غير محدثة. يمكن رفع السيرة أيضاً عبر صفحة Career.",
+  "careers_url": "https://jcs.edu.sa/new-teachers-elementor/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "Abu Dhabi Indian School, Branch 1 in Al Wathba opened on 4 September 2014 and is affiliated to the Central Board of Secondary Education (CBSE) (source: https://www.adiswathba.com/affiliation/).",
+  "about": "مدرسة أبوظبي الهندية، الفرع الأول في الوثبة، مدرسة خاصة تتبع منهج CBSE الهندي وتخدم الجالية الهندية في أبوظبي. افتُتحت في 4 سبتمبر 2014 على أرض 34,500 م² وتتسع لـ 3,450 طالباً.",
+  "facts": [
+   "الوثبة، أبوظبي",
+   "منهج CBSE الهندي",
+   "افتُتحت 2014",
+   "سعة 3,450 طالباً"
+  ],
+  "url": "https://www.adiswathba.com/affiliation/",
+  "limited": false,
+  "warn": "الإيميلات في الملف accounts@ (المالية) وadmissions@ (القبول). استُخدم بدلاً منهما info@adiswathba.com المنشور في صفحة اتصل بنا الرسمية (MX يعمل). مدرسة هندية المنهج، وغالب كادرها من الجالية الهندية، ولا صفحة توظيف في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@adiswathba.com",
+  "better_email_src": "https://www.adiswathba.com/contact-us/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "Emirates International School Meadows opened on 10 September 2005; EIS was the first school in Dubai to receive IB World School authorization (source: https://eischools.ae/).",
+  "about": "مدرسة الإمارات الدولية فرع المرابع (Meadows) في دبي افتُتحت في 10 سبتمبر 2005، وتتبع مدارس الإمارات الدولية التابعة لمجموعة الحبتور، وهي أول مدرسة في دبي تحصل على اعتماد البكالوريا الدولية (IB) عام 1992.",
+  "facts": [
+   "دبي، فرع المرابع منذ 2005",
+   "منهج البكالوريا الدولية IB",
+   "تتبع مجموعة الحبتور",
+   "إيميل موارد بشرية منشور في الموقع"
+  ],
+  "url": "https://eischools.ae/",
+  "limited": false,
+  "warn": "الإيميل hrm@eischools.ae منشور في صفحة اتصل بنا لفرع Meadows باسم Human Resource (MX يعمل). جُهّزت 5/12 رسالة للفرع الشقيق EIS Jumeirah إلى hr@eischools.ae (إيميل مختلف)؛ ليست تكراراً لكن قد ترغب بتخطي أحدهما.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "Dubai Arabian American Private School was established in 2006 and offers an American curriculum from KG1 to Grade 12 (source: https://www.daaschool.com/).",
+  "about": "مدرسة دبي العربية الأمريكية الخاصة في المحيصنة 1 بدبي، تأسست عام 2006، وتقدم المنهج الأمريكي من KG1 إلى الصف الثاني عشر لأكثر من 600 طالب، ومعتمدة من NEASC. في موقعها صفحة عن الدمج تقول إنها مدرسة دامجة تقبل جميع الطلبة للنظر في تسجيلهم.",
+  "facts": [
+   "دبي (المحيصنة 1)، منذ 2006",
+   "منهج أمريكي KG1 إلى 12، أكثر من 600 طالب",
+   "معتمدة من NEASC",
+   "صفحة للدمج (Inclusion)"
+  ],
+  "url": "https://www.daaschool.com/",
+  "limited": false,
+  "warn": "الإيميلات في الملف Mais.obaji@ (شخصي) وfinance@ (المالية). استُخدم بدلاً منهما info@daaschool.com المنشور في الموقع الرسمي (MX يعمل). صفحة الوظائف الحالية قديمة (أغسطس 2024).",
+  "careers_url": "https://www.daaschool.com/home/careers/1",
+  "vacancy": "",
+  "better_email": "info@daaschool.com",
+  "better_email_src": "https://www.daaschool.com/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 44,
+  "fact": "GEMS International School, Dubai Hills is recognised as an Inclusion Quality Mark (IQM) International Centre of Excellence (source: https://gemsinternationalschool-dubaihills.com/inclusion/).",
+  "about": "مدرسة جيمس الدولية في دبي هيلز مدرسة IB تقدم برامج البكالوريا الدولية الأربعة، وتتبع مجموعة GEMS. حاصلة على اعتماد Inclusion Quality Mark كمركز تميز دولي في الدمج، ولها فرق للتعلم المخصص وكادر دعم تعليمي لطلبة أصحاب الهمم.",
+  "facts": [
+   "دبي هيلز، مجموعة GEMS",
+   "برامج IB الأربعة",
+   "مركز تميز دولي في الدمج (IQM)",
+   "فرق تعلم مخصص ودعم لأصحاب الهمم"
+  ],
+  "url": "https://gemsinternationalschool-dubaihills.com/inclusion/",
+  "limited": false,
+  "warn": "الإيميلات في الملف m.dinglasanari_gis@ (شخصي) وparents@gemseducation.com (لأولياء الأمور، المجموعة). استُخدم بدلاً منهما reception_gis@gemsedu.com المنشور في الموقع الرسمي (MX يعمل). توظيف GEMS الرسمي عبر بوابة المجموعة.",
+  "careers_url": "https://www.gemseducation.com/en/Careers",
+  "vacancy": "",
+  "better_email": "reception_gis@gemsedu.com",
+  "better_email_src": "https://www.gemsinternationalschool-dubaihills.com/en/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 49,
+  "fact": "GEMS Cambridge International Private School in Sharjah follows the British curriculum from Early Years to Sixth Form (source: https://www.gemscambridgeschool-sharjah.com/).",
+  "about": "مدرسة جيمس كامبريدج الدولية الخاصة في الشارقة تتبع المنهج البريطاني من الطفولة المبكرة إلى Sixth Form، ولها قسم للدمج ومرشد مدرسي. صفحة Work With Us فيها: لا تنتظر إعلاناً وتواصل معنا، والتقديم عبر بوابة وظائف GEMS.",
+  "facts": [
+   "الشارقة، مجموعة GEMS",
+   "منهج بريطاني إلى Sixth Form",
+   "قسم للدمج (Inclusion)",
+   "تقبل طلبات بلا إعلان"
+  ],
+  "url": "https://www.gemscambridgeschool-sharjah.com/",
+  "limited": false,
+  "warn": "الإيميل registrar_gcs@gemsedu.com للتسجيل لكنه الإيميل الوحيد المنشور في الموقع الرسمي (MX يعمل). التقديم الرسمي عبر بوابة وظائف GEMS.",
+  "careers_url": "https://www.gemscambridgeschool-sharjah.com/About-Us/Work-With-Us",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 54,
+  "fact": "Collegiate International School describes itself as a fully inclusive K-12 American international school offering US and IB curricula (source: https://www.collegiate.sch.ae/careers-cis).",
+  "about": "مدرسة كوليجيت الدولية في أم سقيم 2 بدبي مدرسة أمريكية دولية تتبع مجموعة Innoventures Education، وتقدم المنهج الأمريكي والبكالوريا الدولية من الروضة إلى الصف الثاني عشر، وتصف نفسها بأنها مدرسة دامجة بالكامل. صفحة الوظائف تطلب إرسال السيرة إلى careers@ مع ذكر الوظيفة في الموضوع.",
+  "facts": [
+   "دبي (أم سقيم 2)، مجموعة Innoventures",
+   "منهج أمريكي وIB، من الروضة إلى 12",
+   "مدرسة دامجة بالكامل",
+   "التقديم بالإيميل careers@"
+  ],
+  "url": "https://www.collegiate.sch.ae/careers-cis",
+  "limited": false,
+  "warn": "الإيميلات في الملف admissions@ (القبول، وأحدهما لنطاق casdubai.com). استُخدم بدلاً منهما careers@collegiate.sch.ae المنشور في صفحة الوظائف الرسمية (MX يعمل). الصفحة تطلب رخصة تدريس أو مؤهل وخبرة سنتين على الأقل ومراجع، وتفضّل خبرة IB/أمريكية؛ إعلان الوظائف المنشور لعام 2024/2025.",
+  "careers_url": "https://www.collegiate.sch.ae/careers-cis",
+  "vacancy": "",
+  "better_email": "careers@collegiate.sch.ae",
+  "better_email_src": "https://www.collegiate.sch.ae/careers-cis",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

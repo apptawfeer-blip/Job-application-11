@@ -1,0 +1,126 @@
+[
+ {
+  "id": 1,
+  "fact": "مدرسة الشرق الأقصى الخاصة (FEPS) في الشارقة تأسست عام 2001، وتدرّس المنهج الفلبيني من مرحلة ما قبل الابتدائي حتى المرحلة الثانوية العليا (المصدر: https://fareasternprivateschool.ae/about-us/).",
+  "about": "مدرسة الشرق الأقصى الخاصة (FEPS) مدرسة فلبينية في الشارقة تأسست عام 2001 وتدرّس المنهج الفلبيني بالإنجليزية، ولها فرعان: الشهباء والحلوان (من الروضة حتى الصف 12). معترف بها من وزارة التعليم الفلبينية ووزارة التربية في الدولة وهيئة الشارقة للتعليم الخاص (SPEA). في صفحة التوظيف وظيفة Inclusion Head (رئيس قسم الدمج) تتطلب بكالوريوس تربية خاصة وخبرة سنتين في الدمج.",
+  "facts": [
+   "مدرسة فلبينية بالشارقة، تأسست 2001",
+   "فرعا الشهباء والحلوان، من الروضة حتى الصف 12",
+   "معتمدة من SPEA",
+   "وظيفة معلنة: Inclusion Head (رئيس قسم الدمج)"
+  ],
+  "url": "https://fareasternprivateschool.ae/about-us/",
+  "limited": false,
+  "warn": "وظيفة معلنة تناسب عامر: Inclusion Head (منشورة 30/03/2026 للعام 2026-2027، بلا موعد نهائي، وقد تكون شُغلت). الإعلان يطلب إرسال السيرة + صور شخصية حديثة + رسالة تقديم إلى jobs@feps.ae؛ الصورة غير مرفقة في رسالتنا، قد يرغب المستخدم بإضافتها. من شروطها: بكالوريوس تربية خاصة، خبرة سنتين في الدمج، ومعرفة بقوانين العمل الإماراتية. المدرسة فلبينية ومعظم وظائفها لمعلمين بالمنهج الفلبيني. استُبدل info.2001@ وinfo.2016@ (إيميلا الاستقبال للفرعين) بإيميل التوظيف jobs@feps.ae المنشور في صفحة Careers (MX يعمل، Outlook).",
+  "careers_url": "https://fareasternprivateschool.ae/careers/",
+  "vacancy": "Inclusion Head | https://fareasternprivateschool.ae/careers/ | منشورة 30/03/2026 للعام الدراسي 2026-2027، لا موعد نهائي مذكور (التقديم بالإيميل jobs@feps.ae: السيرة + صور حديثة + رسالة تقديم)",
+  "better_email": "jobs@feps.ae",
+  "better_email_src": "https://fareasternprivateschool.ae/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 2,
+  "fact": "حضانة جبل علي (Jebel Ali Village Nursery) تتبع إطار مرحلة الطفولة المبكرة البريطاني (EYFS)، ولها فروع في دبي والشارقة منها JBR والفرجان وموتور سيتي والزاهية (المصدر: https://javn.ae/about-us/).",
+  "about": "حضانة جبل علي (JAVN) حضانة خاصة بالمنهج البريطاني EYFS تعمل في دبي منذ قرابة 50 عاماً، ولها فروع في JBR وبولو والفرجان وموتور سيتي وديسكفري جاردنز والزاهية وتلال سيتي. تمزج EYFS مع أساليب مونتيسوري وريجيو إيميليا والتعلم في الطبيعة، وتستقبل الأطفال في سنوات ما قبل المدرسة.",
+  "facts": [
+   "حضانة بمنهج EYFS البريطاني",
+   "قرابة 50 عاماً في دبي",
+   "7 فروع في دبي والشارقة",
+   "إيميل توظيف منشور في صفحة Careers"
+  ],
+  "url": "https://javn.ae/about-us/",
+  "limited": false,
+  "warn": "حضانة للأطفال الصغار (ما قبل المدرسة). الوظائف المعلنة حالياً: ممرضة حضانة ومعلم مرحلة مبكرة (Early Years Teacher) فقط، ولا وظيفة تربية خاصة معلنة. استُخدم careers@javn.ae (منشور في صفحة Careers، MX يعمل) واستُبعد admissions@.",
+  "careers_url": "https://javn.ae/careers/",
+  "vacancy": "",
+  "better_email": "careers@javn.ae",
+  "better_email_src": "https://javn.ae/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 3,
+  "fact": "حضانة Kid's Island في جميرا بدبي أغلقت، وموقعها الرسمي يعلن ذلك (المصدر: https://www.kidsislandnursery.com/).",
+  "about": "حضانة Kid's Island كانت حضانة بالمنهج البريطاني في جميرا بدبي، وموقعها الرسمي يعلن أنها أغلقت وأن مؤسستها انتقلت لمشروع جلسات لعب حسي باسم Play & Beyond.",
+  "facts": [
+   "حضانة بريطانية في جميرا، دبي",
+   "أُغلقت حسب موقعها الرسمي"
+  ],
+  "url": "https://www.kidsislandnursery.com/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "الحضانة أُغلقت: موقعها الرسمي يقول \"Kid's Island Nursery Has Closed\"، فلا جهة توظّف."
+ },
+ {
+  "id": 4,
+  "fact": "مدرسة صن رايز الإنجليزية الخاصة (SEPS) في الشامخة/الشعبية بأبوظبي تأسست عام 1988 لتعليم أبناء الجالية الهندية، وتدرّس منهج CBSE الهندي (المصدر: https://seps-auh.com/curriculam/).",
+  "about": "مدرسة صن رايز الإنجليزية الخاصة (SEPS) مدرسة هندية بمنهج CBSE في منطقة الشعبية (ME-09) قرب سفير مول بأبوظبي، تأسست عام 1988 لأبناء الجالية الهندية، من الروضة حتى الصف 12. صفحة المنهج تذكر أن الطلبة ذوي صعوبات التعلم يُحالون من المرشد إلى معلم تربية خاصة لحصص علاجية مع تكييف الامتحانات.",
+  "facts": [
+   "مدرسة هندية بمنهج CBSE، تأسست 1988",
+   "أبوظبي (الشعبية، قرب سفير مول)",
+   "معلم تربية خاصة لحصص علاجية لذوي صعوبات التعلم",
+   "التوظيف عبر نموذج إلكتروني"
+  ],
+  "url": "https://seps-auh.com/curriculam/",
+  "limited": false,
+  "warn": "الإيميل الوحيد في الموقع الرسمي school@seps-auh.com (عام، MX يعمل عبر Google). التوظيف الأكاديمي عبر نموذج إلكتروني في صفحة Career (يطلب السيرة والصورة ويسأل عن موافقة ADEK)، ولا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://seps-auh.com/career/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "مدرسة أكسفورد في دبي تأسست عام 1988 وتتبع مجموعة LEAMS التعليمية، وتدرّس منهجاً قائماً على المنهج الوطني الإنجليزي (المصدر: https://oxford.sch.ae/about-us/).",
+  "about": "مدرسة أكسفورد مدرسة خاصة بالمنهج البريطاني في محيصنة 4 (القصيص) بدبي، تأسست عام 1988 وتتبع مجموعة LEAMS التعليمية، من FS1 حتى KS5 (IGCSE وما بعد 16). التوظيف لمدارس المجموعة يتم عبر صفحة Careers في موقع LEAMS، وفيها حالياً وظيفتا SEN Teacher وSENDCO في دبي.",
+  "facts": [
+   "منهج بريطاني، FS1 حتى KS5",
+   "تأسست 1988، محيصنة 4 بدبي",
+   "تتبع مجموعة LEAMS",
+   "وظيفة معلنة في المجموعة: SEN Teacher (دبي)"
+  ],
+  "url": "https://oxford.sch.ae/about-us/",
+  "limited": false,
+  "warn": "وظيفة معلنة تناسب عامر في مجموعة LEAMS (المالكة للمدرسة): SEN Teacher في دبي (بكالوريوس أو ماجستير تربية خاصة، IEP وخطط تعديل السلوك)، والتقديم عبر نموذج Recruiterbox في https://leamseducation.com/career/#op-708830-sen-teacher- ، بلا موعد نهائي، والإعلان لا يحدد أي مدرسة في المجموعة ويذكر \"Immediate joiners on spouse visa\". وفي الصفحة نفسها SENDCO (دبي): https://leamseducation.com/career/#op-687422--sendco- . يُنصح المستخدم بالتقديم عبر الرابط أيضاً. لا يوجد إيميل توظيف منشور، فاستُخدم info@oxford.sch.ae (منشور في الموقع، MX يعمل) بدل admission@. مدرستان أخريان من مجموعة LEAMS سبق التعامل معهما: The Apple International Community School (أُرسل 5/12) وThe Indian Academy Dubai (محفوظة)، وهذه مدرسة مختلفة بنطاق مختلف.",
+  "careers_url": "https://leamseducation.com/career/",
+  "vacancy": "SEN Teacher | https://leamseducation.com/career/#op-708830-sen-teacher- | لا موعد نهائي مذكور (التقديم عبر نموذج Recruiterbox لمجموعة LEAMS؛ وأيضاً SENDCO: https://leamseducation.com/career/#op-687422--sendco- )",
+  "better_email": "info@oxford.sch.ae",
+  "better_email_src": "https://oxford.sch.ae/about-us/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "مدرسة شيفيلد الخاصة (TSPS) في النهدة بدبي تدرّس المنهج البريطاني، وتملكها وتديرها مجموعة Britus Education (المصدر: https://sheffield-school.com/career/).",
+  "about": "مدرسة شيفيلد الخاصة (TSPS) مدرسة بالمنهج البريطاني في النهدة 2 بدبي، من مرحلة التأسيس حتى الصف 13 (IGCSE والسادس الثانوي)، وتملكها وتديرها مجموعة Britus Education. في قائمتها صفحة للدمج (Inclusion)، وصفحة التوظيف تدعو المتقدمين لمراسلة مكتب الموارد البشرية.",
+  "facts": [
+   "منهج بريطاني، النهدة 2 بدبي",
+   "من مرحلة التأسيس حتى Year 13",
+   "تتبع Britus Education",
+   "إيميل الموارد البشرية في صفحة Careers"
+  ],
+  "url": "https://sheffield-school.com/career/",
+  "limited": false,
+  "warn": "recruitments@sheffield-school.com منشور في صفحة Careers كإيميل مكتب الموارد البشرية (MX يعمل). الوظائف المعلنة: معلم ابتدائي، معلم موسيقى، معلم إنجليزي، مشرف ثانوي؛ لا وظيفة تربية خاصة. مدرسة Britus International School في البحرين (من المجموعة نفسها) أُرسل لها 2/12 على careers@britus.edu.bh؛ هذه مدرسة مختلفة في دبي بإيميل مختلف.",
+  "careers_url": "https://sheffield-school.com/career/",
+  "vacancy": "",
+  "better_email": "recruitments@sheffield-school.com",
+  "better_email_src": "https://sheffield-school.com/career/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

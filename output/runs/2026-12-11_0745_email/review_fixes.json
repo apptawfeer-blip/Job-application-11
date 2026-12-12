@@ -1,0 +1,7 @@
+[
+ {"id": 25, "field": "after", "index": 0, "old": "I am applying for a Support Teacher, Special Education Teacher or Inclusion Coordinator role.", "new": "I am applying for an Inclusion Support Teacher, Special Education Teacher or Inclusion Coordinator role."},
+ {"id": 25, "field": "body_ar", "old": "أتقدم لوظيفة معلم دعم أو معلم تربية خاصة", "new": "أتقدم لوظيفة معلم دعم دمج أو معلم تربية خاصة"},
+ {"id": 13, "field": "after", "index": 0, "old": "I am applying for a SEN Teacher,", "new": "I am applying for an SEN Teacher,"},
+ {"id": 24, "field": "subject_ar", "old": "معلم دعم تعلم (مباشرة فورية)", "new": "معلم دعم تعلم (بدء فوري)"},
+ {"id": 24, "field": "body_ar", "old": "أتقدم لوظيفة معلم دعم تعلم (مباشرة فورية) المعلنة على TES.", "new": "أتقدم لوظيفة معلم دعم تعلم (بدء فوري) المعلنة على TES."}
+]

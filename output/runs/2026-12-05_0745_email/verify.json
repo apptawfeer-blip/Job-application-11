@@ -1,0 +1,338 @@
+[
+ {
+  "doc_id": 1,
+  "to": "reg@uca.edu.jo",
+  "name": "UCA",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 2,
+  "to": "haninakg@gops.education",
+  "name": "Greek Orthodox Patriarchate School of Jerusalem Hanina",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 3,
+  "to": "careers@partners-jordan.org",
+  "name": "Partners - Jordan - Amman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "HR-committee@khf.org.jo",
+  "name": "King Al-Hussein Foundation",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "recruiter@internationalmedicalcorps.org",
+  "name": "International Medical Corps",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "inquiries@amideast.org",
+  "name": "America Mideast Educational & Training Services Inc. (Amideast)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 15,
+  "to": "director@conti.sch.sa",
+  "name": "British International School of Jeddah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "office@alwahaschool.com",
+  "name": "Al Waha International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "global@menadev.edu.sa",
+  "name": "Modern Global International Schools, Digital City Campus",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "asd.admissions.esms@isg.edu.sa",
+  "name": "American School Dhahran",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 19,
+  "to": "GHS-Reg@Maarif.com.sa",
+  "name": "Green Hills International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 20,
+  "to": "marketing@alkhaleej.com.sa",
+  "name": "Rowad Al Khaleej International School - Al Zohor Neighborhood",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "ahisjbl@alhussan.edu.sa",
+  "name": "Al Hussan International Schools Jubail",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "ahisk@alhussan.edu.sa",
+  "name": "Al Hussan International School - Al Khobar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "dammam-help-desk@isg.edu.sa",
+  "name": "International Schools Group Dammam",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "admissions@gsis.com.sa",
+  "name": "GEMS Saudi International Schools, Dhahran",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "headofschool.05@isg.edu.sa",
+  "name": "ISG International School Group Jubail",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "admissions.redsea@sek.sa",
+  "name": "Turtle Bay International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "enquiries@rafflesis.com",
+  "name": "Raffles International School, South Campus",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "enquiry@psa.sch.ae",
+  "name": "Pakistani School Ajman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 31,
+  "to": "admissions@dubaibritishfs.ae",
+  "name": "Dubai British Foundation School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 32,
+  "to": "admissions@hamptonheights.ae",
+  "name": "Hampton Heights International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "oasis@oasisalain.com",
+  "name": "Oasis International School, Al Ain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 34,
+  "to": "admissions@dubaibritishschooljumeira.ae",
+  "name": "Dubai British School Jumeira",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 35,
+  "to": "admissions@gardencityschool.ae",
+  "name": "Garden City British School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 36,
+  "to": "iqraa@iqraaschool.com",
+  "name": "Iqraa International School Sharjah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "admission@applecommunityschool.ae",
+  "name": "The Apple International Community School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 38,
+  "to": "director@bhavansalain.com",
+  "name": "Al Saad Indian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "mail@sisjuwaiza.com",
+  "name": "Sharjah Indian School Br. Juwaiza",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 40,
+  "to": "reception@harrowdubai.ae",
+  "name": "Harrow International School Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 41,
+  "to": "bc.admissions@rakacademy.org",
+  "name": "RAK Academy British Curriculum School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 42,
+  "to": "mmc@utas.edu.om",
+  "name": "University of Technology and Applied Sciences-Shinas",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 43,
+  "to": "ard@muscatcollege.edu.om",
+  "name": "Muscat College",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 44,
+  "to": "recruiting@mec.edu.om",
+  "name": "Middle East College",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 45,
+  "to": "Almoather.a@aou.edu.om",
+  "name": "Arab Open University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 46,
+  "to": "mmd@uob.edu.om",
+  "name": "University of Buraimi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 47,
+  "to": "waljatcm@omantel.net.om",
+  "name": "Waljat Colleges of Applied Sciences",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 48,
+  "to": "info.niz@cas.edu.om",
+  "name": "College of Applied Sciences, Nizwa",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 49,
+  "to": "info.sal@cas.edu.om",
+  "name": "College of Applied Sciences, Salalah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 50,
+  "to": "deanoffice.suhar@utas.edu.om",
+  "name": "College of Applied Sciences, Sohar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 51,
+  "to": "omancollege@omancollege.edu.om",
+  "name": "Oman College of Management and Technology",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 55,
+  "to": "almoalem@almoalem.net",
+  "name": "Al Moalem Institute - Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 56,
+  "to": "mohammedyys@agu.edu.bh",
+  "name": "Arabian Gulf University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 57,
+  "to": "d.louri@aou.org.bh",
+  "name": "Arab Open University, Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 58,
+  "to": "admission@aubh.edu.bh",
+  "name": "American University of Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 59,
+  "to": "mbaadmission@ucb.edu.bh",
+  "name": "University College of Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 60,
+  "to": "hrd@gulfuniversity.edu.bh",
+  "name": "Gulf University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 61,
+  "to": "AhliaUniversityCareerServices@ahlia.edu.bh",
+  "name": "Ahlia University",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

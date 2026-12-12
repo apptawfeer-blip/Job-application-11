@@ -1,0 +1,163 @@
+[
+ {
+  "id": 1,
+  "fact": "روضة الفيصل الخاصة في الريان تدرّس المنهج القطري الرسمي لمرحلة الروضة للبنين والبنات (المصدر: https://mdares.ai/qa-en/schools/al-faisal-private-kindergarten).",
+  "about": "روضة الفيصل الخاصة روضة قطرية خاصة في شارع الدواخل بمنطقة الريان الجديد، تدرّس المنهج القطري الرسمي لمرحلة الروضة للبنين والبنات (KG1 إلى KG3). يذكر الدليل أن أنشطتها التعليمية مبنية على أسلوب مونتيسوري، مع تحفيظ القرآن وتأسيس العربية والإنجليزية والرياضيات.",
+  "facts": [
+   "روضة خاصة بالمنهج القطري، مختلطة",
+   "المستويات KG1 وKG2 وKG3",
+   "أنشطة تعليمية بأسلوب مونتيسوري بحسب الدليل",
+   "حسابات رسمية على فيسبوك وإنستغرام (alfaisel.kg)"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/al-faisal-private-kindergarten",
+  "limited": true,
+  "warn": "لا موقع رسمي للروضة؛ المعلومات من دليل mdares.ai فقط. الإيميل alfaisel.kg@education.qa (نطاق وزارة التعليم، له خادم بريد) منشور في الدليل. روضة عامة لا مركز تربية خاصة، ولا وظيفة معلنة. لا علاقة لها بـ AL Faisal International Academy التي أُرسل لها سابقاً (نطاق مختلف).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 2,
+  "fact": "",
+  "about": "",
+  "facts": [],
+  "url": "https://mdares.ai/qa-en/schools/al-khazamaa-private-kindergarten",
+  "limited": true,
+  "warn": "نفس جهة id 3 (روضة الخزامى الخاصة، فرع آخر بإيميل آخر على education.qa). لا موقع رسمي يحدد أي الإيميلين هو المعتمد.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": true,
+  "drop_reason": "مكرر: روضة الخزامى الخاصة نفسها (id 3)؛ أُبقي الإيميل العام alkhazamaa.kg@education.qa ويُستبعد alkhazamaa.alkhor@education.qa حتى لا تصل الجهة رسالتان."
+ },
+ {
+  "id": 3,
+  "fact": "روضة الخزامى الخاصة مرخصة من وزارة التعليم في قطر وتدرّس المنهج القطري لمرحلة الروضة (المصدر: https://mdares.ai/qa-en/schools/al-khazamaa-private-kindergarten-alkhor-branch).",
+  "about": "روضة الخزامى الخاصة روضة قطرية مرخصة من وزارة التعليم تدرّس المنهج القطري للأطفال في KG1 وKG2، ولها فرع في الخور وفرع في الدفنة بالدوحة بحسب الدليل. تركز على أساسيات القراءة والرياضيات والعربية والإنجليزية والقرآن الكريم.",
+  "facts": [
+   "روضة خاصة بالمنهج القطري، مختلطة",
+   "فرعان: الخور والدفنة (بيانات الدليل غير متسقة)",
+   "المستويات KG1 وKG2"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/al-khazamaa-private-kindergarten-alkhor-branch",
+  "limited": true,
+  "warn": "لا موقع رسمي؛ المصدر دليل mdares.ai وبياناته متضاربة (اسم الصفحة \"فرع الخور\" والوصف \"فرع الدفنة\" والمدينة الدوحة). الإيميل alkhazamaa.kg@education.qa له خادم بريد. أُبقي هذا وحُذف id 2 (alkhazamaa.alkhor@) كمكرر. روضة عامة لا مركز تربية خاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 4,
+  "fact": "روضة Springfield (فرع الوكرة، واسمها في الدليل \"حقل الربيع\") روضة هندية تدرّس بالإنجليزية مرحلتي KG-1 وKG-2 ولها فرعان في الدوحة والوكرة (المصدر: https://tskqatar.com/).",
+  "about": "The Springfield Kindergarten (TSK) روضة مختلطة للأطفال من الجالية الهندية المقيمين في قطر، تقبل من عمر 3 سنوات وتدرّس KG-1 وKG-2 لتهيئتهم للصف الأول، ولغة التدريس الإنجليزية. لها فرعان: الدوحة (منطقة المطار القديم) والوكرة.",
+  "facts": [
+   "روضة بمنهج هندي ولغة تدريس إنجليزية",
+   "KG-1 وKG-2، من عمر 3 سنوات",
+   "فرعا الدوحة والوكرة؛ إيميل فرع الوكرة adminw@tskqatar.com"
+  ],
+  "url": "https://tskqatar.com/",
+  "limited": false,
+  "warn": "\"حقل الربيع\" هو فرع الوكرة من The Springfield Kindergarten (رقم الوكرة 44182829 في الموقع يطابق الملف). selection.json وضع AR وهي روضة هندية بالإنجليزية ← EN. استُخدم إيميل فرع الوكرة من الموقع الرسمي (نطاق على Google) بدل إيميل education.qa. تقييمات أولياء الأمور في الدليل سلبية. روضة صغيرة لا تعلن وظائف تربية خاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "adminw@tskqatar.com",
+  "better_email_src": "https://tskqatar.com/",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "تأسست مدارس الدر المنثور عام 1978 ولها فرعان في عمّان (تلاع العلي/خلدا) والزرقاء (المصدر: https://durschool.com/ar/about).",
+  "about": "مدارس الدر المنثور مدارس أردنية خاصة تأسست عام 1978 وتعمل تحت مظلة وزارة التربية والتعليم، من الروضة حتى الثانوية، ولها فرعان في عمّان والزرقاء. تذكر في موقعها نظاماً ثنائي اللغة وبرامج دولية إلى جانب المنهاج الوطني.",
+  "facts": [
+   "تأسست عام 1978",
+   "من الروضة حتى الثانوية، المنهاج الوطني مع برامج دولية",
+   "فرعان: عمّان والزرقاء",
+   "صفحة توظيف بنموذج ورفع السيرة؛ الشاغر الحالي معلم رياضيات فقط"
+  ],
+  "url": "https://durschool.com/",
+  "limited": false,
+  "warn": "الإيميل dms@durschool.com منشور في الموقع الرسمي (نطاق على Outlook). صفحة التوظيف فيها نموذج لرفع السيرة، ولا شاغر تربية خاصة (المعلن: معلم رياضيات ثانوي).",
+  "careers_url": "https://durschool.com/ar/Careers/amman",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "local_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "New World International School في الخبر مدرسة بمنهج بريطاني من الروضة حتى الصف 12 وتعدّ طلابها لامتحانات IGCSE وA Level (المصدر: https://www.edarabia.com/new-world-international-school-al-khobar-saudi-arabia/).",
+  "about": "New World International School مدرسة دولية خاصة في الخبر مرخصة من وزارة التعليم، تتبع المنهج البريطاني من الروضة حتى الصف الثاني عشر وتعدّ لامتحانات IGCSE وA Level. لها أقسام منفصلة للروضة والبنين والبنات، ونحو 2725 طالباً و202 معلماً بحسب موقعها.",
+  "facts": [
+   "منهج بريطاني، من الروضة حتى الصف 12",
+   "IGCSE وA Level وشهادة الثانوية",
+   "نحو 2725 طالباً و202 معلماً",
+   "صفحة التواصل تطلب إرسال السيرة إلى academic@newworldschool.com.sa"
+  ],
+  "url": "http://www.newworldschool.com.sa/contact.html",
+  "limited": false,
+  "warn": "الموقع يعمل عبر http فقط. صفحة التواصل الرسمية تقول: للوظائف أرسل سيرتك إلى academic@newworldschool.com.sa ← استُخدم بدل newworld@. النطاق على Outlook. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "academic@newworldschool.com.sa",
+  "better_email_src": "http://www.newworldschool.com.sa/contact.html",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "JSS International School في دبي تدرّس منهج ICSE وISC الهندي ولها قسم للتربية الخاصة والدمج (المصدر: https://jssisdubai.com/).",
+  "about": "JSS International School مدرسة هندية دولية في دبي تدرّس منهج ICSE وISC من الروضة حتى المرحلة الثانوية، ومديرتها Lata Nakra. في موقعها قسم مخصص للتربية الخاصة والدمج (Special Education & Inclusion).",
+  "facts": [
+   "منهج ICSE وISC",
+   "من الروضة حتى الثانوية",
+   "قسم Special Education & Inclusion في الموقع",
+   "صفحة التوظيف: أرسل سيرتك إلى careers@jssisdubai.com، ولا شواغر حالياً"
+  ],
+  "url": "https://jssisdubai.com/careers/",
+  "limited": false,
+  "warn": "صفحة التوظيف تقول \"لا توجد وظائف شاغرة حالياً\" وتطلب السير على careers@jssisdubai.com ← استُخدم بدل admission@. النطاق على Outlook. الموقع خلف جدار حماية ضد الآليين.",
+  "careers_url": "https://jssisdubai.com/careers/",
+  "vacancy": "",
+  "better_email": "careers@jssisdubai.com",
+  "better_email_src": "https://jssisdubai.com/careers/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 8,
+  "fact": "أسس صالح المكلف مدرسة الكويت ثنائية اللغة (KBS) في الجهراء عام 1998، وهي اليوم مدرسة IB بالعربية والإنجليزية (المصدر: https://kbs-edu.com/).",
+  "about": "Kuwait Bilingual School مدرسة دولية ثنائية اللغة (عربي وإنجليزي) في الجهراء، تأسست عام 1998 وأصبحت مدرسة IB World School. فرع KBS1 للصفوف من الأول إلى الثامن، وفي المدرسة نحو 200 معلم من أكثر من 25 دولة.",
+  "facts": [
+   "تأسست عام 1998 في الجهراء",
+   "مدرسة IB ثنائية اللغة",
+   "قسم خدمات دعم الطلبة (Student Support Services)",
+   "نموذج توظيف إلكتروني، وإيميل الموارد البشرية hrkbs1@kbs-edu.com"
+  ],
+  "url": "https://kbs-edu.com/contact/",
+  "limited": false,
+  "warn": "selection.json وضع AR وهي مدرسة IB ثنائية اللغة بالإنجليزية ← EN. صفحة التواصل الرسمية تنشر إيميل الموارد البشرية hrkbs1@kbs-edu.com ← استُخدم بدل counselor.pr@. صفحة التوظيف فيها نموذج طلب إلكتروني. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://kbs-edu.com/careers/",
+  "vacancy": "",
+  "better_email": "hrkbs1@kbs-edu.com",
+  "better_email_src": "https://kbs-edu.com/contact/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

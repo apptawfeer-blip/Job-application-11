@@ -1,0 +1,212 @@
+[
+ {
+  "id": 21,
+  "fact": "قسم الدمج في الليسيه الفرنسية الدولية جورج بومبيدو يعدّ خطط دعم فردية للطلبة ذوي الاحتياجات الخاصة (المصدر: https://lfigp.org/en/linclusion/).",
+  "about": "الليسيه الفرنسية الدولية جورج بومبيدو مدرسة فرنسية في دبي لها حرمان (عود ميثاء والمدينة الأكاديمية)، تدرّس المنهج الفرنسي من الروضة إلى الثانوية. فيها قسم للدمج يحدد احتياجات الطلبة ويعدّ خطط دعم فردية بالتعاون مع الأسر والمعلمين، والتوظيف مركزي عبر صفحة توظيف موحدة.",
+  "facts": [
+   "مدرسة فرنسية في دبي بحرمين: عود ميثاء والمدينة الأكاديمية",
+   "قسم دمج يعدّ خطط دعم فردية",
+   "صفحة توظيف مركزية بنموذج إلكتروني",
+   "وظيفة معلنة: Head of the Inclusion Department (المدينة الأكاديمية)"
+  ],
+  "url": "https://lfigp.org/en/linclusion/",
+  "limited": false,
+  "warn": "المؤسسة نفسها (LFIGP) جُهزت لها رسالة في تشغيل 7/12 (2026-12-07-0745-email-31) إلى accueil@lfigp.org، والتوظيف مركزي لكل الحرمين. الإيميلان في الملف (dir-oudmetha@lgp.ae للمدير وsecretaire-om@lgp.ae) من دليل edarabia ولا يظهران في الموقع (الموقع يعرض secretaire-om@lfigp.org). وظيفة معلنة مناسبة: Head of the Inclusion Department (Responsable du Pôle Inclusion) في حرم المدينة الأكاديمية الثانوي، نُشرت 30/11/2026، المباشرة بداية العام الدراسي 2027، التقديم عبر نموذج الموقع فقط، والإعلان بالفرنسية ويفضّل خبرة في مدرسة فرنسية ومعرفة بالنظام الفرنسي.",
+  "careers_url": "https://lfigp.org/en/recrutement-2/",
+  "vacancy": "Head of the Inclusion Department (Responsable du Pôle Inclusion) | https://lfigp.org/en/recrutement/responsable-du-pole-inclusion/ | لا موعد نهائي (نُشرت 30/11/2026، المباشرة 2027، التقديم عبر نموذج الموقع)",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: المؤسسة نفسها (الليسيه الفرنسية جورج بومبيدو) جُهزت لها رسالة 7/12 إلى accueil@lfigp.org والتوظيف مركزي للحرمين. وظيفة رئيس قسم الدمج المعلنة تُقدَّم عبر نموذج الموقع."
+ },
+ {
+  "id": 22,
+  "fact": "تقدم مدرسة نيولاندز تعليماً بريطانياً، ويجري فريق التربية الخاصة فيها تقييمات للطلبة عند ظهور صعوبات تعلم (المصدر: https://www.newlandsschool.ae/pages/send_provision).",
+  "about": "مدرسة نيولاندز في الورقاء بدبي مدرسة بمنهج بريطاني من مرحلة التأسيس حتى الثانوية. تصف نفسها بأنها مدرسة دامجة، ويجري فيها فريق مختص بالتربية الخاصة تقييمات عند القبول أو بإحالة من المعلمين أو الأهل، وتطبق إطار دبي للتعليم الدامج.",
+  "facts": [
+   "منهج بريطاني، الورقاء، دبي",
+   "فريق تربية خاصة يجري تقييمات للطلبة",
+   "تطبق إطار دبي للتعليم الدامج (KHDA)",
+   "صفحة وظائف تطلب إرسال السيرة إلى jobs@"
+  ],
+  "url": "https://www.newlandsschool.ae/pages/send_provision",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول فقط؛ استُبدل بإيميل التوظيف jobs@newlandsschool.ae المنشور في صفحة الوظائف (MX يعمل). لا وظائف معلنة الآن (تحيل إلى LinkedIn). اللغة عُدّلت إلى EN (مدرسة بريطانية).",
+  "careers_url": "https://www.newlandsschool.ae/pages/careers_at_newlands",
+  "vacancy": "",
+  "better_email": "jobs@newlandsschool.ae",
+  "better_email_src": "https://www.newlandsschool.ae/pages/careers_at_newlands",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "مدرسة JSS الخاصة في الصفا بدبي افتُتحت عام 2011 وتدرّس المنهج الهندي CBSE (المصدر: https://jsspsdubai.com/).",
+  "about": "مدرسة JSS الخاصة في منطقة الصفا بدبي مدرسة هندية تتبع منهج CBSE وتدرّس بالإنجليزية، افتُتحت عام 2011 ضمن مجموعة JSS. صفحة الوظائف تطلب إرسال السيرة إلى إيميل الموارد البشرية.",
+  "facts": [
+   "مدرسة هندية بمنهج CBSE، الصفا، دبي",
+   "افتُتحت 2011",
+   "التدريس بالإنجليزية",
+   "التوظيف عبر hr@jsspsdubai.com"
+  ],
+  "url": "https://jsspsdubai.com/",
+  "limited": false,
+  "warn": "الإيميلات في الملف للقبول والاستعلام؛ استُبدلت بإيميل الموارد البشرية hr@jsspsdubai.com المنشور في صفحة الوظائف (MX يعمل). لا وظائف معلنة. اللغة عُدّلت إلى EN (مدرسة هندية بالإنجليزية).",
+  "careers_url": "https://jsspsdubai.com/career-jssps/",
+  "vacancy": "",
+  "better_email": "hr@jsspsdubai.com",
+  "better_email_src": "https://jsspsdubai.com/career-jssps/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "مدرسة كينغز ند الشبا تدرّس المنهج البريطاني من الحضانة حتى الصف الحادي عشر (المصدر: https://kings-edu.com/).",
+  "about": "مدرسة كينغز ند الشبا إحدى مدارس مجموعة كينغز للتعليم البريطانية في دبي، للأعمار من سنتين إلى 15 سنة (من الحضانة حتى Year 11) وفيها أكثر من 1100 طالب. التوظيف مركزي لمدارس المجموعة الثلاث عبر careers@kings-edu.com.",
+  "facts": [
+   "منهج بريطاني، ند الشبا، دبي",
+   "من الحضانة حتى Year 11",
+   "أكثر من 1100 طالب",
+   "توظيف مركزي لمدارس كينغز الثلاث"
+  ],
+  "url": "https://kings-edu.com/",
+  "limited": false,
+  "warn": "لا يوجد إيميل توظيف خاص بالفرع؛ التوظيف مركزي عبر careers@kings-edu.com، فأُبقيت رسالة واحدة للمجموعة (id 29 كينغز البرشاء).",
+  "careers_url": "https://kings-edu.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: مدارس كينغز تتوظف مركزياً عبر careers@kings-edu.com، وأُبقيت رسالة واحدة (كينغز البرشاء id 29)."
+ },
+ {
+  "id": 25,
+  "fact": "مدرسة بروفيدنس الإنجليزية الخاصة في الشارقة معتمدة من مجلس المدارس الدولية CIS وتدرّس من مرحلة EYFS حتى Sixth Form (المصدر: https://www.peps.ae/).",
+  "about": "مدرسة بروفيدنس الإنجليزية الخاصة (PEPS) في الشارقة مدرسة تدرّس بالإنجليزية من مرحلة التأسيس EYFS حتى Sixth Form، ومعتمدة من مجلس المدارس الدولية (CIS)، وفي موقعها صفحة للدمج. تنشر وظائفها في صفحة الوظائف وتطلب إرسال السيرة إلى career@pepsschool.ae.",
+  "facts": [
+   "مدرسة إنجليزية خاصة، الشارقة",
+   "معتمدة من CIS",
+   "من EYFS حتى Sixth Form",
+   "صفحة وظائف: الشواغر الحالية إنجليزي وأخصائي اجتماعي وتربية إسلامية"
+  ],
+  "url": "https://www.peps.ae/",
+  "limited": false,
+  "warn": "الإيميلات في الملف (contact@, admin@) عامة؛ استُبدلت بإيميل التوظيف career@pepsschool.ae المنشور في صفحة الوظائف (نطاق مختلف عن peps.ae، MX Google يعمل). الوظائف المعلنة غير مناسبة (إنجليزي، أخصائي اجتماعي، تربية إسلامية) وتشترط خبرة في الإمارات. اللغة عُدّلت إلى EN.",
+  "careers_url": "https://www.peps.ae/career.php",
+  "vacancy": "",
+  "better_email": "career@pepsschool.ae",
+  "better_email_src": "https://www.peps.ae/career.php",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "مدرسة دوايت دبي تقدم مسار البكالوريا الدولية IB كاملاً من PreK حتى الصف الثاني عشر، ولديها برنامج Quest للدمج (المصدر: https://dwight.ae/).",
+  "about": "مدرسة دوايت دبي في مدينة دبي الرياضية مدرسة بكالوريا دولية (IB) تقدم المسار الكامل من PreK حتى الصف الثاني عشر، وتتبع شبكة مدارس دوايت التي تأسست في نيويورك عام 1872. لديها برنامج Quest للدمج، وتنشر وظائفها في موقعها وعلى TES فقط.",
+  "facts": [
+   "مدرسة IB كاملة من PreK حتى Grade 12",
+   "مدينة دبي الرياضية",
+   "برنامج Quest للدمج",
+   "الوظائف في موقعها وعلى TES فقط"
+  ],
+  "url": "https://dwight.ae/",
+  "limited": false,
+  "warn": "الإيميل admissions@dwight.ae للقبول فقط ولا يوجد إيميل توظيف منشور (MX يعمل). صفحة الوظائف تقول لا شواغر الآن، والوظائف تُنشر في الموقع أو على TES فقط. اللغة عُدّلت إلى EN.",
+  "careers_url": "https://dwight.ae/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "في الأكاديمية الملكية بعجمان يعمل معلمو تربية خاصة مع المعلمين لتحديد الطلبة ذوي صعوبات التعلم وإعداد خطة تربوية فردية (IEP) لهم (المصدر: https://www.royalacademyajman.com/inclusion).",
+  "about": "الأكاديمية الملكية في عجمان مدرسة هندية أسستها مجموعة لازار عام 1985 وتتبع اليوم North Point Education، وتدرّس منهج CBSE من الروضة حتى الصف الثاني عشر. لديها غرفة دمج فيها أخصائيون اجتماعيون ومساعدو دعم تعلم ومختص نفسي، ومعلمو تربية خاصة يعدّون خططاً تربوية فردية.",
+  "facts": [
+   "مدرسة هندية CBSE، عجمان، تأسست 1985",
+   "من الروضة حتى الصف 12",
+   "غرفة دمج ومعلمو تربية خاصة يعدّون IEP",
+   "التوظيف عبر نموذج في الموقع"
+  ],
+  "url": "https://www.royalacademyajman.com/inclusion",
+  "limited": false,
+  "warn": "الإيميل contactus@ عام وهو الوحيد في الموقع (MX يعمل). التوظيف عبر نموذج في صفحة الوظائف، والشواغر المعلنة الآن إدارية فقط. الموقع يذكر أن التعلم عن بعد ممدد حتى 17/4/2026 (إعلان قديم). اللغة عُدّلت إلى EN (مدرسة هندية بالإنجليزية).",
+  "careers_url": "https://www.royalacademyajman.com/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "مدرسة سمارت فيجن مدرسة بريطانية في البرشاء للأعمار 3 إلى 14 سنة، تقدم علاجات سريرية ومسارات بديلة للطلبة أصحاب الهمم (المصدر: https://www.svschool.ae/).",
+  "about": "مدرسة سمارت فيجن في البرشاء بدبي مدرسة بمنهج إنجلترا الوطني للأعمار من 3 إلى 14 سنة، وتتبع مجموعة International Schools Partnership (ISP). تذكر في موقعها دعماً تعليمياً متخصصاً وعلاجات سريرية ومسارات بديلة للطلبة أصحاب الهمم.",
+  "facts": [
+   "منهج بريطاني، البرشاء، دبي",
+   "الأعمار 3 إلى 14",
+   "ضمن مجموعة ISP",
+   "دعم تعلم متخصص وعلاجات سريرية لأصحاب الهمم"
+  ],
+  "url": "https://www.svschool.ae/",
+  "limited": false,
+  "warn": "الإيميل في الملف yasmeen.h@svschool.ae شخصي؛ استُبدل بإيميل الموارد البشرية hr@svschool.ae المنشور في صفحة الوظائف (MX يعمل). اللغة عُدّلت إلى EN.",
+  "careers_url": "https://www.svschool.ae/careers",
+  "vacancy": "",
+  "better_email": "hr@svschool.ae",
+  "better_email_src": "https://www.svschool.ae/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "مدرسة كينغز البرشاء تدرّس المنهج البريطاني لأكثر من 3000 طالب من عمر 3 إلى 18 سنة (المصدر: https://kings-edu.com/).",
+  "about": "مدرسة كينغز البرشاء أكبر مدارس مجموعة كينغز للتعليم في دبي، بمنهج بريطاني من FS1 حتى Year 13 وأكثر من 3000 طالب من أكثر من 70 جنسية. التوظيف مركزي لمدارس المجموعة عبر careers@kings-edu.com، وصفحة الوظائف تذكر وظائف مساعدي دعم التعلم.",
+  "facts": [
+   "منهج بريطاني، البرشاء، دبي",
+   "من FS1 حتى Year 13",
+   "أكثر من 3000 طالب",
+   "توظيف مركزي عبر careers@kings-edu.com"
+  ],
+  "url": "https://kings-edu.com/",
+  "limited": false,
+  "warn": "استُبدل إيميل القبول بإيميل التوظيف المركزي careers@kings-edu.com المنشور في صفحة الوظائف (MX يعمل)، وهو لمدارس كينغز الثلاث (أُسقطت كينغز ند الشبا id 24 كمكرر). الوظيفة المعلنة Learning Support Assistants & Classroom Learning Assistants برمز KEDLAS2018 (إعلان دائم بلا موعد)، ويمكن التقديم أيضاً عبر https://kings.webhr.co/jobs/home/. الصفحة تحذر من عروض توظيف مزيفة باسم المدرسة. اللغة عُدّلت إلى EN.",
+  "careers_url": "https://kings-edu.com/careers/",
+  "vacancy": "Learning Support Assistants & Classroom Learning Assistants (Ref. KEDLAS2018) | https://kings-edu.com/careers/ | لا موعد نهائي (إعلان دائم)",
+  "better_email": "careers@kings-edu.com",
+  "better_email_src": "https://kings-edu.com/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "مدرسة كلاريون في القوز بدبي مدرسة بمنهج أمريكي تأسست عام 2016 (المصدر: https://www.edarabia.com/114372/clarion-school-dubai-uae/).",
+  "about": "مدرسة كلاريون في القوز بدبي مدرسة بمنهج أمريكي تأسست عام 2016 وتديرها مجموعة Scholars International Group. موقعها الرسمي لا يعمل حالياً، ودليل Bayut يذكر أن المدرسة ستُغلق في يوليو 2026.",
+  "facts": [
+   "منهج أمريكي، القوز، دبي",
+   "تأسست 2016",
+   "الموقع الرسمي لا يعمل (502 / تحويل لموقع آخر)",
+   "تقارير بإغلاق المدرسة في يوليو 2026"
+  ],
+  "url": "https://www.edarabia.com/114372/clarion-school-dubai-uae/",
+  "limited": true,
+  "warn": "الموقع clarionschooldubai.com لا يعمل (502، ونسخة http تحوّل إلى موقع مدونة غير متعلق). نتيجة بحث تنسب للموقع إيميل careers@clarionschool.com (MX يعمل) لكن لم يمكن التحقق منه، وBayut يذكر إغلاق المدرسة في يوليو 2026.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "الموقع الرسمي لا يعمل وتقارير بإغلاق المدرسة في يوليو 2026، ولا يمكن التحقق من إيميل رسمي."
+ }
+]

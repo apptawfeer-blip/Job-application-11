@@ -1,0 +1,223 @@
+[
+ {
+  "id": 1,
+  "fact": "كلية عمّون الجامعية التطبيقية كلية للتعليم السياحي والفندقي، وبرامجها في الإدارة الفندقية وفنون الطهي (المصدر: https://www.aauc.edu.jo/).",
+  "about": "كلية عمّون الجامعية التطبيقية للتعليم السياحي والفندقي في عمّان، تقدم بكالوريوس ودبلوم في الإدارة الفندقية ودبلوم فنون الطهي وبرنامج إرشاد سياحي، ولها مركز تدريب ومطعم تدريبي.",
+  "facts": [
+   "كلية سياحة وضيافة في عمّان",
+   "إدارة فندقية وفنون طهي وإرشاد سياحي",
+   "لا برنامج تربية أو إعداد معلمين"
+  ],
+  "url": "https://www.aauc.edu.jo/",
+  "limited": false,
+  "warn": "الإيميل deanship@ عام (MX يعمل).",
+  "careers_url": "https://www.aauc.edu.jo/employment",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "كلية للتعليم السياحي والفندقي (إدارة فندقية وفنون طهي) بلا برنامج تربية أو إعداد معلمين أو تربية خاصة."
+ },
+ {
+  "id": 6,
+  "fact": "تضم كلية التربية في جامعة جرش أعضاء هيئة تدريس في تخصص التربية الخاصة إلى جانب معلم الصف والإدارة التربوية والمناهج (المصدر: https://www.jpu.edu.jo/jpu/school-about.php?id=15).",
+  "about": "جامعة جرش جامعة أردنية خاصة فيها كليات الآداب والأعمال والعلوم والشريعة والحقوق والزراعة والصيدلة والتربية والتمريض والهندسة وتكنولوجيا المعلومات. تضم كلية التربية تخصصات معلم الصف والتربية الخاصة والتربية الرياضية، وماجستير الإدارة التربوية والمناهج والتدريس.",
+  "facts": [
+   "جامعة خاصة، محافظة جرش",
+   "كلية تربية فيها تخصص التربية الخاصة",
+   "ماجستير إدارة تربوية ومناهج وتدريس"
+  ],
+  "url": "https://www.jpu.edu.jo/jpu/school-about.php?id=15",
+  "limited": false,
+  "warn": "الجامعة في جرش لا عمّان كما في الملف. الإيميل info.jpu@jpu.edu.jo منشور في الموقع الرسمي (MX يعمل)، ولا يوجد إيميل موارد بشرية منشور. رابط 'وظائف شاغرة' في الموقع لا يعمل (404).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 11,
+  "fact": "Intelligent Partners في دبي استشارات تعليمية للقبول الجامعي والتدريب الصيفي للطلبة والإرشاد المهني منذ 2007 (المصدر: https://intelligentpartners.com/).",
+  "about": "Intelligent Partners شركة استشارات تعليمية في دبي منذ 2007، تساعد الأسر في القبول الجامعي بالخارج ودراسة الطب والتدريب الصيفي لطلبة الثانوية والاختبارات النفسية والإرشاد المهني.",
+  "facts": [
+   "دبي، منذ 2007",
+   "قبول جامعي ودراسة بالخارج",
+   "تدريب طلبة وإرشاد مهني"
+  ],
+  "url": "https://intelligentpartners.com/",
+  "limited": false,
+  "warn": "الموقع الحالي لا يذكر توظيف معلمين ولا تربية خاصة. الإيميل manager@ منشور في الموقع (MX يعمل).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "الجهة اليوم استشارات قبول جامعي وتدريب طلبة لا وكالة توظيف معلمين، ولا علاقة لها بالتربية الخاصة."
+ },
+ {
+  "id": 16,
+  "fact": "Al-Hussan International Grammar School in Al Khobar opened on 23 August 2015 and serves boys from KG1 to Grade 3 and girls from KG1 to Grade 5 (source: https://international.alhussan.edu.sa/Pages/InnerPageDetails/?pageID=55).",
+  "about": "مدرسة الحصان الدولية Grammar في الخبر افتتحت في 23 أغسطس 2015، وتستقبل البنين من KG1 إلى الصف الثالث والبنات من KG1 إلى الصف الخامس. تتبع مدارس الحصان الدولية (بدأ تعليم الحصان في المنطقة الشرقية عام 1956)، ومنهجها مبني على معايير كامبردج وCommon Core في الإنجليزي والرياضيات والعلوم.",
+  "facts": [
+   "الخبر، افتتحت 2015",
+   "KG1 إلى الصف 3 بنين و5 بنات",
+   "معايير كامبردج وCommon Core",
+   "تتبع مجموعة الحصان (منذ 1956)"
+  ],
+  "url": "https://international.alhussan.edu.sa/Pages/InnerPageDetails/?pageID=55",
+  "limited": false,
+  "warn": "مدرسة شقيقة لمدرستي الحصان في الجبيل والخبر (ahisjbl@ وahisk@ في دفعات سابقة)، وهذه مدرسة وإيميل مختلفان (ahigs@ منشور في صفحة المدرسة، MX يعمل). المدرسة لم تعد تظهر في قائمة فروع الموقع الحالية، فقد تكون دُمجت. رابط بوابة التوظيف jobs.alhussan.edu.sa لا يعمل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 21,
+  "fact": "مدارس الأنجال في جدة تعمل منذ ثلاثة عقود، وتضم المراحل الابتدائية والمتوسطة والثانوية (المصدر: https://www.alanjal.edu.sa/).",
+  "about": "مدارس الأنجال الأهلية في جدة تعمل منذ نحو ثلاثة عقود، وتضم المراحل الابتدائية والمتوسطة والثانوية ببرامج تعليمية ذات أساس دولي وأنشطة أندية طلابية، وتستخدم منصة Blackboard للتعلم.",
+  "facts": [
+   "جدة، منذ ثلاثة عقود",
+   "ابتدائي ومتوسط وثانوي",
+   "برامج ذات أساس دولي، منصة Blackboard"
+  ],
+  "url": "https://www.alanjal.edu.sa/",
+  "limited": false,
+  "warn": "الإيميل في الملف contacts@esbnyc.com ليس للمدرسة (نطاق آخر ظهر خطأً في كود الموقع). استُخدم بدلاً منه info@alanjal.com المنشور في الموقع الرسمي (MX يعمل). صفحة 'jobs' في الموقع نموذج تسجيل طلاب لا وظائف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@alanjal.com",
+  "better_email_src": "https://www.alanjal.edu.sa/",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "Canadian International School Abu Dhabi follows the Alberta Program of Studies from KG to Grade 12 (source: https://cisabudhabi.com).",
+  "about": "المدرسة الكندية الدولية في أبوظبي مدرسة معتمدة من ألبرتا (Tier-1)، وتدرّس منهج ولاية ألبرتا الكندية من الروضة حتى الصف الثاني عشر. صفحة التوظيف تطلب إرسال السيرة إلى hr@ حتى لو لم تكن هناك وظيفة في التخصص.",
+  "facts": [
+   "أبوظبي",
+   "منهج ألبرتا الكندي KG إلى 12",
+   "تقبل السير على hr@ في أي وقت"
+  ],
+  "url": "https://cisabudhabi.com",
+  "limited": false,
+  "warn": "الوظيفة المعلنة الآن: معلم فيزياء فقط. hr@cisabudhabi.com منشور في صفحة التوظيف (MX يعمل). ليست نفس المدرسة الكندية الدولية في عمّان (أُرسل لها 30/11).",
+  "careers_url": "https://cisabudhabi.com/careers/",
+  "vacancy": "",
+  "better_email": "hr@cisabudhabi.com",
+  "better_email_src": "https://cisabudhabi.com/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "The British School Al Khubairat is the Embassy School in the UAE, a not-for-profit British co-educational day school in Abu Dhabi for over 50 years (source: https://careers.britishschool.sch.ae/jobs/).",
+  "about": "المدرسة البريطانية الخبيرات في أبوظبي هي مدرسة السفارة البريطانية في الإمارات، مدرسة بريطانية غير ربحية مختلطة تعمل منذ أكثر من 50 عاماً. التوظيف عبر بوابة وظائف المدرسة.",
+  "facts": [
+   "أبوظبي، أكثر من 50 عاماً",
+   "مدرسة السفارة البريطانية، غير ربحية",
+   "بوابة توظيف خاصة"
+  ],
+  "url": "https://careers.britishschool.sch.ae/jobs/",
+  "limited": false,
+  "warn": "إيميلات الملف (Headmaster@ وOaks@) للمدير والقبول. استُخدم HRAdmin@ المنشور في بوابة التوظيف (MX يعمل). الوظيفة المعلنة الآن مدرب رياضة فقط.",
+  "careers_url": "https://careers.britishschool.sch.ae/jobs/",
+  "vacancy": "",
+  "better_email": "HRAdmin@britishschool.sch.ae",
+  "better_email_src": "https://careers.britishschool.sch.ae/jobs/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 36,
+  "fact": "Every British Orchard Nursery branch has a qualified SENCO within its BONSAI Inclusion Centre (source: https://britishorchardnursery.com/curriculum/senco-center-at-bon).",
+  "about": "حضانة British Orchard شبكة حضانات في الإمارات وعُمان تتبع منهج EYFS، ولها مركز دمج (BONSAI) فيه منسق احتياجات خاصة مؤهل في كل فرع وخطط دعم فردية.",
+  "facts": [
+   "فروع في الإمارات وعُمان",
+   "منهج EYFS",
+   "مركز دمج BONSAI مع SENCO في كل فرع"
+  ],
+  "url": "https://britishorchardnursery.com/curriculum/senco-center-at-bon",
+  "limited": false,
+  "warn": "نفس الإيميل hr@britishorchardnursery.com موجود في الدفتر وطابور المكتب (British Orchard Nursery - Mankhool، تشغيل 2026-12-05_0757).",
+  "careers_url": "https://britishorchardnursery.com/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: نفس الجهة ونفس إيميل الموارد البشرية hr@britishorchardnursery.com في طابور 5/12 (فرع المنخول)."
+ },
+ {
+  "id": 41,
+  "fact": "فرع جامعة التقنية والعلوم التطبيقية في صور يقدم برامج الإعلام وتقنية المعلومات والتقنية الحيوية التطبيقية (المصدر: https://www.utas.edu.om/Branches/Sur/).",
+  "about": "فرع صور لجامعة التقنية والعلوم التطبيقية بدأ عام 1987 كلية لإعداد المعلمين ثم تحول عام 2005-2006 إلى كلية علوم تطبيقية، ويقدم اليوم الإعلام وتقنية المعلومات والتقنية الحيوية فقط، بنحو 1046 طالباً.",
+  "facts": [
+   "صور، عُمان",
+   "إعلام وتقنية معلومات وتقنية حيوية",
+   "لا برنامج تربية حالياً"
+  ],
+  "url": "https://www.utas.edu.om/Branches/Sur/",
+  "limited": false,
+  "warn": "الإيميل على النطاق القديم cas.edu.om.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "فرع تقني بلا قسم تربية حالياً (إعلام وتقنية معلومات وتقنية حيوية)، والإيميل info.sur@ على النطاق القديم cas.edu.om وليس للتوظيف."
+ },
+ {
+  "id": 46,
+  "fact": "Regent International School's inclusion department is the Achievement Centre, formerly the Individual Needs Department (source: https://risdubai.com/about/achievement-centre-inclusion-department/).",
+  "about": "مدرسة ريجنت الدولية في دبي تتبع مجموعة Fortes Education، وتدرّس المنهج البريطاني من الحضانة حتى A Levels، ولها تاريخ يزيد على 35 عاماً. قسم الدمج فيها اسمه Achievement Centre (كان اسمه قسم الاحتياجات الفردية).",
+  "facts": [
+   "دبي، مجموعة Fortes Education",
+   "المنهج البريطاني حتى A Levels",
+   "قسم دمج: Achievement Centre"
+  ],
+  "url": "https://risdubai.com/about/achievement-centre-inclusion-department/",
+  "limited": false,
+  "warn": "إيميلا الملف (j.eakins@ وi.pienaar@) شخصيان من دليل ولا يظهران في الموقع. استُخدم info@forteseducation.com المنشور في بوابة توظيف Fortes (MX يعمل). وظيفة مناسبة في مدرسة شقيقة: Primary Inclusion Teacher في Sunmarke School (Fortes)، آخر موعد 15/12/2026، تشترط بكالوريوس تربية ومؤهل SENCO، والتقديم عبر البوابة فيلزم التقديم عبر الرابط.",
+  "careers_url": "https://careers.forteseducation.com/CurrentOpening.aspx",
+  "vacancy": "Primary Inclusion Teacher, January 2027 start (Sunmarke School, Fortes Education) | https://careers.forteseducation.com/CurrentOpening.aspx | 2026-12-15",
+  "better_email": "info@forteseducation.com",
+  "better_email_src": "https://careers.forteseducation.com/CurrentOpening.aspx",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 51,
+  "fact": "GIIS Dubai offers the CBSE curriculum and the Global Montessori Plus programme for kindergarten (source: https://dubai.globalindianschool.org/).",
+  "about": "مدرسة جلوبال إنديان الدولية في دبي (GIIS) تتبع مجموعة Global Schools Group، وتدرّس منهج CBSE الهندي وبرنامج Global Montessori Plus لرياض الأطفال. بدأت شبكة GIIS عام 2002 ولها مدارس في أكثر من 10 دول.",
+  "facts": [
+   "دبي، مجموعة Global Schools",
+   "منهج CBSE ومونتيسوري للروضة",
+   "شبكة GIIS منذ 2002"
+  ],
+  "url": "https://dubai.globalindianschool.org/",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions4.dxb@ من دليل. استُخدم admission.dxb2@ المنشور في الموقع (للقبول، MX يعمل)، ولا يوجد إيميل موارد بشرية منشور؛ التوظيف عبر بوابة GSG.",
+  "careers_url": "https://careers.globalschools.com/gsg",
+  "vacancy": "",
+  "better_email": "admission.dxb2@globalindianschool.org",
+  "better_email_src": "https://dubai.globalindianschool.org/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

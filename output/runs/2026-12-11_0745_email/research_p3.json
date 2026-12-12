@@ -1,0 +1,186 @@
+[
+ {
+  "id": 19,
+  "fact": "",
+  "about": "مدرسة The Little Leaders في عجمان مدرسة خاصة للطفولة المبكرة تتبع منهج المرحلة التأسيسية البريطاني (EYFS) بحسب الأدلة. موقعها الرسمي لا يعمل، ونطاق إيميلها معروض كنطاق مركون لدى GoDaddy.",
+  "facts": [
+   "عجمان، الحميدية (بحسب الأدلة)",
+   "طفولة مبكرة، منهج EYFS البريطاني (بحسب الأدلة)",
+   "الموقع الرسمي لا يعمل"
+  ],
+  "url": "https://www.edarabia.com/little-leaders-school-ajman-uae/",
+  "limited": true,
+  "warn": "الموقع thelittleleaders.com يعطي خطأ 502، ونطاق الإيميل thelittleleadersschool.com صفحة مركونة لدى GoDaddy، والإيميل admissions@ من دليل Edarabia فقط.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "الموقع الرسمي لا يعمل (502) ونطاق الإيميل مركون لدى GoDaddy، ولا يوجد إيميل رسمي منشور للمدرسة."
+ },
+ {
+  "id": 20,
+  "fact": "",
+  "about": "مدرسة Windsor في دبي مدرسة ابتدائية بريطانية مختلطة (FS1 إلى Year 6) أطلقتها مجموعة Kings' Education عام 2021 قرب مركز دبي المالي العالمي (بحسب Gulf News وEdarabia).",
+  "facts": [
+   "تتبع مجموعة Kings' Education",
+   "ابتدائية بريطانية FS1 إلى Year 6",
+   "افتُتحت 2021 قرب DIFC"
+  ],
+  "url": "https://gulfnews.com/uae/education/dubai-based-kings-education-launches-windsor-school-for-coming-academic-year-1.79881423",
+  "limited": true,
+  "warn": "موقعا windsor-edu.com وkings-edu.com يحجبان الوصول (403) فلم يمكن التحقق من الإيميل windsor@kings-edu.com (مصدره دليل Edarabia). الإيميل careers@kings-edu.com على النطاق نفسه ارتد في 8/12 (Kings School Al Barsha).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "الإيميل windsor@kings-edu.com من دليل ولا يظهر في موقع رسمي يمكن الوصول إليه، وإيميل التوظيف على النطاق نفسه (careers@kings-edu.com) ارتد في 8/12، فخطر الارتداد مرتفع ولا إيميل رسمي بديل."
+ },
+ {
+  "id": 21,
+  "fact": "مدرسة Amity English School في دبي تقدم المنهج البريطاني من FS1 إلى Year 8، وهي جزء من مجموعة Amity التعليمية (المصدر: https://www.amityenglishschooldubai.com/).",
+  "about": "مدرسة Amity English School مدرسة دولية بريطانية المنهج في منطقة القصيص بدبي، تقدم التعليم من FS1 إلى Year 8، وتتبع مجموعة Amity التعليمية التي تذكر أكثر من 200 ألف طالب حول العالم. صفحة التوظيف في موقعها تطلب إرسال السيرة إلى careers-aesd@amitydubai.ae أو رفعها عبر نموذج.",
+  "facts": [
+   "دبي، القصيص",
+   "منهج بريطاني من FS1 إلى Year 8",
+   "تتبع مجموعة Amity التعليمية",
+   "إيميل توظيف منشور في صفحة Careers"
+  ],
+  "url": "https://www.amityenglishschooldubai.com/",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف الرسمي careers-aesd@amitydubai.ae بدل إيميلي القبول في الملف. مدرسة شقيقة مختلفة (Amity School Dubai) في طابور المكتب منذ 10/12 على careers@amitydubai.ae، وهذه مدرسة أخرى بإيميل آخر.",
+  "careers_url": "https://www.amityenglishschooldubai.com/careers",
+  "vacancy": "",
+  "better_email": "careers-aesd@amitydubai.ae",
+  "better_email_src": "https://www.amityenglishschooldubai.com/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 22,
+  "fact": "",
+  "about": "الموقع bsoe.ae أصبح اليوم موقع أكاديمية بيئة للاستدامة (BEEAH Academy of Sustainability) التي تأسست 2010 وتقدم برامج تعليم بيئي وشهادات استدامة عبر الإنترنت وورشاً، وليس مدرسة نظامية.",
+  "facts": [
+   "أكاديمية بيئة للاستدامة، الشارقة",
+   "تأسست 2010",
+   "شهادات استدامة وبرامج بيئية عبر الإنترنت"
+  ],
+  "url": "https://www.bsoe.ae/",
+  "limited": false,
+  "warn": "نطاق bsoe.ae بلا MX، والإيميل bsoe@beeah.ae على نطاق شركة بيئة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "الجهة أكاديمية للتعليم البيئي والاستدامة تابعة لشركة بيئة، لا مدرسة ولا برامج تربية خاصة، فهي غير ذات صلة."
+ },
+ {
+  "id": 23,
+  "fact": "أكاديمية الظفرة الخاصة في العين مدرسة أمريكية المنهج من الروضة إلى الصف الثاني عشر، ولديها قسم دمج يدعم الطلبة ذوي الاحتياجات التعليمية المتنوعة عبر برامج فردية وتدخلات متخصصة (المصدر: https://academy.dhafraschools.com/Inclusion-Department).",
+  "about": "أكاديمية الظفرة الخاصة مدرسة خاصة مختلطة تدرّس بالإنجليزية المنهج الأمريكي من الروضة إلى الصف الثاني عشر في العين، وتذكر أكثر من 1100 طالب. لديها قسم دمج (Inclusion Department) يقدم برامج فردية وتدخلات متخصصة بالتعاون مع الأسر، وصفحة وظائف تطلب إرسال السيرة إلى hr.ac@dhafraschools.com.",
+  "facts": [
+   "العين، منهج أمريكي K-12 بالإنجليزية",
+   "أكثر من 1100 طالب",
+   "قسم دمج ببرامج فردية وتدخلات متخصصة",
+   "التوظيف عبر hr.ac@dhafraschools.com"
+  ],
+  "url": "https://academy.dhafraschools.com/Inclusion-Department",
+  "limited": false,
+  "warn": "استُخدم إيميل الموارد البشرية الرسمي hr.ac@ من صفحة الوظائف بدل info.ac@. الصفحة تقول حالياً لا توجد وظائف، وتشترط مؤهلاً تربوياً معترفاً به (مثل بكالوريوس تربية أو PGCE) لموافقة دائرة التعليم والمعرفة. مدرسة شقيقة (الظفرة الخاصة، أبوظبي) ضمن الجزء 4 من هذه الدفعة بإيميل آخر.",
+  "careers_url": "https://academy.dhafraschools.com/careers",
+  "vacancy": "",
+  "better_email": "hr.ac@dhafraschools.com",
+  "better_email_src": "https://academy.dhafraschools.com/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "أكاديمية Bloom World مدرسة بمنهج البكالوريا الدولية (IB) في البرشاء جنوب بدبي، تبدأ من مركز Early Excellence لعمر 18 شهراً وتنتهي بمركز Nexus للصفين 11 و12 (المصدر: https://www.bloomworldacademy.ae/).",
+  "about": "أكاديمية Bloom World مدرسة دولية بمنهج البكالوريا الدولية (IB) في البرشاء جنوب بدبي، تتبع Bloom Education، وتضم مراحل من عمر 18 شهراً حتى الصف 12. توظّف عبر منصة TES، وفيها الآن وظيفتان في الدعم التعليمي.",
+  "facts": [
+   "دبي، البرشاء جنوب",
+   "منهج IB، من 18 شهراً حتى الصف 12",
+   "تتبع Bloom Education",
+   "وظيفة Learning Support Teacher معلنة حتى 13/12/2026"
+  ],
+  "url": "https://www.bloomworldacademy.ae/",
+  "limited": false,
+  "warn": "أولوية عاجلة: وظيفة Learning Support Teacher - Immediate Start على TES، آخر موعد 13/12/2026، والتقديم عبر البوابة فقط (app.schrole.com) ويطلب خبرة سابقة في الإمارات ورسالة تقديم وجواز وشهادات وعدم محكومية و3 مرجعيات أحدها مدير حالي. توجد أيضاً وظيفة Inclusion Learning Support Assistant بنفس الموعد. الإيميل في الملف فيه خطأ إملائي (bloomwoldacademy.ae بلا MX)، والصحيح admissions@bloomworldacademy.ae منشور في صفحة الاتصال (MX يعمل)، وهو إيميل القبول.",
+  "careers_url": "https://www.bloomworldacademy.ae/careers",
+  "vacancy": "Learning Support Teacher - Immediate Start | https://www.tes.com/jobs/vacancy/learning-support-teacher-immediate-start-al-barsha-south-dubai-2348758 | 13/12/2026",
+  "better_email": "admissions@bloomworldacademy.ae",
+  "better_email_src": "https://www.bloomworldacademy.ae/contact",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "مدارس دبي الخوانيج ليست انتقائية بل دامجة بالكامل، ولديها فريق دعم دمج خاص يقوده مسؤول للدمج (Inclusion Champion) (المصدر: https://www.dubaischools-alkhawaneej.ae/support-services/).",
+  "about": "مدارس دبي الخوانيج من مدارس مشروع \"مدارس دبي\" التي تديرها مجموعة تعليم (Taaleem)، وتقدم المنهج الأمريكي وفق معايير ولاية نيويورك مع تركيز على اللغة العربية والقيم الإسلامية. المدرسة دامجة وغير انتقائية، ولديها فريق دعم دمج ومعلمو دعم ومساعدو دعم تعلم. موقع فرع مردف القديم لا يعمل، وصفحة Taaleem لمدارس دبي مردف تحوّل إلى فرع الخوانيج.",
+  "facts": [
+   "تديرها مجموعة Taaleem، دبي",
+   "منهج أمريكي (NYSED) مع العربية والتربية الإسلامية",
+   "دامجة وغير انتقائية، فريق دعم دمج",
+   "التوظيف عبر بوابة Taaleem"
+  ],
+  "url": "https://www.dubaischools-alkhawaneej.ae/support-services/",
+  "limited": false,
+  "warn": "موقع dubaischools-mirdif.ae لا يعمل (صفحة Plesk)، وصفحة Taaleem لمدارس دبي مردف تحوّل إلى مدارس دبي الخوانيج، والإيميل admissions@dubaischools-alkhawaneej.ae منشور في موقعها (MX يعمل) وهو إيميل القبول. التوظيف المركزي عبر careers.taaleem.ae. مدرسة شقيقة (مدارس دبي البرشاء) في طابور المكتب منذ 9/12 على reception@dubaischools-albarsha.ae.",
+  "careers_url": "https://careers.taaleem.ae/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "",
+  "about": "مدرسة School of Research Science في دبي تأسست 1998 وتقدم المنهجين البريطاني والأمريكي مع العربية والتربية الإسلامية، وتذكر أكثر من 1000 طالب و400 معلم.",
+  "facts": [
+   "دبي، تأسست 1998",
+   "منهجان بريطاني وأمريكي",
+   "صفحة وظائف في موقعها"
+  ],
+  "url": "https://srsdubai.ae/",
+  "limited": false,
+  "warn": "المدرسة نفسها (The School of Research Science) في طابور المكتب منذ 10/12 على infoprimary@srs.ae.",
+  "careers_url": "https://srsdubai.ae/career/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: المدرسة نفسها موجودة في طابور مكتب الإرسال منذ 10/12 (infoprimary@srs.ae)."
+ },
+ {
+  "id": 27,
+  "fact": "",
+  "about": "مدرسة التكنولوجيا التطبيقية الثانوية (ATHS) في العين مدرسة حكومية ثانوية تقنية للبنين تتبع مركز أبوظبي للتعليم والتدريب التقني والمهني (ACTVET)، تأسست 2005 بحسب الأدلة.",
+  "facts": [
+   "العين، ثانوية تقنية للبنين",
+   "تتبع ACTVET (حكومية)",
+   "التوظيف مركزي عبر المعهد/المركز"
+  ],
+  "url": "https://www.iat.ac.ae/schools/",
+  "limited": true,
+  "warn": "موقع iat.ac.ae/schools نسخة أرشيفية لا تعمل (تحويل متكرر)، والإيميل SS.AATBMEC@aths.ac.ae رمز قسم داخلي من دليل Edarabia ولا يظهر في موقع رسمي. إعلانات التوظيف القديمة كانت عبر التسجيل في بوابة المعهد فقط.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "الموقع الرسمي لا يعمل، والإيميل رمز قسم داخلي من دليل لا يظهر في مصدر رسمي، والتوظيف في هذه المدارس الحكومية مركزي عبر بوابة ACTVET لا بالإيميل."
+ }
+]

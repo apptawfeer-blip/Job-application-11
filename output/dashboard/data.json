@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 13:59",
+ "generated": "2026-12-12 15:00",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 2,
-  "email_sent": 16,
+  "email_sent": 17,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 163,
+  "email_sent": 164,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 173,
+  "drafted": 172,
   "queued": 10,
-  "sent": 460,
+  "sent": 461,
   "replied": 17,
   "bounced": 30
  },
@@ -36,9 +36,9 @@
    "whatsapp_ready": 377
   },
   "Qatar": {
-   "remaining": 639,
-   "email_ready": 234,
-   "whatsapp_ready": 223
+   "remaining": 649,
+   "email_ready": 254,
+   "whatsapp_ready": 227
   },
   "Saudi": {
    "remaining": 4259,
@@ -46,9 +46,9 @@
    "whatsapp_ready": 452
   },
   "UAE": {
-   "remaining": 3044,
-   "email_ready": 1204,
-   "whatsapp_ready": 784
+   "remaining": 3028,
+   "email_ready": 1188,
+   "whatsapp_ready": 773
   },
   "Kuwait": {
    "remaining": 1555,
@@ -193,13 +193,13 @@
   {
    "date": "2026-12-12",
    "email_prepared": 2,
-   "email_sent": 16,
+   "email_sent": 17,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 173,
+  "drafts_waiting_send": 172,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -547,7 +547,7 @@
  },
  "alerts": [
   "نسبة الارتداد 8% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "173 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.8 يوم إرسال بالحصة الحالية)"
+  "172 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.7 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -905,28 +905,10 @@
    "need": "إعادة محاولة بإيميل رسمي بديل إن وُجد (محاولة واحدة)"
   },
   {
-   "row": 72,
-   "kind": "موافقة",
-   "op": "إرسال RGS Guildford Dubai (admissions@rgsgd.com، 2026-12-07-0752-email-71)",
-   "need": "هل نرسل لفرع دبي رغم الإرسال لفرع قطر؟"
-  },
-  {
-   "row": 73,
-   "kind": "موافقة",
-   "op": "التجهيز الصباحي 11/12: اختيار جهات جديدة",
-   "need": "موافقة على 'تقديم بحث قطر' (وبقية الدول) لإضافة جهات جديدة"
-  },
-  {
    "row": 74,
    "kind": "خطأ",
    "op": "ارتداد إيميل: Academia Management Solutions International - AMSI (academic@amsi.ae)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
-  },
-  {
-   "row": 75,
-   "kind": "موافقة",
-   "op": "إرسال 2026-12-07-0745-email-24 (ISC Choueifat DIP دبي، iscdip@iscdip.sabis.net)",
-   "need": "هل أرسل لفرع دبي أم أستبعدها؟"
   },
   {
    "row": 76,
@@ -935,10 +917,10 @@
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
   },
   {
-   "row": 77,
-   "kind": "موافقة",
-   "op": "إرسال Capital School (دبي، admissions@capitalschooluae.com) – doc 2026-12-08-1849-email-33",
-   "need": "هل نرسل لمدرسة Capital School دبي؟"
+   "row": 78,
+   "kind": "خطأ",
+   "op": "تقديم بحث قطر 12/12 – مصادر متعذرة",
+   "need": "إن أمكن: أرسل قائمة المراكز المرخصة من myschools.edu.gov.qa أو اسمح بالنطاق autismparentsqa.com"
   }
  ]
 }

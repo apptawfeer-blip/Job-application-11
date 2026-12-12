@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 15:00",
+ "generated": "2026-12-12 15:11",
  "quota": {
   "email": {
    "allowed": 30,
@@ -41,13 +41,13 @@
    "whatsapp_ready": 227
   },
   "Saudi": {
-   "remaining": 4259,
-   "email_ready": 254,
-   "whatsapp_ready": 452
+   "remaining": 4258,
+   "email_ready": 253,
+   "whatsapp_ready": 451
   },
   "UAE": {
-   "remaining": 3028,
-   "email_ready": 1188,
+   "remaining": 3027,
+   "email_ready": 1187,
    "whatsapp_ready": 773
   },
   "Kuwait": {

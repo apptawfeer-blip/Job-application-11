@@ -12296,5 +12296,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-12"
+ },
+ {
+  "date": "2026-12-12",
+  "run": "2026-12-07-retry-raffles",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 193,
+  "name": "Raffles International School, South Campus",
+  "email": "careers@innoventureseducation.com",
+  "phone": "",
+  "subject": "Application | Inclusion (SEND) Teacher, Raffles | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-12"
  }
 ]

@@ -1,0 +1,9 @@
+[
+ {"id": 16, "_action": "drop", "reason": "Same employer as id 15 (M.E.S Indian School, Abu Hamour branch; shared career form mesqatar.org/career-form)."},
+ {"id": 4, "field": "to", "old": "info@qf.org.qa", "new": "renadacademy@qf.org.qa"},
+ {"id": 20, "field": "to", "old": "info@ds-doha.de", "new": "application@ds-doha.de"},
+ {"id": 24, "field": "to", "old": "info@dohabritishschool.com", "new": "recruitment@dohabritishschool.com"},
+ {"id": 20, "field": "paras", "index": 1, "old": "Your primary school sets out its approach to inclusion on its Fördern und fordern page.", "new": "Your school describes itself as on the way to inclusion, with a support network called the Fördernetz."},
+ {"id": 20, "field": "body_ar", "old": "تعرض مرحلتكم الابتدائية نهجها في الدمج في صفحة Fördern und fordern.", "new": "تصف مدرستكم نفسها بأنها على طريق الدمج، ولديها شبكة دعم تسمى Fördernetz."},
+ {"id": 21, "field": "paras", "index": 0, "old": "Dear The Scholars International School Hiring Team,", "new": "Dear Scholars International School Hiring Team,"}
+]

@@ -12705,7 +12705,7 @@
   "date": "2026-12-13",
   "run": "2026-12-13_2112_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 641,
   "name": "Al Noor Center for the Blind – مركز النور للمكفوفين",
@@ -12716,7 +12716,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-14"
  },
  {
   "date": "2026-12-13",

@@ -34,7 +34,8 @@ DASH = os.path.join(ROOT, "output", "dashboard")
 TZ = ZoneInfo(POLICY.get("timezone", "Asia/Amman"))
 COUNTRIES = list(targets_tool.COUNTRY_AR)
 TYPE_ORDER = {"مركز تربية خاصة": 0, "جمعية": 1, "منظمة": 1, "مدرسة": 2, "جامعة": 3, "جهة حكومية": 4}
-PLACEHOLDER = re.compile(r"^(info|test|example|admin)?@|^[a-z]{1,4}@(gmail|hotmail|yahoo)\.", re.I)
+# fixed 13/12: info@/admin@ on an official domain are real inboxes (the old pattern skipped ~1450 uncontacted targets)
+PLACEHOLDER = re.compile(r"^(test|example)?@|@(example|test)\.|^[a-z]{1,4}@(gmail|hotmail|yahoo)\.", re.I)
 
 
 INTL = re.compile(r"international|british|american|\bIB\b|cambridge|canadian|french|german|indian|pakistani|filipino|"

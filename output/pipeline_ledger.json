@@ -9315,7 +9315,7 @@
   "date": "2026-12-07",
   "run": "2026-12-07_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 195,
   "name": "Arab Open University, Saudi Arabia",
@@ -9326,7 +9326,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "جامعة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-13"
  },
  {
   "date": "2026-12-07",
@@ -12591,7 +12592,7 @@
   "date": "2026-12-13",
   "run": "2026-12-09-0745-email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "UAE",
   "row": 241,
   "name": "New World Private School",

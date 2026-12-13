@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-13 18:02",
+ "generated": "2026-12-13 18:59",
  "quota": {
   "email": {
    "allowed": 30,
    "week": 3,
-   "used": 2
+   "used": 1
   },
   "whatsapp": {
    "allowed": 20,
@@ -14,20 +14,20 @@
  },
  "today": {
   "email_drafted": 2,
-  "email_sent": 21,
+  "email_sent": 22,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 21,
+  "email_sent": 22,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 156,
+  "drafted": 155,
   "queued": 10,
   "sent": 491,
   "replied": 17,
-  "bounced": 31
+  "bounced": 32
  },
  "remaining": {
   "Jordan": {
@@ -200,13 +200,13 @@
   {
    "date": "2026-12-13",
    "email_prepared": 2,
-   "email_sent": 21,
+   "email_sent": 22,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 156,
+  "drafts_waiting_send": 155,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -553,8 +553,8 @@
   ]
  },
  "alerts": [
-  "نسبة الارتداد 6% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "156 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.2 يوم إرسال بالحصة الحالية)"
+  "نسبة الارتداد 8% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
+  "155 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.2 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -894,12 +894,6 @@
    "need": "قرار المستخدم: إرسال لفرع Emirates Hills أم حذفه"
   },
   {
-   "row": 69,
-   "kind": "موافقة",
-   "op": "إرسال Arab Open University – السعودية (info@arabou.edu.sa، 2026-12-07-0745-email-21)",
-   "need": "قرار المستخدم: إرسال لفرع السعودية أم حذفه"
-  },
-  {
    "row": 70,
    "kind": "خطأ",
    "op": "ارتداد إيميل: University of Tabuk (dart@ut.edu.sa)",
@@ -940,6 +934,12 @@
    "kind": "موافقة",
    "op": "تجهيز صباح 13/12 (تقديم ايميل 40)",
    "need": "اختيار: بحث جهات جديد (السعودية/الكويت/الإمارات/قطر) أو استخدام المراكز ذات الإيميل المجاني (gmail) في الأردن والسعودية"
+  },
+  {
+   "row": 81,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: New World Private School (info@nwps.ae)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
   }
  ]
 }

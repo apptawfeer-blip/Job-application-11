@@ -12669,7 +12669,7 @@
   "date": "2026-12-13",
   "run": "2026-12-13_2112_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 139,
   "name": "Renad Academy",
@@ -12680,7 +12680,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-14"
  },
  {
   "date": "2026-12-13",

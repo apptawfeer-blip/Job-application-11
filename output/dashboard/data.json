@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 18:59",
+ "generated": "2026-12-13 20:03",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 2,
-  "email_sent": 22,
+  "email_sent": 24,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 22,
+  "email_sent": 24,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 155,
+  "drafted": 153,
   "queued": 10,
-  "sent": 491,
+  "sent": 493,
   "replied": 17,
   "bounced": 32
  },
@@ -41,18 +41,18 @@
    "whatsapp_ready": 225
   },
   "Saudi": {
-   "remaining": 4257,
-   "email_ready": 252,
+   "remaining": 4265,
+   "email_ready": 260,
    "whatsapp_ready": 451
   },
   "UAE": {
-   "remaining": 3022,
-   "email_ready": 1185,
-   "whatsapp_ready": 772
+   "remaining": 3013,
+   "email_ready": 1176,
+   "whatsapp_ready": 762
   },
   "Kuwait": {
-   "remaining": 1555,
-   "email_ready": 67,
+   "remaining": 1556,
+   "email_ready": 68,
    "whatsapp_ready": 51
   },
   "Oman": {
@@ -200,13 +200,13 @@
   {
    "date": "2026-12-13",
    "email_prepared": 2,
-   "email_sent": 22,
+   "email_sent": 24,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 155,
+  "drafts_waiting_send": 153,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -554,7 +554,7 @@
  },
  "alerts": [
   "نسبة الارتداد 8% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "155 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.2 يوم إرسال بالحصة الحالية)"
+  "153 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.1 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -928,12 +928,6 @@
    "kind": "خطأ",
    "op": "ارتداد إيميل: Al Zuhour Private School (reception@alzuhourschool.com)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
-  },
-  {
-   "row": 80,
-   "kind": "موافقة",
-   "op": "تجهيز صباح 13/12 (تقديم ايميل 40)",
-   "need": "اختيار: بحث جهات جديد (السعودية/الكويت/الإمارات/قطر) أو استخدام المراكز ذات الإيميل المجاني (gmail) في الأردن والسعودية"
   },
   {
    "row": 81,

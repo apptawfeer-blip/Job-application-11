@@ -9533,7 +9533,7 @@
   "date": "2026-12-07",
   "run": "2026-12-07_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 118,
   "name": "The International School of Choueifat - DIP",
@@ -9544,7 +9544,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-13"
  },
  {
   "date": "2026-12-07",
@@ -9765,7 +9766,7 @@
   "date": "2026-12-07",
   "run": "2026-12-07_0752_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 26,
   "name": "The Royal Grammar School Guildford Dubai",
@@ -9776,7 +9777,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-13"
  },
  {
   "date": "2026-12-07",

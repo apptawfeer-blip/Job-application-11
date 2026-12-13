@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 06:59",
+ "generated": "2026-12-13 07:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 1,
-  "email_sent": 9,
+  "email_sent": 10,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 9,
+  "email_sent": 10,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 167,
+  "drafted": 166,
   "queued": 10,
-  "sent": 479,
+  "sent": 480,
   "replied": 17,
   "bounced": 31
  },
@@ -200,13 +200,13 @@
   {
    "date": "2026-12-13",
    "email_prepared": 1,
-   "email_sent": 9,
+   "email_sent": 10,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 167,
+  "drafts_waiting_send": 166,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -554,7 +554,7 @@
  },
  "alerts": [
   "نسبة الارتداد 10% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "167 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.6 يوم إرسال بالحصة الحالية)"
+  "166 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.5 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -934,6 +934,12 @@
    "kind": "خطأ",
    "op": "ارتداد إيميل: Al Zuhour Private School (reception@alzuhourschool.com)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 80,
+   "kind": "موافقة",
+   "op": "تجهيز صباح 13/12 (تقديم ايميل 40)",
+   "need": "اختيار: بحث جهات جديد (السعودية/الكويت/الإمارات/قطر) أو استخدام المراكز ذات الإيميل المجاني (gmail) في الأردن والسعودية"
   }
  ]
 }

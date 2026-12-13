@@ -20,6 +20,8 @@
   "cv_url": "/_blob/b0783bd3efacba2f16e3141aa542680a",
   "draft_id": "",
   "edited": false,
+  "error": "bounce: Message blocked by recipient server (reception@alzuhourschool.com)",
+  "gmail_id": "1a26d8dd3d930494",
   "lang": "EN",
   "n": 349,
   "name": "Al Zuhour Private School",
@@ -39,6 +41,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الإيميل الأول alzuhour@ لا يظهر في الموقع؛ استُخدم reception@alzuhourschool.com المنشور في الموقع الرسمي (MX يعمل). للمدرسة صفحة وظائف بنموذج تقديم ورابط لموقع وظائف.",
-  "website": "http://alzuhourschool.com/",
-  "gmail_id": "1a26d8dd3d930494"
+  "website": "http://alzuhourschool.com/"
 }

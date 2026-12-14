@@ -1,0 +1,76 @@
+[
+ {
+  "id": 123,
+  "field": "lang",
+  "new_value": "AR",
+  "reason": "safeeredu.com is <html dir=rtl lang=ar>, Arabic-first, with academic/values/Quran pillars. It is a local, Arabic-medium kindergarten despite 'International' in its name, so under the user's policy it gets Arabic. cv stays NoPhD (send name Amer_AlSaaideh_CV_Arabic.pdf from the _S version)."
+ },
+ {
+  "id": 123,
+  "field": "subject",
+  "new_value": "طلب توظيف | معلم تربية خاصة | عامر السعايدة",
+  "reason": "Arabic subject format for the language switch."
+ },
+ {
+  "id": 123,
+  "field": "paras",
+  "new_value": [
+   "السادة إدارة روضة سفير الدولية المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. تعلّم روضتكم في الوكرة الأطفال القراءة والكتابة باللغتين العربية والإنجليزية."
+  ],
+  "reason": "Full Arabic rewrite. The fact is unchanged and verified on safeeredu.com ('قادرون على القراءة والكتابة بطلاقة في اللغتين العربية والإنجليزية')."
+ },
+ {
+  "id": 123,
+  "field": "items",
+  "new_value": [
+   "حسّنت طرق التدريس في غرفة المصادر، فانخفضت نسبة التحاق الطلبة بها 10% بين 2018 و2022.",
+   "أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب."
+  ],
+  "reason": "Arabic version of the same two CV achievements."
+ },
+ {
+  "id": 123,
+  "field": "after",
+  "new_value": [
+   "أتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلم أو معلم ظل. سيرتي الذاتية مرفقة."
+  ],
+  "reason": "Arabic closing line."
+ },
+ {
+  "id": 123,
+  "field": "subject_ar",
+  "new_value": "",
+  "reason": "Not needed for an AR text."
+ },
+ {
+  "id": 123,
+  "field": "body_ar",
+  "new_value": "",
+  "reason": "Not needed for an AR text."
+ },
+ {
+  "id": 141,
+  "field": "email",
+  "new_value": "careers@sensationstation.ae",
+  "reason": "The selection email holds two addresses. careers@ is the address the official careers page asks for ('Send your CV to careers@sensationstation.ae'). MX is Zoho. desk-export does not read better_email."
+ },
+ {
+  "id": 142,
+  "field": "email",
+  "new_value": "info@sensescenter.ae",
+  "reason": "The selection domain sensescentre.org is NXDOMAIN and would bounce. INFO@SENSESCENTER.AE is published on the official contact page. MX is Outlook."
+ },
+ {
+  "id": 146,
+  "field": "email",
+  "new_value": "info@ais.edu.kw",
+  "reason": "The school moved to ais.edu.kw, and info@ais.edu.kw is in the official site footer (MX OK). The old ais-kuwait.org address still has MX but is no longer published."
+ },
+ {
+  "id": 155,
+  "field": "email",
+  "new_value": "vacancy@arkis.edu.bh",
+  "reason": "The old kanooschool.edu.bh site is dead. vacancy@arkis.edu.bh appeared on ARKIS's own job postings (search index: arkis.edu.bh/?p=29613). Those pages are now removed, and no live arkis.edu.bh page publishes any email; the contact page has a form only. MX is Google. It is the best official address available, but the user must also apply on career.arkis.edu.bh."
+ }
+]

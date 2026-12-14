@@ -11009,7 +11009,7 @@
   "date": "2026-12-09",
   "run": "2026-12-09_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1013,
   "name": "Royal Dubai School",
@@ -11020,7 +11020,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-15"
  },
  {
   "date": "2026-12-09",

@@ -12741,7 +12741,7 @@
   "date": "2026-12-13",
   "run": "2026-12-13_2112_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 926,
   "name": "Qatar Society for Rehabilitation of Special Needs (QSRN)",
@@ -12752,7 +12752,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "جمعية",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-14"
  },
  {
   "date": "2026-12-13",

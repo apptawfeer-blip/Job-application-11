@@ -557,7 +557,9 @@ def sync_desk(a):
     """a.dir: folder from ArtifactData list(out_dir) of collection 'queue' (…/queue/<doc>.json). Marks sent rows."""
     L = load_ledger(); n = 0
     for f in glob.glob(os.path.join(a.dir, "**", "*.json"), recursive=True):
-        d = json.load(open(f, encoding="utf-8")); d = d.get("data", d)
+        d = json.load(open(f, encoding="utf-8"))
+        if not isinstance(d, dict): continue
+        d = d.get("data", d)
         if not isinstance(d, dict) or "country" not in d: continue
         to = str(d.get("to") or "").strip().lower()
         # a follow-up to a reply (e.g. HR address) shares country/row with the first message: match by recipient too, and

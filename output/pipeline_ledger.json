@@ -10830,7 +10830,7 @@
   "date": "2026-12-09",
   "run": "2026-12-09_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "bounced",
   "country": "UAE",
   "row": 266,
   "name": "Renaissance School",

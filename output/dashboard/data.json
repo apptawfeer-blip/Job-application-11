@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 16:00",
+ "generated": "2026-12-14 16:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -23,11 +23,11 @@
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 182,
+  "drafted": 181,
   "queued": 10,
   "sent": 515,
   "replied": 17,
-  "bounced": 32
+  "bounced": 33
  },
  "remaining": {
   "Jordan": {
@@ -41,9 +41,9 @@
    "whatsapp_ready": 198
   },
   "Saudi": {
-   "remaining": 4264,
-   "email_ready": 259,
-   "whatsapp_ready": 450
+   "remaining": 4263,
+   "email_ready": 258,
+   "whatsapp_ready": 449
   },
   "UAE": {
    "remaining": 3010,
@@ -213,7 +213,7 @@
   }
  ],
  "pending": {
-  "drafts_waiting_send": 182,
+  "drafts_waiting_send": 181,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -560,8 +560,8 @@
   ]
  },
  "alerts": [
-  "نسبة الارتداد 6% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
-  "182 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.1 يوم إرسال بالحصة الحالية)"
+  "نسبة الارتداد 8% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
+  "181 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.0 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -940,6 +940,12 @@
    "row": 81,
    "kind": "خطأ",
    "op": "ارتداد إيميل: New World Private School (info@nwps.ae)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 82,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Renaissance School (admissions@renaissanceschool.ae)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
   }
  ]

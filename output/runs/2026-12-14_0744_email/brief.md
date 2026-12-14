@@ -43,3 +43,7 @@ Every text: starts with greeting then "أنا عامر عبد الجليل"/"I a
 - 22 We Love Reading is a reading-promotion NGO: keep only if it has education/inclusion programmes where a special education specialist/trainer fits; else drop.
 - 32 Khalifa Special Needs School and 39 Basma, 40 Kayan are schools/centres for special needs: lang AR, cv NoPhD for schools. Basma/Kayan: if site shows they are centres not schools, cv may be Full, but keep NoPhD to be safe.
 - Some log_tool name-similarity warnings are false positives (different organisation, different email): ids 1, 16, 35, 39, 40. Do NOT drop for these; only drop on a real email match or same organisation.
+
+## Part 3 (sel_p3.json, 15 targets, ids 121–155)
+- Mixed: Qatar international kindergartens (EN, NoPhD; role: special education / learning support / shadow teacher), Jordan/Kuwait/Oman/Bahrain international schools (EN, NoPhD), and 3 centres: 137 Eshrakat (Saudi, AR, Full; email domain hrakat.tv looks wrong: find the centre's own official email or drop), 141 Sensation Station and 142 Senses Centre (UAE). For the UAE centres: if the centre is English-medium/international (website only in English, international staff), use EN; else AR. cv Full for centres.
+- 141 has two emails: prefer careers@sensationstation.ae if it is on the official site.

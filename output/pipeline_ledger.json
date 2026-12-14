@@ -10847,7 +10847,7 @@
   "date": "2026-12-09",
   "run": "2026-12-09_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 267,
   "name": "Safa Community School",
@@ -10858,13 +10858,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-14"
  },
  {
   "date": "2026-12-09",
   "run": "2026-12-09_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 272,
   "name": "St Mary's School Fujairah",
@@ -10875,7 +10876,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-14"
  },
  {
   "date": "2026-12-09",

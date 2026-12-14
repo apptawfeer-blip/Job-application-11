@@ -20,6 +20,8 @@
   "cv_url": "/_blob/b0783bd3efacba2f16e3141aa542680a",
   "draft_id": "",
   "edited": false,
+  "error": "bounce: 550 5.2.1 address not found (admissions@renaissanceschool.ae)",
+  "gmail_id": "1a274d9c9eba650f",
   "lang": "EN",
   "n": 363,
   "name": "Renaissance School",
@@ -39,7 +41,5 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الموقع الرسمي renaissanceschool.ae تحت الصيانة الآن، والمعلومات من دليل إدارابيا. الإيميل admissions@ للقبول ومصدره الدليل (MX يعمل، Google). لم أجد إيميل توظيف.",
-  "website": "http://www.renaissanceschool.ae/",
-  "gmail_id": "1a274d9c9eba650f",
-  "error": "bounce: 550 5.2.1 address not found (admissions@renaissanceschool.ae)"
+  "website": "http://www.renaissanceschool.ae/"
 }

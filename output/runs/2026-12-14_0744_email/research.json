@@ -198,8 +198,8 @@
   "better_email": "info@aialusail.qa",
   "better_email_src": "https://lusail.aia.qa/",
   "kind": "school_intl",
-  "drop": false,
-  "drop_reason": ""
+  "drop": true,
+  "drop_reason": "نفس جهة التوظيف AIA الدوحة (أُرسل 14/12 إلى info@aia.qa)"
  },
  {
   "id": 14,
@@ -382,8 +382,8 @@
   "better_email": "",
   "better_email_src": "",
   "kind": "center",
-  "drop": false,
-  "drop_reason": ""
+  "drop": true,
+  "drop_reason": "مكرر: مركز سكاد أُرسل له 28/11 على admissions@scadd.jo"
  },
  {
   "id": 24,

@@ -11348,7 +11348,7 @@
   "date": "2026-12-10",
   "run": "2026-12-10_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1312,
   "name": "Dovecote Nursery",
@@ -11359,7 +11359,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-15"
  },
  {
   "date": "2026-12-10",
@@ -13602,6 +13603,24 @@
   "email": "info@eps.ae",
   "phone": "",
   "subject": "Application | SEN Teacher, Elite Private School | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-15"
+ },
+ {
+  "date": "2026-12-15",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 1315,
+  "name": "Dubai Carmel School - UAE",
+  "email": "info@dubaicarmelschool.com",
+  "phone": "",
+  "subject": "Application | SEN Teacher, Dubai Carmel School | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

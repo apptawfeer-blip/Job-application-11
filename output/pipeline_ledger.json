@@ -11135,7 +11135,7 @@
   "date": "2026-12-09",
   "run": "2026-12-09_0803_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1144,
   "name": "The Sheffield Private School",
@@ -11146,7 +11146,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-15"
  },
  {
   "date": "2026-12-09",
@@ -13512,5 +13513,41 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-15",
+  "run": "retry-2026-12-09",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": 832,
+  "name": "Al-Balqa Applied University",
+  "email": "info@bau.edu.jo",
+  "phone": "",
+  "subject": "طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "جامعة",
+  "send_day": 0,
+  "sent_date": "2026-12-15"
+ },
+ {
+  "date": "2026-12-15",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 1150,
+  "name": "Al Ittihad Private School Jumeira",
+  "email": "info@ipsjumeira.com",
+  "phone": "",
+  "subject": "طلب توظيف | معلم تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-15"
  }
 ]

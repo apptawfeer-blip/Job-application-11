@@ -12953,7 +12953,7 @@
   "date": "2026-12-13",
   "run": "2026-12-13_2112_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Qatar",
   "row": 53,
   "name": "Bright Future International School",
@@ -12965,7 +12965,9 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-12-14"
+  "sent_date": "2026-12-14",
+  "reply_date": "2026-12-15",
+  "reply_subject": "Re: Application | Learning Support Teacher, BFIS | Amer AlSaaideh"
  },
  {
   "date": "2026-12-14",

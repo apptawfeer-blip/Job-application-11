@@ -11259,7 +11259,7 @@
   "date": "2026-12-10",
   "run": "2026-12-10_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1208,
   "name": "Repton School Abu Dhabi - UAE",
@@ -11270,7 +11270,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-15"
  },
  {
   "date": "2026-12-10",
@@ -13562,6 +13563,24 @@
   "email": "info@nurserylittlelambs.com",
   "phone": "",
   "subject": "Application | SEN Support Teacher, Little Lambs Nursery | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-15"
+ },
+ {
+  "date": "2026-12-15",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 1205,
+  "name": "Primus Private School",
+  "email": "info@primusschool.sch.ae",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, Primus | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

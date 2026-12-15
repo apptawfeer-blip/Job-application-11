@@ -11277,7 +11277,7 @@
   "date": "2026-12-10",
   "run": "2026-12-10_0746_email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "UAE",
   "row": 1223,
   "name": "Abu Obaida Ibn Al Jarrah Private School",

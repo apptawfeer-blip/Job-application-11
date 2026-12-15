@@ -11277,7 +11277,7 @@
   "date": "2026-12-10",
   "run": "2026-12-10_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1223,
   "name": "Abu Obaida Ibn Al Jarrah Private School",
@@ -11288,13 +11288,14 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-15"
  },
  {
   "date": "2026-12-10",
   "run": "2026-12-10_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1228,
   "name": "New Academy School",
@@ -11305,7 +11306,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-15"
  },
  {
   "date": "2026-12-10",

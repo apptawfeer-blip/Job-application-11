@@ -13629,5 +13629,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-15"
+ },
+ {
+  "date": "2026-12-16",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 1357,
+  "name": "Mosaic Nursery",
+  "email": "operations@mosaicnursery.com",
+  "phone": "",
+  "subject": "Application | SEN Support Teacher, Mosaic Nursery | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-16"
  }
 ]

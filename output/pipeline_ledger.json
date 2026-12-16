@@ -14314,5 +14314,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-16"
+ },
+ {
+  "date": "2026-12-16",
+  "run": "2026-12-16-alt",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 7,
+  "name": "GEMS Founders School Al Mizhar",
+  "email": "m.mutuc_gfm@gemsedu.com",
+  "phone": "",
+  "subject": "Application | Inclusion Teacher, GEMS Founders Al Mizhar | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-16"
  }
 ]

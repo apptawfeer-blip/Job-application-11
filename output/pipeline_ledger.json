@@ -14258,5 +14258,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-16"
+ },
+ {
+  "date": "2026-12-16",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 147,
+  "name": "ICS Al Danah",
+  "email": "aldanah@icschools.ae",
+  "phone": "",
+  "subject": "Application | SEN Teacher, ICS Al Danah | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-16"
  }
 ]

@@ -14332,5 +14332,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-16"
+ },
+ {
+  "date": "2026-12-16",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 213,
+  "name": "Al Nahda National School, Girls",
+  "email": "generaladmin@nahdaschools.com",
+  "phone": "",
+  "subject": "طلب توظيف | معلم تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-16"
  }
 ]

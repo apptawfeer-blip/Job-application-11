@@ -14276,5 +14276,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-16"
+ },
+ {
+  "date": "2026-12-16",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 198,
+  "name": "Abu Dhabi Grammar School (Canada)",
+  "email": "principal@agsgrmmr.sch.ae",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, AGS | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-16"
  }
 ]

@@ -1,0 +1,41 @@
+[
+ {
+  "id": 3,
+  "field": "email",
+  "new_value": "careers@slsqatar.info",
+  "reason": "desk-export takes the first selection email and does not read better_email. Source: https://www.slsqatar.info/careers/ (CVs for future vacancies; selection had admin@)"
+ },
+ {
+  "id": 19,
+  "field": "email",
+  "new_value": "hr@iaa.edu.jo",
+  "reason": "desk-export takes the first selection email and does not read better_email. Source: https://www.iaa.edu.jo/contactus (HR address; selection had info@, MX Outlook OK)"
+ },
+ {
+  "id": 24,
+  "field": "email",
+  "new_value": "Info@schs.sharjah.ae",
+  "reason": "desk-export takes the first selection email and does not read better_email. Source: https://www.schs.ae/ar footer; selection Info@schs.ae has no MX and would bounce (schs.sharjah.ae MX smtp.shj.ae OK)"
+ },
+ {
+  "id": 33,
+  "field": "email",
+  "new_value": "recruitment@hawarschool.com",
+  "reason": "desk-export takes the first selection email and does not read better_email. Source: https://hawarschool.com/employment/ asks for CV + photo + cover letter at this address (MX Google OK)"
+ },
+ {
+  "id": 2,
+  "field": "items",
+  "new_value": [
+   "Managed formal and informal assessments of each student's strengths and needs, and built the Individualized Education Plan (IEP) and instructional plan for each student.",
+   "Delivered training in shadow teacher preparation and behavior modification for children with disabilities at Al-Mubtakiroun for Counseling and Rehabilitation."
+  ],
+  "reason": "First bullet started with 'Built', which is not one of the allowed verbs (Achieved/Led/Improved/Managed/Delivered). Reworded to 'Managed ... and built ...', faithful to the two CV bullets (formal/informal assessments; IEP and instructional plan for each student)."
+ },
+ {
+  "id": 2,
+  "field": "body_ar",
+  "new_value": "فريق التوظيف في أكاديمية لويدنس المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. افتُتحت أكاديمية لويدنس في العزيزية في سبتمبر 2011، وتقدم تعليماً ابتدائياً بريطانياً.\n- أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب، وبنيت الخطة التربوية الفردية (IEP) والخطة التعليمية لكل طالب.\n- قدّمت تدريباً في إعداد معلمي الظل وتعديل السلوك للأطفال ذوي الإعاقة في المبتكرون للإرشاد وإعادة التأهيل.\nأتقدم لوظيفة معلم دعم تعلم أو معلم تربية خاصة أو معلم ظل. سيرتي الذاتية مرفقة.",
+  "reason": "Keeps the Arabic translation in line with the corrected bullet (starts with أدرت)."
+ }
+]

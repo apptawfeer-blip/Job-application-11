@@ -14165,5 +14165,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-16",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 8,
+  "name": "GEMS New Millennium School - Dubai Hills",
+  "email": "pre_nms@gemsedu.com",
+  "phone": "",
+  "subject": "Application | SEN Teacher, GEMS NMS Dubai Hills | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-16"
  }
 ]

@@ -13799,7 +13799,7 @@
   "date": "2026-12-16",
   "run": "2026-12-16_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 967,
   "name": "Widad Center",
@@ -13810,7 +13810,8 @@
   "lang": "EN",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-16"
  },
  {
   "date": "2026-12-16",

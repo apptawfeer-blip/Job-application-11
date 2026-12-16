@@ -14201,5 +14201,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-16"
+ },
+ {
+  "date": "2026-12-16",
+  "run": "2026-12-10-0746-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 24,
+  "name": "Brighton College Dubai",
+  "email": "careers@brightoncollegedubai.ae",
+  "phone": "",
+  "subject": "Application | Specialist Inclusion Teacher, Brighton College Dubai | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-16"
  }
 ]

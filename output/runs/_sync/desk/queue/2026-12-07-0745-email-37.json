@@ -40,5 +40,6 @@
   "vacancy": "",
   "view_url": "",
   "warn": "خانة الإيميل في الدليل مشوهة (academic@amsi.aePartnerships)؛ استُخدم academic@amsi.ae (الحلول الأكاديمية) المنشور في صفحة Corporate Contacts الرسمية (MX يعمل). لا إيميل توظيف منشور؛ بوابة careers.amsi.ae تعمل بجافاسكربت ولم يُتحقق من وظائفها.",
+  "web_note": "بوابة careers.amsi.ae بدها تسجيل دخول، للابتوب",
   "website": "http://amsi.ae/"
 }

@@ -13519,7 +13519,7 @@
   "date": "2026-12-14",
   "run": "2026-12-14_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 20,
   "name": "Abdul Rahman Kanoo International School (ARKIS)",
@@ -13530,7 +13530,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-16"
  },
  {
   "date": "2026-12-15",

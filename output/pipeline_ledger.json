@@ -11768,7 +11768,7 @@
   "date": "2026-12-10",
   "run": "2026-12-10_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 140,
   "name": "St. Mary’s Catholic High School Muhaisnah",
@@ -11779,7 +11779,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-16"
  },
  {
   "date": "2026-12-10",

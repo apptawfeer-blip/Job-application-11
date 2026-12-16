@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16 15:59",
+ "generated": "2026-12-16 16:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 36,
-  "email_sent": 18,
+  "email_sent": 19,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 91,
+  "email_sent": 92,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 178,
+  "drafted": 177,
   "queued": 10,
-  "sent": 557,
+  "sent": 558,
   "replied": 18,
   "bounced": 35
  },
@@ -46,8 +46,8 @@
    "whatsapp_ready": 444
   },
   "UAE": {
-   "remaining": 2995,
-   "email_ready": 1165,
+   "remaining": 2994,
+   "email_ready": 1164,
    "whatsapp_ready": 759
   },
   "Kuwait": {
@@ -221,13 +221,13 @@
   {
    "date": "2026-12-16",
    "email_prepared": 36,
-   "email_sent": 18,
+   "email_sent": 19,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 178,
+  "drafts_waiting_send": 177,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -594,7 +594,7 @@
   ]
  },
  "alerts": [
-  "178 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.9 يوم إرسال بالحصة الحالية)"
+  "177 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.9 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

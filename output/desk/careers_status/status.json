@@ -1,75 +1,10 @@
 [
  {
-  "id": "qatar-vis-sen-teacher",
-  "name": "Vision International School (VIS) – Special Education/SEN Teacher",
-  "country": "Qatar",
-  "url": "https://vis.sch.qa/careers-apply/?job=2412",
-  "email": "",
-  "ch_email": "no_email",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": true,
-  "needs": "وظيفة معلنة تناسبك تماماً: Special Education/SEN Teacher (Learning Support، IEPs، تبدأ 1/8/2026 حسب الإعلان). عبّأت النموذج كاملاً لكن الموقع يطلب علامة \"لست روبوتاً\" فرفض الإرسال. افتح الرابط وعبّئ الخانات ثم ضع علامة الروبوت واضغط Submit.",
-  "rank": 0
- },
- {
-  "id": "uae-sunmarke-inclusion",
-  "name": "Sunmarke School (Fortes Education) – Primary Inclusion Teacher",
-  "country": "UAE",
-  "url": "https://careers.forteseducation.com/CurrentOpening.aspx",
-  "email": "",
-  "ch_email": "no_email",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": true,
-  "needs": "وظيفة Primary Inclusion Teacher تبدأ يناير 2027، آخر موعد 15/12/2026. التقديم فقط عبر بوابة Fortes ويلزم إنشاء حساب بكلمة مرور (لا أنشئ حسابات بكلمات مرور نيابة عنك). شروطهم: بكالوريوس تربية مع مؤهل SENCO أو ما يعادله، وخبرة في ASDAN (ليست في سيرتك).",
-  "rank": 0
- },
- {
-  "id": "jordan-22",
-  "name": "American Community School, Amman",
-  "country": "Jordan",
-  "url": "https://www.acsamman.edu.jo/employment/vacancies",
-  "email": "school@acsamman.edu.jo",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": true,
-  "needs": "وظيفة معلنة تناسبك: Middle School Learning Support Teacher (2027-2028). التقديم بإيميل إلى hr@acsamman.edu.jo بملف PDF واحد: رسالة تغطية + السيرة + قائمة 3–5 مراجع مع بيانات التواصل. ينقص: أسماء المراجع (لا أخترعها). أرسلها لي وأجهّز الرسالة في المكتب لاعتمادك.",
-  "rank": 54
- },
- {
   "id": "reply-2026-11-27-0745-email-main-06",
   "name": "Al Khor International School",
   "country": "Qatar",
   "url": "https://www.tes.com/jobs",
   "email": "recruitment@akis.sch.qa",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 0
- },
- {
-  "id": "reply-2026-11-28-retry-130email06",
-  "name": "Queen's Qatar",
-  "country": "Qatar",
-  "url": "https://www.tes.com/jobs/",
-  "email": "info@queensqatar.school",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 0
- },
- {
-  "id": "reply-2026-11-29-0745-email-08",
-  "name": "Sherborne Qatar",
-  "country": "Qatar",
-  "url": "https://www.sherborneqatar.org/our-story/employment-opportunities",
-  "email": "office@sherborneqatar.org",
   "ch_email": "sent",
   "ch_link": "todo",
   "complete": false,
@@ -97,24 +32,11 @@
   "url": "https://www.alwahaqa.com/en/join-us",
   "email": "info@alwahaqa.com",
   "ch_email": "none",
-  "ch_link": "todo",
+  "ch_link": "done",
   "complete": false,
   "priority": false,
-  "needs": "النموذج يشترط رفع صورة الجواز أو الهوية، وهذه لا أرفعها نيابة عنك.",
+  "needs": "جلسة Chrome 9/12: باقي رفع صورة الجواز أو الهوية، وهذه ترفعها أنت.",
   "rank": 1
- },
- {
-  "id": "qatar-131",
-  "name": "MADA-Qatar Assistive Technology Center",
-  "country": "Qatar",
-  "url": "https://mada.org.qa/join-our-team/",
-  "email": "atservice@mada.org.qa",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "عبّأت نموذج مدى كاملاً مرة ثانية (26/11) وخادمهم رفض الإرسال (403 Forbidden). البديل الذي يذكرونه: التقديم عبر صفحتهم في LinkedIn.",
-  "rank": 2
  },
  {
   "id": "qatar-639",
@@ -141,19 +63,6 @@
   "priority": false,
   "needs": "لا وظيفة معلنة الآن، وأُرسل لها طلب توظيف عام بالإيميل اليوم 26/11 الساعة 11:03.",
   "rank": 3
- },
- {
-  "id": "qatar-608",
-  "name": "American School of Doha",
-  "country": "Qatar",
-  "url": "https://asd.sch.qa/careers",
-  "email": "reception@asd.edu.qa",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "التقديم للمعلمين عبر منصة SchoolSpring (americandoha.schoolspring.com) وتحتاج حساباً بكلمة مرور.",
-  "rank": 8
  },
  {
   "id": "qatar-604",
@@ -191,21 +100,8 @@
   "ch_link": "todo",
   "complete": false,
   "priority": false,
-  "needs": "التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه أنت.",
+  "needs": "جلسة Chrome 9/12: أنشئ حساب TES بنفسك ثم قدّم.",
   "rank": 11
- },
- {
-  "id": "qatar-34",
-  "name": "Global Academy International - Muaither",
-  "country": "Qatar",
-  "url": "https://muaither.gaiqatar.com/vacancies/",
-  "email": "info.lusail@gaiqatar.com",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 13
  },
  {
   "id": "qatar-648",
@@ -213,7 +109,7 @@
   "country": "Qatar",
   "url": "https://mesqatar.org/careers/",
   "email": "info@mesqatar.org",
-  "ch_email": "none",
+  "ch_email": "sent",
   "ch_link": "todo",
   "complete": false,
   "priority": false,
@@ -226,7 +122,7 @@
   "country": "Qatar",
   "url": "https://amjadacademy.qa/newsite/ar/%d8%a5%d9%86%d8%b6%d9%85-%d9%84%d9%81%d8%b1%d9%8a%d9%82%d9%86%d8%a7/",
   "email": "info@amjadacademy.qa",
-  "ch_email": "none",
+  "ch_email": "waiting",
   "ch_link": "done",
   "complete": false,
   "priority": false,
@@ -247,19 +143,6 @@
   "rank": 15
  },
  {
-  "id": "qatar-170",
-  "name": "Ideal Indian School",
-  "country": "Qatar",
-  "url": "https://idealschoolqatar.com/careers/",
-  "email": "hr@idealschoolqatar.com",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 16
- },
- {
   "id": "qatar-10",
   "name": "International School of London - Qatar",
   "country": "Qatar",
@@ -278,7 +161,7 @@
   "country": "Qatar",
   "url": "https://www.mesisqatar.com/careers/",
   "email": "infomesis@mesqatar.org",
-  "ch_email": "none",
+  "ch_email": "sent",
   "ch_link": "todo",
   "complete": false,
   "priority": false,
@@ -286,25 +169,12 @@
   "rank": 18
  },
  {
-  "id": "qatar-47",
-  "name": "Doha British School",
-  "country": "Qatar",
-  "url": "https://www.tes.com/jobs/employer/doha-british-school-1057808",
-  "email": "info@dohabritishschool.com",
-  "ch_email": "none",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه أنت.",
-  "rank": 19
- },
- {
   "id": "qatar-655",
   "name": "Etqan Global Academy",
   "country": "Qatar",
   "url": "https://www.nordangliaeducation.com/ega-doha/careers",
   "email": "info@ega.qa",
-  "ch_email": "none",
+  "ch_email": "waiting",
   "ch_link": "done",
   "complete": false,
   "priority": false,
@@ -317,11 +187,11 @@
   "country": "Qatar",
   "url": "https://www.ds-doha.de/en/administration-2/jobs/",
   "email": "info@ds-doha.de",
-  "ch_email": "none",
+  "ch_email": "sent",
   "ch_link": "todo",
   "complete": false,
   "priority": false,
-  "needs": "مدرسة ألمانية، أغلب وظائفها تتطلب الألمانية. النموذج يطلب مكان الميلاد، حالة التأشيرة، تاريخ بدء العمل، رفع الشهادات، والموافقة على سياسة الخصوصية.",
+  "needs": "جلسة Chrome 9/12: النموذج يطلب مكان الميلاد والتأشيرة وتاريخ البدء. تعبّئها أنت.",
   "rank": 22
  },
  {
@@ -369,11 +239,11 @@
   "country": "Qatar",
   "url": "https://podarpearlschool.org/careers/",
   "email": "info@pearlschool.org",
-  "ch_email": "none",
+  "ch_email": "waiting",
   "ch_link": "todo",
   "complete": false,
   "priority": false,
-  "needs": "أجّلنا Podar بطلبك (26/11). التسجيل في بوابتهم يطلب كلمة مرور ورمز OTP على الإيميل.",
+  "needs": "جلسة Chrome 9/12: إنشاء الحساب يحتاج رمز OTP يصلك أنت.",
   "rank": 26
  },
  {
@@ -403,84 +273,6 @@
   "rank": 27
  },
  {
-  "id": "qatar-79",
-  "name": "Vision International School",
-  "country": "Qatar",
-  "url": "https://vis.sch.qa/careers-hr/",
-  "email": "admissions@vis.qa",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 29
- },
- {
-  "id": "qatar-12",
-  "name": "Northview International School",
-  "country": "Qatar",
-  "url": "https://www.northview.school/about-us/work-with-us/",
-  "email": "info@northview.school",
-  "ch_email": "none",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه أنت.",
-  "rank": 29
- },
- {
-  "id": "qatar-50",
-  "name": "Newton British Academy - Barwa City",
-  "country": "Qatar",
-  "url": "https://careers.newtonschools.qa/jobs/list-job",
-  "email": "registrar.nba@newtonschools.sch.qa",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 30
- },
- {
-  "id": "qatar-858",
-  "name": "Redwood Montessori International Nursery",
-  "country": "Qatar",
-  "url": "https://www.theredwoodnursery.com/careers/",
-  "email": "info.alwaab@theredwoodnursery.com",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 33
- },
- {
-  "id": "qatar-5",
-  "name": "Swiss International School (SISQ)",
-  "country": "Qatar",
-  "url": "https://www.sisq.qa/our-vacancies",
-  "email": "admissions@sisq.qa",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه أنت.",
-  "rank": 34
- },
- {
-  "id": "qatar-721",
-  "name": "Perfection International Kindergarten",
-  "country": "Qatar",
-  "url": "https://www.pips-qatar.com/career",
-  "email": "perfection-kg@education.qa",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 34
- },
- {
   "id": "qatar-24",
   "name": "United School International",
   "country": "Qatar",
@@ -492,32 +284,6 @@
   "priority": false,
   "needs": "التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه أنت.",
   "rank": 35
- },
- {
-  "id": "qatar-17",
-  "name": "Birla Public School",
-  "country": "Qatar",
-  "url": "https://www.bpsdoha.com/vacancy",
-  "email": "bpsdoha@bpsdoha.com",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 36
- },
- {
-  "id": "qatar-22",
-  "name": "English Modern School",
-  "country": "Qatar",
-  "url": "https://www.ems.sch.qa/about-us/careers/",
-  "email": "hello@englishmodernschool.net",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 37
  },
  {
   "id": "qatar-68",
@@ -544,19 +310,6 @@
   "priority": false,
   "needs": "بوابة PISQ لا تعرض أي وظيفة منشورة ولا نموذجاً عاماً للسيرة (فحص 26/11). ارجع لها لاحقاً.",
   "rank": 40
- },
- {
-  "id": "qatar-174",
-  "name": "Qatar International School - Doha",
-  "country": "Qatar",
-  "url": "https://webmaster.qis.org/careers/",
-  "email": "recruitment@qis.org",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "تشترط شهادة جامعية بريطانية وQTS وخبرة في المنهج الإنجليزي، ولا وظيفة تربية خاصة معلنة. لم أراسلها.",
-  "rank": 41
  },
  {
   "id": "qatar-32",
@@ -595,19 +348,6 @@
   "complete": false,
   "priority": false,
   "needs": "التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه أنت.",
-  "rank": 46
- },
- {
-  "id": "qatar-62",
-  "name": "The Lebanese School - Qatar",
-  "country": "Qatar",
-  "url": "https://lsq.sch.qa/careers-lsq/",
-  "email": "admissions@lsq.sch.qa",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
   "rank": 46
  },
  {
@@ -650,19 +390,6 @@
   "rank": 51
  },
  {
-  "id": "qatar-14",
-  "name": "Sherborne Qatar",
-  "country": "Qatar",
-  "url": "https://www.sherborneqatar.org/our-story/employment-opportunities",
-  "email": "marketing@sherborneqatar.org",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "التقديم عبر بوابة توظيف خارجية (TES / Workday / Teamtailor / Breezy...) تحتاج حساباً تنشئه أنت.",
-  "rank": 53
- },
- {
   "id": "qatar-73",
   "name": "Qatar Academy Msheireb",
   "country": "Qatar",
@@ -687,19 +414,6 @@
   "priority": false,
   "needs": "موقع West Virginia Academy لا يستجيب الآن (انتهاء المهلة، 26/11). جرّبه لاحقاً من جهازك.",
   "rank": 67
- },
- {
-  "id": "reply-2026-12-07-0745-email-26",
-  "name": "Uptown International School",
-  "country": "UAE",
-  "url": "https://careers.taaleem.ae/en/login/",
-  "email": "enquiries@uptownschool.ae",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 0
  },
  {
   "id": "reply-2026-11-26-0755-email-07",
@@ -741,97 +455,6 @@
   "rank": 0
  },
  {
-  "id": "jordan-17",
-  "name": "Jordanian International School",
-  "country": "Jordan",
-  "url": "https://jis.edu.jo/join-our-team",
-  "email": "jisschools@jis.edu.jo",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 55
- },
- {
-  "id": "jordan-279",
-  "name": "Almaharat International Schools",
-  "country": "Jordan",
-  "url": "https://almaharatis.edu.jo/jobs",
-  "email": "jobs@almaharatis.edu.jo",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 57
- },
- {
-  "id": "saudi-4283",
-  "name": "مركز الأمير ناصر بن عبدالعزيز للتوحد",
-  "country": "Saudi",
-  "url": "https://saautism.org.sa/1/%d9%88%d8%b8%d8%a7%d8%a6%d9%81-%d8%b4%d8%a7%d8%ba%d8%b1%d8%a9/",
-  "email": "jobs@saautism.org.sa",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 60
- },
- {
-  "id": "saudi-22",
-  "name": "Dome International Schools",
-  "country": "Saudi",
-  "url": "https://dome.edu.sa/about-us/careers/",
-  "email": "qureshi.h@dome.edu.sa",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 62
- },
- {
-  "id": "saudi-5",
-  "name": "One World International School",
-  "country": "Saudi",
-  "url": "https://owis.org/sa/",
-  "email": "admissions.riyadh@owis.org",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 63
- },
- {
-  "id": "uae-994",
-  "name": "Dubai Center for Special Needs",
-  "country": "UAE",
-  "url": "https://www.dcsneeds.com/careersdcsn/",
-  "email": "information@dcsneeds.com",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 64
- },
- {
-  "id": "uae-3314",
-  "name": "إثراء السلوك – البرشاء",
-  "country": "UAE",
-  "url": "https://www.behaviourenrichment.com/careers/",
-  "email": "hr@behaviourenrichment.com",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 65
- },
- {
   "id": "uae-3375",
   "name": "مركز الابتسامة- AL IBTISAMA CENTER",
   "country": "UAE",
@@ -843,84 +466,6 @@
   "priority": false,
   "needs": "",
   "rank": 66
- },
- {
-  "id": "uae-1001",
-  "name": "Future Centre for Special Needs",
-  "country": "UAE",
-  "url": "https://future-centre.org/career/",
-  "email": "futurecn@emirates.net.ae",
-  "ch_email": "none",
-  "ch_link": "done",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 68
- },
- {
-  "id": "uae-11",
-  "name": "Horizon International School",
-  "country": "UAE",
-  "url": "https://hisdubai.ae/careers/",
-  "email": "reception@hisdubai.ae",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 69
- },
- {
-  "id": "kuwait-35",
-  "name": "Creative Children International School",
-  "country": "Kuwait",
-  "url": "https://www.cciskuwait.com/ccis-career-new",
-  "email": "pr@ccis-kuwait.com",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 70
- },
- {
-  "id": "kuwait-48",
-  "name": "Indian Education School",
-  "country": "Kuwait",
-  "url": "https://www.bhavanskuwait.com/wp-content/uploads/2025/10/17.-STAFF-RECRUITMENT-POLICY.pdf",
-  "email": "chairman@bhavanskuwait.com",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 71
- },
- {
-  "id": "kuwait-59",
-  "name": "Kuwait American School",
-  "country": "Kuwait",
-  "url": "https://www.kas.edu.kw/career.html",
-  "email": "kas@kas.edu.kw",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 72
- },
- {
-  "id": "kuwait-70",
-  "name": "Nottingham British School",
-  "country": "Kuwait",
-  "url": "https://nbs.edu.kw/employment-faqs/",
-  "email": "gm@nbs.edu.kw",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 73
  },
  {
   "id": "kuwait-75",
@@ -947,19 +492,6 @@
   "priority": false,
   "needs": "",
   "rank": 76
- },
- {
-  "id": "oman-29",
-  "name": "Indian School Nizwa",
-  "country": "Oman",
-  "url": "https://www.isnizwa.org/career/careers.php",
-  "email": "isnoman@isnizwa.org",
-  "ch_email": "sent",
-  "ch_link": "todo",
-  "complete": false,
-  "priority": false,
-  "needs": "",
-  "rank": 77
  },
  {
   "id": "oman-20",
@@ -1051,6 +583,19 @@
   "priority": false,
   "needs": "",
   "rank": 85
+ },
+ {
+  "id": "qatar-vis-sen-teacher",
+  "name": "Vision International School (VIS) – Special Education/SEN Teacher",
+  "country": "Qatar",
+  "url": "https://vis.sch.qa/careers-apply/?job=2412",
+  "email": "",
+  "ch_email": "no_email",
+  "ch_link": "done",
+  "complete": true,
+  "priority": true,
+  "needs": "وظيفة معلنة تناسبك تماماً: Special Education/SEN Teacher (Learning Support، IEPs، تبدأ 1/8/2026 حسب الإعلان). عبّأت النموذج كاملاً لكن الموقع يطلب علامة \"لست روبوتاً\" فرفض الإرسال. افتح الرابط وعبّئ الخانات ثم ضع علامة الروبوت واضغط Submit.",
+  "rank": 0
  },
  {
   "id": "job-1129-06",
@@ -1150,6 +695,19 @@
   "url": "https://www.isg.edu.sa/careers/available-positions",
   "email": "asd.admissions.esms@isg.edu.sa",
   "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": true,
+  "needs": "",
+  "rank": 0
+ },
+ {
+  "id": "uae-sunmarke-inclusion",
+  "name": "Sunmarke School (Fortes Education) – Primary Inclusion Teacher",
+  "country": "UAE",
+  "url": "https://careers.forteseducation.com/CurrentOpening.aspx",
+  "email": "",
+  "ch_email": "no_email",
   "ch_link": "done",
   "complete": true,
   "priority": true,
@@ -1651,6 +1209,58 @@
   "rank": 41
  },
  {
+  "id": "jordan-22",
+  "name": "American Community School, Amman",
+  "country": "Jordan",
+  "url": "https://www.acsamman.edu.jo/employment/vacancies",
+  "email": "school@acsamman.edu.jo",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": true,
+  "needs": "",
+  "rank": 54
+ },
+ {
+  "id": "reply-2026-11-28-retry-130email06",
+  "name": "Queen's Qatar",
+  "country": "Qatar",
+  "url": "https://www.tes.com/jobs/",
+  "email": "info@queensqatar.school",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 0
+ },
+ {
+  "id": "reply-2026-11-29-0745-email-08",
+  "name": "Sherborne Qatar",
+  "country": "Qatar",
+  "url": "https://www.sherborneqatar.org/our-story/employment-opportunities",
+  "email": "office@sherborneqatar.org",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 0
+ },
+ {
+  "id": "qatar-131",
+  "name": "MADA-Qatar Assistive Technology Center",
+  "country": "Qatar",
+  "url": "https://mada.org.qa/join-our-team/",
+  "email": "atservice@mada.org.qa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "جلسة Chrome 9/12: النموذج يطلب بيانات شخصية (تاريخ الميلاد، الجنسية، الجنس، الإعاقة). تعبّئها أنت.",
+  "rank": 2
+ },
+ {
   "id": "qatar-634",
   "name": "Mind Center for Individuals with Disabilities (MCID) – مركز مايند لذوي الإعاقة",
   "country": "Qatar",
@@ -1714,6 +1324,19 @@
   "priority": false,
   "needs": "",
   "rank": 7
+ },
+ {
+  "id": "qatar-608",
+  "name": "American School of Doha",
+  "country": "Qatar",
+  "url": "https://asd.sch.qa/careers",
+  "email": "reception@asd.edu.qa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "جلسة Chrome 9/12: أنشئ حساب SchoolSpring بنفسك ثم قدّم.",
+  "rank": 8
  },
  {
   "id": "qatar-9",
@@ -1807,6 +1430,32 @@
   "rank": 13
  },
  {
+  "id": "qatar-34",
+  "name": "Global Academy International - Muaither",
+  "country": "Qatar",
+  "url": "https://muaither.gaiqatar.com/vacancies/",
+  "email": "info.lusail@gaiqatar.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 13
+ },
+ {
+  "id": "qatar-170",
+  "name": "Ideal Indian School",
+  "country": "Qatar",
+  "url": "https://idealschoolqatar.com/careers/",
+  "email": "hr@idealschoolqatar.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 16
+ },
+ {
   "id": "qatar-651",
   "name": "Olive International School",
   "country": "Qatar",
@@ -1857,6 +1506,19 @@
   "priority": false,
   "needs": "",
   "rank": 18
+ },
+ {
+  "id": "qatar-47",
+  "name": "Doha British School",
+  "country": "Qatar",
+  "url": "https://www.tes.com/jobs/employer/doha-british-school-1057808",
+  "email": "info@dohabritishschool.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "جلسة Chrome 9/12: أنشئ حساب TES بنفسك ثم قدّم.",
+  "rank": 19
  },
  {
   "id": "qatar-774",
@@ -1989,6 +1651,45 @@
   "rank": 28
  },
  {
+  "id": "qatar-79",
+  "name": "Vision International School",
+  "country": "Qatar",
+  "url": "https://vis.sch.qa/careers-hr/",
+  "email": "admissions@vis.qa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 29
+ },
+ {
+  "id": "qatar-12",
+  "name": "Northview International School",
+  "country": "Qatar",
+  "url": "https://www.northview.school/about-us/work-with-us/",
+  "email": "info@northview.school",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "جلسة Chrome 9/12: أنشئ حساب TES بنفسك ثم قدّم.",
+  "rank": 29
+ },
+ {
+  "id": "qatar-50",
+  "name": "Newton British Academy - Barwa City",
+  "country": "Qatar",
+  "url": "https://careers.newtonschools.qa/jobs/list-job",
+  "email": "registrar.nba@newtonschools.sch.qa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 30
+ },
+ {
   "id": "qatar-74",
   "name": "Richmond International School",
   "country": "Qatar",
@@ -2015,6 +1716,45 @@
   "rank": 32
  },
  {
+  "id": "qatar-858",
+  "name": "Redwood Montessori International Nursery",
+  "country": "Qatar",
+  "url": "https://www.theredwoodnursery.com/careers/",
+  "email": "info.alwaab@theredwoodnursery.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 33
+ },
+ {
+  "id": "qatar-5",
+  "name": "Swiss International School (SISQ)",
+  "country": "Qatar",
+  "url": "https://www.sisq.qa/our-vacancies",
+  "email": "admissions@sisq.qa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "جلسة Chrome 9/12: أنشئ حساباً على بوابة التوظيف بنفسك ثم قدّم.",
+  "rank": 34
+ },
+ {
+  "id": "qatar-721",
+  "name": "Perfection International Kindergarten",
+  "country": "Qatar",
+  "url": "https://www.pips-qatar.com/career",
+  "email": "perfection-kg@education.qa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 34
+ },
+ {
   "id": "qatar-16",
   "name": "American Academy School",
   "country": "Qatar",
@@ -2022,6 +1762,19 @@
   "email": "info.thumama@americanacademy.sch.qa",
   "ch_email": "sent",
   "ch_link": "na",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 36
+ },
+ {
+  "id": "qatar-17",
+  "name": "Birla Public School",
+  "country": "Qatar",
+  "url": "https://www.bpsdoha.com/vacancy",
+  "email": "bpsdoha@bpsdoha.com",
+  "ch_email": "sent",
+  "ch_link": "done",
   "complete": true,
   "priority": false,
   "needs": "",
@@ -2041,6 +1794,19 @@
   "rank": 37
  },
  {
+  "id": "qatar-22",
+  "name": "English Modern School",
+  "country": "Qatar",
+  "url": "https://www.ems.sch.qa/about-us/careers/",
+  "email": "hello@englishmodernschool.net",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 37
+ },
+ {
   "id": "qatar-11",
   "name": "Nord Anglia International School Al Khor",
   "country": "Qatar",
@@ -2052,6 +1818,19 @@
   "priority": false,
   "needs": "",
   "rank": 39
+ },
+ {
+  "id": "qatar-174",
+  "name": "Qatar International School - Doha",
+  "country": "Qatar",
+  "url": "https://webmaster.qis.org/careers/",
+  "email": "recruitment@qis.org",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "تشترط شهادة جامعية بريطانية وQTS وخبرة في المنهج الإنجليزي، ولا وظيفة تربية خاصة معلنة. لم أراسلها.",
+  "rank": 41
  },
  {
   "id": "qatar-600",
@@ -2080,6 +1859,19 @@
   "rank": 45
  },
  {
+  "id": "qatar-62",
+  "name": "The Lebanese School - Qatar",
+  "country": "Qatar",
+  "url": "https://lsq.sch.qa/careers-lsq/",
+  "email": "admissions@lsq.sch.qa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 46
+ },
+ {
   "id": "qatar-55",
   "name": "Iqra English School for Boys",
   "country": "Qatar",
@@ -2104,6 +1896,19 @@
   "priority": false,
   "needs": "",
   "rank": 52
+ },
+ {
+  "id": "qatar-14",
+  "name": "Sherborne Qatar",
+  "country": "Qatar",
+  "url": "https://www.sherborneqatar.org/our-story/employment-opportunities",
+  "email": "marketing@sherborneqatar.org",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "جلسة Chrome 9/12: أنشئ حساب TES بنفسك ثم قدّم.",
+  "rank": 53
  },
  {
   "id": "qatar-21",
@@ -2184,11 +1989,37 @@
   "rank": 0
  },
  {
+  "id": "reply-2026-12-07-0745-email-26",
+  "name": "Uptown International School",
+  "country": "UAE",
+  "url": "https://careers.taaleem.ae/en/login/",
+  "email": "enquiries@uptownschool.ae",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 0
+ },
+ {
   "id": "reply-2026-12-04-0747-email-17",
   "name": "Saud International School (SIS)",
   "country": "Saudi",
   "url": "https://sis.edu.sa/jobs/complete/kVjAVxkX0bE2Rgzc2h3yKpAMTy9maz5ygM9MxAIedLAZ2Srb",
   "email": "enquiries@sis.edu.sa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 0
+ },
+ {
+  "id": "reply-2026-12-07-0752-email-74",
+  "name": "Queen Elizabeth's School, Dubai",
+  "country": "UAE",
+  "url": "https://www.qedubaisportscity.com/careers/",
+  "email": "careers@qedubaisportscity.com",
   "ch_email": "sent",
   "ch_link": "done",
   "complete": true,
@@ -2223,6 +2054,19 @@
   "rank": 0
  },
  {
+  "id": "jordan-17",
+  "name": "Jordanian International School",
+  "country": "Jordan",
+  "url": "https://jis.edu.jo/join-our-team",
+  "email": "jisschools@jis.edu.jo",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 55
+ },
+ {
   "id": "jordan-33",
   "name": "Modern American School",
   "country": "Jordan",
@@ -2234,6 +2078,19 @@
   "priority": false,
   "needs": "النموذج يطلب رفع صورة شخصية مهنية مع السيرة (أو إرسالهما إلى recruiting@mas.edu.jo). لا أملك صورتك ولا أرفعها نيابة عنك.",
   "rank": 56
+ },
+ {
+  "id": "jordan-279",
+  "name": "Almaharat International Schools",
+  "country": "Jordan",
+  "url": "https://almaharatis.edu.jo/jobs",
+  "email": "jobs@almaharatis.edu.jo",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 57
  },
  {
   "id": "jordan-401",
@@ -2262,6 +2119,19 @@
   "rank": 59
  },
  {
+  "id": "saudi-4283",
+  "name": "مركز الأمير ناصر بن عبدالعزيز للتوحد",
+  "country": "Saudi",
+  "url": "https://saautism.org.sa/1/%d9%88%d8%b8%d8%a7%d8%a6%d9%81-%d8%b4%d8%a7%d8%ba%d8%b1%d8%a9/",
+  "email": "jobs@saautism.org.sa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 60
+ },
+ {
   "id": "saudi-54",
   "name": "American International School-Riyadh",
   "country": "Saudi",
@@ -2275,6 +2145,58 @@
   "rank": 61
  },
  {
+  "id": "saudi-22",
+  "name": "Dome International Schools",
+  "country": "Saudi",
+  "url": "https://dome.edu.sa/about-us/careers/",
+  "email": "qureshi.h@dome.edu.sa",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 62
+ },
+ {
+  "id": "saudi-5",
+  "name": "One World International School",
+  "country": "Saudi",
+  "url": "https://owis.org/sa/",
+  "email": "admissions.riyadh@owis.org",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 63
+ },
+ {
+  "id": "uae-994",
+  "name": "Dubai Center for Special Needs",
+  "country": "UAE",
+  "url": "https://www.dcsneeds.com/careersdcsn/",
+  "email": "information@dcsneeds.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 64
+ },
+ {
+  "id": "uae-3314",
+  "name": "إثراء السلوك – البرشاء",
+  "country": "UAE",
+  "url": "https://www.behaviourenrichment.com/careers/",
+  "email": "hr@behaviourenrichment.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 65
+ },
+ {
   "id": "uae-983",
   "name": "Al Noor – Centre for Children with Special Needs",
   "country": "UAE",
@@ -2286,6 +2208,97 @@
   "priority": false,
   "needs": "",
   "rank": 67
+ },
+ {
+  "id": "uae-1001",
+  "name": "Future Centre for Special Needs",
+  "country": "UAE",
+  "url": "https://future-centre.org/career/",
+  "email": "futurecn@emirates.net.ae",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 68
+ },
+ {
+  "id": "uae-11",
+  "name": "Horizon International School",
+  "country": "UAE",
+  "url": "https://hisdubai.ae/careers/",
+  "email": "reception@hisdubai.ae",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 69
+ },
+ {
+  "id": "kuwait-35",
+  "name": "Creative Children International School",
+  "country": "Kuwait",
+  "url": "https://www.cciskuwait.com/ccis-career-new",
+  "email": "pr@ccis-kuwait.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 70
+ },
+ {
+  "id": "kuwait-48",
+  "name": "Indian Education School",
+  "country": "Kuwait",
+  "url": "https://www.bhavanskuwait.com/wp-content/uploads/2025/10/17.-STAFF-RECRUITMENT-POLICY.pdf",
+  "email": "chairman@bhavanskuwait.com",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 71
+ },
+ {
+  "id": "kuwait-59",
+  "name": "Kuwait American School",
+  "country": "Kuwait",
+  "url": "https://www.kas.edu.kw/career.html",
+  "email": "kas@kas.edu.kw",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 72
+ },
+ {
+  "id": "kuwait-70",
+  "name": "Nottingham British School",
+  "country": "Kuwait",
+  "url": "https://nbs.edu.kw/employment-faqs/",
+  "email": "gm@nbs.edu.kw",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 73
+ },
+ {
+  "id": "oman-29",
+  "name": "Indian School Nizwa",
+  "country": "Oman",
+  "url": "https://www.isnizwa.org/career/careers.php",
+  "email": "isnoman@isnizwa.org",
+  "ch_email": "sent",
+  "ch_link": "done",
+  "complete": true,
+  "priority": false,
+  "needs": "",
+  "rank": 77
  },
  {
   "id": "oman-9",

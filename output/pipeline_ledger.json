@@ -12033,7 +12033,7 @@
   "date": "2026-12-11",
   "run": "2026-12-11_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 106,
   "name": "GEMS Our Own High School - Al Warqa'a",
@@ -12044,7 +12044,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-17"
  },
  {
   "date": "2026-12-11",

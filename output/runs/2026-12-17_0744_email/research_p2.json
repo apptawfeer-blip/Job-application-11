@@ -1,0 +1,272 @@
+[
+ {
+  "id": 14,
+  "fact": "",
+  "about": "حضانة بيتي بابيون في أم لخبا (الدحيل) بالدوحة، تستقبل الأطفال من شهرين إلى أربع سنوات بحسب دليل مدارس.",
+  "facts": [
+   "حضانة في الدوحة",
+   "من شهرين إلى 4 سنوات"
+  ],
+  "url": "https://mdares.ai/qa-ar/schools/petits-papillons-nursery",
+  "limited": true,
+  "warn": "النطاق petitspapillonsnursery.com غير موجود (NXDOMAIN، بلا MX ولا موقع).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "نطاق الإيميل petitspapillonsnursery.com غير موجود (بلا MX وبلا موقع)، ولم أجد إيميلاً رسمياً بديلاً للحضانة."
+ },
+ {
+  "id": 15,
+  "fact": "Snow White Nursery follows a multisensory British curriculum for children from 2 months to 4 years (source: https://www.snowwhitenursery.com/).",
+  "about": "حضانة سنو وايت في منطقة المطار القديم بالدوحة تستقبل الأطفال من شهرين إلى أربع سنوات، وتتبع منهجاً بريطانياً قائماً على التعلم متعدد الحواس واللعب. تدرّس الإنجليزية يومياً مع العربية والتربية الإسلامية والفرنسية.",
+  "facts": [
+   "الدوحة، المطار القديم",
+   "من شهرين إلى 4 سنوات",
+   "منهج بريطاني متعدد الحواس",
+   "إنجليزي وعربي وفرنسي وتربية إسلامية"
+  ],
+  "url": "https://www.snowwhitenursery.com/",
+  "limited": false,
+  "warn": "لا توجد صفحة توظيف. صفحة PreScholars في قطر تذكر أن وزارة التنمية الاجتماعية تشترط أن يكون كل العاملين في الحضانات إناثاً، وقد ينطبق هذا على هذه الحضانة أيضاً.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 16,
+  "fact": "Kids Garden Club in Al Thumama accepts children from 2 months old, and its toddler classes follow the EYFS areas of development (source: https://www.kidsgardenqatar.com/).",
+  "about": "نادي حديقة الأطفال حضانة في الثمامة بالدوحة تستقبل الأطفال من شهرين، وتبني صفوفها على مجالات النمو في منهج EYFS البريطاني. تقدم أيضاً حصص الفرنسية والعربية والقرآن، وفي فريقها مديرة موارد بشرية.",
+  "facts": [
+   "الثمامة، الدوحة",
+   "من شهرين",
+   "منهج EYFS",
+   "فرنسي وعربي وقرآن"
+  ],
+  "url": "https://www.kidsgardenqatar.com/",
+  "limited": false,
+  "warn": "رابط Careers في الموقع يعطي صفحة غير موجودة (404). صفحة PreScholars في قطر تذكر أن وزارة التنمية الاجتماعية تشترط أن يكون كل العاملين في الحضانات إناثاً، وقد ينطبق هذا على هذه الحضانة أيضاً.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "Kipinä Al Gharrafa is a Finnish-model nursery and preschool with a play-based, guided learning programme that includes one-to-one focused instruction (source: https://kipinakids.com/kipina-preschool-doha-qatar/).",
+  "about": "كيبينا الغرافة حضانة وروضة بالنموذج الفنلندي في الغرافة بالدوحة، ضمن شبكة كيبينا المنتشرة في الخليج وأوروبا وآسيا. برنامجها قائم على اللعب والتعلم الموجّه مع وقت فردي لكل طفل، ونسبة أطفال إلى معلم منخفضة.",
+  "facts": [
+   "الغرافة، الدوحة",
+   "النموذج الفنلندي",
+   "تعلم باللعب ووقت فردي لكل طفل",
+   "شبكة كيبينا الدولية"
+  ],
+  "url": "https://kipinakids.com/kipina-preschool-doha-qatar/",
+  "limited": false,
+  "warn": "صفحة التوظيف تطلب الإرسال إلى admin@kipinakids.com مع صورة حديثة وفيديو قصير (دقيقتان) وإلا لا يُحوَّل الطلب للمدرسة، وتشترط للمعلمين لغة إنجليزية أم أو IELTS 8. الإيميل المستخدم admin@ (MX يعمل). صفحة PreScholars في قطر تذكر أن وزارة التنمية الاجتماعية تشترط أن يكون كل العاملين في الحضانات إناثاً، وقد ينطبق هذا على هذه الحضانة أيضاً.",
+  "careers_url": "https://kipinakids.com/careers-at-kipina-kids/",
+  "vacancy": "",
+  "better_email": "admin@kipinakids.com",
+  "better_email_src": "https://kipinakids.com/careers-at-kipina-kids/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "Since 2017, The Toddler House Nursery in Izghawa Al Gharrafa has followed the British EYFS curriculum alongside elements of the Montessori approach (source: https://toddlerhouseqa.com/).",
+  "about": "حضانة تودلر هاوس في إزغوى الغرافة تعمل منذ 2017 وتستقبل الأطفال من شهرين إلى أربع سنوات. تتبع منهج EYFS البريطاني مع عناصر من منتسوري، وتستخدم Jolly Phonics وNumicon، وتدرّس العربية والتربية الإسلامية.",
+  "facts": [
+   "إزغوى الغرافة، منذ 2017",
+   "من شهرين إلى 4 سنوات",
+   "EYFS مع منتسوري",
+   "صفحة وظائف بنموذج إلكتروني"
+  ],
+  "url": "https://toddlerhouseqa.com/",
+  "limited": false,
+  "warn": "صفحة الوظائف تقول إنهم يبحثون عن مدرسات ومساعدات (إناث). صفحة PreScholars في قطر تذكر أن وزارة التنمية الاجتماعية تشترط أن يكون كل العاملين في الحضانات إناثاً، وقد ينطبق هذا على هذه الحضانة أيضاً.",
+  "careers_url": "https://toddlerhouseqa.com/career/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 19,
+  "fact": "Grandma Nursery, founded in 2012, combines Montessori teaching methods with Mosaic early childhood education for children from 2 months to 4 years (source: https://www.edarabia.com/126463/grandma-nursery-doha-qatar).",
+  "about": "حضانة جراندما في الدوحة تأسست عام 2012 ولها أربعة فروع (الدفنة/الخليج الغربي فرعان، المعمورة، الوعب) بحسب دليل إدارابيا. تستقبل الأطفال من شهرين إلى أربع سنوات، وتجمع بين منتسوري وتعليم الطفولة المبكرة Mosaic، وتدرّس الإنجليزية والفرنسية.",
+  "facts": [
+   "تأسست 2012",
+   "4 فروع في الدوحة",
+   "من شهرين إلى 4 سنوات",
+   "منتسوري وMosaic، إنجليزي وفرنسي"
+  ],
+  "url": "https://www.edarabia.com/126463/grandma-nursery-doha-qatar",
+  "limited": true,
+  "warn": "موقع الحضانة grandmanursery.com لا يعمل الآن (502/503)، فالمعلومة من دليل إدارابيا. نطاق الإيميل له MX (Google) فالإيميل غالباً يعمل. صفحة PreScholars في قطر تذكر أن وزارة التنمية الاجتماعية تشترط أن يكون كل العاملين في الحضانات إناثاً، وقد ينطبق هذا على هذه الحضانة أيضاً.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 20,
+  "fact": "",
+  "about": "حضانة بري سكولارز في العزيزية بالدوحة تتبع مزيجاً من EYFS البريطاني ومنتسوري، وهي أول حضانة في الدوحة تقدم البيلاتس للصغار.",
+  "facts": [
+   "العزيزية، الدوحة",
+   "EYFS ومنتسوري",
+   "تقبل السير طوال العام لكن للإناث فقط"
+  ],
+  "url": "https://www.prescholarsnursery.com/contact.php",
+  "limited": false,
+  "warn": "",
+  "careers_url": "https://www.prescholarsnursery.com/contact.php",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "صفحة الوظائف في موقع الحضانة تنص على أن الوزارة تشترط أن يكون كل العاملين في الحضانة إناثاً، فلا تناسب عامر."
+ },
+ {
+  "id": 21,
+  "fact": "Kingston Schools in Amman combine American and British programmes and have a special section for educational development (source: https://www.kingstonschools.net/).",
+  "about": "مدارس كينغستون في عمّان مدارس وروضة خاصة تجمع بين البرنامجين الأمريكي والبريطاني مع القيم الإسلامية وتعليم العربية. فيها نحو 1500 طالب و150 معلماً، وقسم خاص للتنمية التعليمية.",
+  "facts": [
+   "عمّان، مدارس وروضة",
+   "برنامج أمريكي وبريطاني",
+   "1500 طالب و150 معلماً",
+   "قسم خاص للتنمية التعليمية"
+  ],
+  "url": "https://www.kingstonschools.net/",
+  "limited": false,
+  "warn": "لا توجد صفحة توظيف في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 22,
+  "fact": "Asamiah International School in Khalda, Amman offers the IB Primary Years, Middle Years and Diploma Programmes (source: https://ais.edu.jo/).",
+  "about": "مدرسة الأسامية الدولية في خلدا بعمّان مدرسة IB تقدم برامج السنوات الابتدائية والمتوسطة والدبلوم. فيها أكثر من 935 طالباً و150 معلماً، ولديها مركز لدعم الطلبة وبوابة توظيف إلكترونية.",
+  "facts": [
+   "خلدا، عمّان",
+   "IB: PYP وMYP وDP",
+   "935+ طالباً و150 معلماً",
+   "مركز دعم الطلبة"
+  ],
+  "url": "https://ais.edu.jo/",
+  "limited": false,
+  "warn": "الموقع يعمل على https://ais.edu.jo (لا www). التوظيف عبر بوابة إلكترونية تحتاج تسجيل حساب.",
+  "careers_url": "https://academia.ais.edu.jo/Candidate/#/candidate/jobs",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "ICS Amman supports students with dyslexia, Down syndrome and autism through an inclusion department of over thirty-five trained staff (source: https://www.ics.edu.jo/school-life/inclusion).",
+  "about": "المدرسة الدولية المجتمعية في عمّان (ناعور) مدرسة بريطانية المنهج للأعمار من 3 إلى 18 سنة، وأول مدرسة دولية في العالم تنال علامة جودة الدمج (IQM). يضم قسم الدمج فيها أكثر من 35 مختصاً يدعمون طلبة عسر القراءة ومتلازمة داون والتوحد، مع علاج وظيفي ونطق.",
+  "facts": [
+   "ناعور، عمّان، منهج بريطاني",
+   "أول مدرسة دولية تنال IQM",
+   "قسم دمج بأكثر من 35 مختصاً",
+   "علاج وظيفي ونطق"
+  ],
+  "url": "https://www.ics.edu.jo/school-life/inclusion",
+  "limited": false,
+  "warn": "الإيميل المستخدم recruitment@ics.edu.jo (قسم الموارد البشرية في صفحة الوظائف) بدل info@. الصفحة تقول إنهم لا يحتفظون بالسير لوظائف غير معلنة، والوظائف المحلية تُعلن في صفحة الوظائف والدولية على Tes. لا وظيفة تربية خاصة معلنة الآن.",
+  "careers_url": "https://www.ics.edu.jo/our-community/join-our-team/explore-vacancies",
+  "vacancy": "",
+  "better_email": "recruitment@ics.edu.jo",
+  "better_email_src": "https://www.ics.edu.jo/our-community/join-our-team/explore-vacancies",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "Mada International Academy runs three campuses in Amman, offering the national bilingual programme and international pathways including IGCSE (source: https://www.madaacademy.edu.jo/en/).",
+  "about": "أكاديمية مدى الدولية في عمّان لها ثلاثة فروع (ضاحية الأمير راشد، الدوار السابع، البيادر). تقدم البرنامج الوطني ثنائي اللغة، ومسارات دولية منها IGCSE وAHSD في فرعي مدى 2 ومدى 3.",
+  "facts": [
+   "عمّان، 3 فروع",
+   "برنامج وطني ثنائي اللغة",
+   "IGCSE وAHSD",
+   "صفحة وظائف بنموذج تقديم"
+  ],
+  "url": "https://www.madaacademy.edu.jo/en/",
+  "limited": false,
+  "warn": "صفحة الوظائف تعلن عن معلمين لكل المواد بشكل عام (لا وظيفة تربية خاصة محددة).",
+  "careers_url": "https://www.madaacademy.edu.jo/en/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "مركز الشيخ علي العبد الله التميمي للتوحد فرع لجمعية تأهيل في عنيزة، افتُتح في محرم 1439هـ ويخدم ذوي الاضطرابات النمائية من سن 3 إلى 40 سنة (المصدر: https://onaizah.org.sa/contentpage/page.aspx?id=9b3adc70-36b6-407c-b942-c37745f41860).",
+  "about": "مركز التميمي للتوحد في عنيزة أحد فروع جمعية عنيزة للتنمية والخدمات الإنسانية (تأهيل)، افتُتح في محرم 1439هـ. يخدم ذوي الاضطرابات النمائية من الجنسين من 3 إلى 40 سنة، ويقدم النطق والتواصل والإرشاد الأسري والتأهيل السلوكي.",
+  "facts": [
+   "عنيزة، القصيم",
+   "فرع لجمعية تأهيل، افتُتح 1439هـ",
+   "من 3 إلى 40 سنة",
+   "نطق وتواصل وتأهيل سلوكي"
+  ],
+  "url": "https://onaizah.org.sa/contentpage/page.aspx?id=9b3adc70-36b6-407c-b942-c37745f41860",
+  "limited": false,
+  "warn": "موقع المركز القديم tamimi.onaizah.org.sa معطّل (خطأ PHP)، والمعلومة من موقع الجمعية الرسمي، والإيميل info@onaizah.org.sa منشور فيه (MX يعمل). بوابة الوظائف فيها الآن 'يوم الفرص' (01/12/2026 إلى 01/01/2027) وليست وظيفة محددة.",
+  "careers_url": "https://onaizah.org.sa/portal/job/vacancies.aspx",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "مركز أبيليتي في الرياض يقدم خدماته للأطفال ذوي اضطراب طيف التوحد والتأخر النمائي في المركز وفي المنزل وعن بعد (المصدر: https://abilitycenter.sa/).",
+  "about": "مركز أبيليتي في حي العارض بالرياض متخصص في التوحد والتنوع العصبي والنطق والتخاطب، وهو الاسم التجاري لشركة المقدرة الطبية. يدعم الأطفال في اللغة والنمو الاجتماعي والمعرفي والاستجابة الحسية والسلوك، ويقدم خدماته في المركز والمنزل وعن بعد.",
+  "facts": [
+   "الرياض، حي العارض",
+   "توحد وتنوع عصبي ونطق",
+   "دعم سلوكي وحسي",
+   "في المركز والمنزل وعن بعد"
+  ],
+  "url": "https://abilitycenter.sa/",
+  "limited": false,
+  "warn": "الموقع الرسمي abilitycenter.sa ينشر info@abilitycenter.sa (MX يعمل). لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

@@ -1047,7 +1047,7 @@
   "date": "2026-11-25",
   "run": "2026-11-25_2102_email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "Bahrain",
   "row": 76,
   "name": "Saudi Bahraini Institute for the Blind",
@@ -11865,7 +11865,7 @@
   "date": "2026-12-10",
   "run": "2026-12-10_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 980,
   "name": "Al Ain English Speaking School",
@@ -11876,7 +11876,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-18"
  },
  {
   "date": "2026-12-10",
@@ -13027,7 +13028,7 @@
   "date": "2026-12-14",
   "run": "2026-12-14_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 925,
   "name": "Ministry of Education and Higher Education - Special Needs Education",
@@ -13038,7 +13039,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "جهة حكومية",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-18"
  },
  {
   "date": "2026-12-14",

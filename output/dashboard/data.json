@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 01:03",
+ "generated": "2026-12-18 02:02",
  "quota": {
   "email": {
    "allowed": 40,
@@ -14,20 +14,20 @@
  },
  "today": {
   "email_drafted": 0,
-  "email_sent": 3,
+  "email_sent": 5,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 137,
+  "email_sent": 139,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 164,
+  "drafted": 162,
   "queued": 10,
-  "sent": 603,
+  "sent": 604,
   "replied": 18,
-  "bounced": 35
+  "bounced": 36
  },
  "remaining": {
   "Jordan": {
@@ -235,13 +235,13 @@
   {
    "date": "2026-12-18",
    "email_prepared": 0,
-   "email_sent": 3,
+   "email_sent": 5,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 164,
+  "drafts_waiting_send": 162,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -608,7 +608,7 @@
   ]
  },
  "alerts": [
-  "164 مسودة إيميل جاهزة لم تُرسل بعد (≈ 4.1 يوم إرسال بالحصة الحالية)"
+  "162 مسودة إيميل جاهزة لم تُرسل بعد (≈ 4.0 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -1012,6 +1012,12 @@
    "kind": "خطأ",
    "op": "تكميل الرسائل الاحتياطية 16/12",
    "need": "لا شيء؛ تُكمَّل في التجهيز القادم"
+  },
+  {
+   "row": 86,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Saudi Bahraini Institute for the Blind (sbiblind@batelco.com.bh)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
   }
  ]
 }

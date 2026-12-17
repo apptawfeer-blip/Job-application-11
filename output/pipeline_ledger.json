@@ -1047,7 +1047,7 @@
   "date": "2026-11-25",
   "run": "2026-11-25_2102_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 76,
   "name": "Saudi Bahraini Institute for the Blind",
@@ -1058,7 +1058,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "منظمة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-17"
  },
  {
   "date": "2026-11-25",

@@ -7161,7 +7161,7 @@
   "date": "2026-12-04",
   "run": "2026-12-04_0809_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 21,
   "name": "Andalus International Schools",
@@ -7172,7 +7172,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-17"
  },
  {
   "date": "2026-12-04",

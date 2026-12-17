@@ -906,10 +906,14 @@ def careers_status(a):
         elif em: ch_email = "none"
         else: ch_email = "no_email"
         link_req = bool(re.match(r"^https?://", str(c.get("url") or ""))) and not c.get("email_only")
-        ch_link = "done" if c.get("applied") and link_req else ("todo" if link_req else "na")
+        # closed = page checked and has no suitable vacancy (or skipped by the user): nothing left to apply to via the link
+        ch_link = "done" if c.get("applied") and link_req else ("closed" if c.get("closed") else ("todo" if link_req else "na"))
         email_req = ch_email in ("sent", "waiting", "none")
         complete = (ch_link != "todo") and (not email_req or ch_email == "sent") and (ch_link == "done" or ch_email == "sent")
-        counts["complete" if complete else "open"] += 1
+        if c.get("closed") and not complete:
+            counts["closed"] = counts.get("closed", 0) + 1
+        else:
+            counts["complete" if complete else "open"] += 1
         rows.append({"id": cid, "name": c.get("name"), "country": c.get("country"), "url": c.get("url"), "email": em,
                      "ch_email": ch_email, "ch_link": ch_link, "complete": complete, "priority": bool(c.get("priority")),
                      "needs": c.get("needs") or "", "rank": c.get("rank") or 0})
@@ -917,8 +921,8 @@ def careers_status(a):
     out = os.path.join(DESK, "careers_status"); os.makedirs(out, exist_ok=True)
     json.dump(rows, open(os.path.join(out, "status.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     todo_link = [r for r in rows if not r["complete"] and r["ch_link"] == "todo"]
-    todo_mail = [r for r in rows if not r["complete"] and r["ch_email"] in ("none", "waiting")]
-    print(f"careers-status: {counts['complete']} complete (hidden on desk), {counts['open']} open | link to apply: {len(todo_link)} | "
+    todo_mail = [r for r in rows if not r["complete"] and r["ch_link"] != "closed" and r["ch_email"] in ("none", "waiting")]
+    print(f"careers-status: {counts['complete']} complete (hidden on desk), {counts.get('closed', 0)} closed, {counts['open']} open | link to apply: {len(todo_link)} | "
           f"email not sent yet: {len(todo_mail)} -> {out}/status.json")
 
 

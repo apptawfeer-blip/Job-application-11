@@ -12422,7 +12422,7 @@
   "date": "2026-12-12",
   "run": "2026-12-12_1500_email_reserve",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "UAE",
   "row": 448,
   "name": "ABLE UK (Advanced Behavioural Learning Environment)",
@@ -12440,7 +12440,7 @@
   "date": "2026-12-12",
   "run": "2026-12-12_1500_email_reserve",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 3313,
   "name": "أكاديمية ديار الخاصة",
@@ -12451,7 +12451,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-18"
  },
  {
   "date": "2026-12-12",

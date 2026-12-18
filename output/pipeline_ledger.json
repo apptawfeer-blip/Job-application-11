@@ -12422,7 +12422,7 @@
   "date": "2026-12-12",
   "run": "2026-12-12_1500_email_reserve",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 448,
   "name": "ABLE UK (Advanced Behavioural Learning Environment)",
@@ -12433,7 +12433,8 @@
   "lang": "EN",
   "cv": "Full",
   "type": "مركز تدريب",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-18"
  },
  {
   "date": "2026-12-12",
@@ -14040,7 +14041,7 @@
   "date": "2026-12-16",
   "run": "2026-12-16_0753_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 678,
   "name": "Sudanese Schools",
@@ -14051,7 +14052,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-18"
  },
  {
   "date": "2026-12-16",

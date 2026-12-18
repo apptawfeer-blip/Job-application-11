@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 20:01",
+ "generated": "2026-12-18 20:59",
  "quota": {
   "email": {
    "allowed": 40,
@@ -14,19 +14,19 @@
  },
  "today": {
   "email_drafted": 42,
-  "email_sent": 34,
+  "email_sent": 35,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 168,
+  "email_sent": 169,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 175,
+  "drafted": 174,
   "queued": 10,
   "sent": 632,
-  "replied": 18,
+  "replied": 19,
   "bounced": 37
  },
  "remaining": {
@@ -46,7 +46,7 @@
    "whatsapp_ready": 438
   },
   "UAE": {
-   "remaining": 2971,
+   "remaining": 2970,
    "email_ready": 1155,
    "whatsapp_ready": 756
   },
@@ -235,13 +235,13 @@
   {
    "date": "2026-12-18",
    "email_prepared": 42,
-   "email_sent": 34,
+   "email_sent": 35,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 175,
+  "drafts_waiting_send": 174,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -604,11 +604,31 @@
     "sent_date": "2026-12-14",
     "reply_date": "2026-12-15",
     "reply_subject": "Re: Application | Learning Support Teacher, BFIS | Amer AlSaaideh"
+   },
+   {
+    "date": "2026-12-16",
+    "run": "2026-12-16_0753_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Qatar",
+    "row": 75,
+    "name": "Stafford Sri Lankan School",
+    "email": "careers@slsqatar.info",
+    "phone": "+97444694869",
+    "subject": "Application | SEN Teacher, Stafford Sri Lankan School | Amer AlSaaideh",
+    "draft_id": "",
+    "lang": "EN",
+    "cv": "NoPhD",
+    "type": "مدرسة",
+    "send_day": 1,
+    "sent_date": "2026-12-18",
+    "reply_date": "2026-12-18",
+    "reply_subject": "Your submission has been received"
    }
   ]
  },
  "alerts": [
-  "175 مسودة إيميل جاهزة لم تُرسل بعد (≈ 4.4 يوم إرسال بالحصة الحالية)"
+  "174 مسودة إيميل جاهزة لم تُرسل بعد (≈ 4.3 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

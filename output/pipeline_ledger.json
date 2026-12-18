@@ -13064,7 +13064,7 @@
   "date": "2026-12-14",
   "run": "2026-12-14_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 67,
   "name": "Elite International School",
@@ -13075,7 +13075,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-18"
  },
  {
   "date": "2026-12-14",
@@ -13737,7 +13738,7 @@
   "date": "2026-12-16",
   "run": "2026-12-16_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 845,
   "name": "Little Learners British Nursery Doha",
@@ -13748,7 +13749,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-18"
  },
  {
   "date": "2026-12-16",

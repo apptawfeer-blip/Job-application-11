@@ -151,5 +151,14 @@
   "source": "https://www.innoventureseducation.com/careers-ive",
   "mx": "ok (Microsoft 365)",
   "new_doc": "2026-12-07-retry-raffles"
+ },
+ {
+  "name": "ABLE UK (Advanced Behavioural Learning Environment)",
+  "old": "enquiries@able.ae",
+  "new": "training@able.ae",
+  "source": "https://able.ae/training-events/ ; https://ae.linkedin.com/company/ableukdubai",
+  "mx": "10 _dc-mx.6dc4d1118958.able.ae",
+  "note": "training team address; no HR email published",
+  "date": "2026-12-18"
  }
 ]

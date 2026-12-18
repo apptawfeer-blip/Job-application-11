@@ -13082,7 +13082,7 @@
   "date": "2026-12-14",
   "run": "2026-12-14_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 213,
   "name": "DOHA INTERNATIONAL SCHOOL - Qatar",
@@ -13093,7 +13093,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-18"
  },
  {
   "date": "2026-12-14",
@@ -13756,7 +13757,7 @@
   "date": "2026-12-16",
   "run": "2026-12-16_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 909,
   "name": "Kangaroo Kids International Preschool",
@@ -13767,7 +13768,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-18"
  },
  {
   "date": "2026-12-16",

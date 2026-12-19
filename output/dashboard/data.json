@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 08:01",
+ "generated": "2026-12-19 08:06",
  "quota": {
   "email": {
    "allowed": 40,
@@ -36,8 +36,8 @@
    "whatsapp_ready": 365
   },
   "Qatar": {
-   "remaining": 479,
-   "email_ready": 91,
+   "remaining": 478,
+   "email_ready": 90,
    "whatsapp_ready": 130
   },
   "Saudi": {

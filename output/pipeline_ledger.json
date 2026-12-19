@@ -13533,7 +13533,7 @@
   "date": "2026-12-14",
   "run": "2026-12-14_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 5,
   "name": "American International School Kuwait",
@@ -13544,7 +13544,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-19"
  },
  {
   "date": "2026-12-14",
@@ -14234,7 +14235,7 @@
   "date": "2026-12-16",
   "run": "2026-12-16_0753_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 855,
   "name": "Hawar International School",
@@ -14245,7 +14246,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-19"
  },
  {
   "date": "2026-12-16",

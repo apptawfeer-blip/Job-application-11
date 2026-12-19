@@ -13407,7 +13407,7 @@
   "date": "2026-12-14",
   "run": "2026-12-14_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 730,
   "name": "ZUHUR ALMUSTAQBAL INTERNATIONAL KINDERGARTEN",
@@ -13418,7 +13418,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-19"
  },
  {
   "date": "2026-12-14",
@@ -14119,7 +14120,7 @@
   "date": "2026-12-16",
   "run": "2026-12-16_0753_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 4496,
   "name": "Sounaa Al Ghad Schools for Inclusion and Special Education – صناع الغد",
@@ -14130,7 +14131,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-19"
  },
  {
   "date": "2026-12-16",

@@ -16389,5 +16389,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-19",
+  "run": "retry-2026-12-15",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 1117,
+  "name": "Jebel Ali Village Nursery",
+  "email": "admissions@javn.ae",
+  "phone": "",
+  "subject": "Application | Special Education Teacher, JAVN | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-19"
  }
 ]

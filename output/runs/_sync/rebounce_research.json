@@ -169,5 +169,14 @@
   "mx": "gmail.com valid; kayanbh.com Zoho",
   "phone": "+973 7707 9889 (likely landline)",
   "date": "2026-12-19"
+ },
+ {
+  "name": "Safeer International Kindergarten",
+  "bounced": "info@safeeredu.com",
+  "date": "2026-12-19",
+  "result": "no official alternate email",
+  "note": "MX ok (hostinger) but mailbox misconfigured; only official contact: +974 3007 4006 (safeeredu.com/contact) mobile, likely WhatsApp",
+  "whatsapp": "97430074006",
+  "source": "https://safeeredu.com/contact/"
  }
 ]

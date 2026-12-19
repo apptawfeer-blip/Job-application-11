@@ -14759,7 +14759,7 @@
   "date": "2026-12-17",
   "run": "2026-12-17_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 315,
   "name": "Ability Center",
@@ -14770,13 +14770,14 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-20"
  },
  {
   "date": "2026-12-17",
   "run": "2026-12-17_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 343,
   "name": "Prince Faisal Bin Salman Autism Center (Tamakkon)",
@@ -14787,7 +14788,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-20"
  },
  {
   "date": "2026-12-17",

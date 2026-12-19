@@ -1,0 +1,203 @@
+[
+ {
+  "id": 41,
+  "fact": "Kuwait English School (KES) مدرسة بريطانية دولية في منطقة سلوى بالكويت، وقسم Green Unit فيها يعود إلى عام 1991 (المصدر: https://www.kes.edu.kw/greenunit/).",
+  "about": "Kuwait English School (KES) مدرسة بريطانية دولية خاصة في سلوى (السالمية) بالكويت، فيها مرحلة الطفولة المبكرة والابتدائية والثانوية، وقسم رابع اسمه Green Unit أُسس عام 1991. لها صفحة وظائف في موقعها تذكر إجراءات التوظيف الآمن.",
+  "facts": [
+   "مدرسة بريطانية دولية في سلوى",
+   "أربعة أقسام: Early Years والابتدائي والثانوي وGreen Unit",
+   "قسم Green Unit أُسس عام 1991",
+   "صفحة Job Vacancies في الموقع بلا وظائف تربية خاصة معلنة الآن"
+  ],
+  "url": "https://www.kes.edu.kw/",
+  "limited": false,
+  "warn": "الاسم الرسمي Kuwait English School (في الملف English School Kuwait). keschool@kes.edu.kw هو الإيميل العام الوحيد في الموقع، والنطاق على Google. صفحة الوظائف لا تعرض وظيفة تربية خاصة الآن. selection.json وضع AR وهي مدرسة بريطانية ← EN.",
+  "careers_url": "https://www.kes.edu.kw/job-vacancies/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 42,
+  "fact": "Ghars Bilingual School مدرسة ثنائية اللغة في السالمية بالكويت فيها قسم رياض أطفال وقسم ابتدائي (المصدر: https://www.gharsschool.com/english/index.php).",
+  "about": "Ghars Bilingual School مدرسة خاصة ثنائية اللغة في السالمية بالكويت، فيها رياض أطفال ومرحلة ابتدائية، ويذكر موقعها الجمع بين التحصيل الدراسي والقيم الإسلامية ومهارات الحياة. لها صفحة وظائف بنموذج إلكتروني لرفع السيرة.",
+  "facts": [
+   "مدرسة ثنائية اللغة (عربي/إنجليزي) في السالمية",
+   "رياض أطفال ومرحلة ابتدائية",
+   "صفحة Vacancies بنموذج إلكتروني لرفع السيرة"
+  ],
+  "url": "https://www.gharsschool.com/english/index.php",
+  "limited": false,
+  "warn": "g.b.s@gharsschool.com ظاهر في صفحة Contact us بالموقع، والنطاق على Outlook. صفحة الوظائف نموذج إلكتروني لا يذكر التربية الخاصة ضمن التخصصات. selection.json وضع AR والمدرسة ثنائية اللغة ← EN.",
+  "careers_url": "https://www.gharsschool.com/english/pages/vacancies.php",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "bilingual_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 43,
+  "fact": "في Cheltenham Muscat قسم Learning Support يضع خطة تربوية فردية (IEP) لكل طالب لديه احتياجات تعليمية خاصة بسيطة إلى متوسطة (المصدر: https://cheltenhammuscat.com/eal-and-learning-support/).",
+  "about": "Cheltenham Muscat مدرسة بريطانية دولية في مسقط، وهي أول مدرسة خارج بريطانيا بشراكة مع Cheltenham College، وتتبع مجموعة Cognita. لديها قسم دعم تعلم يخدم الطلبة ذوي الاحتياجات الخاصة البسيطة والمتوسطة بخطط فردية.",
+  "facts": [
+   "مدرسة بريطانية بشراكة مع Cheltenham College UK",
+   "من مجموعة مدارس Cognita",
+   "قسم Learning Support وخطة IEP لكل طالب يحتاج دعماً",
+   "الوظائف الأكاديمية تُعلن على TES"
+  ],
+  "url": "https://cheltenhammuscat.com/",
+  "limited": false,
+  "warn": "صفحة Careers تقول إن كل الوظائف الأكاديمية تُعلن على صفحة المدرسة في TES، وcareers@cheltenhammuscat.com مخصص لطلبات الموظفين الإداريين والداعمين مع نموذج طلب. لا وظيفة تربية خاصة معلنة على TES الآن (فقط مدرب سباحة). selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "https://cheltenhammuscat.com/careers/",
+  "vacancy": "",
+  "better_email": "careers@cheltenhammuscat.com",
+  "better_email_src": "https://cheltenhammuscat.com/careers/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 44,
+  "fact": "Downe House Muscat مدرسة بريطانية مختلطة من KG1 إلى الصف الرابع وللبنات فقط من الصف الخامس إلى الثاني عشر (المصدر: https://www.tes.com/jobs/vacancy/head-of-learning-support-august-2027-oman-2362009).",
+  "about": "Downe House Muscat مدرسة بريطانية دولية في مسقط (Al Bandar) بشراكة مع Downe House UK، ضمن مجموعة Cognita. مختلطة من KG1 إلى الصف الرابع ثم للبنات فقط حتى الصف الثاني عشر، وتعدّ لشهادات IGCSE وA Level والدبلوم العام العماني.",
+  "facts": [
+   "مدرسة بريطانية بشراكة مع Downe House UK (مجموعة Cognita)",
+   "مختلطة حتى الصف الرابع ثم للبنات",
+   "وظيفة معلنة: Head of Learning Support - August 2027، آخر موعد 2/12/2026",
+   "لديها قسم EAL and Learning Support"
+  ],
+  "url": "https://downehousemuscat.com/careers/",
+  "limited": false,
+  "warn": "فرصة عمل معلنة على TES: Head of Learning Support - August 2027، آخر موعد للتقديم اليوم 2/12/2026 الساعة 20:00 UTC (23:00 بتوقيت الأردن)، والتقديم الرسمي إلكتروني عبر TES (Quick apply / SchoolRecruiter) ← أخبر المستخدم فوراً ليقدّم عبر الرابط اليوم. الإيميل careers.me@cognita.com هو جهة الاتصال في الإعلان (توظيف Cognita الشرق الأوسط، النطاق على Outlook)، وإيميلات الموقع admissions@ وreception@ فقط. الوظيفة قيادية (رئيس قسم دعم التعلم) وقد تطلب خبرة قيادة في مدرسة بريطانية. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "https://www.tes.com/jobs/employer/downe-house-muscat-1224897",
+  "vacancy": "Head of Learning Support - August 2027 | https://www.tes.com/jobs/vacancy/head-of-learning-support-august-2027-oman-2362009 | 2026-12-02 20:00 UTC",
+  "better_email": "careers.me@cognita.com",
+  "better_email_src": "https://www.tes.com/jobs/vacancy/head-of-learning-support-august-2027-oman-2362009",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 45,
+  "fact": "في Finland Oman School ببركاء قسم للتربية الخاصة يرسل لأولياء الأمور تقارير أسبوعية عن الأهداف التي عُمل عليها مع الطفل (المصدر: https://www.fos.edu.om/special-education-department/).",
+  "about": "Finland Oman School مدرسة خاصة في بركاء بسلطنة عُمان تقدّم برامج البكالوريا الدولية للسنوات الأولى والابتدائية والمتوسطة (EYP وPYP وMYP) وبرنامجاً للمرحلة الثانوية. لديها قسم تربية خاصة يشارك الأهل بتقارير أسبوعية وملف للطفل فيه صور وفيديو الجلسات الفردية.",
+  "facts": [
+   "مدرسة في بركاء، سلطنة عُمان",
+   "برامج IB: PYP وMYP",
+   "قسم تربية خاصة بجلسات فردية وتقارير أسبوعية للأهل",
+   "إيميل الموقع: admissions@fos.edu.om"
+  ],
+  "url": "https://www.fos.edu.om/",
+  "limited": false,
+  "warn": "الموقع يعمل على www فقط. الإيميل الوحيد في صفحة التواصل admissions@fos.edu.om (القبول)، وfos@fos.edu.om من الملف غير ظاهر في الموقع؛ النطاق على Google. لا صفحة وظائف. المدينة في الموقع بركاء لا مسقط. selection.json وضع AR وهي مدرسة IB ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "admissions@fos.edu.om",
+  "better_email_src": "https://www.fos.edu.om/contact-us/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 46,
+  "fact": "Beaconhouse International Private School في الخوير تتبع المنهج البريطاني (كامبريدج) من KG1 حتى IGCSE وA Level ويدرس فيها نحو 950 طالباً (المصدر: https://alkhuwair.beaconhouse.edu.om/).",
+  "about": "Beaconhouse International Private School, Al Khuwair مدرسة دولية في مسقط ضمن شبكة Beaconhouse، شريكة معتمدة لكامبريدج وتتبع المنهج البريطاني من KG1 وKG2 حتى IGCSE وA Level، مع الدبلوم العام للطلبة العمانيين. يذكر موقعها نحو 950 طالباً و160 معلماً.",
+  "facts": [
+   "منهج بريطاني (Cambridge) من KG1 حتى A Level",
+   "نحو 950 طالباً و160 معلماً",
+   "صفحة التواصل تطلب إرسال السيرة إلى careers@beaconhouse.edu.om"
+  ],
+  "url": "https://alkhuwair.beaconhouse.edu.om/",
+  "limited": false,
+  "warn": "الإيميل في الملف comms.akc@ (الاتصال المؤسسي). صفحة Contact us في موقع المدرسة تذكر careers@beaconhouse.edu.om لإرسال السيرة (قسم الموارد البشرية)، والنطاق على Google ← استُخدم بدلاً منه. selection.json وضع AR وهي مدرسة بريطانية ← EN.",
+  "careers_url": "https://alkhuwair.beaconhouse.edu.om/pages/contact_us",
+  "vacancy": "",
+  "better_email": "careers@beaconhouse.edu.om",
+  "better_email_src": "https://alkhuwair.beaconhouse.edu.om/pages/contact_us",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 47,
+  "fact": "The New Indian School في مدينة عيسى مدرسة تتبع منهج CBSE الهندي وتأسست عام 1990 (المصدر: http://thenewindianschool.org/home).",
+  "about": "The New Indian School مدرسة هندية خاصة في مدينة عيسى بالبحرين، تأسست عام 1990 وتتبع منهج CBSE، من الروضة (LKG وHKG) حتى المرحلة الثانوية.",
+  "facts": [
+   "منهج CBSE الهندي",
+   "تأسست عام 1990",
+   "من LKG حتى الثانوية"
+  ],
+  "url": "http://thenewindianschool.org/home",
+  "limited": false,
+  "warn": "nischool@batelco.com.bh ظاهر في رأس موقع المدرسة، والنطاق له خادم بريد. يوجد أيضاً nis@thenewindianschool.org في الموقع. لا صفحة وظائف ولا قسم تربية خاصة مذكور. ليست نفس New Indian School في الكويت (مسجلة سابقاً).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 48,
+  "fact": "",
+  "about": "Al Noor International School في سترة بالبحرين. الموقع والإيميل في الملف (alnoor.edu.sa وrecruitment@sep-ksa.com) يعودان لمدرسة النور العالمية في الرياض بالسعودية لا لمدرسة البحرين.",
+  "facts": [],
+  "url": "https://www.alnoor.edu.sa/",
+  "limited": true,
+  "warn": "الموقع alnoor.edu.sa لمدرسة في حي الوشام بالرياض (السعودية) وإيميل التوظيف recruitment@sep-ksa.com لها. موقع مدرسة سترة الرسمي لم يُتحقق منه (alnoorschool.com محجوب بحماية Cloudflare). لا يوجد إيميل رسمي مؤكد لمدرسة البحرين.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": true,
+  "drop_reason": "بيانات الملف خاطئة: الموقع والإيميل لمدرسة النور العالمية في الرياض (SEP-KSA) لا لمدرسة سترة بالبحرين، ولا إيميل رسمي مؤكد لمدرسة البحرين. (يمكن إضافة مدرسة الرياض كجهة سعودية مستقلة لاحقاً.)"
+ },
+ {
+  "id": 49,
+  "fact": "St Christopher's School في البحرين منذ 1961، ولها قسم Learning Support في المرحلة الابتدائية (المصدر: https://www.st-chris.net/learning-support).",
+  "about": "St Christopher's School مدرسة بريطانية غير ربحية في البحرين تأسست عام 1961، فيها أكثر من 2300 طالب من نحو 60 جنسية من 3 إلى 18 سنة، وأكثر من 360 موظفاً. لديها أقسام دعم تعلم، ونالت تقييم BSO عام 2023.",
+  "facts": [
+   "مدرسة بريطانية غير ربحية منذ 1961",
+   "أكثر من 2300 طالب من نحو 60 جنسية",
+   "قسم Learning Support",
+   "التوظيف عبر SchoolRecruiter (Talent Pool)، ولا وظائف حالياً"
+  ],
+  "url": "https://www.st-chris.net/",
+  "limited": false,
+  "warn": "الموقع لا يعرض أي إيميل؛ admissions@school.st-chris.net من الملف (نطاقه على Google) غير ظاهر في الموقع، والإيميل الآخر ejlal.alkhuzaei@staff.st-chris.net شخصي لموظفة فلم يُستخدم. التوظيف عبر بوابة SchoolRecruiter وتقول إنه لا وظائف الآن، مع إمكانية الانضمام لقائمة المواهب. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "https://st-chris.schoolrecruiter.com/",
+  "vacancy": "",
+  "better_email": "admissions@school.st-chris.net",
+  "better_email_src": "الملف (edarabia)؛ غير ظاهر في الموقع",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 50,
+  "fact": "New Generation Private School في الجفير تقدّم تعليماً بريطانياً من مرحلة Early Years (المصدر: https://www.ngisbahrain.com/).",
+  "about": "New Generation Private School (NGPS) مدرسة خاصة في الجفير بالبحرين تقدّم تعليماً بريطانياً من Early Years والمرحلة الابتدائية والمتوسطة. صفحة التوظيف تذكر تغيير الملكية مؤخراً ووجود مدير بريطاني، وتدعو لإرسال السيرة.",
+  "facts": [
+   "تعليم بريطاني في الجفير",
+   "Early Years وKey Stage 1 و2",
+   "وظائف حالية: معلم إنجليزي ثانوي ومساعد معلم للمرحلة التمهيدية (ليست تربية خاصة)"
+  ],
+  "url": "https://www.ngisbahrain.com/employment",
+  "limited": false,
+  "warn": "info@ngisbahrain.com هو الإيميل الظاهر في صفحة Employment (والنطاق على Google)، ففُضّل على admissions@. الوظائف المعلنة ليست تربية خاصة. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "https://www.ngisbahrain.com/employment",
+  "vacancy": "",
+  "better_email": "info@ngisbahrain.com",
+  "better_email_src": "https://www.ngisbahrain.com/employment",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

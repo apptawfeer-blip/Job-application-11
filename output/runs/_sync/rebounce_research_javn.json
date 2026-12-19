@@ -1,0 +1,9 @@
+{
+  "org": "Jebel Ali Village Nursery (JAVN)",
+  "bounced": "careers@javn.ae",
+  "alt_email": "admissions@javn.ae",
+  "source_url": "https://javn.ae/contact-us/",
+  "mx_ok": true,
+  "careers_url": "https://javn.ae/careers/",
+  "notes": "admissions@javn.ae is the main email in the site-wide contact widget (mailto on every page: home, contact-us, careers, branches). The careers page has no application form and only says to send CVs to careers@javn.ae (the address that bounced, mailbox full). Branch emails are also listed on contact-us (afs@, discovery@, jbr@, motorcity@, polo@, tilal@, zahia@javn.ae), but admissions@ is the general one. MX for javn.ae checked 2026-12-15 via Cloudflare DNS-over-HTTPS: 0 javn-ae.mail.protection.outlook.com (Microsoft 365), same domain as the bounced address, so the bounce was the mailbox being full, not a dead domain. admissions@ is an admissions inbox, not HR: the message should ask them to forward it to HR/recruitment."
+}

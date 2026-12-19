@@ -1,0 +1,199 @@
+[
+ {
+  "id": 1,
+  "fact": "",
+  "about": "كلية أهلية في الرياض للدراسات الطبية (طب، صيدلة، علوم صحية).",
+  "facts": [
+   "كلية طبية أهلية",
+   "تخصصات طبية وصحية فقط"
+  ],
+  "url": "https://ibnsina.edu.sa/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "كلية للدراسات الطبية (طب وصيدلة وعلوم صحية) بلا برنامج تربية أو تربية خاصة، فهي غير ذات صلة."
+ },
+ {
+  "id": 2,
+  "fact": "",
+  "about": "كلية صناعية تقنية تابعة للهيئة الملكية في الجبيل.",
+  "facts": [
+   "كلية صناعية تقنية",
+   "الهيئة الملكية بالجبيل"
+  ],
+  "url": "https://www.jic.edu.sa/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "كلية صناعية تقنية بلا برنامج تربية، والنطاق jic.edu.sa بلا MX، فهي غير ذات صلة."
+ },
+ {
+  "id": 3,
+  "fact": "",
+  "about": "كلية جامعية في الجبيل تابعة للهيئة الملكية بتخصصات الأعمال والهندسة والحاسب.",
+  "facts": [
+   "الجبيل",
+   "أعمال وهندسة وحاسب"
+  ],
+  "url": "https://www.ucj.edu.sa/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "النطاق ucj.edu.sa لم يعد موجوداً (لا موقع ولا MX) فالإيميل سيرتد، والكلية بلا برنامج تربية أو تربية خاصة."
+ },
+ {
+  "id": 4,
+  "fact": "أسست جامعة تبوك قسم التربية الخاصة في كلية التربية والآداب منذ العام الجامعي 1429/1430هـ، ويقدم القسم بكالوريوس وماجستير في التربية الخاصة بمسارات التوحد والإعاقة العقلية وصعوبات التعلم (المصدر: https://www.ut.edu.sa/faculty-of-education-and-arts/special-education).",
+  "about": "جامعة حكومية في تبوك. في كلية التربية والآداب قسم للتربية الخاصة تأسس عام 1429/1430هـ، يقدم البكالوريوس والماجستير (مسارات التوحد والإعاقة العقلية وصعوبات التعلم)، وأطلق ماجستير التدخل المبكر والطفولة المبكرة. حصل برنامج ماجستير التربية الخاصة على الاعتماد الكامل من هيئة تقويم التعليم والتدريب.",
+  "facts": [
+   "جامعة حكومية في تبوك",
+   "قسم التربية الخاصة منذ 1429/1430هـ",
+   "بكالوريوس وماجستير تربية خاصة (توحد، إعاقة عقلية، صعوبات تعلم)",
+   "ماجستير معتمد اعتماداً كاملاً"
+  ],
+  "url": "https://www.ut.edu.sa/faculty-of-education-and-arts/special-education",
+  "limited": false,
+  "warn": "استُخدم إيميل كلية التربية والآداب dart@ut.edu.sa (منشور في صفحة تواصل الكلية) وحُذف president@. توظيف المحاضرين عبر نظام الجامعة gate.ut.edu.sa (رابط من صفحة التوظيف). MX يعمل.",
+  "careers_url": "https://www.ut.edu.sa/career",
+  "vacancy": "",
+  "better_email": "dart@ut.edu.sa",
+  "better_email_src": "https://www.ut.edu.sa/faculty-of-education-and-arts/contact-us/contact",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "تضم كلية التربية في جامعة الإمام عبدالرحمن بن فيصل بالدمام قسماً للتربية الخاصة (المصدر: https://www.iau.edu.sa/en/colleges/college-of-education/departments/special-education-department).",
+  "about": "جامعة حكومية في الدمام. تضم كلية التربية فيها قسماً للتربية الخاصة، وللقسم برنامج ماجستير في التربية الخاصة (صعوبات التعلم) بحسب دليل البرنامج المنشور في موقع الجامعة.",
+  "facts": [
+   "جامعة حكومية في الدمام",
+   "كلية تربية فيها قسم تربية خاصة",
+   "ماجستير تربية خاصة (صعوبات التعلم)"
+  ],
+  "url": "https://www.iau.edu.sa/en/colleges/college-of-education/departments/special-education-department",
+  "limited": true,
+  "warn": "موقع الجامعة لم يفتح وقت البحث (502)، فأُخذ إيميل قسم التربية الخاصة cedd.se@iau.edu.sa من صفحة القسم الرسمية عبر نتائج البحث. MX للنطاق يعمل. استُبعد pr@ وhelpdesk@.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "cedd.se@iau.edu.sa",
+  "better_email_src": "https://www.iau.edu.sa/en/colleges/college-of-education/departments/special-education-department",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "تضم كلية التربية في جامعة حفر الباطن قسماً للتربية الخاصة، وتأسست الكلية عام 1412/1413هـ باسم الكلية المتوسطة للبنات (المصدر: https://www.uhb.edu.sa/en/colleges/college-of-education).",
+  "about": "جامعة حكومية في حفر الباطن (نطاقها الحالي uhb.edu.sa). كلية التربية فيها تأسست عام 1412/1413هـ باسم الكلية المتوسطة للبنات، وتضم أقسام التربية الخاصة والتربية وعلم النفس والمناهج ورياض الأطفال. للجامعة وحدة للتوظيف الأكاديمي تحت وكالة الشؤون الأكاديمية.",
+  "facts": [
+   "جامعة حكومية في حفر الباطن",
+   "كلية تربية منذ 1412/1413هـ",
+   "قسم تربية خاصة",
+   "وحدة توظيف أكاديمي"
+  ],
+  "url": "https://www.uhb.edu.sa/en/colleges/college-of-education",
+  "limited": false,
+  "warn": "الإيميل في الملف pr.uohb@uohb.edu.sa على نطاق قديم بلا MX (سيرتد). استُخدم إيميل إدارة التوظيف Hr.maf@uhb.edu.sa (المنشور تحت Recruitment Department في صفحة الإدارة العامة للموارد البشرية). MX يعمل.",
+  "careers_url": "https://www.uhb.edu.sa/en/units/academic-recruitment-unit",
+  "vacancy": "",
+  "better_email": "Hr.maf@uhb.edu.sa",
+  "better_email_src": "https://www.uhb.edu.sa/en/university-departments/General-Administration-of-Human-Resources",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "في كلية التربية بجامعة الجوف قسم للتربية الخاصة، رسالته إعداد وتأهيل كفاءات علمية وتقديم أنشطة بحثية ومجتمعية في مجال التربية الخاصة (المصدر: https://www.ju.edu.sa/ar/department-special-education).",
+  "about": "جامعة حكومية في منطقة الجوف. تضم كلية التربية فيها قسماً للتربية الخاصة رسالته إعداد وتأهيل كفاءات علمية وتقديم أنشطة بحثية ومجتمعية في المجال.",
+  "facts": [
+   "جامعة حكومية في الجوف",
+   "كلية تربية فيها قسم تربية خاصة",
+   "إيميل الكلية منشور في صفحتها"
+  ],
+  "url": "https://www.ju.edu.sa/ar/department-special-education",
+  "limited": false,
+  "warn": "الإيميل في الملف ju@ju.edu.sa لا يظهر في الموقع. استُخدم إيميل كلية التربية coledub@ju.edu.sa (منشور في صفحة الكلية). MX يعمل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "coledub@ju.edu.sa",
+  "better_email_src": "https://www.ju.edu.sa/ar/college-education",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 8,
+  "fact": "يقدم قسم الصحة والعلوم السلوكية في جامعة دار الحكمة برنامج ماجستير العلوم في تحليل السلوك التطبيقي (المصدر: https://www.dah.edu.sa/en/academics/Pages/Department-of-Health-and-Behavioral-Sciences.aspx).",
+  "about": "جامعة أهلية في جدة. تضم كلية التربية والصحة والعلوم السلوكية قسم التربية (ماجستير القيادة التربوية بمساراته) وقسم الصحة والعلوم السلوكية (علم النفس، علوم النطق واللغة والسمع، ماجستير تحليل السلوك التطبيقي). لها صفحة وظائف وإيميل توظيف jobs@dah.edu.sa.",
+  "facts": [
+   "جامعة أهلية في جدة",
+   "كلية التربية والصحة والعلوم السلوكية",
+   "ماجستير تحليل السلوك التطبيقي",
+   "صفحة وظائف وإيميل jobs@"
+  ],
+  "url": "https://www.dah.edu.sa/en/academics/Pages/Department-of-Health-and-Behavioral-Sciences.aspx",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف jobs@dah.edu.sa (صفحة Careers > Contact Us) بدل admissions@. الوظائف المعلنة الآن ليست في التربية الخاصة. جامعة للطالبات أساساً. MX يعمل.",
+  "careers_url": "https://www.dah.edu.sa/en/careers/Pages/default.aspx",
+  "vacancy": "",
+  "better_email": "jobs@dah.edu.sa",
+  "better_email_src": "https://www.dah.edu.sa/en/careers/Pages/Contact-Us.aspx",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 9,
+  "fact": "",
+  "about": "جامعة حكومية في جازان، في كلية التربية قسم للتربية الخاصة.",
+  "facts": [
+   "جامعة حكومية في جازان",
+   "قسم تربية خاصة"
+  ],
+  "url": "https://jazanu.edu.sa/en/colleges/college-education/special-education",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "لا يوجد إيميل مناسب: الإيميلان elc@ (مركز اللغة الإنجليزية) وwebmaster@، والموقع يرفض الوصول (403) فلا يمكن التحقق من إيميل الكلية. نتائج البحث تذكر إيميل رئيس قسم التربية الخاصة mwadaani@jazanu.edu.sa في صفحة مجلس الكلية لكنه شخصي وقد يكون قديماً."
+ },
+ {
+  "id": 10,
+  "fact": "",
+  "about": "كلية أمنية حكومية في الرياض.",
+  "facts": [
+   "كلية أمنية"
+  ],
+  "url": "https://www.kfsc.edu.sa/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "كلية أمنية بلا برنامج تربية أو تربية خاصة، فهي غير ذات صلة."
+ }
+]

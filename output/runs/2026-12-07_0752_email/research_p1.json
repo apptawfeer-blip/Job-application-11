@@ -1,0 +1,128 @@
+[
+ {
+  "id": 16,
+  "fact": "أُنشئ قسم التربية الخاصة في كلية التربية بجامعة الملك سعود عام 1404/1405هـ (المصدر: https://education.ksu.edu.sa/ar/about-collage).",
+  "about": "جامعة الملك سعود في الرياض، وكلية التربية فيها بدأت عملها عام 1966/1967 ثم انضمت للجامعة عام 1967، وحصلت على اعتماد NCATE عام 1433هـ. قسم التربية الخاصة في الكلية أُنشئ عام 1404/1405هـ، وللكلية مركز للاحتياجات الخاصة في قسم الطالبات.",
+  "facts": [
+   "جامعة حكومية في الرياض",
+   "كلية التربية بدأت 1966/1967، واعتماد NCATE",
+   "قسم التربية الخاصة أُنشئ 1404/1405هـ",
+   "إيميل القسم sped@ksu.edu.sa منشور في صفحة التواصل"
+  ],
+  "url": "https://education.ksu.edu.sa/ar/about-collage",
+  "limited": false,
+  "warn": "الإيميلات في الملف (rectoroffice@ و info@) عامة لمكتب المدير. استُخدم بدلاً منها إيميل قسم التربية الخاصة sped@ksu.edu.sa المنشور في صفحة التواصل مع مسؤولي كلية التربية (MX يعمل). لا صفحة توظيف ولا وظيفة معلنة في موقع الكلية. توظيف أعضاء هيئة التدريس في الجامعات السعودية غالباً عبر إعلانات رسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "sped@ksu.edu.sa",
+  "better_email_src": "https://education.ksu.edu.sa/ar/college-officials",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "قسم التربية الخاصة ثاني أقسام كلية التربية بجامعة الملك عبدالعزيز تأسيساً، أُنشئ عام 1427هـ ويقدم برنامج الماجستير في التربية الخاصة والماجستير المهني (المصدر: https://kau.edu.sa/faculty/ar/education/page/department-of-special-education).",
+  "about": "جامعة الملك عبدالعزيز في جدة. قسم التربية الخاصة في كلية التربية أُنشئ عام 1427هـ امتداداً لبرامج الدبلوم العالي في التربية الخاصة، ويقدم الماجستير في التربية الخاصة (مقررات ورسالة) والماجستير المهني، وينفذ مبادرات لتمكين الأفراد ذوي الإعاقة وأسرهم.",
+  "facts": [
+   "جامعة حكومية في جدة",
+   "قسم التربية الخاصة أُنشئ 1427هـ",
+   "ماجستير التربية الخاصة والماجستير المهني",
+   "إيميل القسم foe-sed@kau.edu.sa في صفحة تواصل الكلية"
+  ],
+  "url": "https://kau.edu.sa/faculty/ar/education/page/department-of-special-education",
+  "limited": false,
+  "warn": "الإيميل في الملف cic@kau.edu.sa هو مركز الاتصال العام للجامعة. استُخدم بدلاً منه إيميل قسم التربية الخاصة foe-sed@kau.edu.sa المنشور في صفحة تواصل كلية التربية (MX يعمل). لا صفحة توظيف ولا وظيفة معلنة في موقع الكلية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "foe-sed@kau.edu.sa",
+  "better_email_src": "https://kau.edu.sa/faculty/en/education/page/contact-us",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 61,
+  "fact": "Virginia American School في مدينة شخبوط بأبوظبي تتبع المنهج الأمريكي (Virginia Standards of Learning وCommon Core وNGSS ومساقات AP)، وتصف نفسها بأنها معتمدة من NEASC و\"مركز تميز للدمج\" (المصدر: https://virginiaschool.ae/en/about-us/).",
+  "about": "مدرسة فرجينيا الأمريكية الخاصة (Virginia American School) في مدينة شخبوط بأبوظبي، تدرّس المنهج الأمريكي من ما قبل الروضة حتى الصف الثاني عشر، مع متطلبات وزارة التربية ومساقات AP. معتمدة من NEASC، وتقييمها من دائرة التعليم والمعرفة (ADEK) \"جيد\"، وتذكر في موقعها أنها مركز تميز للدمج.",
+  "facts": [
+   "أبوظبي، مدينة شخبوط",
+   "منهج أمريكي من Pre-KG حتى الصف 12",
+   "معتمدة من NEASC، تقييم ADEK جيد",
+   "تصف نفسها بمركز تميز للدمج"
+  ],
+  "url": "https://virginiaschool.ae/en/about-us/",
+  "limited": false,
+  "warn": "اختير info@virginia.sch.ae (العام، منشور في الموقع) بدلاً من PRE@ المخصص للاستفسارات والتسجيل. لا إيميل توظيف منشور، وصفحة careers فارغة. MX يعمل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@virginia.sch.ae",
+  "better_email_src": "https://virginiaschool.ae/en/contact-us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 66,
+  "fact": "مدرسة United International Private School في محيصنة 4 بدبي تعمل منذ 1992 وتتبع منهج K-12 الفلبيني (DepEd) وفق اشتراطات KHDA ووزارة التربية الإماراتية (المصدر: https://uips.online/page/curriculum-overview).",
+  "about": "مدرسة United International Private School في محيصنة بدبي منذ 1992، فيها نحو 1883 طالباً من الروضة حتى الصف الثاني عشر. تتبع منهج K-12 الصادر عن وزارة التعليم الفلبينية مع مواد وزارة التربية الإماراتية (العربية والدراسات الاجتماعية والتربية الإسلامية).",
+  "facts": [
+   "دبي، محيصنة 4، منذ 1992",
+   "منهج K-12 الفلبيني (DepEd)",
+   "نحو 1883 طالباً، KG1 حتى الصف 12",
+   "صفحة توظيف بإيميل uips_careers@uips.ae"
+  ],
+  "url": "https://uips.online/page/curriculum-overview",
+  "limited": false,
+  "warn": "الإيميلان في الملف (alanozo@ و dcrances@) شخصيان من دليل yello ولا يظهران في الموقع. استُخدم إيميل التوظيف الرسمي uips_careers@uips.ae من صفحة Careers (MX يعمل). الصفحة تقول إن المدرسة لا توظف حالياً وترحب بإرسال السيرة. مدرسة فلبينية المنهج، فاحتمال التوظيف أقل.",
+  "careers_url": "https://uips.online/page/careers",
+  "vacancy": "",
+  "better_email": "uips_careers@uips.ae",
+  "better_email_src": "https://uips.online/page/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 71,
+  "fact": "تتبع Royal Grammar School Guildford Dubai إطار دبي للتعليم الدامج (2017)، ويتلقى فيها الطلبة ذوو الاحتياجات التعليمية الخاصة (SEND) التعليم والدعم ضمن نهج تعاوني (المصدر: https://www.rgsgd.com/inclusion/).",
+  "about": "مدرسة بريطانية في دبي، شقيقة لمدرسة Royal Grammar School Guildford في بريطانيا التي تأسست عام 1509، وتتبع مجموعة Cognita. تدرّس المنهج البريطاني، ولها سياسة دمج تتبع إطار دبي للتعليم الدامج (2017) وتخدم الطلبة ذوي الاحتياجات التعليمية الخاصة (SEND) والموهوبين.",
+  "facts": [
+   "دبي، منهج بريطاني، مجموعة Cognita",
+   "شقيقة RGS Guildford (تأسست 1509)",
+   "سياسة دمج وفق إطار دبي 2017، دعم SEND",
+   "الوظائف عبر TES"
+  ],
+  "url": "https://www.rgsgd.com/inclusion/",
+  "limited": false,
+  "warn": "الإيميل الأول caterina.perlini@rgsgd.com شخصي من دليل edarabia ولا يظهر في الموقع؛ استُخدم admissions@rgsgd.com المنشور في صفحة التواصل (قبول، MX يعمل) لعدم وجود إيميل توظيف منشور. التوظيف عبر TES (الوظيفة المعلنة الآن: Prep Teacher – Maternity Cover فقط، غير مناسبة). أُرسل سابقاً للمدرسة الشقيقة في الدوحة (recruitment@rgsgq.com، 30/11)، وهذه مدرسة مختلفة في دبي. ملاحظة اللغة: الملف وضع AR لكن المدرسة بريطانية دولية، فكُتبت بالإنجليزية حسب قاعدة المستخدم.",
+  "careers_url": "https://www.rgsgd.com/careers/",
+  "vacancy": "",
+  "better_email": "admissions@rgsgd.com",
+  "better_email_src": "https://www.rgsgd.com/contact-us/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 74,
+  "fact": "فتحت Queen Elizabeth's School في دبي سبورتس سيتي أبوابها في 31 أغسطس 2026، وهي مستوحاة من Queen Elizabeth's School في بارنت بإنجلترا، وتدرّس المنهج البريطاني من المرحلة التأسيسية حتى Sixth Form (المصدر: https://www.qedubaisportscity.com/).",
+  "about": "مدرسة بريطانية جديدة في دبي سبورتس سيتي افتُتحت في 31 أغسطس 2026، ضمن مجموعة Queen Elizabeth's Global Schools المستوحاة من مدرسة Queen Elizabeth's School في بارنت بإنجلترا. تدرّس المنهج البريطاني لأعمار 2 إلى 18 سنة، ولها صفحة توظيف بإيميل careers@.",
+  "facts": [
+   "دبي سبورتس سيتي، افتُتحت 31/08/2026",
+   "منهج بريطاني، أعمار 2 إلى 18",
+   "مستوحاة من QE School Barnet",
+   "صفحة توظيف وإيميل careers@qedubaisportscity.com"
+  ],
+  "url": "https://www.qedubaisportscity.com/",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف careers@qedubaisportscity.com المنشور في صفحة Careers بدلاً من admissions@ (MX يعمل). الوظيفة المعلنة الآن Marketing Officer فقط (غير مناسبة). ملاحظة اللغة: الملف وضع AR لكن المدرسة بريطانية دولية، فكُتبت بالإنجليزية حسب قاعدة المستخدم.",
+  "careers_url": "https://www.qedubaisportscity.com/careers/",
+  "vacancy": "",
+  "better_email": "careers@qedubaisportscity.com",
+  "better_email_src": "https://www.qedubaisportscity.com/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

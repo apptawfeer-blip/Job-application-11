@@ -1,0 +1,212 @@
+[
+ {
+  "id": 21,
+  "fact": "المدرسة الأمريكية الدولية في جدة (AISJ) تقدم تعليماً أمريكياً من مرحلة ما قبل الروضة حتى الصف 12 منذ تأسيسها عام 1952 (المصدر: https://aisj.edu.sa/).",
+  "about": "American International School of Jeddah مدرسة أمريكية دولية في جدة تأسست عام 1952، تدرّس من مرحلة ما قبل الروضة (Pre-K) حتى الصف الثاني عشر، ولها برنامج دعم تعلم (Learning Support) وبرامج AP. لها فرع في ينبع.",
+  "facts": [
+   "مدرسة أمريكية تأسست 1952",
+   "من Pre-K حتى الصف 12 مع برنامج Learning Support",
+   "وظائف معلنة الآن: Special Education Teacher و Behavior Interventionist و Learning Support Teacher Assistant",
+   "التقديم عبر نموذج Google في صفحة الوظائف"
+  ],
+  "url": "https://aisj.edu.sa/careers/current-openings/",
+  "limited": false,
+  "warn": "وظيفة Special Education Teacher معلنة في صفحة الوظائف (وأيضاً Behavior Interventionist)، والتقديم الرسمي عبر نموذج Google في الصفحة، فيُفضّل أن يقدّم المستخدم عبره أيضاً. الشروط العامة: شهادة من جامعة أمريكية معتمدة وإتقان الإنجليزية كلغة أم أو ثنائية. لا موعد نهائي مذكور. إيميل الملف advancement@ (قسم التطوير والتسويق) فاستُبدل بإيميل التواصل الرسمي contact@aisj.edu.sa الظاهر في الموقع. النطاق على Google.",
+  "careers_url": "https://aisj.edu.sa/careers/current-openings/",
+  "vacancy": "Special Education Teacher | https://aisj.edu.sa/careers/current-openings/ | لا موعد نهائي مذكور (التقديم عبر نموذج Google: https://docs.google.com/forms/d/e/1FAIpQLSe9xKMbw43UZ2CCJXcVSfj2CgdgXGFDci3W7AHXTRA8A8h58Q/viewform)",
+  "better_email": "contact@aisj.edu.sa",
+  "better_email_src": "https://aisj.edu.sa/careers/current-openings/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 22,
+  "fact": "مدرسة ASPAM Indian International School في الشارقة تتبع منهاج CBSE الهندي من الروضة حتى الصف 12 (المصدر: https://www.aspamiis.com/).",
+  "about": "ASPAM Indian International School مدرسة هندية خاصة في منطقة العزرة بالشارقة تأسست عام 2013، تتبع منهاج CBSE من الروضة حتى الصف الثاني عشر. يذكر موقعها أن برامجها مصممة حسب نقاط قوة كل متعلم واحتياجاته.",
+  "facts": [
+   "منهاج CBSE الهندي",
+   "من Pre-KG حتى الصف 12",
+   "تأسست 2013 في العزرة، الشارقة",
+   "المديرة: Ms. Sheela George"
+  ],
+  "url": "https://www.aspamiis.com/",
+  "limited": false,
+  "warn": "لا صفحة توظيف في الموقع، والإيميل الوحيد المنشور info@aspamiis.com (الإيميل العام)، والنطاق على Outlook. selection.json فيه إيميلان، اخترت info@ لأن admissions@ للقبول.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@aspamiis.com",
+  "better_email_src": "https://www.aspamiis.com/contact-us",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "مدرسة Reach British School في أبوظبي افتُتحت عام 2014 وتدرّس المنهاج الوطني الإنجليزي للطلبة من 3 إلى 18 سنة (المصدر: https://www.reachbritishschool.com/career).",
+  "about": "Reach British School مدرسة بريطانية في أبوظبي افتُتحت عام 2014، تدرّس المنهاج الوطني الإنجليزي للأعمار 3 إلى 18 سنة، وفيها أكثر من 2000 طالب من أكثر من 70 جنسية. تتبع شبكة International Schools Partnership (ISP)، وقيّمها BSO بدرجة Outstanding عام 2024 و ADEK بدرجة Good عام 2025.",
+  "facts": [
+   "منهاج وطني إنجليزي، الأعمار 3 إلى 18",
+   "أكثر من 2000 طالب من 70+ جنسية",
+   "جزء من شبكة ISP",
+   "Outstanding من BSO (2024) و Good من ADEK (2025)"
+  ],
+  "url": "https://www.reachbritishschool.com/career",
+  "limited": false,
+  "warn": "الوظائف تُعلن عبر بوابة ISP للتوظيف (careers.internationalschoolspartnership.com) ولم أتمكن من فتحها للتحقق من وجود وظيفة دعم تعلم. شروط ADEK: رخصة تدريس أو PGCE/QTS وخبرة سنتين وعمر 25+ وتصديق الشهادات. الإيميل العام info@reachbritishschool.com منشور في صفحة التوظيف، فهو أفضل من admissions@. النطاق على Google.",
+  "careers_url": "https://careers.internationalschoolspartnership.com/search/reach-british-school-teaching/jobs",
+  "vacancy": "",
+  "better_email": "info@reachbritishschool.com",
+  "better_email_src": "https://www.reachbritishschool.com/career",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "مدرسة Brilliant International Private School في الشارقة تدرّس المنهاج البريطاني من FS1 حتى Year 13، وتقييمها Good من هيئة SPEA (المصدر: https://bips.ae/).",
+  "about": "Brilliant International Private School (BIPS) مدرسة بريطانية المنهاج في الشارقة، من مرحلة التأسيس FS1 حتى Year 13، وصولاً إلى Cambridge IGCSE والمستوى المتقدم. تقييمها Good من هيئة الشارقة للتعليم الخاص (SPEA).",
+  "facts": [
+   "منهاج بريطاني من EYFS حتى IGCSE و A Level",
+   "من FS1 حتى Year 13",
+   "تقييم Good من SPEA",
+   "لها نموذج طلب وظيفة إلكتروني"
+  ],
+  "url": "https://bips.ae/",
+  "limited": false,
+  "warn": "ليست نفسها Brilliant Indian International School التي أُرسل لها في 28/11 (info@brilliantindianschool.com)، جهة مختلفة. الإيميل المنشور في الموقع info@bips.ae، والنطاق على Outlook. نموذج طلب الوظيفة على رابط http غير آمن بمنفذ 8000.",
+  "careers_url": "http://bips.fortidyndns.com:8000/JobApplication/JobApplication.aspx",
+  "vacancy": "",
+  "better_email": "info@bips.ae",
+  "better_email_src": "https://bips.ae/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "New Indian School مدرسة هندية في المنقف بالكويت افتُتحت في 10/09/2017 (المصدر: https://nicskuwait.com/).",
+  "about": "New Indian School مدرسة هندية خاصة في المنقف (قطعة 4، شارع 100) بالكويت، افتُتحت عام 2017 بمبادرة من طلال الجري، وتتبع مجموعة الجري القابضة. في موقعها وثائق اعتماد لمنهاجي CBSE وكامبردج.",
+  "facts": [
+   "افتُتحت 2017 في المنقف",
+   "وثائق اعتماد CBSE وكامبردج في الموقع",
+   "المديرة: Ms. Anita Sadanand",
+   "تتبع مجموعة الجري القابضة"
+  ],
+  "url": "https://nicskuwait.com/contact-us/",
+  "limited": false,
+  "warn": "contact@mysite.com في الملف إيميل وهمي من قالب الموقع. الإيميل الرسمي في صفحة اتصل بنا newindianschool@marefa-kw.com (نطاق مجموعة المعرفة/الجري) وله خادم بريد. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "newindianschool@marefa-kw.com",
+  "better_email_src": "https://nicskuwait.com/contact-us/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "The English Academy مدرسة بريطانية المنهاج في حولي بالكويت تأسست عام 1993 (المصدر: https://www.tea.edu.kw/).",
+  "about": "The English Academy مدرسة بريطانية في حولي بالكويت تأسست عام 1993، فيها أكثر من 1400 طالب من الروضة حتى السادس الثانوي (Sixth Form)، وتخضع لتفتيش BSO. تعلن وظائف التدريس عادة على TES، وتقبل الطلبات المفتوحة عبر jobs@tea.edu.kw.",
+  "facts": [
+   "منهاج بريطاني منذ 1993",
+   "أكثر من 1400 طالب",
+   "مدرسة مفتشة من BSO",
+   "الطلبات المفتوحة: jobs@tea.edu.kw"
+  ],
+  "url": "https://www.tea.edu.kw/about/careers/",
+  "limited": false,
+  "warn": "selection.json وضع AR وهي مدرسة بريطانية ← EN. صفحة التوظيف تطلب مع السيرة: رسالة تقديم ونسخة جواز وشهادات، ولا وظائف معلنة الآن (تُعلن على TES). jobs@tea.edu.kw هو إيميل الطلبات المفتوحة الرسمي، والنطاق على Google.",
+  "careers_url": "https://www.tea.edu.kw/about/careers/",
+  "vacancy": "",
+  "better_email": "jobs@tea.edu.kw",
+  "better_email_src": "https://www.tea.edu.kw/about/careers/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "Indian School Al Seeb مدرسة هندية في مسقط تتبع منهاج CBSE من الروضة حتى الصف الثاني عشر (المصدر: https://www.indianschoolseeb.com/).",
+  "about": "Indian School Al Seeb (ISAS) مدرسة هندية في السيب بمسقط، تابعة لمجلس CBSE في نيودلهي، من الروضة KG حتى الصف الثاني عشر، وتحتفل بيوبيلها الفضي (25 عاماً).",
+  "facts": [
+   "منهاج CBSE",
+   "من KG حتى الصف XII",
+   "اليوبيل الفضي (25 عاماً)",
+   "إيميل التوظيف recruitment@indianschoolseeb.com"
+  ],
+  "url": "https://www.indianschoolseeb.com/career-at-isas/",
+  "limited": false,
+  "warn": "إعلان الوظائف الحالي (نوفمبر 2026) لوظيفة Mother Teacher – Lower Primary فقط، آخر موعد 05/12/2026، وليس تربية خاصة. إيميل التوظيف الرسمي من الإعلان recruitment@indianschoolseeb.com أفضل من إيميلات الملف (omantel و principal@). النطاق على Google.",
+  "careers_url": "https://www.indianschoolseeb.com/career-at-isas/",
+  "vacancy": "",
+  "better_email": "recruitment@indianschoolseeb.com",
+  "better_email_src": "https://www.indianschoolseeb.com/wp-content/uploads/2026/ISAS%20Vacancies%20-%20November%202026.jpeg",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "International School of Oman تدرّس Cambridge IGCSE و AS/A Level إلى جانب الدبلوم العُماني ثنائي اللغة (المصدر: https://isooman.com/programs/).",
+  "about": "International School of Oman (ISO) مدرسة خاصة في مسقط بدأت عام 2008 بإدارة EDUGATES، وانتقلت عام 2021 إلى حرم جديد في بوشر. تدرّس من الروضة حتى الصف 12 منهاج Cambridge IGCSE و AS/A Level والدبلوم العام العُماني ثنائي اللغة، ولها برنامج دعم تعلم (Learning Support).",
+  "facts": [
+   "تأسست 2008، حرم بوشر منذ 2021",
+   "Cambridge IGCSE و AS/A Level + الدبلوم العُماني ثنائي اللغة",
+   "من KG حتى الصف 12",
+   "برنامج Learning Support"
+  ],
+  "url": "https://isooman.com/career/",
+  "limited": false,
+  "warn": "صفحة التوظيف تطلب رسالة تقديم وسيرة وفلسفة تدريس ونسخ الشهادات، ولا وظائف معلنة. إيميل الموارد البشرية المنشور hr@isooman.com أفضل من officemanager@ و isoman5@omantel. النطاق على mailhostbox.",
+  "careers_url": "https://isooman.com/career/",
+  "vacancy": "",
+  "better_email": "hr@isooman.com",
+  "better_email_src": "https://isooman.com/career/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "Naseem International School مدرسة IB ثنائية اللغة (إنجليزي/عربي) في البحرين من الحضانة حتى الصف 12، تأسست عام 1982 (المصدر: https://nisbah.edu.bh/).",
+  "about": "Naseem International School مدرسة دولية في الرفاع بالبحرين تأسست عام 1982، ثنائية اللغة ومختلطة من الحضانة حتى الصف 12، وتقدم برامج IB الأربعة (PYP و MYP و DP و CP). معتمدة من NEASC و CIS و MSA، وحصلت على تقييم Outstanding من هيئة جودة التعليم BQA عام 2022.",
+  "facts": [
+   "أول مدرسة IB متصلة من الروضة حتى ما قبل الجامعة في البحرين",
+   "تأسست 1982، ثنائية اللغة",
+   "اعتماد NEASC و CIS و MSA",
+   "Outstanding من BQA (2022)"
+  ],
+  "url": "https://nisbah.edu.bh/employee/",
+  "limited": false,
+  "warn": "الموقع انتقل إلى nisbah.edu.bh، والإيميلات ما زالت على nisbah.com (له خادم بريد Google). إيميل التوظيف المنشور jobs1@nisbah.com. الوظائف المعلنة 2026/2027 مواد عامة (رياضيات، علوم، إنجليزي...) لا تربية خاصة، وتطلب شهادة معلم وتفضّل خبرة IB. التأشيرة فردية فقط. إيميل الملف naseem@batelco.com.bh غير موجود في الموقع.",
+  "careers_url": "https://nisbah.edu.bh/employee/",
+  "vacancy": "",
+  "better_email": "jobs1@nisbah.com",
+  "better_email_src": "https://nisbah.edu.bh/employee/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "Britus International School في البحرين تتبع معايير Common Core الأمريكية من الروضة حتى الثانوية (المصدر: https://britus.edu.bh/).",
+  "about": "Britus International School (BISB) مدرسة دولية في سلماباد بالبحرين، تملكها وتديرها Britus Education (سابقاً AMA International School). تتبع معايير Common Core من الروضة حتى الثانوية، وتقدم IGCSE و IB، وتذكر أنها تقدم للطلبة حصص تقوية وتدخلات (interventions).",
+  "facts": [
+   "معايير Common Core الأمريكية + IGCSE و IB",
+   "من الروضة حتى الثانوية",
+   "تملكها Britus Education",
+   "إيميل التوظيف careers@britus.edu.bh"
+  ],
+  "url": "https://britus.edu.bh/careers/",
+  "limited": false,
+  "warn": "إيميلات الملف قديمة (amais.edu.bh من الاسم السابق، و admission@ للقبول). صفحة التوظيف تطلب إرسال كل الوثائق PDF إلى careers@britus.edu.bh (وتذكر أيضاً HR@britus.edu.bh). الوظائف المعلنة مواد عامة ومساعد معلم، لا تربية خاصة. النطاق على Google.",
+  "careers_url": "https://britus.edu.bh/careers/",
+  "vacancy": "",
+  "better_email": "careers@britus.edu.bh",
+  "better_email_src": "https://britus.edu.bh/careers/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

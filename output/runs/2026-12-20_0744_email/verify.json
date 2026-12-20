@@ -1,0 +1,352 @@
+[
+ {
+  "doc_id": 1,
+  "to": "info@alnasrholding.com",
+  "name": "Al Nasr Holding Co. W.L.L.",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 2,
+  "to": "info@qgre.com.qa",
+  "name": "QGPRE",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 3,
+  "to": "info@excelledia.com",
+  "name": "Excelledia Quality Consulting",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "info@executrain.com.qa",
+  "name": "ExecuTrain Qatar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "info@ferrandqatar.com",
+  "name": "Ferrand Training Center",
+  "verdict": "risky",
+  "reason": "النطاق ferrandqatar.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 6,
+  "to": "info@greenintl.net",
+  "name": "Green International, Consulting & Training",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "info@mmtiqatar.com",
+  "name": "MMTI QATAR",
+  "verdict": "risky",
+  "reason": "النطاق mmtiqatar.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 8,
+  "to": "info@afg-aberdeen.edu.qa",
+  "name": "AFG College with the University of Aberdeen – جامعة أبردين قطر",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "info@cuq-ulster.edu.qa",
+  "name": "City University Qatar / CUQ",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "info@aes.edu.jo",
+  "name": "American Excellent School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "info@sau.edu.jo",
+  "name": "American University Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "info@iepec.edu.jo",
+  "name": "Iepec International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "info@studyplaykg.com",
+  "name": "International Participatory Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "info@pearlinternationalacademt.com",
+  "name": "Pearl International Academy",
+  "verdict": "risky",
+  "reason": "النطاق pearlinternationalacademt.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 15,
+  "to": "info@reyada-internationalschool.com",
+  "name": "Reyada International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "info@rumschool.edu.jo",
+  "name": "Rum International School RIS",
+  "verdict": "risky",
+  "reason": "النطاق rumschool.edu.jo لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 17,
+  "to": "info@trbyh.edu.sa",
+  "name": "Tarbyh Namouthajiyah International Schools - Al Rayan",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "info@dpsriyadh.org",
+  "name": "Daratassalam International Delhi Public School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 19,
+  "to": "info@houseoflang.com",
+  "name": "House of Languages International School",
+  "verdict": "risky",
+  "reason": "النطاق houseoflang.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 20,
+  "to": "info@jgis-sa.com",
+  "name": "Jeddah Grammar International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "info@aissulaimaniah.sabis.net",
+  "name": "Abdulaziz International Schools – Al-Sulaimaniah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "info@creativestars.org",
+  "name": "Creative Stars international school",
+  "verdict": "risky",
+  "reason": "النطاق creativestars.org لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 23,
+  "to": "admin@alnajmacenter.com",
+  "name": "Al Najma Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 24,
+  "to": "info@inclusivesports.co",
+  "name": "Inclusive Sports",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "Info@ags.ae",
+  "name": "American Gulf School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "info@sisdubai.com",
+  "name": "Sabari Indian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "info@beaconhouse-azr.ac.ae",
+  "name": "Beaconhouse Al Khaleej International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "info@aldurrahint.ae",
+  "name": "Al Durrah International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "info@iscdubai.sabis.net",
+  "name": "The International School of Choueifat, Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "info@npiskuwait.com",
+  "name": "New Pakistan International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 31,
+  "to": "info@asa-kw.com",
+  "name": "American School of Ahmadi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 32,
+  "to": "info@fbs.edu.kw",
+  "name": "Future Bilingual School Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "Info@Esg-Alshayaschools.Com",
+  "name": "English School for Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 34,
+  "to": "admin@alawaelbs.com",
+  "name": "Al-Awael Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 35,
+  "to": "info@falconenglishschool.co.uk",
+  "name": "Falcon English School",
+  "verdict": "risky",
+  "reason": "النطاق falconenglishschool.co.uk لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 36,
+  "to": "info@gba.edu.kw",
+  "name": "Global Bilingual Academy (GBA)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "info@myeduzone.org",
+  "name": "United Private Schools, Athaiba",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 38,
+  "to": "info@emushrif.com",
+  "name": "eMushrif",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "info@ev-centers.com",
+  "name": "Engineering Village",
+  "verdict": "risky",
+  "reason": "النطاق ev-centers.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 40,
+  "to": "info@ntioman.com",
+  "name": "International Training  Institute",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 41,
+  "to": "info@simatcorp.com",
+  "name": "Simat Human Development",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 42,
+  "to": "info@polyglot.org",
+  "name": "Polyglot Institute Oman LLC - Muscat",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 43,
+  "to": "info@asu.edu.om",
+  "name": "A'Sharqiyah University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 44,
+  "to": "info@pakistanschool.org",
+  "name": "Pakistan School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 45,
+  "to": "info@almashreqbh.com",
+  "name": "Al Mashreq",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 46,
+  "to": "info@iqraprivateschool.bh",
+  "name": "Pakistan Urdu School, Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 47,
+  "to": "info@alnadatraining.com",
+  "name": "Al Nada Training Centre",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 48,
+  "to": "info@almashreqbh.com",
+  "name": "Al Mashreq Training Centre",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 49,
+  "to": "info@vtdi.net",
+  "name": "Victory Training & Development Institute (VTDI) - Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 50,
+  "to": "info@logic.bh",
+  "name": "Logic Institute for Training",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

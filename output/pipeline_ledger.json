@@ -14865,7 +14865,7 @@
   "date": "2026-12-17",
   "run": "2026-12-17_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 32,
   "name": "Aspire Indian International School",
@@ -14876,13 +14876,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-20"
  },
  {
   "date": "2026-12-17",
   "run": "2026-12-17_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Oman",
   "row": 11,
   "name": "Azzan Bin Qais International School",
@@ -14893,7 +14894,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-20"
  },
  {
   "date": "2026-12-17",

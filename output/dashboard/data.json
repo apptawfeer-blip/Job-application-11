@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 08:06",
+ "generated": "2026-12-20 17:45",
  "quota": {
   "email": {
    "allowed": 40,
@@ -25,8 +25,8 @@
  "totals": {
   "drafted": 212,
   "queued": 10,
-  "sent": 684,
-  "replied": 19,
+  "sent": 683,
+  "replied": 20,
   "bounced": 40
  },
  "remaining": {
@@ -580,6 +580,26 @@
     "reply_subject": "Automatic reply: Application | Learning Support Teacher, QE School Dubai | Amer AlSaaideh"
    },
    {
+    "date": "2026-12-08",
+    "run": "2026-12-08_1849_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Saudi",
+    "row": 209,
+    "name": "University of Hafr Al Batin",
+    "email": "Hr.maf@uhb.edu.sa",
+    "phone": "+966137203426",
+    "subject": "طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة",
+    "draft_id": "",
+    "lang": "AR",
+    "cv": "NoPhD",
+    "type": "جامعة",
+    "send_day": 1,
+    "sent_date": "2026-12-11",
+    "reply_date": "2026-12-20",
+    "reply_subject": "رد: [External] طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة"
+   },
+   {
     "date": "2026-12-09",
     "run": "2026-12-05-0745-email",
     "channel": "email",
@@ -1088,18 +1108,6 @@
    "kind": "موافقة",
    "op": "التجهيز الصباحي 19/12 – جهات قطر",
    "need": "الموافقة على تشغيل (تقديم بحث قطر) لإضافة جهات قطرية جديدة"
-  },
-  {
-   "row": 94,
-   "kind": "موافقة",
-   "op": "إرسال مركز دبي للتوحد (info@dubaiautismcenter.ae)",
-   "need": "قرار المستخدم: إرسال ثانٍ على info@ أم استبعاد"
-  },
-  {
-   "row": 95,
-   "kind": "موافقة",
-   "op": "6 إيميلات أُرسلت 15/12 (15:00–15:17 UTC) من خارج المكتب غير مسجلة في السجل",
-   "need": "تأكيد المستخدم لتسجيلها في السجل، وقرار إرسال ثانٍ لدبي للتوحد والبيان"
   }
  ]
 }

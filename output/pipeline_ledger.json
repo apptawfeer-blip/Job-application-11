@@ -10246,7 +10246,7 @@
   "date": "2026-12-08",
   "run": "2026-12-08_1849_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 55,
   "name": "Providence English Private School",
@@ -10257,7 +10257,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-20"
  },
  {
   "date": "2026-12-08",
@@ -16429,5 +16430,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-19"
+ },
+ {
+  "date": "2026-12-20",
+  "run": "2026-12-17-alt",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": 633,
+  "name": "مركز الواحة للمتميزين وذوي الاحتياجات الخاصة",
+  "email": "info@alwahaqa.com",
+  "phone": "",
+  "subject": "طلب توظيف | أخصائي تربية خاصة | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "Full",
+  "type": "مركز تربية خاصة",
+  "send_day": 0,
+  "sent_date": "2026-12-20"
  }
 ]

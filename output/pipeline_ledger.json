@@ -14901,7 +14901,7 @@
   "date": "2026-12-17",
   "run": "2026-12-17_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 18,
   "name": "The Asian School",
@@ -14912,13 +14912,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-20"
  },
  {
   "date": "2026-12-17",
   "run": "2026-12-17_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 27,
   "name": "Budaiya Pre-School",
@@ -14929,7 +14930,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-20"
  },
  {
   "date": "2026-12-18",

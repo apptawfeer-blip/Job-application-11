@@ -1,0 +1,192 @@
+{
+ "targets": [
+  {
+   "name": "Educare International Academy (EIA)",
+   "type": "مدرسة",
+   "phone": "+974 4466 7702",
+   "email": "info@eia.qa, admissions@eia.qa",
+   "city": "الدوحة",
+   "website": "https://www.eia.qa/",
+   "careers": "",
+   "source": "https://www.eia.qa/ ; https://mdares.ai/qa-en/schools/educare-international-academy",
+   "notes": "جديد 20/12: مدرسة دولية بمنهج أمريكي؛ الإيميل منشور في موقعها الرسمي، MX سليم (Outlook). لا علاقة لها بـ Educare Training Center المستبعد.",
+   "lang": "EN",
+   "cv": "NoPhD"
+  },
+  {
+   "name": "UKM Qatar – Universiti Kebangsaan Malaysia Qatar",
+   "type": "جامعة",
+   "phone": "+974 4428 0000",
+   "email": "info@ukm.edu.qa",
+   "city": "الدوحة",
+   "website": "https://ukm.edu.qa/",
+   "careers": "https://ukm.edu.qa/career/",
+   "source": "https://ukm.edu.qa/career/ ; https://www.doha.directory/ukm-qatar-at-lusail/i/4904",
+   "notes": "جديد 20/12: فرع جامعة ماليزية في قطر وفيه كلية تربية (Faculty of Education)؛ صفحة وظائف؛ الإيميل من موقعها، MX سليم.",
+   "lang": "EN",
+   "cv": "NoPhD"
+  },
+  {
+   "name": "Ejadah for School Improvement – Qatar Foundation (إجادة لتطوير المدارس)",
+   "type": "منظمة",
+   "phone": "+974 4454 1926",
+   "email": "ejadah@qf.org.qa",
+   "city": "الدوحة – المدينة التعليمية",
+   "website": "https://qf.org.qa/education/ejadah",
+   "careers": "https://qf.org.qa/careers",
+   "source": "https://qf.org.qa/education/ejadah",
+   "notes": "جديد 20/12: جهة تطوير مدارس وتدريب معلمين تابعة لمؤسسة قطر (التعليم ما قبل الجامعي)؛ الإيميل منشور في صفحتها الرسمية. مدارس مؤسسة قطر الأخرى أُرسل لها كلٌّ بإيميله.",
+   "lang": "EN",
+   "cv": "Full"
+  },
+  {
+   "name": "Durham School for Girls Doha",
+   "type": "مدرسة",
+   "email": "info@durhamqatar.com",
+   "website": "https://durham.edu.qa/",
+   "careers": "https://durham.edu.qa/careers",
+   "source": "https://durham.edu.qa/careers"
+  },
+  {
+   "name": "Sanad Center – مركز سند",
+   "type": "مركز تربية خاصة",
+   "email": "info@sanadcenter.com",
+   "website": "https://sanadcenter.com/",
+   "source": "https://sanadcenter.com/"
+  },
+  {
+   "name": "Arab International Academy",
+   "type": "مدرسة",
+   "phone": "+974 4041 4999",
+   "email": "info@aia.qa",
+   "source": "https://mdares.ai/qa-en/schools/arab-international-academy-doha"
+  },
+  {
+   "name": "Egyptian Language School",
+   "type": "مدرسة",
+   "phone": "+974 4468 5385",
+   "email": "egyptian@education.qa",
+   "website": "https://www.egylangsc.com/",
+   "source": "https://www.egylangsc.com/"
+  },
+  {
+   "name": "Koala Nursery",
+   "type": "مدرسة",
+   "phone": "+974 4491 8811",
+   "email": "info@koalanursery.com.qa",
+   "website": "https://koalanursery.com.qa/en/",
+   "careers": "https://koalanursery.com.qa/en/join-us/submit-cv",
+   "source": "https://koalanursery.com.qa/en/"
+  },
+  {
+   "name": "Fun First Nursery",
+   "type": "مدرسة",
+   "phone": "+974 4411 0953",
+   "email": "cv@funfirstnursery.com, admin@funfirstnursery.com",
+   "website": "https://www.funfirstnursery.com/",
+   "source": "https://www.funfirstnursery.com/"
+  },
+  {
+   "name": "Tiny Town British Nursery",
+   "type": "مدرسة",
+   "phone": "+974 4483 4553",
+   "email": "info@tinytown.com.qa",
+   "website": "https://tinytown.com.qa/",
+   "source": "https://mdares.ai/qa-en/schools/tiny-town-nursery"
+  },
+  {
+   "name": "Creative Child Nursery School",
+   "type": "مدرسة",
+   "phone": "+974 4411 7829",
+   "email": "info@creativechildnursery.com",
+   "website": "https://www.creativechildnursery.com/",
+   "source": "https://www.creativechildnursery.com/"
+  },
+  {
+   "name": "Mary Poppins Nursery",
+   "type": "مدرسة",
+   "phone": "+974 5553 9180",
+   "email": "manager@marypoppins.me",
+   "website": "https://marypoppins.me/",
+   "source": "https://mdares.ai/qa-en/schools/mary-poppins-nursery"
+  },
+  {
+   "name": "Moony land Nursery",
+   "type": "مدرسة",
+   "phone": "+974 7449 8783",
+   "email": "support@moonylandnursery.com",
+   "website": "https://moonylandnursery.com/",
+   "source": "https://moonylandnursery.com/"
+  },
+  {
+   "name": "Giggles Day Care",
+   "type": "مدرسة",
+   "phone": "+974 4488 0017",
+   "email": "info@my-giggles.com",
+   "website": "https://my-giggles.com/",
+   "source": "https://mdares.ai/qa-en/schools/giggles-nursery"
+  },
+  {
+   "name": "Petits Pas",
+   "type": "مدرسة",
+   "phone": "+974 4483 4250",
+   "email": "info@petitspasqatar.com",
+   "website": "http://petitspasqatar.com/",
+   "source": "http://petitspasqatar.com/"
+  },
+  {
+   "name": "Doha Modern Indian School",
+   "type": "مدرسة",
+   "phone": "+974 4458 3121",
+   "email": "dmis@education.qa",
+   "source": "https://mdares.ai/qa-en/schools/doha-modern-indian-school"
+  },
+  {
+   "name": "Pak Shama School and College",
+   "type": "مدرسة",
+   "phone": "+974 4436 3654",
+   "email": "info-primary@pssmb.com",
+   "website": "https://pri.pssmb.com/",
+   "careers": "https://pri.pssmb.com/vacancies/",
+   "source": "https://pri.pssmb.com/"
+  },
+  {
+   "name": "Al Maha Academy For Girls",
+   "type": "مدرسة",
+   "phone": "+974 4428 0777",
+   "email": "infog@amag.com.qa",
+   "careers": "https://amag.com.qa/careers/",
+   "source": "https://amag.com.qa/"
+  }
+ ],
+ "unreachable": [
+  {
+   "name": "Lavender Care Center for People with Disabilities – مركز لافندر",
+   "type": "مركز تربية خاصة",
+   "city": "الدوحة",
+   "website": "https://www.qatarliving.com/en/properties/schools/24_lavender_care_center",
+   "reason": "20/12: ما زال بلا موقع أو إيميل في أي مصدر متاح؛ QatarLiving محجوب (403)."
+  },
+  {
+   "name": "Naraakom for Family Counseling and Behavior Modification – نراكم للاستشارات الأسرية وتعديل السلوك",
+   "type": "مركز تربية خاصة",
+   "city": "الدوحة",
+   "website": "https://tabeebak.qa/clinic-single/naraakom-for-family-consultation-and-behavior-modification",
+   "reason": "20/12: مذكور في دليل طبيبك (تعديل سلوك) بلا موقع ولا إيميل منشور."
+  },
+  {
+   "name": "Bedford Kindergarten Qatar",
+   "type": "مدرسة",
+   "city": "الدوحة – قرية بروة",
+   "website": "https://www.qatarliving.com/en/properties/schools/36_bedford_kindergarten_qatar",
+   "reason": "20/12: الموقع المذكور bedforqatar.com لا يستجيب، ولا إيميل منشور."
+  },
+  {
+   "name": "Farah Special Needs Center – مركز فرح",
+   "type": "مركز تربية خاصة",
+   "city": "الدوحة",
+   "website": "https://tabeebak.qa/clinic-single/farah-special-need-center",
+   "reason": "20/12: الإيميل الوحيد alfarahcenter@hotmail.com من دليل طبيبك وليس من موقع رسمي (لا موقع)، فلم يُضف. الصف موجود في الملف بلا إيميل."
+  }
+ ]
+}

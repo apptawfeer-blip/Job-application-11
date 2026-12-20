@@ -10085,7 +10085,7 @@
   "date": "2026-12-08",
   "run": "2026-12-08_1849_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Saudi",
   "row": 209,
   "name": "University of Hafr Al Batin",
@@ -10097,7 +10097,9 @@
   "cv": "NoPhD",
   "type": "جامعة",
   "send_day": 1,
-  "sent_date": "2026-12-11"
+  "sent_date": "2026-12-11",
+  "reply_date": "2026-12-20",
+  "reply_subject": "رد: [External] طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة"
  },
  {
   "date": "2026-12-08",

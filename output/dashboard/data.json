@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 01:59",
+ "generated": "2026-12-20 03:00",
  "quota": {
   "email": {
    "allowed": 40,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 0,
-  "email_sent": 4,
+  "email_sent": 5,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 4,
+  "email_sent": 5,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 173,
+  "drafted": 172,
   "queued": 10,
-  "sent": 676,
+  "sent": 677,
   "replied": 19,
   "bounced": 40
  },
@@ -249,13 +249,13 @@
   {
    "date": "2026-12-20",
    "email_prepared": 0,
-   "email_sent": 4,
+   "email_sent": 5,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 173,
+  "drafts_waiting_send": 172,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -642,7 +642,7 @@
   ]
  },
  "alerts": [
-  "173 مسودة إيميل جاهزة لم تُرسل بعد (≈ 4.3 يوم إرسال بالحصة الحالية)"
+  "172 مسودة إيميل جاهزة لم تُرسل بعد (≈ 4.3 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -1094,6 +1094,12 @@
    "kind": "موافقة",
    "op": "إرسال مركز دبي للتوحد (info@dubaiautismcenter.ae)",
    "need": "قرار المستخدم: إرسال ثانٍ على info@ أم استبعاد"
+  },
+  {
+   "row": 95,
+   "kind": "موافقة",
+   "op": "6 إيميلات أُرسلت 15/12 (15:00–15:17 UTC) من خارج المكتب غير مسجلة في السجل",
+   "need": "تأكيد المستخدم لتسجيلها في السجل، وقرار إرسال ثانٍ لدبي للتوحد والبيان"
   }
  ]
 }

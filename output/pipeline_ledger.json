@@ -14830,7 +14830,7 @@
   "date": "2026-12-17",
   "run": "2026-12-17_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 995,
   "name": "Dubai Club For People Of Determination",
@@ -14841,7 +14841,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "أخرى",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-20"
  },
  {
   "date": "2026-12-17",

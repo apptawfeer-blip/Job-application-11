@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 01:01",
+ "generated": "2026-12-22 02:01",
  "quota": {
   "email": {
    "allowed": 40,
@@ -14,19 +14,19 @@
  },
  "today": {
   "email_drafted": 0,
-  "email_sent": 2,
+  "email_sent": 4,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 35,
+  "email_sent": 37,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 191,
+  "drafted": 189,
   "queued": 10,
-  "sent": 706,
-  "replied": 20,
+  "sent": 707,
+  "replied": 21,
   "bounced": 41
  },
  "remaining": {
@@ -263,36 +263,15 @@
   {
    "date": "2026-12-22",
    "email_prepared": 0,
-   "email_sent": 2,
+   "email_sent": 4,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 191,
+  "drafts_waiting_send": 189,
   "whatsapp_ready": 10,
   "replies": [
-   {
-    "date": "2026-11-25",
-    "run": "batch_01",
-    "channel": "email",
-    "status": "replied",
-    "country": "Qatar",
-    "row": 577,
-    "name": "مركز أوميجا لتعليم ذوي الاحتياجات الخاصة- Omega",
-    "email": "info@omegaqatar.org",
-    "phone": "",
-    "subject": "معلم تربية خاصة | طلب عمل في مركز أوميغا",
-    "draft_id": "r-8280119291359182211",
-    "lang": "AR",
-    "cv": "Full",
-    "type": "مركز تربية خاصة",
-    "send_day": 2,
-    "migrated": true,
-    "sent_date": "2026-11-26",
-    "reply_date": "2026-11-26",
-    "reply_subject": "Re: معلم تربية خاصة | طلب عمل في مركز أوميغا"
-   },
    {
     "date": "2026-11-26",
     "run": "2026-11-26_0755_email",
@@ -614,6 +593,26 @@
     "reply_subject": "رد: [External] طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة"
    },
    {
+    "date": "2026-12-08",
+    "run": "2026-12-08_1849_email",
+    "channel": "email",
+    "status": "replied",
+    "country": "Saudi",
+    "row": 232,
+    "name": "University of Hail",
+    "email": "ced@uoh.edu.sa",
+    "phone": "+966165358200",
+    "subject": "طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة",
+    "draft_id": "",
+    "lang": "AR",
+    "cv": "NoPhD",
+    "type": "جامعة",
+    "send_day": 1,
+    "sent_date": "2026-12-11",
+    "reply_date": "2026-12-22",
+    "reply_subject": "Re: طلب توظيف | محاضر في التربية الخاصة | عامر السعايدة"
+   },
+   {
     "date": "2026-12-09",
     "run": "2026-12-05-0745-email",
     "channel": "email",
@@ -676,7 +675,7 @@
   ]
  },
  "alerts": [
-  "191 مسودة إيميل جاهزة لم تُرسل بعد (≈ 4.8 يوم إرسال بالحصة الحالية)"
+  "189 مسودة إيميل جاهزة لم تُرسل بعد (≈ 4.7 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

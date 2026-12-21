@@ -14853,7 +14853,7 @@
   "date": "2026-12-17",
   "run": "2026-12-17_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 26,
   "name": "Al-Bayan International School",
@@ -14864,7 +14864,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-21"
  },
  {
   "date": "2026-12-17",
@@ -17237,5 +17238,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-21",
+  "run": "2026-12-18-retry",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 448,
+  "name": "ABLE UK (Advanced Behavioural Learning Environment)",
+  "email": "training@able.ae",
+  "phone": "",
+  "subject": "Application | Special Education Specialist, ABLE UK | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "Full",
+  "type": "مركز تدريب",
+  "send_day": 0,
+  "sent_date": "2026-12-21"
  }
 ]

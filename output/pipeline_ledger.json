@@ -15087,7 +15087,7 @@
   "date": "2026-12-18",
   "run": "2026-12-18_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 865,
   "name": "Ms Jona Nursery",
@@ -15098,13 +15098,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-21"
  },
  {
   "date": "2026-12-18",
   "run": "2026-12-18_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 912,
   "name": "Little Genius Nursery",
@@ -15115,7 +15116,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-22"
  },
  {
   "date": "2026-12-18",

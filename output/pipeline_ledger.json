@@ -15033,7 +15033,7 @@
   "date": "2026-12-18",
   "run": "2026-12-18_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 852,
   "name": "To Le Petit Prince Nursery",
@@ -15044,7 +15044,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-21"
  },
  {
   "date": "2026-12-18",
@@ -15598,7 +15599,7 @@
   "date": "2026-12-18",
   "run": "2026-12-18_0756_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 2393,
   "name": "The Brain Workshop",
@@ -15609,7 +15610,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-21"
  },
  {
   "date": "2026-12-18",

@@ -22,7 +22,7 @@
   "lang": "EN",
   "n": 471,
   "name": "Al-Bayan International School",
-  "priority": false,
+  "priority": true,
   "row": 26,
   "run": "2026-12-17-0744-email",
   "send_name": "Amer_AlSaaideh_CV_English.pdf",
@@ -38,6 +38,6 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الموقع الرسمي bis.edu.kw محجوب بـ Cloudflare فلم نتحقق من ظهور الإيميل فيه؛ المعلومة من مقال ISC Research. اخترنا info@bis.edu.kw بدل admissions@ (MX يعمل). لا تخلط بينها وبين مدرسة البيان ثنائية اللغة (BBS).",
-  "warning": "مكرر محتمل: أُرسل إيميل لمدرسة البيان الدولية على recruitment@bis.edu.kw بتاريخ 15/12 (خارج المكتب). لم أرسل هذه الرسالة. أعد اعتمادها فقط إن أردت إرسالاً ثانياً على info@.",
+  "warning": "رسالة ثانية لمدرسة البيان الدولية على info@ (الأولى أُرسلت 15/12 على recruitment@). وافقت عليها في المحادثة 20/12؛ اضغط \"أضف لطابور الإرسال\" لتُرسل.",
   "website": "http://www.bis.edu.kw/"
 }

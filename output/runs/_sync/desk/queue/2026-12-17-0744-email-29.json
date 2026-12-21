@@ -22,7 +22,7 @@
   "lang": "AR",
   "n": 469,
   "name": "Dubai Autism Center",
-  "priority": false,
+  "priority": true,
   "row": 993,
   "run": "2026-12-17-0744-email",
   "send_name": "Amer_AlSaaideh_CV_Arabic.pdf",
@@ -38,6 +38,6 @@
   "vacancy": "",
   "view_url": "",
   "warn": "الإيميل info@dubaiautismcenter.ae منشور في الموقع الرسمي (MX يعمل). يمكن التقديم أيضاً عبر نموذج صفحة التوظيف.",
-  "warning": "مكرر محتمل: أُرسل إيميل لمركز دبي للتوحد على hr@dubaiautismcenter.ae بتاريخ 15/12 (خارج المكتب). لم أرسل هذه الرسالة. أعد اعتمادها فقط إن أردت إرسال ثانٍ على info@.",
+  "warning": "رسالة ثانية لمركز دبي للتوحد على info@ (الأولى أُرسلت 15/12 على hr@). وافقت عليها في المحادثة 20/12؛ اضغط \"أضف لطابور الإرسال\" لتُرسل.",
   "website": "www.dubaiautismcenter.ae"
 }

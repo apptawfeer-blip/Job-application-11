@@ -15123,7 +15123,7 @@
   "date": "2026-12-18",
   "run": "2026-12-18_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "bounced",
   "country": "Qatar",
   "row": 913,
   "name": "Little Lions English Nursery",
@@ -15140,7 +15140,7 @@
   "date": "2026-12-18",
   "run": "2026-12-18_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 38,
   "name": "Retaal International Academy",
@@ -15151,7 +15151,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-22"
  },
  {
   "date": "2026-12-18",

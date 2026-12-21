@@ -14817,7 +14817,7 @@
   "date": "2026-12-17",
   "run": "2026-12-17_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 993,
   "name": "Dubai Autism Center",
@@ -14828,7 +14828,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "أخرى",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-21"
  },
  {
   "date": "2026-12-17",
@@ -16167,7 +16168,7 @@
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 3370,
   "name": "مركز أوستن-Austin Center For Rehabilitation",
@@ -16178,7 +16179,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-21"
  },
  {
   "date": "2026-12-19",

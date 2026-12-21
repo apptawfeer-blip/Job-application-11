@@ -14979,7 +14979,7 @@
   "date": "2026-12-18",
   "run": "2026-12-18_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 835,
   "name": "Primrose Nursery 1",
@@ -14990,7 +14990,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-21"
  },
  {
   "date": "2026-12-18",
@@ -17258,6 +17259,24 @@
   "lang": "EN",
   "cv": "Full",
   "type": "مركز تدريب",
+  "send_day": 0,
+  "sent_date": "2026-12-21"
+ },
+ {
+  "date": "2026-12-21",
+  "run": "2026-12-18-0756-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": 862,
+  "name": "Little Steamers Nursery",
+  "email": "info@littlesteamersqa.com",
+  "phone": "",
+  "subject": "Application | Special Education Teacher, Little Steamers | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-21"
  }

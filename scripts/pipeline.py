@@ -503,6 +503,29 @@ def _about_fields(ab, it):
             "priority": bool(a.get("vacancy") or a.get("priority") or it.get("vacancy")), "vacancy": a.get("vacancy") or it.get("vacancy") or ""}
 
 
+
+# User rule (14/12): "التقديم للمدارس و المراكز بدنا نشيل الدكتوراه و الجامعات بنخليها"
+# -> every non-university gets the NoPhD CV (_S) and no PhD mention in the text; universities keep the full CV.
+UNI_RE = re.compile(r"\buniversit|جامعة|جامعه", re.I)
+PHD_PHRASES = [(" and PhD student in Special Education,", ""), (" and a PhD student in Special Education,", ""),
+               (" and PhD student in Special Education", ""), (" and a PhD student in Special Education", ""),
+               (", PhD student in Special Education,", ","), (" وطالب دكتوراه في التربية الخاصة", ""), (" وطالب دكتوراة في التربية الخاصة", "")]
+
+
+def is_university(typ, name=""):
+    typ = typ or ""
+    if typ == "جامعة": return True
+    if typ.startswith(("مدرسة", "مركز", "روضة", "حضانة", "جمعية", "مكتب")): return False
+    return bool(UNI_RE.search(name or ""))
+
+
+def strip_phd(text):
+    t = text or ""
+    for a, b in PHD_PHRASES:
+        t = t.replace(a, b)
+    return t
+
+
 def _desk_rows(items, emails, prefix, start_n, about=None, status="ready"):
     """items: dicts with country,row,name,type,email/to,lang,cv,subject,draft_id,view_url; emails: id -> {paras,items,after,...}"""
     import drafts_tool
@@ -511,16 +534,21 @@ def _desk_rows(items, emails, prefix, start_n, about=None, status="ready"):
     for k, it in enumerate(items):
         e = dict(emails[it["id"]], country=it["country"], lang=it["lang"])
         sig_html, lines = drafts_tool.sig_block(e)
+        it = dict(it, cv="Full" if is_university(it.get("type"), it.get("name")) else "NoPhD")   # user rule 14/12
         cvf = drafts_tool.CV[(it["lang"], it["cv"])]
         out.append({"doc_id": f"{prefix}-{it['id']:02d}", "data": {
             "n": start_n + k, "run": prefix, "country": it["country"], "row": it["row"], "name": it["name"], "type": it.get("type") or "",
             "to": (it.get("to") or str(it.get("email", "")).split(",")[0]).strip(), "subject": it["subject"], "lang": it["lang"], "cv": it["cv"],
-            "body": drafts_tool.editable_text(e), "body_orig": drafts_tool.editable_text(e), "subject_orig": it["subject"], "sig_html": sig_html, "sig_text": lines[0] + "\n" + "\n".join(lines[1:]),
+            "body": _body_rule(it, drafts_tool.editable_text(e)), "body_orig": _body_rule(it, drafts_tool.editable_text(e)), "subject_orig": it["subject"], "sig_html": sig_html, "sig_text": lines[0] + "\n" + "\n".join(lines[1:]),
             "cv_url": A[cvf], "send_name": drafts_tool.SEND_NAME[it["lang"]],
             "draft_id": it.get("draft_id", ""), "view_url": it.get("draft_url") or it.get("view_url") or "",
             "status": status, "sent_at": "", "edited": False, **_about_fields(about or {}, it),
-            "subject_ar": e.get("subject_ar", ""), "body_ar": e.get("body_ar", "")}})
+            "subject_ar": e.get("subject_ar", ""), "body_ar": _body_rule(it, e.get("body_ar", ""))}})
     return out
+
+
+def _body_rule(it, text):
+    return text if it.get("cv") == "Full" else strip_phd(text)
 
 
 def desk_export(a):
@@ -721,12 +749,18 @@ def send_plan(a):
     for d in approved[:k]:
         # always the current signature (one link; phone/WhatsApp plain text), even for messages approved before the change
         sh, sl = drafts_tool.sig_block({"lang": d["lang"], "country": d.get("country")})
-        html_, text = _email_from_text(d["lang"], d["body"], sh, sl[0] + "\n" + "\n".join(sl[1:]))
-        cvf = os.path.join(ROOT, "cv", rev[d["cv_url"]]); sha = hashlib.sha256(open(cvf, "rb").read()).hexdigest()
+        uni = is_university(d.get("type"), d.get("name"))
+        body_ = d["body"] if uni else strip_phd(d["body"])   # user rule 14/12: schools and centres never see the PhD
+        html_, text = _email_from_text(d["lang"], body_, sh, sl[0] + "\n" + "\n".join(sl[1:]))
+        cvn = rev[d["cv_url"]]
+        if not uni and cvn.startswith("Amer_AlSaaideh_CV_") and not cvn.endswith("_S.pdf"): cvn = cvn.replace(".pdf", "_S.pdf")
+        cvf = os.path.join(ROOT, "cv", cvn); sha = hashlib.sha256(open(cvf, "rb").read()).hexdigest()
         atts = [{"content": f"sha256:{sha}:{cvf}", "filename": d["send_name"], "mimeType": "application/pdf"}]
         # optional extra CVs (e.g. English as well, when the organization replied in English)
         for u, nm in zip(d.get("extra_cv_urls") or [], d.get("extra_send_names") or []):
-            ef = os.path.join(ROOT, "cv", rev[u]); atts.append({"content": f"sha256:{hashlib.sha256(open(ef, 'rb').read()).hexdigest()}:{ef}", "filename": nm, "mimeType": "application/pdf"})
+            en = rev[u]
+            if not uni and en.startswith("Amer_AlSaaideh_CV_") and not en.endswith("_S.pdf"): en = en.replace(".pdf", "_S.pdf")
+            ef = os.path.join(ROOT, "cv", en); atts.append({"content": f"sha256:{hashlib.sha256(open(ef, 'rb').read()).hexdigest()}:{ef}", "filename": nm, "mimeType": "application/pdf"})
         if d.get("no_cv"): atts = []   # e.g. a withdrawal note (user 2/12): no CV attached
         out.append({"doc_id": d["_id"], "to": d["to"], "subject": d["subject"], "htmlBody": html_, "body": text,
                     "attachment": f"sha256:{sha}:{cvf}", "filename": d["send_name"], "attachments": atts, "old_draft_id": d.get("draft_id", ""),
@@ -825,7 +859,7 @@ def careers(a):
     SCH = re.compile(r"school|academy|college|university|lyc[eé]e|kindergarten|nursery|مدرسة|أكاديمية|اكاديمية|جامعة|كلية|روضة", re.I)
     for x in rows:
         lang = lang_for(x["name"], x["type"], x["website"])
-        nophd = x["type"] in ("مدرسة", "جامعة") or bool(SCH.search(x["name"])) or "qf.org.qa" in x["url"] + x["website"]
+        nophd = not is_university(x["type"], x["name"])   # user rule 14/12: schools and centres NoPhD, universities keep it
         school = x["type"] == "مدرسة" or bool(SCH.search(x["name"]))
         fn = f"Amer_AlSaaideh_CV_{'English' if lang == 'EN' else 'Arabic'}{'_S' if nophd else ''}.pdf"
         x["lang"], x["cv_url"], x["send_name"] = lang, A[fn], fn.replace("_S.pdf", ".pdf")

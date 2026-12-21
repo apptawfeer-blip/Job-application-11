@@ -69,7 +69,7 @@ def open_wb(country):
 def suggest(t):
     typ = t.get("type", "") or ""
     name = (t.get("name", "") or "").lower()
-    cv = "NoPhD" if any(k in typ for k in TYPES_NOPHD) else "Full"
+    cv = "Full" if "جامعة" in typ else "NoPhD"   # user rule 14/12: schools and centres NoPhD, universities keep the PhD
     has_latin = bool(re.search(r"[a-z]", name))
     lang = "EN" if (has_latin and any(h in name for h in INTL_HINTS)) or "منظمة" in typ else "AR"
     return t.get("lang") or lang, t.get("cv") or cv

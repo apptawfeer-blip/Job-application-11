@@ -16261,7 +16261,7 @@
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1007,
   "name": "NECC Abu Dhabi",
@@ -16272,13 +16272,14 @@
   "lang": "EN",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-22"
  },
  {
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1034,
   "name": "Al Karamah School for Special Needs",
@@ -16289,13 +16290,14 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1036,
   "name": "Sharifa Yateem Center for Rehabilitation",
@@ -16306,7 +16308,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-19",

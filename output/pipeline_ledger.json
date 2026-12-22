@@ -15409,7 +15409,7 @@
   "date": "2026-12-18",
   "run": "2026-12-18_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Oman",
   "row": 22,
   "name": "Sohar International School",
@@ -15420,7 +15420,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-22"
  },
  {
   "date": "2026-12-18",
@@ -17331,6 +17332,24 @@
   "email": "recruitment@ais.sch.sa",
   "phone": "",
   "subject": "Application | Learning Support Teacher, Al Rowad | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "run": "2026-12-18-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Oman",
+  "row": 21,
+  "name": "Seeb International School",
+  "email": "info@abqseeb.edu.om",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, ABQ Seeb | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

@@ -1,0 +1,660 @@
+[
+ {
+  "doc_id": "2026-12-20-0744-email-17",
+  "to": "info@trbyh.edu.sa",
+  "name": "Tarbyh Namouthajiyah International Schools - Al Rayan",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-67",
+  "to": "info@alkaramahschool.ae",
+  "name": "Al Karamah School for Special Needs",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-03",
+  "to": "info@saadahschools.edu.jo",
+  "name": "Al Saadah College Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-43",
+  "to": "info@asu.edu.om",
+  "name": "A'Sharqiyah University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-73",
+  "to": "info@absk.edu.kw",
+  "name": "Aspire Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-56",
+  "to": "info@jischool.org",
+  "name": "Jeddah International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-72",
+  "to": "info@gbs.edu.kw",
+  "name": "AlGhanim Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-13",
+  "to": "info@nas.ascs.sch.ae",
+  "name": "American School of Creative Science - Nad Al Sheba",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-09",
+  "to": "info@qatarsocial.org",
+  "name": "Qatar Foundation for Social Work (QFSW) – المؤسسة القطرية للعمل الاجتماعي",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-32",
+  "to": "info.girls@fbs.edu.kw",
+  "name": "Future Bilingual School Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-18-0745-email-50",
+  "to": "info@childrensacademybahrain.com",
+  "name": "The Children's Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-11",
+  "to": "jobs@albasmaschool.ae",
+  "name": "Al Basma British School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-02",
+  "to": "info@aqabais.edu.jo",
+  "name": "Aqaba International School a",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-27",
+  "to": "info@beaconhouse-azr.ac.ae",
+  "name": "Beaconhouse Al Khaleej International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-30",
+  "to": "info@ads-edu.com",
+  "name": "American Digital School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-09",
+  "to": "admin@alwadischool.com",
+  "name": "Al Wadi International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-07",
+  "to": "admin@fgischool.com",
+  "name": "Future Generation International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-04",
+  "to": "info@oxfordschools.edu.jo",
+  "name": "Oxford School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-64",
+  "to": "support@wingsrehabilitationcenter.com",
+  "name": "Wings Rehabilitation Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-29",
+  "to": "info@iscdubai.sabis.net",
+  "name": "The International School of Choueifat, Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-13",
+  "to": "info@studyplaykg.com",
+  "name": "International Participatory Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-69",
+  "to": "info@uaepuzzle.com",
+  "name": "Puzzle Rehabilitation Centre",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-59",
+  "to": "info@kki.edu.sa",
+  "name": "Knights of Knowledge International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-36",
+  "to": "recruitment@gba.edu.kw",
+  "name": "Global Bilingual Academy (GBA)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-70",
+  "to": "info@giskuwait.com",
+  "name": "Gulf Indian School Kuwait",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-71",
+  "to": "careers@ajialholding.com",
+  "name": "Ajial Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-16",
+  "to": "info@pas-kw.com",
+  "name": "Pakistan Academy School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-25",
+  "to": "info@ags.ae",
+  "name": "American Gulf School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-12",
+  "to": "info@iepec.edu.jo",
+  "name": "Iepec International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-47",
+  "to": "info@alrawabi.edu.bh",
+  "name": "Al-Rawabi Private School (Grades 7 to 12)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-79",
+  "to": "info@psb.edu.bh",
+  "name": "Philippine School, Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-45",
+  "to": "info@slsm.edu.om",
+  "name": "Sri Lankan School Muscat",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-77",
+  "to": "info@motherandchildbh.org",
+  "name": "Children & Mothers Welfare Society",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-20",
+  "to": "info@du.edu.om",
+  "name": "Dhofar University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-50",
+  "to": "info@falahschool.com",
+  "name": "Al Falah School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-18-0745-email-49",
+  "to": "SHGS.HR@shgs.edu.bh",
+  "name": "Shaikha Hessa Girls' School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-18-0745-email-48",
+  "to": "hr@mkschoolsbh.com",
+  "name": "Modern Knowledge School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-54",
+  "to": "info@levant.edu.jo",
+  "name": "Levant International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-31",
+  "to": "info@abs.edu.jo",
+  "name": "Amman Baccalaureate School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-31",
+  "to": "info@asa-kw.com",
+  "name": "American School of Ahmadi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-38",
+  "to": "info@sanadvillage.com",
+  "name": "قرية سند",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-18-0745-email-46",
+  "to": "cv@rmis.edu.om",
+  "name": "Ellesmere Muscat",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-18",
+  "to": "info@dpsriyadh.org",
+  "name": "Daratassalam International Delhi Public School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-08",
+  "to": "info@elder-tree.com",
+  "name": "Eldertree Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-40",
+  "to": "info@kieskuwait.com",
+  "name": "Kuwait International English School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-15",
+  "to": "info@ges.edu.kw",
+  "name": "Gulf English School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-61",
+  "to": "info@giftedminduae.com",
+  "name": "مركز Gifted Mind",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-37",
+  "to": "info@myeduzone.org",
+  "name": "United Private Schools, Athaiba",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-33",
+  "to": "info@esg-alshayaschools.com",
+  "name": "English School for Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-18-0745-email-47",
+  "to": "info@kidzworldkindergarten.com",
+  "name": "Kidz World Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-21",
+  "to": "info@aissulaimaniah.sabis.net",
+  "name": "Abdulaziz International Schools – Al-Sulaimaniah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-07",
+  "to": "info@royalkidsnursery.com",
+  "name": "Royal Kids Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-10",
+  "to": "info@brightmindsschool.com",
+  "name": "Bright Minds International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-44",
+  "to": "info@pakistanschool.org",
+  "name": "Pakistan School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-11",
+  "to": "info@sau.edu.jo",
+  "name": "American University Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-14",
+  "to": "info@eaa.org.qa",
+  "name": "Education Above All Foundation (Reach Out To All)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-58",
+  "to": "careers@tlc-riyadh.com",
+  "name": "The Learning Caravan International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-34",
+  "to": "info@mas-sharjah.ae",
+  "name": "Manthena American School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-18-0745-email-43",
+  "to": "info@abqseeb.edu.om",
+  "name": "Seeb International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-06",
+  "to": "info@duratalsharq.com",
+  "name": "Durat Al-Sharq International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-01",
+  "to": "info@taqarob.com",
+  "name": "Taqaroob International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-55",
+  "to": "info@marshallschool.edu.jo",
+  "name": "Marshall International schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-52",
+  "to": "info@bia.edu.jo",
+  "name": "British International Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-41",
+  "to": "admin@mabs.edu.kw",
+  "name": "Modern American Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-32",
+  "to": "info@ags.edu.sa",
+  "name": "Advanced Generations International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-35",
+  "to": "info@peskuwait.com",
+  "name": "Pakistan English School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-66",
+  "to": "info-adclinic@necc-consulting.org",
+  "name": "NECC Abu Dhabi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-12",
+  "to": "info@teachforqatar.org",
+  "name": "Teach For Qatar – علّم لأجل قطر",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-68",
+  "to": "reception@sycr.ae",
+  "name": "Sharifa Yateem Center for Rehabilitation",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-33",
+  "to": "info@gis.sch.sa",
+  "name": "Al-Kon International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-05",
+  "to": "info@asriyya.edu.jo",
+  "name": "Al-Asriyya School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-30",
+  "to": "info@npiskuwait.com",
+  "name": "New Pakistan International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-18-0745-email-44",
+  "to": "Info@abqsohar.edu.om",
+  "name": "Sohar International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-18-0745-email-45",
+  "to": "info@agsmuscat.com",
+  "name": "A’soud Global School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-76",
+  "to": "info@myschool.edu.om",
+  "name": "MySchool Oman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-10",
+  "to": "info@aes.edu.jo",
+  "name": "American Excellent School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-15",
+  "to": "info@reyada-internationalschool.com",
+  "name": "Reyada International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-23",
+  "to": "info@alnajmacenter.com",
+  "name": "Al Najma Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-08",
+  "to": "admin@mls.com.sa",
+  "name": "Makers Learning School International (MLS)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-31",
+  "to": "info@qimamelhayat.com",
+  "name": "Qimam El-Hayat International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-75",
+  "to": "Info@alhuda.edu.om",
+  "name": "Al-Huda Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-26",
+  "to": "careers@sisdubai.com",
+  "name": "Sabari Indian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-74",
+  "to": "hr@sultansschool.edu.om",
+  "name": "The Sultan's School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-32",
+  "to": "info@tis.edu.sa",
+  "name": "Thamer International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-28",
+  "to": "info@aldurrahint.ae",
+  "name": "Al Durrah International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-34",
+  "to": "admin@alawaelbs.com",
+  "name": "Al-Awael Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-42",
+  "to": "info@newgiskuwait.com",
+  "name": "New Gulf Indian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-retry-kayan",
+  "to": "kayan.rehb2@gmail.com",
+  "name": "Kayan Special Education",
+  "verdict": "risky",
+  "reason": "قد لا يكون هذا الإيميل موجوداً: إيميل مجاني (gmail/yahoo/hotmail) وجدناه في دليل فقط وليس في موقع الجهة"
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-46",
+  "to": "info@iqraprivateschool.bh",
+  "name": "Pakistan Urdu School, Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0744-email-20",
+  "to": "jobs@jgis-sa.com",
+  "name": "Jeddah Grammar International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-20-0751-email-12",
+  "to": "info@nas.iscs.sch.ae",
+  "name": "International School of Creative Science - Nad Al Sheba",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-28",
+  "to": "info@ipa.edu.jo",
+  "name": "Alrowwad International Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-06",
+  "to": "info@carousel.qa",
+  "name": "Carousel Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": "2026-12-19-0745-email-43",
+  "to": "info@npschool.net",
+  "name": "National Private School",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

@@ -15761,7 +15761,7 @@
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 948,
   "name": "Teach For Qatar – علّم لأجل قطر",
@@ -15772,13 +15772,14 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "جمعية",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-22"
  },
  {
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 484,
   "name": "Education Above All Foundation (Reach Out To All)",
@@ -15789,7 +15790,8 @@
   "lang": "EN",
   "cv": "Full",
   "type": "جمعية",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-22"
  },
  {
   "date": "2026-12-19",

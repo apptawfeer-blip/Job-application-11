@@ -15514,7 +15514,7 @@
   "date": "2026-12-18",
   "run": "2026-12-18_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 38,
   "name": "The Children's Academy",
@@ -15525,7 +15525,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-22"
  },
  {
   "date": "2026-12-18",
@@ -18391,6 +18392,24 @@
   "email": "hr@mkschoolsbh.com",
   "phone": "",
   "subject": "Application | Special Education Teacher, MKS Bahrain | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-22"
+ },
+ {
+  "date": "2026-12-22",
+  "run": "2026-12-18-0745-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Bahrain",
+  "row": 36,
+  "name": "Shaikha Hessa Girls' School",
+  "email": "SHGS.HR@shgs.edu.bh",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, SHGS | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

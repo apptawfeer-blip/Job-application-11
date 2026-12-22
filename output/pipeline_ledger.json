@@ -15957,7 +15957,7 @@
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 65,
   "name": "Modern American Bilingual School",
@@ -15968,13 +15968,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-22"
  },
  {
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 66,
   "name": "New Gulf Indian School",
@@ -15985,7 +15986,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-22"
  },
  {
   "date": "2026-12-19",

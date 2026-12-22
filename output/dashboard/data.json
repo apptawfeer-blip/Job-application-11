@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 11:01",
+ "generated": "2026-12-22 12:01",
  "quota": {
   "email": {
    "allowed": 50,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 64,
-  "email_sent": 21,
+  "email_sent": 23,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 54,
+  "email_sent": 56,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 236,
+  "drafted": 234,
   "queued": 10,
-  "sent": 723,
+  "sent": 725,
   "replied": 21,
   "bounced": 42
  },
@@ -61,7 +61,7 @@
    "whatsapp_ready": 12
   },
   "Bahrain": {
-   "remaining": 724,
+   "remaining": 723,
    "email_ready": 9,
    "whatsapp_ready": 14
   }
@@ -263,13 +263,13 @@
   {
    "date": "2026-12-22",
    "email_prepared": 64,
-   "email_sent": 21,
+   "email_sent": 23,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 236,
+  "drafts_waiting_send": 234,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -675,7 +675,7 @@
   ]
  },
  "alerts": [
-  "236 مسودة إيميل جاهزة لم تُرسل بعد (≈ 4.7 يوم إرسال بالحصة الحالية)"
+  "234 مسودة إيميل جاهزة لم تُرسل بعد (≈ 4.7 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

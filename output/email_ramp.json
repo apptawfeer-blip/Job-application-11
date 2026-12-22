@@ -1,7 +1,7 @@
 {
- "stage": 1,
- "since": "2026-12-17",
- "changed": "2026-12-17",
+ "stage": 2,
+ "since": "2026-12-22",
+ "changed": "2026-12-22",
  "history": [
   {
    "date": "2026-12-01",
@@ -20,6 +20,12 @@
    "stage": 1,
    "cap": 40,
    "why": "up: 12 days, bounce 2%, replies 1%"
+  },
+  {
+   "date": "2026-12-22",
+   "stage": 2,
+   "cap": 50,
+   "why": "up: 6 days, bounce 2%, replies 1%"
   }
  ]
 }

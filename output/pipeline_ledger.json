@@ -16315,7 +16315,7 @@
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 1037,
   "name": "Puzzle Rehabilitation Centre",
@@ -16326,13 +16326,14 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 44,
   "name": "Gulf Indian School Kuwait",
@@ -16343,7 +16344,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-19",

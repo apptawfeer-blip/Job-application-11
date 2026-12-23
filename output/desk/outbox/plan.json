@@ -1,5 +1,5 @@
 {
- "now": "2026-12-23 11:58",
+ "now": "2026-12-23 12:58",
  "paused": false,
  "daily_max": 40,
  "sent_today": 34,
@@ -10,10 +10,10 @@
   "cap": 40,
   "bounce_rate": 0.07,
   "reply_rate": 0.0,
-  "days_at_stage": 2,
+  "days_at_stage": 1,
   "next_cap": 50,
   "days_needed": 5,
-  "changed_now": "down: bounce 7%"
+  "changed_now": ""
  },
  "gap_minutes": [
   2,

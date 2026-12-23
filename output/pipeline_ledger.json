@@ -383,7 +383,7 @@
   "date": "2026-11-25",
   "run": "batch_01",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 947,
   "name": "Aran Center Academic Psy Assessment & Support",
@@ -395,13 +395,14 @@
   "cv": "Full",
   "type": "مركز تربية خاصة",
   "send_day": 1,
-  "migrated": true
+  "migrated": true,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-11-25",
   "run": "batch_01",
   "channel": "email",
-  "status": "drafted",
+  "status": "bounced",
   "country": "UAE",
   "row": 949,
   "name": "Reach Out Dubai",
@@ -413,13 +414,14 @@
   "cv": "Full",
   "type": "مركز تربية خاصة",
   "send_day": 1,
-  "migrated": true
+  "migrated": true,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-11-25",
   "run": "batch_01",
   "channel": "email",
-  "status": "drafted",
+  "status": "bounced",
   "country": "UAE",
   "row": 950,
   "name": "Sunshine Learning Difficulties Center",
@@ -431,13 +433,14 @@
   "cv": "Full",
   "type": "مركز تربية خاصة",
   "send_day": 1,
-  "migrated": true
+  "migrated": true,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-11-25",
   "run": "batch_01",
   "channel": "email",
-  "status": "drafted",
+  "status": "bounced",
   "country": "UAE",
   "row": 951,
   "name": "Wilson Centre for Children",
@@ -449,13 +452,14 @@
   "cv": "Full",
   "type": "مركز تربية خاصة",
   "send_day": 1,
-  "migrated": true
+  "migrated": true,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-11-25",
   "run": "batch_01",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 952,
   "name": "ABA Center for Special Needs",
@@ -467,7 +471,8 @@
   "cv": "Full",
   "type": "مركز تربية خاصة",
   "send_day": 1,
-  "migrated": true
+  "migrated": true,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-11-25",
@@ -528,7 +533,7 @@
   "date": "2026-11-25",
   "run": "batch_01",
   "channel": "email",
-  "status": "drafted",
+  "status": "bounced",
   "country": "UAE",
   "row": 961,
   "name": "Hope Centre Al Ain",
@@ -540,13 +545,14 @@
   "cv": "Full",
   "type": "مركز تربية خاصة",
   "send_day": 1,
-  "migrated": true
+  "migrated": true,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-11-25",
   "run": "batch_01",
   "channel": "email",
-  "status": "drafted",
+  "status": "bounced",
   "country": "UAE",
   "row": 962,
   "name": "Kalimati Speech and Communication Center",
@@ -558,7 +564,8 @@
   "cv": "Full",
   "type": "مركز تربية خاصة",
   "send_day": 1,
-  "migrated": true
+  "migrated": true,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-11-25",
@@ -813,7 +820,7 @@
   "date": "2026-11-25",
   "run": "batch_01",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 1605,
   "name": "حضانة سمية النموذجية للاجتياحات الخاصة",
@@ -825,13 +832,14 @@
   "cv": "Full",
   "type": "مركز تربية خاصة",
   "send_day": 2,
-  "migrated": true
+  "migrated": true,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-11-25",
   "run": "batch_01",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 93,
   "name": "Suluki Center",
@@ -843,7 +851,8 @@
   "cv": "Full",
   "type": "مركز تربية خاصة",
   "send_day": 2,
-  "migrated": true
+  "migrated": true,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-11-25",
@@ -925,7 +934,7 @@
   "date": "2026-11-25",
   "run": "batch_01",
   "channel": "email",
-  "status": "drafted",
+  "status": "bounced",
   "country": "Oman",
   "row": 90,
   "name": "Muscat Autism Center (MAC)",
@@ -937,7 +946,8 @@
   "cv": "Full",
   "type": "مركز تربية خاصة",
   "send_day": 2,
-  "migrated": true
+  "migrated": true,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-11-25",
@@ -16711,7 +16721,7 @@
   "date": "2026-12-20",
   "run": "2026-12-20_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 19,
   "name": "American Gulf School",
@@ -16722,13 +16732,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-20",
   "run": "2026-12-20_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 41,
   "name": "Sabari Indian School",
@@ -16739,7 +16750,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-20",

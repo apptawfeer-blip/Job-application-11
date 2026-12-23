@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23 10:01",
+ "generated": "2026-12-23 11:59",
  "quota": {
   "email": {
-   "allowed": 50,
+   "allowed": 40,
    "week": 4,
    "used": 69
   },
@@ -14,20 +14,20 @@
  },
  "today": {
   "email_drafted": 69,
-  "email_sent": 22,
+  "email_sent": 34,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 103,
+  "email_sent": 115,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 256,
+  "drafted": 244,
   "queued": 10,
-  "sent": 772,
+  "sent": 778,
   "replied": 21,
-  "bounced": 42
+  "bounced": 48
  },
  "remaining": {
   "Jordan": {
@@ -41,7 +41,7 @@
    "whatsapp_ready": 118
   },
   "Saudi": {
-   "remaining": 4178,
+   "remaining": 4175,
    "email_ready": 180,
    "whatsapp_ready": 402
   },
@@ -67,7 +67,7 @@
   }
  },
  "weeks_left": {
-  "email": 8.7,
+  "email": 10.7,
   "whatsapp": 16.7
  },
  "daily": [
@@ -270,13 +270,13 @@
   {
    "date": "2026-12-23",
    "email_prepared": 69,
-   "email_sent": 22,
+   "email_sent": 34,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 256,
+  "drafts_waiting_send": 244,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -682,7 +682,7 @@
   ]
  },
  "alerts": [
-  "256 مسودة إيميل جاهزة لم تُرسل بعد (≈ 5.1 يوم إرسال بالحصة الحالية)"
+  "244 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.1 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -1140,6 +1140,48 @@
    "kind": "خطأ",
    "op": "ارتداد إيميل: Global English Indian School (info@globaleischool.com)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 98,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Reach Out Dubai (services@reachoutkv.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 99,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Sunshine Learning Difficulties Center (info@sunshine4sen.ae)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 100,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Wilson Centre for Children (info@wilsoncentreforchildren.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 101,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Hope Centre Al Ain (info@hopecentrealain.org)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 102,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Kalimati Speech and Communication Center (info@kalimati.org)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 103,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Muscat Autism Center (MAC) (info@mac-me.om)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 104,
+   "kind": "موافقة",
+   "op": "حذف 9 مسودات Gmail قديمة (batch_01 من 25/11) لرسائل أُرسلت من Gmail مباشرة 23/12",
+   "need": "موافقة على حذف مسودات: wilsoncentreforchildren, sunshine4sen, reachoutkv, arancenter, mac-me, sulukikw, somya, kalimati, hopecentrealain"
   }
  ]
 }

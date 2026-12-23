@@ -16459,7 +16459,7 @@
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 268,
   "name": "Children & Mothers Welfare Society",
@@ -16470,13 +16470,14 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-19",
   "run": "2026-12-19_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Bahrain",
   "row": 12,
   "name": "Philippine School, Bahrain",
@@ -16487,7 +16488,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-19",

@@ -19669,5 +19669,23 @@
   "type": "مدرسة",
   "send_day": 1,
   "sent_date": "2026-12-23"
+ },
+ {
+  "date": "2026-12-19",
+  "run": "outside_reply_alferas",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 31,
+  "name": "Jeddah International School",
+  "email": "info@jischool.org",
+  "phone": "+966126065700",
+  "subject": "Re: [AFR-26-2052] CV + BA/MA certificates",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  }
 ]

@@ -19650,5 +19650,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-03",
+  "run": "outside_web_apply",
+  "channel": "email",
+  "status": "sent",
+  "country": "Bahrain",
+  "row": 22,
+  "name": "Al Raja School",
+  "email": "hr@alrajabahrain.org",
+  "phone": "+97317254414",
+  "subject": "Application | Head of SEND, Al Raja School | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  }
 ]

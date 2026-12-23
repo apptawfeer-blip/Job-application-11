@@ -1,9 +1,9 @@
 {
- "now": "2026-12-23 12:58",
+ "now": "2026-12-23 13:58",
  "paused": false,
  "daily_max": 40,
- "sent_today": 34,
- "approved_waiting": 38,
+ "sent_today": 35,
+ "approved_waiting": 39,
  "send_now": 0,
  "ramp": {
   "stage": 2,

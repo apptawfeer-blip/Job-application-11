@@ -16805,13 +16805,13 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-12-24"
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-20",
   "run": "2026-12-20_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 68,
   "name": "New Pakistan International School",
@@ -16822,7 +16822,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-24"
  },
  {
   "date": "2026-12-20",

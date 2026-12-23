@@ -16603,7 +16603,7 @@
   "date": "2026-12-20",
   "run": "2026-12-20_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 647,
   "name": "Reyada International School",
@@ -16614,13 +16614,14 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-20",
   "run": "2026-12-20_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 33,
   "name": "Tarbyh Namouthajiyah International Schools - Al Rayan",
@@ -16631,7 +16632,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-23"
  },
  {
   "date": "2026-12-20",

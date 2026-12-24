@@ -1,12 +1,5 @@
 [
  {
-  "doc_id": "2026-12-20-0744-email-17",
-  "to": "info@trbyh.edu.sa",
-  "name": "Tarbyh Namouthajiyah International Schools - Al Rayan",
-  "verdict": "ok",
-  "reason": ""
- },
- {
   "doc_id": "2026-12-20-0751-email-03",
   "to": "info@saadahschools.edu.jo",
   "name": "Al Saadah College Schools",
@@ -28,13 +21,6 @@
   "reason": ""
  },
  {
-  "doc_id": "2026-12-20-0744-email-32",
-  "to": "info.girls@fbs.edu.kw",
-  "name": "Future Bilingual School Girls",
-  "verdict": "ok",
-  "reason": ""
- },
- {
   "doc_id": "2026-12-20-0751-email-11",
   "to": "jobs@albasmaschool.ae",
   "name": "Al Basma British School",
@@ -45,13 +31,6 @@
   "doc_id": "2026-12-20-0751-email-02",
   "to": "info@aqabais.edu.jo",
   "name": "Aqaba International School a",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-27",
-  "to": "info@beaconhouse-azr.ac.ae",
-  "name": "Beaconhouse Al Khaleej International School",
   "verdict": "ok",
   "reason": ""
  },
@@ -77,30 +56,9 @@
   "reason": ""
  },
  {
-  "doc_id": "2026-12-20-0744-email-29",
-  "to": "info@iscdubai.sabis.net",
-  "name": "The International School of Choueifat, Dubai",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-36",
-  "to": "recruitment@gba.edu.kw",
-  "name": "Global Bilingual Academy (GBA)",
-  "verdict": "ok",
-  "reason": ""
- },
- {
   "doc_id": "2026-12-20-0751-email-16",
   "to": "info@pas-kw.com",
   "name": "Pakistan Academy School",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-25",
-  "to": "info@ags.ae",
-  "name": "American Gulf School",
   "verdict": "ok",
   "reason": ""
  },
@@ -119,44 +77,9 @@
   "reason": ""
  },
  {
-  "doc_id": "2026-12-20-0744-email-31",
-  "to": "info@asa-kw.com",
-  "name": "American School of Ahmadi",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-18",
-  "to": "info@dpsriyadh.org",
-  "name": "Daratassalam International Delhi Public School",
-  "verdict": "ok",
-  "reason": ""
- },
- {
   "doc_id": "2026-12-20-0751-email-15",
   "to": "info@ges.edu.kw",
   "name": "Gulf English School",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-37",
-  "to": "info@myeduzone.org",
-  "name": "United Private Schools, Athaiba",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-33",
-  "to": "info@esg-alshayaschools.com",
-  "name": "English School for Girls",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-21",
-  "to": "info@aissulaimaniah.sabis.net",
-  "name": "Abdulaziz International Schools – Al-Sulaimaniah",
   "verdict": "ok",
   "reason": ""
  },
@@ -224,27 +147,6 @@
   "reason": ""
  },
  {
-  "doc_id": "2026-12-20-0744-email-30",
-  "to": "info@npiskuwait.com",
-  "name": "New Pakistan International School",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-15",
-  "to": "info@reyada-internationalschool.com",
-  "name": "Reyada International School",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-23",
-  "to": "info@alnajmacenter.com",
-  "name": "Al Najma Center",
-  "verdict": "ok",
-  "reason": ""
- },
- {
   "doc_id": "2026-12-20-0751-email-08",
   "to": "admin@mls.com.sa",
   "name": "Makers Learning School International (MLS)",
@@ -252,37 +154,9 @@
   "reason": ""
  },
  {
-  "doc_id": "2026-12-20-0744-email-26",
-  "to": "careers@sisdubai.com",
-  "name": "Sabari Indian School",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-28",
-  "to": "info@aldurrahint.ae",
-  "name": "Al Durrah International School",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-34",
-  "to": "admin@alawaelbs.com",
-  "name": "Al-Awael Bilingual School",
-  "verdict": "ok",
-  "reason": ""
- },
- {
   "doc_id": "2026-12-20-0744-email-46",
   "to": "info@iqraprivateschool.bh",
   "name": "Pakistan Urdu School, Bahrain",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": "2026-12-20-0744-email-20",
-  "to": "jobs@jgis-sa.com",
-  "name": "Jeddah Grammar International School",
   "verdict": "ok",
   "reason": ""
  },

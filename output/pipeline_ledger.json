@@ -17189,7 +17189,7 @@
   "date": "2026-12-20",
   "run": "2026-12-20_0751_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 82,
   "name": "International School of Creative Science - Nad Al Sheba",
@@ -17200,7 +17200,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-24"
  },
  {
   "date": "2026-12-20",
@@ -19711,5 +19712,24 @@
   "type": "مدرسة",
   "send_day": 1,
   "sent_date": "2026-12-23"
+ },
+ {
+  "date": "2026-12-24",
+  "run": "outside-2026-12-24",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": null,
+  "name": "The Arbor School (Dubai)",
+  "email": "recruitment@thearborschool.ae",
+  "phone": "",
+  "subject": "Application | Early Years Inclusion Teacher (Cover Role), The Arbor School | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-24",
+  "note": "sent from Gmail outside the desk 18:03 Amman (TES page down); vacancy follow-up"
  }
 ]

@@ -16847,7 +16847,7 @@
   "date": "2026-12-20",
   "run": "2026-12-20_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Kuwait",
   "row": 9,
   "name": "Future Bilingual School Girls",
@@ -16858,7 +16858,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-24"
  },
  {
   "date": "2026-12-20",

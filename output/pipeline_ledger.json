@@ -17207,7 +17207,7 @@
   "date": "2026-12-20",
   "run": "2026-12-20_0751_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 85,
   "name": "American School of Creative Science - Nad Al Sheba",
@@ -17218,7 +17218,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-24"
  },
  {
   "date": "2026-12-20",

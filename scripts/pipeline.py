@@ -754,12 +754,14 @@ def send_plan(a):
         html_, text = _email_from_text(d["lang"], body_, sh, sl[0] + "\n" + "\n".join(sl[1:]))
         cvn = rev[d["cv_url"]]
         if not uni and cvn.startswith("Amer_AlSaaideh_CV_") and not cvn.endswith("_S.pdf"): cvn = cvn.replace(".pdf", "_S.pdf")
+        if uni and cvn.endswith("_S.pdf"): cvn = cvn.replace("_S.pdf", ".pdf")   # CLAUDE.md rule 6: universities always get the full CV
         cvf = os.path.join(ROOT, "cv", cvn); sha = hashlib.sha256(open(cvf, "rb").read()).hexdigest()
         atts = [{"content": f"sha256:{sha}:{cvf}", "filename": d["send_name"], "mimeType": "application/pdf"}]
         # optional extra CVs (e.g. English as well, when the organization replied in English)
         for u, nm in zip(d.get("extra_cv_urls") or [], d.get("extra_send_names") or []):
             en = rev[u]
             if not uni and en.startswith("Amer_AlSaaideh_CV_") and not en.endswith("_S.pdf"): en = en.replace(".pdf", "_S.pdf")
+            if uni and en.endswith("_S.pdf"): en = en.replace("_S.pdf", ".pdf")
             ef = os.path.join(ROOT, "cv", en); atts.append({"content": f"sha256:{hashlib.sha256(open(ef, 'rb').read()).hexdigest()}:{ef}", "filename": nm, "mimeType": "application/pdf"})
         if d.get("no_cv"): atts = []   # e.g. a withdrawal note (user 2/12): no CV attached
         out.append({"doc_id": d["_id"], "to": d["to"], "subject": d["subject"], "htmlBody": html_, "body": text,

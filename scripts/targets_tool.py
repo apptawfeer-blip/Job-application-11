@@ -121,16 +121,33 @@ def do_import(a):
     print(f"{a.country}: added {added}, enriched {enriched}, skipped duplicates {skipped}, total {ws.max_row - 1}, unreachable {wu.max_row - 1}")
 
 
+def exact_index(lw):
+    """first log row matching by email / phone / exact name: same result as log_tool.find minus "similar name", but indexed"""
+    C, em, ph, ph8, nm = log_tool.C, {}, {}, {}, {}
+    for r in log_tool.rows(lw):
+        e = log_tool.norm_email(lw.cell(r, C["الإيميل"]).value); n = log_tool.norm_name(lw.cell(r, C["اسم الجهة"]).value)
+        p = log_tool.norm_phone(str(lw.cell(r, C["رقم الواتساب"]).value or ""))
+        if e: em.setdefault(e, r)
+        if n: nm.setdefault(n, r)
+        if p: ph.setdefault(p, r)
+        if len(p) >= 8: ph8.setdefault(p[-8:], r)
+
+    def get(email, phone, name):
+        p = log_tool.norm_phone(phone)
+        c = [em.get(log_tool.norm_email(email)), ph.get(p), ph8.get(p[-8:]) if len(p) >= 8 else None, nm.get(log_tool.norm_name(name))]
+        return min([x for x in c if x], default=None)
+    return get
+
+
 def sync_contacted(wb):
     if not os.path.exists(log_tool.LOG): return
     lw = load_workbook(log_tool.LOG)["Applications"]
     ws = wb["الجهات"]
+    find_exact = exact_index(lw)
     for r in range(2, ws.max_row + 1):
-        hits = log_tool.find(lw, ws.cell(r, 6).value, str(ws.cell(r, 4).value or ws.cell(r, 5).value or ""),
-                             ws.cell(r, 2).value)
-        hits = [h for h in hits if h[1] != ["اسم مشابه"]]
-        if hits:
-            ws.cell(r, 14).value = "نعم – " + str(lw.cell(hits[0][0], log_tool.C["طريقة الإرسال"]).value)
+        hit = find_exact(ws.cell(r, 6).value, str(ws.cell(r, 4).value or ws.cell(r, 5).value or ""), ws.cell(r, 2).value)
+        if hit:
+            ws.cell(r, 14).value = "نعم – " + str(lw.cell(hit, log_tool.C["طريقة الإرسال"]).value)
         elif str(ws.cell(r, 14).value or "").startswith("نعم –"):
             # only clear a stale "sent" mark; keep every other status (مسودة/مكتب الإرسال/قيد التجهيز/مستبعد/مكرر/ارتد/أُرسل)
             ws.cell(r, 14).value = ""

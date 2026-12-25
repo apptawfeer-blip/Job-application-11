@@ -737,6 +737,11 @@ def send_plan(a):
     # the daily cap covers every email sent today, including ones sent outside the desk (other sessions, careers emails): use the ledger too
     led = sum(1 for e in load_ledger() if e.get("channel") == "email" and e.get("status") in ("sent", "bounced", "replied") and str(e.get("sent_date", ""))[:10] == t)
     sent_today = max(sent_today, led)
+    # emails sent outside the desk exist only in the applications log (never in the ledger): add them so the cap is real
+    inled = {log_tool.norm_email(e.get("email")) for e in load_ledger() if e.get("channel") == "email"}
+    lw = load_workbook(log_tool.LOG, read_only=True)["Applications"]; C = log_tool.C
+    sent_today += sum(1 for r in lw.iter_rows(min_row=2, values_only=True) if str(r[C["التاريخ"] - 1] or "")[:10] == t
+                      and str(r[C["طريقة الإرسال"] - 1] or "") in ("Email", "Both") and log_tool.norm_email(r[C["الإيميل"] - 1]) not in inled)
     approved = sorted([d for d in docs if d.get("status") == "approved"], key=lambda d: (0 if d.get("priority") else 1, suspect_email(d.get("to"), verify=d.get("verify", "")), str(d.get("approved_at", "")), d.get("n", 0)))  # doubtful last (user 28/11)
     remaining = max(0, daily_max - sent_today); runs_left = max(1, 24 - now.hour)
     per_run = 2 if daily_max <= 48 else 3   # 50+/day needs up to 3 per hourly round (still 2-5 min apart)

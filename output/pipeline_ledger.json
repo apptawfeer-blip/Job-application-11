@@ -17459,7 +17459,7 @@
   "date": "2026-12-22",
   "run": "2026-12-22_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 941,
   "name": "Sanad Center – مركز سند",
@@ -17470,7 +17470,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-25"
  },
  {
   "date": "2026-12-22",

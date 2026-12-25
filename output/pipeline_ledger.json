@@ -18611,7 +18611,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 109,
   "name": "Adrea School",
@@ -18622,7 +18622,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-25"
  },
  {
   "date": "2026-12-23",

@@ -19767,5 +19767,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-25"
+ },
+ {
+  "date": "2026-12-25",
+  "run": "2026-12-23-0744-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": 36,
+  "name": "Philadelphia National School",
+  "email": "hr@pns.edu.jo",
+  "phone": "",
+  "subject": "طلب توظيف | معلم تربية خاصة، مدرسة فيلادلفيا الوطنية | عامر السعايدة",
+  "draft_id": "",
+  "lang": "AR",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-25"
  }
 ]

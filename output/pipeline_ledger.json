@@ -18651,7 +18651,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 157,
   "name": "Al Hekmeh school",
@@ -18662,7 +18662,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-25"
  },
  {
   "date": "2026-12-23",
@@ -19219,7 +19220,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0752_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 263,
   "name": "Alhoffaz Academy",
@@ -19230,7 +19231,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-26"
  },
  {
   "date": "2026-12-23",

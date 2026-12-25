@@ -19747,5 +19747,23 @@
   "send_day": 0,
   "sent_date": "2026-12-24",
   "note": "sent from Gmail outside the desk 18:03 Amman (TES page down); vacancy follow-up"
+ },
+ {
+  "date": "2026-12-25",
+  "run": "2026-12-23-0744-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Jordan",
+  "row": 7,
+  "name": "Modern Montessori School",
+  "email": "recruitment@montessori.edu.jo",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, MMS | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-25"
  }
 ]

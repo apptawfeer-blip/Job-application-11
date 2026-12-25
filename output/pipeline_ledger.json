@@ -17207,7 +17207,7 @@
   "date": "2026-12-20",
   "run": "2026-12-20_0751_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "UAE",
   "row": 85,
   "name": "American School of Creative Science - Nad Al Sheba",
@@ -17219,7 +17219,9 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1,
-  "sent_date": "2026-12-24"
+  "sent_date": "2026-12-24",
+  "reply_date": "2026-12-25",
+  "reply_subject": "RE: Application | Special Education Teacher, ASCS Nad Al Sheba | Amer AlSaaideh"
  },
  {
   "date": "2026-12-20",
@@ -17585,7 +17587,7 @@
   "date": "2026-12-22",
   "run": "2026-12-22_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 267,
   "name": "Petits Pas",
@@ -17596,7 +17598,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-25"
  },
  {
   "date": "2026-12-22",
@@ -18630,7 +18633,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0744_email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "Jordan",
   "row": 125,
   "name": "Al-Ahed Schools",

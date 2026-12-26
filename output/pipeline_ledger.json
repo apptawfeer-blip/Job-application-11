@@ -12510,7 +12510,7 @@
   "date": "2026-12-12",
   "run": "2026-12-12_1500_email_reserve",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Oman",
   "row": 28,
   "name": "Indian School Muladha",
@@ -12521,7 +12521,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-26"
  },
  {
   "date": "2026-12-12",

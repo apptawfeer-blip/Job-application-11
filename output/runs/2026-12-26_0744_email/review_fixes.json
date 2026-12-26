@@ -1,0 +1,44 @@
+[
+ {
+  "id": 40,
+  "field": "paras",
+  "old": "has an Additional Learning Needs (ALN) department that prepares IEPs for its students.",
+  "new": "has an Additional Learning Needs (ALN) department, and its inclusion specialist writes IEPs for identified students."
+ },
+ {
+  "id": 40,
+  "field": "body_ar",
+  "old": "وفيها قسم لاحتياجات التعلم الإضافية (ALN) يعدّ خططاً تربوية فردية (IEP) لطلبته.",
+  "new": "وفيها قسم لاحتياجات التعلم الإضافية (ALN)، ويكتب أخصائي الدمج فيها الخطط التربوية الفردية (IEP) للطلبة المحددين."
+ },
+ {
+  "id": 36,
+  "field": "items",
+  "old": "بطرق بديلة وإبداعية",
+  "new": "بأساليب بديلة وإبداعية"
+ },
+ {
+  "id": 25,
+  "field": "warn",
+  "old": "سبق التواصل مع الفرع الشقيق في مدينة خليفة (info.mk@nais.qa، أُرسلت 25/12)",
+  "new": "سبق التواصل مع الفرع الشقيق في مدينة خليفة (info.mk@nais.qa، أُرسلت 25/12) ومع مدرسة نورد أنجليا الخور من المجموعة نفسها (admissions.naisak@nais.qa، أُرسلت 30/11)"
+ },
+ {
+  "id": 21,
+  "field": "body_ar",
+  "old": "بطرق بديلة وإبداعية",
+  "new": "بأساليب بديلة وإبداعية"
+ },
+ {
+  "id": 33,
+  "field": "body_ar",
+  "old": "بطرق بديلة وإبداعية",
+  "new": "بأساليب بديلة وإبداعية"
+ },
+ {
+  "id": 41,
+  "field": "body_ar",
+  "old": "بطرق بديلة وإبداعية",
+  "new": "بأساليب بديلة وإبداعية"
+ }
+]

@@ -1,0 +1,207 @@
+[
+ {
+  "fact": "الصف ليس جهة عمل بل مقال دليل بعنوان «10 Amazing Summer Camps in Qatar» على Edarabia (المصدر: https://www.edarabia.com/amazing-summer-camps-qatar/).",
+  "about": "هذا الصف مقال عن المخيمات الصيفية في قطر من موقع Edarabia، وليس مدرسة أو مركزاً. الإيميلان في الملف لجامعة VCUarts Qatar (vcuqinfo@vcu.edu) ولمدينة ألعاب KidzMondo (info@kidzmondo.qa).",
+  "facts": [
+   "مقال دليل لا جهة توظيف",
+   "vcuqinfo@vcu.edu: جامعة فنون",
+   "info@kidzmondo.qa: مدينة ألعاب ترفيهية"
+  ],
+  "url": "https://www.edarabia.com/amazing-summer-camps-qatar/",
+  "limited": true,
+  "warn": "صف دليل عام، الإيميلات لجهات غير تربية خاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "listing",
+  "drop": true,
+  "drop_reason": "ليس جهة توظيف: صفحة مقال عن المخيمات الصيفية، وإيميلاها لجامعة فنون (VCUarts) ومدينة ألعاب (KidzMondo).",
+  "id": 11
+ },
+ {
+  "fact": "مدرسة إيرانية خاصة للبنين في أبو هامور بالدوحة، معتمدة من وزارة التربية والتعليم والتعليم العالي، تدرّس المرحلتين الإعدادية والثانوية بالمنهاج الإيراني (المصدر: https://mdares.ai/qa-en/schools/iranian-school-preparatory-and-secondary-for-boys).",
+  "about": "المدرسة الإيرانية الإعدادية والثانوية للبنين مدرسة جاليات خاصة في أبو هامور بالدوحة، معتمدة من وزارة التربية والتعليم والتعليم العالي في قطر. تدرّس المرحلتين الإعدادية والثانوية للبنين فقط بالمنهاج الإيراني.",
+  "facts": [
+   "مدرسة جاليات للبنين فقط",
+   "المرحلتان الإعدادية والثانوية",
+   "المنهاج الإيراني",
+   "أبو هامور، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/iranian-school-preparatory-and-secondary-for-boys",
+  "limited": true,
+  "warn": "لا موقع رسمي للمدرسة؛ المعلومات من دليل mdares.ai. لغة التدريس على الأرجح الفارسية والمنهاج إيراني، فاحتمال التوظيف ضعيف. الإيميل على نطاق education.qa (للنطاق خادم بريد). لا وظيفة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "community_school",
+  "drop": false,
+  "drop_reason": "",
+  "id": 12
+ },
+ {
+  "fact": "مدرسة القاهرة الخاصة في العزيزية بالدوحة تدرّس المنهاج المصري، وتأسست عام 2005 (المصدر: https://mdares.ai/qa-en/schools/cairo-private-school).",
+  "about": "مدرسة القاهرة الخاصة مدرسة في منطقة العزيزية بالدوحة تدرّس المنهاج المصري وفق مناهج وزارة التربية والتعليم المصرية. تأسست عام 2005، ولها فرع بالنظام نفسه في الوكرة وروضتان تابعتان في معيذر والعزيزية.",
+  "facts": [
+   "المنهاج المصري",
+   "تأسست عام 2005 في العزيزية",
+   "فرع في الوكرة",
+   "روضتان تابعتان في معيذر والعزيزية"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/cairo-private-school",
+  "limited": true,
+  "warn": "لا موقع رسمي؛ المعلومات من دليل mdares.ai. الإيميل cairo.kg@education.qa يبدو إيميل قسم الروضة لا الإدارة العامة (للنطاق خادم بريد). لا وظيفة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "local_school",
+  "drop": false,
+  "drop_reason": "",
+  "id": 13
+ },
+ {
+  "fact": "روضة The Springfield Kindergarten (فرع الوكرة) روضة هندية للأطفال من 3 سنوات، ولغة التدريس الإنجليزية (المصدر: https://tskqatar.com/contact-us/).",
+  "about": "The Springfield Kindergarten روضة مختلطة للجالية الهندية في قطر لها فرعان في الدوحة والوكرة، والإيميل adminw@tskqatar.com هو إيميل فرع الوكرة. تحمل الشعار نفسه «Where Knowledge Begins» الذي تحمله The Springfield Primary School.",
+  "facts": [
+   "روضة هندية KG1 وKG2",
+   "فرعا الدوحة والوكرة",
+   "مجموعة Springfield نفسها التي تتبع لها TSPS"
+  ],
+  "url": "https://tskqatar.com/contact-us/",
+  "limited": false,
+  "warn": "أُرسل في 27/11 إلى The Springfield Primary School (admin@tspsqatar.com) من المجموعة نفسها، وlog_tool check أظهر تطابق الاسم.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": true,
+  "drop_reason": "مكرر: من مجموعة Springfield نفسها التي أُرسل لمدرستها الابتدائية TSPS (admin@tspsqatar.com) يوم 27/11، والاسم في الملف «The Springfield Primary School» يطابق السجل.",
+  "id": 14
+ },
+ {
+  "fact": "تضم مدرسة رقية الإعدادية للبنات محطة تكنولوجيا مساعدة لدعم الطالبات ذوات الإعاقة، بحسب منصة «يسر» (المصدر: https://yusr.msdf.gov.qa/service/%d9%85%d8%ad%d8%b7%d8%a7%d8%aa-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d9%85%d8%af%d8%b1%d8%b3%d8%a9-%d8%b1%d9%82%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5/).",
+  "about": "مدرسة رقية الإعدادية للبنات مدرسة حكومية في قطر (نطاق edu.gov.qa). تدرجها منصة «يسر» الحكومية ضمن المدارس التي فيها محطة تكنولوجيا مساعدة تخدم الطالبات ذوات التوحد وصعوبات التعلم وصعوبات التواصل والسمع والإعاقات البصرية.",
+  "facts": [
+   "مدرسة حكومية إعدادية للبنات",
+   "محطة تكنولوجيا مساعدة لذوات الإعاقة",
+   "مدرجة في منصة «يسر»"
+  ],
+  "url": "https://yusr.msdf.gov.qa/service/%d9%85%d8%ad%d8%b7%d8%a7%d8%aa-%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d9%85%d8%b3%d8%a7%d8%b9%d8%af%d8%a9-%d9%85%d8%af%d8%b1%d8%b3%d8%a9-%d8%b1%d9%82%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5/",
+  "limited": true,
+  "warn": "مدرسة حكومية للبنات: الكادر في مدارس البنات الحكومية بقطر غالباً من المعلمات، والتعيين الحكومي يمر عادة عبر وزارة التربية والتعليم والتعليم العالي لا عبر المدرسة. لا موقع رسمي للمدرسة. للنطاق خادم بريد.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "government_school",
+  "drop": false,
+  "drop_reason": "",
+  "id": 15
+ },
+ {
+  "fact": "مركز الكاشف في مدرسة الأهلية والمطران أُسس عام 1995 للتعليم الدامج، ويعمل معلمو الدعم فيه داخل الصفوف من الروضة حتى الصف العاشر (المصدر: https://ahliyyahmutran.edu.jo/experience/alkashef.html).",
+  "about": "مدرسة الأهلية والمطران في عمّان مدرسة خاصة عريقة تدرّس برامج البكالوريا الدولية (PYP وMYP وDP وCP). فيها مركز الكاشف للتعليم الدامج منذ 1995، وهو مركز Irlen معتمد، وفريقه 75 من الكوادر المتخصصة، ومعلمو الدعم فيه يعملون داخل الصفوف من الروضة حتى الصف العاشر.",
+  "facts": [
+   "برامج البكالوريا الدولية PYP/MYP/DP/CP",
+   "مركز الكاشف للتعليم الدامج منذ 1995",
+   "مركز Irlen معتمد منذ 2009",
+   "معلمو دعم داخل الصفوف من KG حتى الصف 10"
+  ],
+  "url": "https://ahliyyahmutran.edu.jo/experience/alkashef.html",
+  "limited": false,
+  "warn": "إيميل الملف alice.abboud@ahliyyahmutran.edu.jo شخصي لموظفة غير مذكور في الموقع، فاستُبدل بـ info@ المنشور في الموقع (للنطاق خادم بريد Outlook). التوظيف عبر بوابة Zenats؛ الوظائف المعلنة الآن (فيزياء، إنجليزي، فرنسي، PYP) ليست تربية خاصة. selection.json وضع AR وهي مدرسة IB ← EN.",
+  "careers_url": "https://ahliyyahmutran.zenats.com/en/careers_page",
+  "vacancy": "",
+  "better_email": "info@ahliyyahmutran.edu.jo",
+  "better_email_src": "https://ahliyyahmutran.edu.jo/experience/alkashef.html",
+  "kind": "ib_school",
+  "drop": false,
+  "drop_reason": "",
+  "id": 16
+ },
+ {
+  "fact": "تأسست مدرسة عبد الحميد شرف في عمّان عام 1980، وتقدّم البرنامج الأمريكي (دبلوم الثانوية الأمريكية) والنظام البريطاني (IGCSE وA Level) (المصدر: https://www.ahss.edu.jo/our-story).",
+  "about": "مدرسة عبد الحميد شرف مدرسة خاصة في عمّان أسستها الدكتورة سو دحدح وزوجها فريد دحدح عام 1980. تقدّم برنامجاً أمريكياً من الروضة حتى الصف 12 ونظاماً بريطانياً (IGCSE وA Level) للصفوف 9 إلى 12، وكانت فيها أول روضة مونتيسوري في المملكة عام 1982.",
+  "facts": [
+   "تأسست عام 1980",
+   "البرنامج الأمريكي K-12 والبريطاني 9-12",
+   "أول روضة مونتيسوري في الأردن 1982",
+   "صفحة التوظيف تطلب إرسال السيرة إلى ahss@ahss.edu.jo"
+  ],
+  "url": "https://www.ahss.edu.jo/our-story",
+  "limited": false,
+  "warn": "صفحة التوظيف: لا شواغر حالياً، وتطلب إرسال السيرة إلى ahss@ahss.edu.jo لحفظها للشواغر القادمة (الإيميل نفسه في الملف، وللنطاق خادم بريد Google). selection.json وضع AR والمدرسة أمريكية/بريطانية والموقع بالإنجليزية فقط ← EN.",
+  "careers_url": "https://www.ahss.edu.jo/ahss-job-board",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_curriculum_school",
+  "drop": false,
+  "drop_reason": "",
+  "id": 17
+ },
+ {
+  "fact": "مدرسة عمّان الوطنية تضم نحو 1000 طالب وطالبة بين 4 و18 سنة، وتطبّق برنامج البكالوريا الدولية للسنوات المتوسطة IBMYP من الصف السادس حتى العاشر (المصدر: https://ans.edu.jo/about-us).",
+  "about": "مدرسة عمّان الوطنية مدرسة خاصة في عمّان لنحو 1000 طالب وطالبة بين 4 و18 سنة. تعتمد برنامجاً خاصاً يرتكز على معايير وزارة التربية والتعليم مع معايير عالمية، وتطبّق برنامج IBMYP من الصف السادس حتى العاشر.",
+  "facts": [
+   "نحو 1000 طالب وطالبة، الأعمار 4 إلى 18",
+   "برنامج IBMYP من الصف 6 حتى 10",
+   "صفحة وظائف تتيح رفع السيرة للشواغر المستقبلية"
+  ],
+  "url": "https://ans.edu.jo/about-us",
+  "limited": false,
+  "warn": "صفحة الوظائف فيها وظيفة واحدة (معلمة لغة إنجليزية MYP) ليست تربية خاصة، ونموذج لرفع السيرة للشواغر المستقبلية. ans@ans.edu.jo منشور في الموقع، وللنطاق خادم بريد Outlook. صفحة الخدمات الداعمة تذكر الإرشاد فقط ولا تذكر غرفة مصادر.",
+  "careers_url": "https://ans.edu.jo/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "local_school",
+  "drop": false,
+  "drop_reason": "",
+  "id": 18
+ },
+ {
+  "fact": "مدرسة جدة للمعرفة العالمية (JKS) مدرسة مختلطة مستقلة في جدة للأعمار من 3 إلى 18 سنة (المصدر: https://www.tes.com/jobs/employer/jeddah-knowledge-international-school-1057915).",
+  "about": "مدرسة جدة للمعرفة العالمية (JKS) مدرسة دولية خاصة مختلطة في شارع الأمير سلطان بجدة، للأعمار من 3 إلى 18 سنة. تصف نفسها بأنها مكرسة للتعليم الدولي مع الحفاظ على ارتباط الطلبة بثقافتهم، وهي مدرسة مسجلة لدى منظمة البكالوريا الدولية.",
+  "facts": [
+   "مدرسة دولية مختلطة، الأعمار 3 إلى 18",
+   "شارع الأمير سلطان، جدة",
+   "مدرسة IB (ibo.org/school/003746)",
+   "تنشر وظائفها على Tes وفي صفحة Careers"
+  ],
+  "url": "https://www.tes.com/jobs/employer/jeddah-knowledge-international-school-1057915",
+  "limited": true,
+  "warn": "موقع المدرسة jks.edu.sa معطّل اليوم (خطأ 500)، فلم أتحقق من الإيميل فيه. hr@jks.edu.sa منشور في إعلان وظيفة رسمي للمدرسة على Tes (منتهي) لاستقبال السير، وهو أفضل من jksinfo@jks.edu.sa غير المؤكد؛ للنطاق خادم بريد (Barracuda). لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://www.jks.edu.sa/?p=30937",
+  "vacancy": "",
+  "better_email": "hr@jks.edu.sa",
+  "better_email_src": "https://www.tes.com/jobs/vacancy/ict-teacher-saudi-arabia-1147356",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": "",
+  "id": 19
+ },
+ {
+  "fact": "نطاق المدرسة kbisksa.com لم يعد يعمل لها: يعرض الآن موقعاً صينياً لا علاقة له بالمدرسة، ولا خادم بريد له (المصدر: http://www.kbisksa.com/).",
+  "about": "مدارس جسور المعرفة العالمية مدرسة دولية (أمريكية وبريطانية) في حي الربوة بالرياض بحسب الأدلة. موقعها الرسمي في الملف أصبح يعرض محتوى صينياً غريباً، والنطاق بلا سجل MX.",
+  "facts": [
+   "حي الربوة، الرياض",
+   "منهج أمريكي وبريطاني بحسب الأدلة",
+   "النطاق kbisksa.com بلا خادم بريد"
+  ],
+  "url": "http://www.kbisksa.com/",
+  "limited": true,
+  "warn": "النطاق مستولى عليه أو منتهي ولا MX: أي رسالة إلى kbisksa@kbisksa.com سترتد. لم أجد موقعاً رسمياً بديلاً ولا إيميلاً رسمياً آخر.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": true,
+  "drop_reason": "الإيميل سيرتد: نطاق kbisksa.com بلا خادم بريد (MX) ويعرض موقعاً صينياً غير متعلق بالمدرسة، ولا إيميل رسمي بديل.",
+  "id": 20
+ }
+]

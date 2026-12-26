@@ -1,0 +1,229 @@
+[
+ {
+  "id": 2,
+  "fact": "تضم جامعة البلقاء التطبيقية مركز القياس والتشخيص الشامل للإعاقات، أُنشئ عام 2023 لتشخيص الإعاقات العقلية والسمعية والبصرية وصعوبات التعلم والتوحد (المصدر: https://www.bau.edu.jo/bauar/units/CCDAD/Home.aspx).",
+  "about": "جامعة البلقاء التطبيقية جامعة حكومية أردنية مقرها السلط، تأسست عام 1996 ولها كليات جامعية في عدة محافظات، منها كلية السلط للعلوم التربوية والإنسانية التي بدأت عام 1975 معهداً للمعلمين. وفيها مركز القياس والتشخيص الشامل للإعاقات (أُنشئ 2023) لتشخيص الإعاقات وصعوبات التعلم والتوحد.",
+  "facts": [
+   "جامعة حكومية، السلط، تأسست 1996",
+   "كلية السلط للعلوم التربوية والإنسانية (معهد معلمين منذ 1975)",
+   "مركز القياس والتشخيص الشامل للإعاقات (2023)",
+   "التوظيف بإعلانات دائرة شؤون العاملين"
+  ],
+  "url": "https://www.bau.edu.jo/bauar/units/CCDAD/Home.aspx",
+  "limited": false,
+  "warn": "الإيميل في الملف ccenter@bau.edu.jo يبدو لمركز الحاسوب (ورابط الموقع في الملف لكلية عجلون)، فاستُخدم إيميل دائرة شؤون العاملين pers@bau.edu.jo من موقع الجامعة (MX يعمل). آخر إعلان لمحاضرين متفرغين (16/11/2026) أُغلق 29/11 ولم يشمل التربية الخاصة، والتقديم فيه عبر منصة التوظيف. عامر خريج بكالوريوس التربية الخاصة من هذه الجامعة.",
+  "careers_url": "https://www.bau.edu.jo/bauar/units/Pers/Home.aspx",
+  "vacancy": "",
+  "better_email": "pers@bau.edu.jo",
+  "better_email_src": "https://www.bau.edu.jo/bauar/units/Pers/Home.aspx",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "تضم كلية العلوم التربوية في جامعة مؤتة قسم الإرشاد والتربية الخاصة، وتقدم برنامج الدبلوم العالي لإعداد المعلمين (المصدر: https://www.mutah.edu.jo/ar/education).",
+  "about": "جامعة مؤتة جامعة حكومية أردنية في الكرك لها جناح مدني وجناح عسكري. تضم كلية العلوم التربوية فيها أقسام الإرشاد والتربية الخاصة وعلم النفس والمناهج والإدارة التربوية، وتقدم برنامج الدبلوم العالي لإعداد المعلمين.",
+  "facts": [
+   "جامعة حكومية في الكرك (جناحان مدني وعسكري)",
+   "كلية العلوم التربوية: قسم الإرشاد والتربية الخاصة",
+   "برنامج الدبلوم العالي لإعداد المعلمين",
+   "صفحة وظائف (آخر الإعلانات لكليات طبية)"
+  ],
+  "url": "https://www.mutah.edu.jo/ar/education",
+  "limited": false,
+  "warn": "الإيميل في الملف mutah.university@mutah.edu.jo من دليل مدارسنا ولا يظهر في موقع الجامعة؛ استُخدم إيميل التواصل الرسمي المنشور في الموقع unit_admin@mutah.edu.jo (MX يعمل). لا إعلان مفتوح في التربية الخاصة (آخر الإعلانات لكليات الطب وطب الأسنان). عامر حاصل على الماجستير من هذه الجامعة.",
+  "careers_url": "https://www.mutah.edu.jo/Lists/JobsAndScholarships/Jobs.aspx",
+  "vacancy": "",
+  "better_email": "unit_admin@mutah.edu.jo",
+  "better_email_src": "https://www.mutah.edu.jo/ar/education",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 12,
+  "fact": "مدارس دار الذكر الأهلية في جدة شريكة لمؤسسة موهبة منذ عام 2009 في رعاية الطلبة الموهوبين (المصدر: https://althikr.edu.sa/).",
+  "about": "مدارس دار الذكر الأهلية في جدة مدارس وطنية لها مدرسة للبنين وأخرى للبنات، بخبرة تزيد على 25 عاماً وأكثر من 2000 طالب. تقدم المنهج الوطني، وهي من أوائل المدارس الشريكة مع مؤسسة موهبة منذ 2009 في رعاية الموهوبين.",
+  "facts": [
+   "مدارس أهلية في جدة (بنين وبنات)",
+   "أكثر من 2000 طالب، خبرة 25+ عاماً",
+   "المنهج الوطني",
+   "شريكة لمؤسسة موهبة منذ 2009"
+  ],
+  "url": "https://althikr.edu.sa/",
+  "limited": false,
+  "warn": "الإيميل Care@althikr.edu.sa منشور في الموقع الرسمي (MX يعمل)، وهو إيميل عام لخدمة العملاء. صفحة الوظائف في الموقع لم تعرض الوظائف وقت البحث (خطأ في الاتصال).",
+  "careers_url": "https://althikr.edu.sa/dar-althikr-careers-ar/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "",
+  "about": "مدرسة تبوك الابتدائية (Tabuk Primary School) في تبوك بحسب دليل إيدارابيا. موقعها لا يعمل ونطاقا إيميلها بلا خادم بريد.",
+  "facts": [
+   "تبوك، السعودية",
+   "الموقع لا يعمل"
+  ],
+  "url": "https://www.edarabia.com/tabuk-primary-school-tabuk-saudi-arabia/",
+  "limited": true,
+  "warn": "لا MX لنطاق tabukprimaryschool.com ولا tabukprimaryschool.edu.sa، والموقع لا يستجيب (502).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "نطاقا الإيميل tabukprimaryschool.com وtabukprimaryschool.edu.sa بلا MX والموقع لا يعمل، ولا إيميل رسمي بديل، فالرسالة سترتد."
+ },
+ {
+  "id": 22,
+  "fact": "Dar Jana International Schools: Excellence Since 1999, IB Primary Years Programme, three campuses (source: https://www.djis.edu.sa).",
+  "about": "مدارس دار جنى العالمية (Dar Jana International Schools) مدارس دولية في السعودية تعمل منذ 1999 ولها ثلاثة فروع، وتقدم برنامج السنوات الابتدائية للبكالوريا الدولية (IB PYP) من الروضة (3 سنوات فما فوق) حتى الثانوية. في الموقع قسم للإرشاد ونموذج توظيف إلكتروني.",
+  "facts": [
+   "مدارس دولية منذ 1999",
+   "ثلاثة فروع، أكثر من 3000 خريج",
+   "IB PYP، من عمر 3 سنوات حتى الثانوية",
+   "نموذج توظيف إلكتروني في الموقع"
+  ],
+  "url": "https://www.djis.edu.sa",
+  "limited": false,
+  "warn": "صف الملف تالف: الاسم \"^\" ورابط الموقع لصفحة مدرسة فلبينية. الجهة الحقيقية حُددت من نطاق الإيميل djis.edu.sa = مدارس دار جنى العالمية، والإيميل info@djis.edu.sa منشور في موقعها الرسمي (MX يعمل) بدلاً من admissions@. يمكن أيضاً التقديم عبر نموذج صفحة الوظائف.",
+  "careers_url": "https://www.djis.edu.sa/en/careers",
+  "vacancy": "",
+  "better_email": "info@djis.edu.sa",
+  "better_email_src": "https://www.djis.edu.sa",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "ACS Abu Dhabi offers a tiered system of support; for referred students a plan is developed with goals, instructional strategies and accommodations (source: https://www.acs.sch.ae/learning/student-learning-services).",
+  "about": "مدرسة المجتمع الأمريكية في أبوظبي (ACS) مدرسة غير ربحية بمنهج أمريكي تأسست عام 1972، تخدم أكثر من 1500 طالب من KG1 إلى الصف 12 من أكثر من 80 دولة، وانتقلت إلى حرم جديد في جزيرة السعديات. تقدم البكالوريا الدولية (DP) ومساقات AP، ونظام دعم تعلم متدرج بخطة أهداف وتسهيلات لكل طالب محال.",
+  "facts": [
+   "غير ربحية، منهج أمريكي، منذ 1972",
+   "1500+ طالب KG1 إلى 12، حرم السعديات",
+   "IB DP وAP",
+   "دعم تعلم متدرج بخطة لكل طالب محال"
+  ],
+  "url": "https://www.acs.sch.ae/learning/student-learning-services",
+  "limited": false,
+  "warn": "الإيميل fd@acs.sch.ae من دليل yello ولا يظهر في الموقع (الموقع لا ينشر أي إيميل؛ MX يعمل). للمقيمين محلياً نموذج تقديم: https://forms.gle/2PzFhKLHrPAiHpkf8 . الوظائف المعلنة الآن ليست تربية خاصة (أخصائي نفسي، مرشد، معلمو مواد). شرط ADEK: شهادة/رخصة تدريس وأربع سنوات تدريس بدوام كامل.",
+  "careers_url": "https://www.acs.sch.ae/join-us/careers/job-openings",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "AISA offers the American Curriculum and the International Baccalaureate Diploma Programme and is an Esol Education school (source: https://www.aisa.sch.ae).",
+  "about": "المدرسة الأمريكية الدولية في أبوظبي (AISA) تتبع مجموعة Esol Education، تقدم المنهج الأمريكي ودبلوم البكالوريا الدولية، وطلابها من أكثر من 80 دولة، واحتفلت بمرور 25 عاماً في 2020. في موقعها قسم لدعم التعلم ضمن خدمات الطلبة، وصفحة توظيف تعرض الوظائف المفتوحة.",
+  "facts": [
+   "منهج أمريكي + IB DP",
+   "تتبع Esol Education",
+   "طلاب من 80+ دولة",
+   "وظيفة مفتوحة: Secondary and Elementary Learning Support"
+  ],
+  "url": "https://www.aisa.sch.ae",
+  "limited": false,
+  "warn": "وظيفة معلنة مناسبة: Secondary and Elementary Learning Support (بلا موعد نهائي معلن). التقديم بالسيرة إلى recruitment@aisa.sch.ae (منشور في صفحة التوظيف، MX يعمل). الحد الأدنى: سنتا خبرة تدريس وشهادة تدريس سارية. المدرسة تنشر وظائفها أيضاً عبر SEARCH وISS وغيرها.",
+  "careers_url": "https://www.aisa.sch.ae/about/employment-opportunities",
+  "vacancy": "Secondary and Elementary Learning Support | https://www.aisa.sch.ae/about/employment-opportunities | لا موعد نهائي معلن",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 37,
+  "fact": "DIA Emirates Hills' Learning Support Program consists of seven components, including an Inclusion programme for Students of Determination (source: https://www.diadubai.com/student-support-dia-eh).",
+  "about": "أكاديمية دبي الدولية فرع تلال الإمارات (DIA Emirates Hills) مدرسة بكالوريا دولية تتبع Innoventures Education، تقدم برامج IB الأربعة (PYP وMYP وDP وCP). لديها برنامج دعم تعلم من سبعة مكونات منها الدمج لأصحاب الهمم، ومنسقو SENDCo للطلبة ذوي الاحتياجات الخاصة.",
+  "facts": [
+   "مدرسة IB كاملة (PYP, MYP, DP, CP)",
+   "تتبع Innoventures Education",
+   "برنامج دعم تعلم من 7 مكونات منها الدمج",
+   "منسقو SENDCo لأصحاب الهمم"
+  ],
+  "url": "https://www.diadubai.com/student-support-dia-eh",
+  "limited": false,
+  "warn": "الإيميل careers@diadubai.com منشور في صفحة التوظيف (MX يعمل). الوظائف المعلنة الآن معلمو صفوف ومواد فقط، والمدرسة تطلب كتابة الوظيفة في موضوع الإيميل. الفرع الشقيق DIA Al Barsha أُرسل له 5/12 وردّ آلياً بطلب تعبئة نموذج مرشح (forms.office.com/r/w4Dr1chZNG)، وقد يُعتبر التوظيف مركزياً عبر Innoventures.",
+  "careers_url": "https://www.diadubai.com/careers-dia-eh",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 42,
+  "fact": "",
+  "about": "أكاديمية الجزيرة العالمية شركة تدريب في الرياض متخصصة في دورات اللغة الإنجليزية والحاسب الآلي وشهادات MOS وIC3.",
+  "facts": [
+   "شركة تدريب، الرياض",
+   "لغة إنجليزية وحاسب آلي (MOS, IC3)"
+  ],
+  "url": "https://aljazeeraacademy.com/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "شركة تدريب في اللغة الإنجليزية والحاسب الآلي (MOS وIC3) بلا برامج تربية خاصة أو تعليم دامج، والإيميل comp_sup@ للدعم لا للتوظيف."
+ },
+ {
+  "id": 47,
+  "fact": "ISCS Muwaileh offers the UK National Curriculum and the MOE curriculum in Arabic, Islamic Education, Social Studies and Moral Education (source: https://iscs.sch.ae/sharjah-muwaileh/).",
+  "about": "مدرسة العلوم الإبداعية الدولية فرع مويلح في الشارقة (ISCS Muwaileh) تتبع مجموعة BEAM، تقدم المنهج البريطاني مع منهج وزارة التربية في العربية والتربية الإسلامية والدراسات الاجتماعية والتربية الأخلاقية، ولها برنامج لتحفيظ القرآن. في موقعها بيان للدمج (Inclusion Statement).",
+  "facts": [
+   "الشارقة، مويلح، مجموعة BEAM",
+   "المنهج البريطاني + مواد وزارة التربية",
+   "برنامج تحفيظ القرآن",
+   "بيان دمج في الموقع"
+  ],
+  "url": "https://iscs.sch.ae/sharjah-muwaileh/",
+  "limited": false,
+  "warn": "الإيميل الأول admissions@beam.co.ae للقبول في المجموعة؛ استُخدم info@iscs.sch.ae المنشور في موقع المدرسة (MX يعمل). لا صفحة توظيف ظاهرة في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@iscs.sch.ae",
+  "better_email_src": "https://iscs.sch.ae/sharjah-muwaileh/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 52,
+  "fact": "GEMS Cambridge International School Abu Dhabi is a British curriculum all-through school serving students from Foundation Stage 1 to Year 13 (source: https://www.gemscambridgeinternationalschool-abudhabi.com/).",
+  "about": "مدرسة جيمس كامبريدج الدولية في أبوظبي (بني ياس) مدرسة بمنهج بريطاني لكل المراحل من FS1 إلى Year 13، تتبع مجموعة GEMS Education. في موقعها قسم للطلبة ذوي الاحتياجات التعليمية الخاصة (SEN Students) وقسم للرفاه والدمج، والتوظيف عبر بوابة وظائف GEMS.",
+  "facts": [
+   "بني ياس، أبوظبي",
+   "منهج بريطاني FS1 إلى Year 13",
+   "قسم SEN Students والرفاه والدمج",
+   "التوظيف عبر بوابة GEMS"
+  ],
+  "url": "https://www.gemscambridgeinternationalschool-abudhabi.com/",
+  "limited": false,
+  "warn": "الإيميل registrar_cia@ للتسجيل؛ استُخدم cia_info@gemsedu.com المنشور في موقع المدرسة (MX يعمل). المدرسة تطلب التقديم عبر بوابة وظائف GEMS (كانت لا تعمل 503 وقت البحث).",
+  "careers_url": "https://careers.gemseducation.com/en/job-search-results/?trigger=company_name&job_city=ae,1,0&page=1&company_name=GEMS%20CAMBRIDGE%20INTERNATIONAL%20SCHOOL%20-%20ABU%20DHABI",
+  "vacancy": "",
+  "better_email": "cia_info@gemsedu.com",
+  "better_email_src": "https://www.gemscambridgeinternationalschool-abudhabi.com/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

@@ -1,0 +1,212 @@
+[
+ {
+  "doc_id": 1,
+  "to": "info@taqarob.com",
+  "name": "Taqaroob International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 2,
+  "to": "info@aqabais.edu.jo",
+  "name": "Aqaba International School a",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 3,
+  "to": "info@saadahschools.edu.jo",
+  "name": "Al Saadah College Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "info@oxfordschools.edu.jo",
+  "name": "Oxford School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "info@asriyya.edu.jo",
+  "name": "Al-Asriyya School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 6,
+  "to": "info@duratalsharq.com",
+  "name": "Durat Al-Sharq International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "admin@fgischool.com",
+  "name": "Future Generation International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "admin@mls.com.sa",
+  "name": "Makers Learning School International (MLS)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "admin@alwadischool.com",
+  "name": "Al Wadi International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "info@brightmindsschool.com",
+  "name": "Bright Minds International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "info@albasmaschool.ae",
+  "name": "Al Basma British School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "info@nas.iscs.sch.ae",
+  "name": "International School of Creative Science - Nad Al Sheba",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "info@nas.ascs.sch.ae",
+  "name": "American School of Creative Science - Nad Al Sheba",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "info@geiskuwait.com",
+  "name": "Global English School",
+  "verdict": "risky",
+  "reason": "النطاق geiskuwait.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 15,
+  "to": "info@ges.edu.kw",
+  "name": "Gulf English School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "info@pas-kw.com",
+  "name": "Pakistan Academy School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "admin@ict.edu.om",
+  "name": "Ibra College of Technology",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "info@muscatuniversity.edu.om",
+  "name": "Muscat University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 19,
+  "to": "info@css.edu.om",
+  "name": "College of Shari'a Sciences",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 20,
+  "to": "info@du.edu.om",
+  "name": "Dhofar University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "Info@zcw.edu.om",
+  "name": "Al-Zahra College for Women",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "info@cbfs.edu.om",
+  "name": "College of Banking and Financial Studies",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "info@gcet.edu.om",
+  "name": "Global College of Engineering and Technology",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 24,
+  "to": "info@edhutsolutions.com",
+  "name": "Education Hut Solutions Co WLL",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "info@rgtc-me.com",
+  "name": "Regal Gulf Training Centre - Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "info@rcsi-mub.com",
+  "name": "RCSI - Medical University of Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "info@ruw.edu.bh",
+  "name": "Royal University For Women",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "info@bibf.com",
+  "name": "Bahrain Institute of Banking and Finance (BIBF)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "info@asu.edu.bh",
+  "name": "Applied Science University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "info@tagucb.edu.bh",
+  "name": "Talal Abu-Ghazaleh University College of Business",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

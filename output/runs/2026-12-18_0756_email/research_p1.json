@@ -1,0 +1,281 @@
+[
+ {
+  "id": 1,
+  "fact": "",
+  "about": "Strawberry Nursery حضانة خاصة في الدوحة (المنطقة 56، شارع وادي لبارة) حسب دليل إدارابيا، بمنهج بريطاني.",
+  "facts": [
+   "حضانة خاصة في الدوحة",
+   "منهج بريطاني حسب الدليل"
+  ],
+  "url": "https://www.edarabia.com/strawberry-nursery-doha-qatar/",
+  "limited": true,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "النطاق strawberrynursery.net غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولم يُعثر على موقع رسمي أو إيميل رسمي بديل."
+ },
+ {
+  "id": 2,
+  "fact": "Villa Kinderwelt روضة في الهلال بالدوحة تعتمد على العلوم ومستوحاة من ريجيو إميليا ومونتيسوري، للأطفال من 3 إلى 7 سنوات، بمجموعات إنجليزية وألمانية (المصدر: https://www.villakinderwelt.com/).",
+  "about": "Villa Kinderwelt روضة ثنائية اللغة (إنجليزي وألماني) في منطقة الهلال بالدوحة، تقوم على التعلم العلمي ومستوحاة من منهجي ريجيو إميليا ومونتيسوري، وتستقبل الأطفال من 3 إلى 7 سنوات. موقعها الرسمي حالياً صفحة \"قريباً\" تعرض العنوان والهاتف والإيميل.",
+  "facts": [
+   "روضة في الهلال، الدوحة",
+   "مجموعات إنجليزية وألمانية",
+   "مستوحاة من ريجيو إميليا ومونتيسوري",
+   "الأعمار 3 إلى 7 سنوات"
+  ],
+  "url": "https://www.villakinderwelt.com/",
+  "limited": false,
+  "warn": "الإيميل info@germankindergartendoha.com منشور في الموقع الرسمي villakinderwelt.com (النطاق مختلف لكنه رسمي، MX على Outlook). الموقع قيد الصيانة. روضة عامة لا تذكر خدمات تربية خاصة. الرسالة بالإنجليزية (روضة إنجليزية/ألمانية).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 3,
+  "fact": "",
+  "about": "Modern Caring World Nursery حضانة في فريج كليب بالدوحة حسب دليل مدارس.",
+  "facts": [
+   "حضانة في فريج كليب، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/modern-caring-world-nursery",
+  "limited": true,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "نطاق الإيميل mcwnursey.com غير موجود (خطأ إملائي، لا MX)، والموقع الرسمي mcwnursery.com مخترق بمحتوى قمار ولا ينشر أي إيميل، فلا يوجد إيميل رسمي موثق بديل (لا نخمّن info@mcwnursery.com)."
+ },
+ {
+  "id": 4,
+  "fact": "",
+  "about": "Happy Faces Nursery حضانة في الهلال بالدوحة حسب الأدلة.",
+  "facts": [
+   "حضانة في الهلال، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/happy-faces-nursery",
+  "limited": true,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "النطاقان happyfaces.kids وhappyfacesnursery.kids غير موجودين، والنطاق القديم happy-faces-nursery.com غير موجود أيضاً، فلا موقع ولا إيميل رسمي يعمل."
+ },
+ {
+  "id": 5,
+  "fact": "Twyla Nursery في اللؤلؤة بالدوحة تتبع منهج EYFS البريطاني (المصدر: https://mdares.ai/qa-en/schools/twyla-nursery).",
+  "about": "Twyla Nursery حضانة خاصة في منطقة اللؤلؤة بالدوحة تتبع منهج المرحلة التأسيسية البريطاني (EYFS) حسب دليل مدارس. لم نتمكن من فتح موقعها الرسمي (twylanursery.qa محمي ولا يُعرض).",
+  "facts": [
+   "حضانة في اللؤلؤة، الدوحة",
+   "منهج EYFS البريطاني (حسب الدليل)"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/twyla-nursery",
+  "limited": true,
+  "warn": "الإيميل info@twylanursery.qa من دليل مدارس، ونطاقه .qa له MX يعمل (Google) وموقع موجود لكنه لم يُفتح (حماية Incapsula). الموقع في الملف twylanursery.com متوقف. المعلومة من الدليل لا من الموقع الرسمي. الرسالة بالإنجليزية (منهج بريطاني).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "Little Steamers Nursery تأسست عام 2006 باسم Little Academy Nursery، وتقدم اليوم برنامج STEAM من عمر 3 أشهر حتى ما قبل الروضة (المصدر: https://littlesteamersqa.com/).",
+  "about": "Little Steamers Nursery (سابقاً Little Academy Nursery) حضانة في المرخية بالدوحة تأسست عام 2006، وتصف نفسها بأنها أول حضانة STEAM في قطر (علوم وتقنية وهندسة وفن ورياضيات). تستقبل الأطفال من 3 أشهر حتى 4 سنوات، ولها صفحة \"اعمل معنا\" بنموذج تقديم ورفع سيرة.",
+  "facts": [
+   "المرخية، الدوحة، منذ 2006",
+   "الاسم السابق Little Academy Nursery",
+   "برنامج STEAM من 3 أشهر حتى Pre-K",
+   "صفحة توظيف بنموذج إلكتروني"
+  ],
+  "url": "https://littlesteamersqa.com/",
+  "limited": false,
+  "warn": "littleacademy.net يحوّل إلى littlesteamersqa.com، فهي نفس الحضانة بعد تغيير الاسم. الإيميل في الملف info@littleacademynursery.com (النطاق القديم، MX يعمل)؛ استُخدم الإيميل المنشور في الموقع الحالي info@littlesteamersqa.com. لغة التدريس غير مذكورة صراحة؛ الموقع إنجليزي أولاً فكُتبت الرسالة بالإنجليزية (يمكن تحويلها للعربية).",
+  "careers_url": "https://littlesteamersqa.com/work-with-us/",
+  "vacancy": "",
+  "better_email": "info@littlesteamersqa.com",
+  "better_email_src": "https://littlesteamersqa.com/work-with-us/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "",
+  "about": "مدارس وروضة منارات المدينة الدولية مدرسة خاصة في شفا بدران بعمّان، منهج وطني حسب دليل مدارسنا.",
+  "facts": [
+   "شفا بدران، عمّان",
+   "منهج وطني حسب الدليل"
+  ],
+  "url": "https://madaresonajo.com/en/institutions/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%B1%D9%88%D8%B6%D8%A9-%D9%85%D9%86%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9",
+  "limited": true,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "النطاق manaratjo.com غير موجود (لا MX ولا موقع)، ولا موقع رسمي للمدرسة غير صفحة فيسبوك، ولا إيميل رسمي بديل. يمكن التواصل بالهاتف 0796385230 أو فيسبوك."
+ },
+ {
+  "id": 8,
+  "fact": "مدرسة EduGates International School في حي الشاطئ بجدة تدرّس من مرحلة ما قبل الروضة حتى الصف الثاني عشر (المصدر: https://edugates-school.edu.sa/).",
+  "about": "مدرسة EduGates International School مدرسة دولية خاصة في حي الشاطئ بجدة، تدرّس من Pre-K حتى الصف الثاني عشر، وتقدم نفسها على أنها تجمع بين القيم الإسلامية والتعليم المتميز. لها صفحة وظائف بنموذج تقديم إلكتروني.",
+  "facts": [
+   "حي الشاطئ، جدة",
+   "من Pre-K حتى الصف 12",
+   "قيم إسلامية وتعليم دولي",
+   "صفحة وظائف ونموذج تقديم"
+  ],
+  "url": "https://edugates-school.edu.sa/",
+  "limited": false,
+  "warn": "استُخدم إيميل الموارد البشرية hr@edugates-school.edu.sa المنشور في الموقع الرسمي بدل info@ (نفس النطاق، MX يعمل). الوظائف المعلنة (إنجليزي، علوم، مرشد، حاسوب) انتهت مواعيدها في 10/2026 وليست تربية خاصة.",
+  "careers_url": "https://edugates-school.edu.sa/careers/",
+  "vacancy": "",
+  "better_email": "hr@edugates-school.edu.sa",
+  "better_email_src": "https://edugates-school.edu.sa/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 9,
+  "fact": "مدرسة New Al Wurood International School في جدة تدرّس منهج CBSE الهندي منذ 1997 (المصدر: https://alwuroodschool.org/).",
+  "about": "مدرسة الورود الدولية الجديدة في جدة مدرسة هندية خاصة تدرّس منهج CBSE منذ 1997، وتصف نفسها بأنها أول مدرسة CBSE خاصة في المملكة. انتقلت إلى حرم جديد في مدن بجدة، والقبول مفتوح من KG1 حتى الصف الثاني عشر.",
+  "facts": [
+   "جدة، منذ 1997",
+   "منهج CBSE الهندي",
+   "حرم جديد في مدن جدة",
+   "KG1 حتى الصف 12"
+  ],
+  "url": "https://alwuroodschool.org/",
+  "limited": false,
+  "warn": "الإيميل admin@alwuroodschool.org منشور في الموقع الرسمي (MX يعمل). لا صفحة وظائف ولا ذكر لخدمات التربية الخاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 10,
+  "fact": "The Brain Workshop في موتور سيتي بدبي يقدم منذ 2005 برامج فردية لتدريب المهارات المعرفية لمن يواجهون صعوبات في التعلم (المصدر: https://www.thebrainworkshop.com/).",
+  "about": "The Brain Workshop مركز في موتور سيتي بدبي يعمل منذ 2005 ضمن شبكة BrainRx/LearningRx، ويقدم برامج فردية لتدريب المهارات المعرفية (الانتباه والذاكرة والقراءة والحساب) للأطفال والكبار. من خدماته دعم صعوبات التعلم وعسر القراءة وتشتت الانتباه والتوحد والموهوبين.",
+  "facts": [
+   "موتور سيتي، دبي، منذ 2005",
+   "تدريب معرفي فردي (BrainRx)",
+   "صعوبات التعلم، عسر القراءة، ADHD، التوحد",
+   "أطفال وكبار"
+  ],
+  "url": "https://www.thebrainworkshop.com/",
+  "limited": false,
+  "warn": "الإيميل info@thebrainworkshop.com منشور في الموقع (MX يعمل). المركز تدريب معرفي أكثر منه مركز تربية خاصة تقليدي، ولا صفحة وظائف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 11,
+  "fact": "مركز النجوم للقدرات الخاصة والتدخل المبكر في أبوظبي يقدم منذ 2006 خدمات علاجية وتربوية وتأهيلية للأطفال واليافعين من عمر سنة إلى 18 سنة (المصدر: https://starzuae.com/about-us/).",
+  "about": "مركز النجوم للقدرات الخاصة والتدخل المبكر في أبوظبي يعمل منذ 2006 ويخدم الأطفال واليافعين من سنة إلى 18 سنة ذوي التأخر النمائي والاحتياجات الخاصة. يقدم برامج التدخل المبكر وتحليل السلوك التطبيقي (ABA) وعلاج النطق والعلاج الوظيفي والتربية الخاصة والتقييمات، وفريقه نحو 45 شخصاً.",
+  "facts": [
+   "أبوظبي، منذ 2006",
+   "الأعمار من سنة إلى 18",
+   "تدخل مبكر، ABA، نطق، علاج وظيفي، تربية خاصة",
+   "صفحة وظائف فيها Special Educator"
+  ],
+  "url": "https://starzuae.com/about-us/",
+  "limited": false,
+  "warn": "أولوية: وظيفة Special Educator معلنة في صفحة الوظائف (بلا موعد نهائي)، ونسخة أخرى منها للمواطنين فقط. يُنصح بالتقديم أيضاً عبر نموذج الموقع. الإعلان بالإنجليزية والرسالة بالعربية حسب التعليمات. الإيميل admin@starzuae.com منشور في الموقع (MX Outlook).",
+  "careers_url": "https://starzuae.com/careers/",
+  "vacancy": "Special Educator | https://starzuae.com/careers/ | بلا موعد نهائي معلن",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 12,
+  "fact": "International School of Pakistan في أبرق خيطان تأسست عام 1975، ولغة التدريس فيها الإنجليزية، وهي تابعة لمجلس FBISE في إسلام آباد ولكامبردج وEdexcel (المصدر: https://www.isp.edu.kw/).",
+  "about": "المدرسة الباكستانية الدولية في أبرق خيطان بالكويت مدرسة مختلطة مستقلة تأسست عام 1975، معترف بها من وزارة التعليم الخاص، وتابعة لمجلس FBISE الباكستاني ولكامبردج وEdexcel. لغة التدريس الإنجليزية، وفيها أكثر من 2000 طالب من 16 جنسية من الروضة حتى الثاني عشر وAS/AL.",
+  "facts": [
+   "أبرق خيطان، الكويت، منذ 1975",
+   "FBISE وكامبردج وEdexcel",
+   "التدريس بالإنجليزية",
+   "2000+ طالب من 16 جنسية"
+  ],
+  "url": "https://www.isp.edu.kw/",
+  "limited": false,
+  "warn": "الإيميل info@isp.edu.kw منشور في الموقع (MX Google). صفحة الوظائف \"قريباً\". مدرسة باكستانية (ليست إيرانية).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 13,
+  "fact": "Montessori Oman Private School في العذيبة بمسقط تأسست عام 1994، وهي روضة وحضانة مونتيسوري ثنائية اللغة للأطفال من سنتين إلى 5.5 سنوات (المصدر: https://www.montessorioman.com/).",
+  "about": "مدرسة مونتيسوري عُمان الخاصة في العذيبة بمسقط تأسست عام 1994، وهي حضانة وروضة مونتيسوري ثنائية اللغة معتمدة، تقدم تعليماً فردياً للأطفال من سنتين إلى خمس سنوات ونصف. لها أيضاً معهد تدريب مونتيسوري وخدمات استشارية.",
+  "facts": [
+   "العذيبة، مسقط، منذ 1994",
+   "مونتيسوري ثنائية اللغة ومعتمدة",
+   "الأعمار 2 إلى 5.5 سنوات",
+   "معهد تدريب مونتيسوري"
+  ],
+  "url": "https://www.montessorioman.com/",
+  "limited": false,
+  "warn": "استُخدم الإيميل المنشور في الموقع admin@montessorioman.com بدل info@ (نفس النطاق، MX Zoho). ثنائية اللغة والموقع بالإنجليزية فكُتبت الرسالة بالإنجليزية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "admin@montessorioman.com",
+  "better_email_src": "https://www.montessorioman.com/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 14,
+  "fact": "",
+  "about": "The Eastern School مدرسة خاصة في العدلية بالبحرين تأسست 2011 بمنهج عربي وبريطاني وإسلامي حسب دليل إدارابيا.",
+  "facts": [
+   "العدلية، البحرين، منذ 2011"
+  ],
+  "url": "https://www.edarabia.com/eastern-school-adliya-bahrain/",
+  "limited": true,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "النطاق theeasternschoolbahrain.com غير موجود (لا موقع ولا MX)، ولم يُعثر على موقع أو إيميل رسمي بديل."
+ }
+]

@@ -1,0 +1,207 @@
+[
+ {
+  "id": 21,
+  "fact": "International Indian School Riyadh (المعروفة سابقاً بمدرسة السفارة الهندية) تأسست عام 1982، وتدرّس منهج CBSE من الروضة حتى الصف 12 بقسمين منفصلين للبنين والبنات (المصدر: https://www.iisriyadh.com/about-iis-riyadh.html).",
+  "about": "مدرسة هندية تابعة للسفارة الهندية في الرياض، تأسست عام 1982 باسم مدرسة السفارة الهندية. تدرّس بالإنجليزية منهج CBSE من الروضة حتى الصف الثاني عشر، بقسم للبنين في الروضة وقسم للبنات في الملز، ومرخّصة من وزارة التعليم السعودية.",
+  "facts": [
+   "تأسست 1982 (مدرسة السفارة الهندية سابقاً)",
+   "منهج CBSE بالإنجليزية من KG حتى الصف 12",
+   "قسمان منفصلان: بنين (الروضة) وبنات (الملز)",
+   "برعاية سفير الهند لدى المملكة"
+  ],
+  "url": "https://www.iisriyadh.com/about-iis-riyadh.html",
+  "limited": false,
+  "warn": "إيميل الملف admissions@iisriyadh.com غير ظاهر في الموقع (Support@ يظهر في رأس الموقع). الموقع يذكر principalb@iisriyadh.com ضمن 'Important Email Ids' (غالباً مدير قسم البنين)، استُخدم بدلاً منه. لا صفحة توظيف ولا وظيفة تربية خاصة معلنة. النطاق على Google (MX سليم). الرقم في الملف يبدأ بـ +971 وهو خطأ (رقم سعودي).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "principalb@iisriyadh.com",
+  "better_email_src": "https://www.iisriyadh.com/ (Important Email Ids)",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 22,
+  "fact": "مدارس جدة الخاصة العالمية (JPIS) تقدم الدبلوم الأمريكي المعتمد من Cognia منذ 2014، وهي مدرسة مرشحة لبرنامج دبلوم البكالوريا الدولية IB (المصدر: https://www.jps.edu.sa/).",
+  "about": "Jeddah Private International School مدرسة عربية إسلامية دولية في جدة لها أكثر من 40 عاماً، بقسمين للبنين والبنات. انتقلت عام 2014 إلى البرنامج الدولي بالدبلوم الأمريكي المعتمد من Cognia، وهي مرشحة لبرنامج IBDP.",
+  "facts": [
+   "الدبلوم الأمريكي المعتمد من Cognia منذ 2014",
+   "مرشحة لبرنامج دبلوم IB",
+   "فصول صغيرة وبرامج علاجية فردية بحسب الموقع",
+   "قسم 'Work at JPIS' لرفع السيرة في الموقع"
+  ],
+  "url": "https://www.jps.edu.sa/",
+  "limited": false,
+  "warn": "jps@jps.edu.sa هو إيميل الاستفسارات العامة في الموقع (لا إيميل توظيف)، والنطاق على Google. الموقع يقول إنه قيد التجديد، وفيه نموذج 'Work at JPIS' لرفع السيرة. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://www.jps.edu.sa/index.php/en/#work-at-jpis",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "المدرسة السريلانكية العالمية في الرياض (SLISR) مدرسة مجتمعية غير ربحية تأسست عام 1988، وتدرّس مزيجاً من المنهج البريطاني والسريلانكي من ما قبل الروضة حتى الصف 12 (المصدر: https://slisr.org/about-us/).",
+  "about": "SLISR مدرسة مستقلة غير ربحية في الرياض تأسست عام 1988 باسم مدرسة السفارة السريلانكية. تدرّس المنهج الوطني الإنجليزي وبرنامج Pearson Edexcel IGCSE وIAL، ولها ثلاثة مقرات للبنات والبنين والروضة.",
+  "facts": [
+   "تأسست 1988، غير ربحية ويديرها مجلس من أولياء الأمور",
+   "مركز Pearson Edexcel للتعلم والامتحانات",
+   "ثلاثة مقرات: بنات، بنين، روضة",
+   "صفحة Career Opportunities بنموذج تقديم ورفع سيرة"
+  ],
+  "url": "https://slisr.org/about-us/",
+  "limited": false,
+  "warn": "إيميل الملف administration@slisr.org إيميل الإدارة العام. صفحة الاتصال الرسمية تذكر principal@slisr.org للمدير، فاستُخدم. النطاق على Outlook (MX سليم). للمدرسة نموذج تقديم في صفحة Career Opportunities (يمكن التقديم عبره أيضاً). لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://slisr.org/career-opportunities/",
+  "vacancy": "",
+  "better_email": "principal@slisr.org",
+  "better_email_src": "https://slisr.org/contact-us/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "",
+  "about": "",
+  "facts": [],
+  "url": "http://www.bisesriyadh.com/",
+  "limited": true,
+  "warn": "الموقع خلف فحص حماية للمتصفحات (429/403) ولم يمكن فتحه، والأرشيف محجوب. الإيميل الوحيد في الملف it@bisesriyadh.com إيميل قسم تقنية المعلومات، ولم أجد إيميل مدير أو موارد بشرية منشوراً رسمياً للمدرسة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": true,
+  "drop_reason": "الإيميل الوحيد it@ (قسم تقنية المعلومات) ولا يوجد إيميل مدير/HR رسمي يمكن التحقق منه؛ الموقع محجوب بفحص حماية. يمكن التواصل هاتفياً +966114664615 إن أراد المستخدم."
+ },
+ {
+  "id": 25,
+  "fact": "EtonHouse في الرياض مدرسة دولية وروضة في حي غرناطة، تتبع نهج Reggio Emilia والتعلم القائم على الاستقصاء (المصدر: https://etonhouse.edu.sa/).",
+  "about": "EtonHouse International Education KSA فرع لمجموعة EtonHouse السنغافورية للتعليم الدولي. لها في الرياض مدرسة دولية ابتدائية وروضة في حي غرناطة، بمنهج قائم على الاستقصاء ونهج Reggio Emilia وتعلّم شخصي.",
+  "facts": [
+   "مجموعة تعليمية دولية من سنغافورة",
+   "روضة ومدرسة ابتدائية في غرناطة، الرياض",
+   "نهج Reggio Emilia والتعلم بالاستقصاء",
+   "التوظيف عبر بوابة careers.etonhouse.edu.sa (Teamtailor)"
+  ],
+  "url": "https://etonhouse.edu.sa/",
+  "limited": false,
+  "warn": "enquiries@etonhouse.edu.sa غير ظاهر في الموقع (صفحة الاتصال تعرض إيميلات سنغافورة فقط)، لكن للنطاق خادم بريد (Outlook). التوظيف عبر بوابة Teamtailor، والوظائف الحالية (معلم صف ابتدائي، Atelierista، تسويق، عمليات) ليست تربية خاصة.",
+  "careers_url": "https://careers.etonhouse.edu.sa/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "يتبع للمدرسة الهندية العالمية العامة في الرياض (IIPS) مركز الرعاية الخاصة (Special Care Centre) للأطفال ذوي الاحتياجات الخاصة، يقدم التقييم وبرامج التربية الخاصة والتدريب ما قبل المهني والخدمات العلاجية (المصدر: https://www.iipsr.edu.sa/Academics/SpecialCareCentre/Overview).",
+  "about": "International Indian Public School مدرسة هندية في الرياض تأسست عام 1995، تدرّس منهج CBSE بالإنجليزية من الحضانة حتى الصف 12. يتبعها مركز الرعاية الخاصة (SCC) للأطفال ذوي الاحتياجات الخاصة، ويقدم التقييم وبرامج التربية الخاصة والتدريب المهني والإرشاد الأسري.",
+  "facts": [
+   "تأسست 1995، منهج CBSE",
+   "مركز الرعاية الخاصة SCC للأطفال ذوي الاحتياجات الخاصة",
+   "التقييم وبرامج التربية الخاصة والتدريب ما قبل المهني والعلاج",
+   "إعلان توظيف (Recruitment Notice) بنموذج طلب في مايو 2026"
+  ],
+  "url": "https://www.iipsr.edu.sa/Academics/SpecialCareCentre/Overview",
+  "limited": false,
+  "warn": "إيميل الملف principal@iipsr.edu.sa غير ظاهر في الموقع. صفحة الاتصال الرسمية تذكر scc@iipsr.edu.sa لمركز الرعاية الخاصة، وهو الأنسب لوظيفة تربية خاصة، فاستُخدم. النطاق على Google. في الموقع إعلان توظيف عام (05/2026) بنموذج طلب، ليس خاصاً بالتربية الخاصة.",
+  "careers_url": "https://www.iipsr.edu.sa/Careers",
+  "vacancy": "",
+  "better_email": "scc@iipsr.edu.sa",
+  "better_email_src": "https://www.iipsr.edu.sa/ContactUs",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "Ryan International School في الشارقة مدرسة تدرّس منهج CBSE تأسست عام 2009 (المصدر: https://www.ryangroup.org/ryaninternational/cbse/uae/ryan-international-school-sharjah/).",
+  "about": "مدرسة Ryan International School في الشارقة جزء من مجموعة Ryan International الهندية، تأسست عام 2009 وتدرّس منهج CBSE لطلاب من جنسيات عدة.",
+  "facts": [
+   "تأسست 2009",
+   "منهج CBSE الهندي",
+   "جزء من مجموعة Ryan International",
+   "صفحة Careers at Ryan بنموذج Apply Here"
+  ],
+  "url": "https://www.ryangroup.org/ryaninternational/cbse/uae/ryan-international-school-sharjah/",
+  "limited": false,
+  "warn": "ris.sharjah@ryangroup.org ظاهر في صفحة Get in Touch الرسمية، والنطاق على Google. تنبيه: صفحة المدرسة وصفحة التوظيف تحتويان نصوصاً دعائية مدسوسة عن كازينوهات (الموقع على الأرجح مخترق)، لكن بيانات الاتصال تبدو أصلية. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://www.ryangroup.org/ryaninternational/cbse/uae/ryan-international-school-sharjah/careers/careers-at-ryan",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "تعلن Aldar Education (المجموعة المالكة لـ Yas American Academy) عن وظيفة Teacher - Inclusion لمدارسها في الإمارات تبدأ في أغسطس 2027 (المصدر: https://fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3089).",
+  "about": "Yas American Academy مدرسة أمريكية في جزيرة ياس بأبوظبي من Pre-KG حتى الصف 12، تدرّس منهج ولاية ماساتشوستس، وهي من مدارس Aldar Academies التابعة لـ Aldar Education. مديرتها Sarah Griffiths.",
+  "facts": [
+   "منهج ولاية ماساتشوستس الأمريكي",
+   "من Pre-KG حتى الصف 12",
+   "من مدارس Aldar Academies",
+   "وظيفة Teacher - Inclusion معلنة على مستوى Aldar Education حتى 31/01/2027"
+  ],
+  "url": "https://www.yasamericanacademy.ae/",
+  "limited": false,
+  "warn": "PRE@yasamericanacademy.ae هو الإيميل الوحيد في الموقع (علاقات أولياء الأمور، لا توظيف)، والنطاق على Outlook. الوظيفة المعلنة عامة لمدارس Aldar Education والتقديم الرسمي عبر بوابة Oracle فقط: أخبر المستخدم ليقدّم عبر الرابط قبل 31/01/2027. نفس الوظيفة مذكورة في رسالة Noya British School (id 29).",
+  "careers_url": "https://fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+  "vacancy": "Teacher - Inclusion - Aldar Education - August 2027 | https://fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3089 | آخر موعد للإعلان 2027-01-31",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "تعلن Aldar Education (المجموعة المالكة لـ Noya British School) عن وظيفة Teacher - Inclusion لمدارسها في الإمارات تبدأ في أغسطس 2027 (المصدر: https://fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3089).",
+  "about": "Noya British School مدرسة بريطانية في ياس نورث بأبوظبي تابعة لـ Aldar Education، تدرّس المنهج الوطني الإنجليزي من FS1 حتى Year 10. مديرتها Sarah Isberg.",
+  "facts": [
+   "المنهج الوطني الإنجليزي",
+   "من FS1 حتى Year 10",
+   "تابعة لـ Aldar Education",
+   "وظيفة Teacher - Inclusion معلنة على مستوى المجموعة حتى 31/01/2027"
+  ],
+  "url": "https://noya.sch.ae/",
+  "limited": false,
+  "warn": "admissions@noya.sch.ae هو إيميل الاستفسارات العامة في صفحة الاتصال (والآخر PRE@)، لا إيميل توظيف، والنطاق على Outlook. الوظيفة المعلنة عامة لمدارس Aldar Education والتقديم الرسمي عبر بوابة Oracle فقط: أخبر المستخدم ليقدّم عبر الرابط قبل 31/01/2027.",
+  "careers_url": "https://fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+  "vacancy": "Teacher - Inclusion - Aldar Education - August 2027 | https://fa-etxx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3089 | آخر موعد للإعلان 2027-01-31",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "Greenfield International School مدرسة تابعة لمجموعة Taaleem في دبي، ومعتمدة لتقديم برامج البكالوريا الدولية IB الأربعة للطلاب من عمر 2 إلى 18 سنة (المصدر: https://gischool.ae/).",
+  "about": "Greenfield International School مدرسة IB في مجمع دبي للاستثمار، تابعة لمجموعة Taaleem، ومعتمدة لبرامج IB الأربعة من عمر 2 إلى 18. لها صفحة سياسة دمج تشمل دعم المتعلمين والقدرات العالية والإرشاد.",
+  "facts": [
+   "تابعة لمجموعة Taaleem",
+   "معتمدة لبرامج IB الأربعة (2–18 سنة)",
+   "صفحة Inclusion في الموقع",
+   "صفحة Working With Us تطلب إرسال السيرة إلى careers@gischool.ae"
+  ],
+  "url": "https://gischool.ae/about-us/working-with-us/",
+  "limited": false,
+  "warn": "صفحة Working With Us الرسمية تطلب إرسال السيرة إلى careers@gischool.ae، فاستُخدم بدل admissions@/enquiry@ الموجودين في الملف. النطاق على Outlook. الوظائف تُعرض أيضاً في بوابة Taaleem (لم تُفتح لأنها تعمل بجافاسكربت).",
+  "careers_url": "https://gischool.ae/about-us/working-with-us/",
+  "vacancy": "",
+  "better_email": "careers@gischool.ae",
+  "better_email_src": "https://gischool.ae/about-us/working-with-us/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

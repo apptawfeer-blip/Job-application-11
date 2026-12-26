@@ -1,0 +1,57 @@
+{
+ "channel": "email",
+ "created": "2026-12-11_0755",
+ "targets": [
+  {
+   "country": "UAE",
+   "row": 1264,
+   "name": "Kings' School Dubai - UAE",
+   "type": "مدرسة",
+   "email": "reception@kingsdubai.com",
+   "whatsapp": "",
+   "phone": "+971 4 348 3939",
+   "city": "dubai",
+   "website": "http://kings-edu.com/dubai/",
+   "careers": "",
+   "source": "https://www.yello.ae/company/358610/kings-school-dubai",
+   "lang": "AR",
+   "cv": "NoPhD",
+   "relevance": "متوسطة",
+   "id": 1
+  },
+  {
+   "country": "UAE",
+   "row": 1359,
+   "name": "New Dubai Nursery - UAE",
+   "type": "مدرسة",
+   "email": "ndn@eim.ae",
+   "whatsapp": "",
+   "phone": "+971 4 398 4900",
+   "city": "dubai",
+   "website": "http://www.newdubainursery.com/",
+   "careers": "",
+   "source": "https://www.yello.ae/company/14208/new-dubai-nursery",
+   "lang": "AR",
+   "cv": "NoPhD",
+   "relevance": "متوسطة",
+   "id": 2
+  },
+  {
+   "country": "UAE",
+   "row": 1389,
+   "name": "The Winchester School - UAE",
+   "type": "مدرسة",
+   "email": "principal_win@gemsedu.com",
+   "whatsapp": "",
+   "phone": "+971 4 882 0444",
+   "city": null,
+   "website": "http://www.thewinchesterschool.com/",
+   "careers": "",
+   "source": "https://www.yello.ae/company/14306/the-winchester-school",
+   "lang": "AR",
+   "cv": "NoPhD",
+   "relevance": "متوسطة",
+   "id": 3
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+[
+ {
+  "id": 46,
+  "fact": "افتُتحت مدرسة جدة الإعدادية والثانوية (JPGS) عام 1967، وهي من أوائل المدارس البريطانية في السعودية (المصدر: https://www.jpgs.org/about-jpgs).",
+  "about": "مدرسة جدة الإعدادية والثانوية (JPGS) مدرسة بريطانية دولية في حي النعيم بجدة، افتُتحت عام 1967 من أوائل المدارس البريطانية في السعودية. تدرّس من مرحلة الطفولة المبكرة (EYFS) حتى السادس الثانوي (Sixth Form) بالمنهج البريطاني، وتعلن حالياً في صفحة التوظيف عن وظيفة مساعد دعم تعلم (LSA) لدعم الطلبة ذوي الاحتياجات التعليمية الإضافية.",
+  "facts": [
+   "مدرسة بريطانية في جدة منذ 1967",
+   "من EYFS حتى Sixth Form",
+   "وظيفة معلنة: LSA (Learning Support Assistant) مؤقتة في القسمين",
+   "إيميل التوظيف المنشور: hr@jpgs.org"
+  ],
+  "url": "https://www.jpgs.org/about-jpgs",
+  "limited": false,
+  "warn": "وظيفة معلنة مناسبة: LSA (Learning Support Assistant)، مؤقتة في المدرستين الإعدادية والثانوية، بلا موعد نهائي معلن؛ التقديم الأساسي بنموذج في صفحة الوظيفة (يُفضّل أن يقدّم المستخدم عبره أيضاً). الإيميلان في الملف للتسجيل (registrar@) وسكرتارية المدير (hmsec@)، وصفحة التوظيف تنشر hr@jpgs.org فاستُخدم بدلاً منهما. المدرسة تشترط فحص السوابق ومراجع موثقة.",
+  "careers_url": "https://www.jpgs.org/careers",
+  "vacancy": "LSA (Learning Support Assistant) | https://www.jpgs.org/careers/lsa-learning-support-assistant | لا موعد نهائي معلن",
+  "better_email": "hr@jpgs.org",
+  "better_email_src": "https://www.jpgs.org/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 48,
+  "fact": "تدرّس مدارس مسك من KG1 حتى الصف الثاني عشر، بمدارس منفصلة للبنين والبنات من الصف الأول (المصدر: https://www.miskschools.edu.sa/).",
+  "about": "مدارس مسك في الرياض تابعة لمؤسسة مسك، وتدرّس من الروضة (KG1) حتى الصف الثاني عشر بمدارس منفصلة للبنين والبنات من الصف الأول، ولا يزيد الصف على 15 طالباً. يعمل فيها كادر من أكثر من 20 دولة، وتوظف سعوديين ووافدين من الجنسين.",
+  "facts": [
+   "تابعة لمؤسسة مسك، الرياض",
+   "من KG1 حتى الصف 12",
+   "صفوف لا تزيد على 15 طالباً",
+   "كادر من أكثر من 20 دولة"
+  ],
+  "url": "https://www.miskschools.edu.sa/",
+  "limited": false,
+  "warn": "الإيميل admissions@ للقبول لا للتوظيف، والموقع لا ينشر إيميل موارد بشرية؛ الوظائف تُنشر عبر صفحة المدرسة على LinkedIn (https://www.linkedin.com/company/miskschools/jobs/). نطاق الإيميل يعمل (MX).",
+  "careers_url": "https://www.miskschools.edu.sa/join-our-team",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 49,
+  "fact": "افتُتحت أكاديمية الكفاح في الأحساء عام 2000، ولها فرعان في الرياض (2020) والخبر (2022) (المصدر: https://alkifah.edu.sa/).",
+  "about": "الكفاح للتعليم شركة تعليمية سعودية تدير أكاديمية الكفاح في الأحساء منذ 2000، وأكاديمية KAF في الرياض منذ 2020، وأكاديمية الكفاح في الخبر منذ 2022. فازت الأكاديمية بجائزة الشيخ حمدان لأفضل مبادرة مدرسية في تعليم الموهوبين عن برنامج كنوز، وفي موقعها نموذج توظيف لرفع السيرة.",
+  "facts": [
+   "الأحساء منذ 2000، الرياض 2020، الخبر 2022",
+   "جائزة الشيخ حمدان عن برنامج كنوز للموهوبين",
+   "نموذج توظيف إلكتروني في الموقع"
+  ],
+  "url": "https://alkifah.edu.sa/",
+  "limited": false,
+  "warn": "الإيميل smc@alkifah.edu.sa غير منشور في الموقع، والموقع ينشر info@alkifah.edu.sa فاستُخدم بدلاً منه. صفحة التوظيف نموذج إلكتروني لرفع السيرة.",
+  "careers_url": "https://alkifah.edu.sa/careers/",
+  "vacancy": "",
+  "better_email": "info@alkifah.edu.sa",
+  "better_email_src": "https://alkifah.edu.sa/careers/",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 50,
+  "fact": "تأسست مدارس الظهران الأهلية عام 1977 منظمةً غير ربحية تقدم التعليم باللغتين العربية والإنجليزية (المصدر: https://www.das.sch.sa/index.php/ar/aboutar/aboutusar).",
+  "about": "مدارس الظهران الأهلية مؤسسة تعليمية غير ربحية تأسست عام 1977، تدرّس من الروضة حتى الصف الثالث الثانوي باللغتين العربية والإنجليزية، ويدرس فيها نحو 2000 طالب وطالبة مع أكثر من 200 معلم. تحمل اعتماد البكالوريا الدولية (PYP وMYP وDP وCP)، ولها قسم لخدمات الإرشاد والدعم الطلابي.",
+  "facts": [
+   "تأسست 1977، غير ربحية",
+   "نحو 2000 طالب وأكثر من 200 معلم",
+   "برامج البكالوريا الدولية",
+   "صفحة الشواغر تطلب إرسال السيرة إلى employment@das.sch.sa"
+  ],
+  "url": "https://www.das.sch.sa/index.php/ar/aboutar/aboutusar",
+  "limited": false,
+  "warn": "الإيميل في الملف admission@ للقبول، وصفحة الشواغر تطلب إرسال السيرة إلى employment@das.sch.sa مع ذكر عنوان الوظيفة في الموضوع، فاستُخدم بدلاً منه. لا وظيفة تربية خاصة مسماة في الصفحة (يوجد طلب عام عبر Microsoft Forms).",
+  "careers_url": "https://www.das.sch.sa/index.php/ar/employment-ar6",
+  "vacancy": "",
+  "better_email": "employment@das.sch.sa",
+  "better_email_src": "https://www.das.sch.sa/index.php/ar/employment-ar6",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 52,
+  "fact": "تأسست مدارس الرياض نجد عام 1995، وتقدم مساراً دولياً بالدبلومة الأمريكية وبرنامجاً وطنياً (المصدر: https://riyadhnajed.com/).",
+  "about": "مدارس الرياض نجد مدارس أهلية في حي الحمراء بالرياض تأسست عام 1995، وتخرّج منها أكثر من 9000 طالب. تقدم مسارين: مساراً دولياً بالدبلومة الأمريكية (AP وSAT) وبرنامجاً وطنياً معتمداً من وزارة التعليم، ولها ثلاثة فروع واعتمادات منها Cognia وNESA.",
+  "facts": [
+   "الرياض، منذ 1995",
+   "مسار دولي (دبلومة أمريكية) وبرنامج وطني",
+   "ثلاثة فروع",
+   "اعتمادات Cognia وAIAA وNESA"
+  ],
+  "url": "https://riyadhnajed.com/",
+  "limited": false,
+  "warn": "الإيميل hr@rns.edu.sa في الملف نطاقه بلا خادم بريد (MX) فسيرتد؛ استُخدم inquiries@riyadhnajed.com المنشور في الموقع الرسمي (عام وليس للتوظيف). صفحة التوظيف بلا وظائف أو إيميل توظيف.",
+  "careers_url": "https://riyadhnajed.com/careers/",
+  "vacancy": "",
+  "better_email": "inquiries@riyadhnajed.com",
+  "better_email_src": "https://riyadhnajed.com/careers/",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 69,
+  "fact": "أكاديمية الإمارات المستقبل الدولية (EFIA) مدرسة هندية في مصفح بأبوظبي تدرّس منهج CBSE من KG 1 حتى الصف الثاني عشر (المصدر: https://www.efiaschool.com/page.php?menu_id=912).",
+  "about": "أكاديمية الإمارات المستقبل الدولية (EFIA) مدرسة هندية خاصة في مصفح بأبوظبي، تدرّس منهج CBSE من KG 1 حتى الصف الثاني عشر. يدرس فيها نحو 2100 طالب مع فريق من نحو 190 موظفاً، وهي مركز لامتحانات CBSE للصفين العاشر والثاني عشر.",
+  "facts": [
+   "مدرسة هندية في مصفح، أبوظبي",
+   "منهج CBSE من KG 1 حتى الصف 12",
+   "نحو 2100 طالب",
+   "careers@ منشور في صفحة التواصل"
+  ],
+  "url": "https://www.efiaschool.com/page.php?menu_id=912",
+  "limited": false,
+  "warn": "careers@efiaschool.com منشور في صفحة التواصل بالموقع الرسمي والنطاق يعمل (MX). لا صفحة وظائف. مدرسة هندية (CBSE) وقد تفضّل خبرة في المنهج الهندي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 75,
+  "fact": "تتبع حضانة بريتش أورتشارد منهج EYFS البريطاني للأطفال من 45 يوماً حتى 5 سنوات، وافتُتح أول فروعها في المنخول بدبي (المصدر: https://britishorchardnursery.com/about/our-story).",
+  "about": "بريتش أورتشارد (BON) سلسلة حضانات في الإمارات وعُمان وبريطانيا بأكثر من 40 فرعاً، بدأت بفرعها الأول في المنخول بدبي. تتبع منهج EYFS البريطاني للأطفال من 45 يوماً حتى 5 سنوات، ولديها منسقو احتياجات خاصة (SEN) ومركز BONSAI للدمج والتدخل المبكر.",
+  "facts": [
+   "أكثر من 40 فرعاً، أولها في المنخول",
+   "منهج EYFS للأطفال من 45 يوماً حتى 5 سنوات",
+   "منسقو SEN ومركز BONSAI للدمج",
+   "إيميلا التوظيف منشوران في صفحة الوظائف"
+  ],
+  "url": "https://britishorchardnursery.com/about/our-story",
+  "limited": false,
+  "warn": "حضانة للأطفال حتى 5 سنوات؛ الصلة عبر مركز BONSAI للدمج ومنسقي SEN. hr@ وrecruitment@ منشوران في صفحة التوظيف.",
+  "careers_url": "https://britishorchardnursery.com/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 77,
+  "fact": "تأسست مدرسة الإمارات الدولية في جميرا عام 1991، وكانت أول مدرسة في دبي تقدم برنامج دبلوم البكالوريا الدولية (المصدر: https://eischools.ae/jumeirah).",
+  "about": "مدرسة الإمارات الدولية في جميرا تابعة لمجموعة الحبتور، تأسست عام 1991 وكانت أول مدرسة في دبي تقدم دبلوم البكالوريا الدولية (1992). تقدم برامج IB الأربعة (PYP وMYP وDP وCP) لأكثر من 2200 طالب من 81 جنسية، وتقييمها لدى KHDA جيد جداً.",
+  "facts": [
+   "تأسست 1991، مجموعة الحبتور",
+   "أول مدرسة IB Diploma في دبي",
+   "برامج IB الأربعة",
+   "نحو 2200 طالب من 81 جنسية"
+  ],
+  "url": "https://eischools.ae/jumeirah",
+  "limited": false,
+  "warn": "صفحة التوظيف تطلب إرسال السيرة إلى laila@eischools.ae مع المسمى في الموضوع، فاستُخدم بدلاً من hr@ (hr@eischools.ae منشور أيضاً كرابط). الشروط المعلنة للمعلمين: شهادة تدريس معترف بها (QTS) وIELTS 7 لغير الناطقين بالإنجليزية. اخترنا hr@eischools.ae (منشور في صفحة التوظيف) بدل إيميل شخصي.",
+  "careers_url": "https://eischools.ae/jumeirah/careers",
+  "vacancy": "",
+  "better_email": "hr@eischools.ae",
+  "better_email_src": "https://eischools.ae/jumeirah/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 78,
+  "fact": "مدرسة الشارقة البريطانية الدولية تقدم التعليم بالمنهجين البريطاني والأمريكي في منطقة مويلح التجارية بالشارقة (المصدر: https://www.sharjahbritishinternationalschool.com/careers/).",
+  "about": "مدرسة الشارقة البريطانية الدولية (SBIS) مدرسة خاصة في مويلح بالشارقة، تدرّس بالمنهجين البريطاني (من EYFS حتى الثانوي) والأمريكي. صفحة التوظيف تقول إنه لا شواغر حالياً، وتقبل طلبات عامة بنموذج مع سيرة وصورة حديثة.",
+  "facts": [
+   "مويلح، الشارقة",
+   "منهج بريطاني وأمريكي",
+   "لا شواغر حالياً، وتقبل الطلبات العامة",
+   "hr@ منشور في صفحة التوظيف"
+  ],
+  "url": "https://www.sharjahbritishinternationalschool.com/careers/",
+  "limited": false,
+  "warn": "صفحة التوظيف: لا شواغر حالياً، والطلبات العامة بنموذج مع سيرة وصورة حديثة. hr@ منشور فيها والنطاق يعمل (MX). الإيميل الثاني في الملف (admin@...) ناقص النطاق فلا يُستخدم.",
+  "careers_url": "https://www.sharjahbritishinternationalschool.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

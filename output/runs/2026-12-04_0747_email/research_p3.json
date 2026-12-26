@@ -1,0 +1,197 @@
+[
+ {
+  "id": 21,
+  "fact": "مدرسة رايان الدولية في مدينة مصدر تأسست في سبتمبر 2015 وتدرّس منهج CBSE الهندي (المصدر: https://www.ryangroup.org/ryaninternational/cbse/uae/ryan-international-school-masdar/about/about-school).",
+  "about": "مدرسة رايان الدولية – مصدر مدرسة هندية خاصة في مدينة مصدر بأبوظبي تتبع مجموعة رايان الدولية للمؤسسات التعليمية. تأسست في سبتمبر 2015 وتدرّس منهج CBSE، ونموذج التواصل في موقعها يتضمن خيار 'طلب توظيف'.",
+  "facts": [
+   "تأسست في سبتمبر 2015",
+   "منهج CBSE الهندي",
+   "تتبع مجموعة رايان الدولية",
+   "الإيميل ris.masdar@ryangroup.org منشور في صفحة التواصل"
+  ],
+  "url": "https://www.ryangroup.org/ryaninternational/cbse/uae/ryan-international-school-masdar/about/about-school",
+  "limited": false,
+  "warn": "فرع آخر من المجموعة نفسها (Ryan International School Sharjah، ris.sharjah@ryangroup.org) معتمد في طابور المكتب من دفعة 3/12؛ هذا فرع مستقل بإيميل مختلف (مصدر، أبوظبي). لا وظيفة تربية خاصة معلنة. حُذف itcoordinator_uae (إيميل تقني). نطاق ryangroup.org له MX (Google).",
+  "careers_url": "https://www.ryangroup.org/ryaninternational/cbse/uae/ryan-international-school-masdar/careers/careers-at-ryan",
+  "vacancy": "",
+  "better_email": "ris.masdar@ryangroup.org",
+  "better_email_src": "https://www.ryangroup.org/ryaninternational/cbse/uae/ryan-international-school-masdar/connect/get-in-touch",
+  "kind": "school_international_indian",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 22,
+  "fact": "مدرسة فيرنوس الدولية في واحة دبي للسيليكون تعتمد معايير كاليفورنيا الأساسية المشتركة (CCSS) (المصدر: https://visdubai.com/en/).",
+  "about": "مدرسة فيرنوس الدولية (VIS) مدرسة أمريكية المنهج في واحة دبي للسيليكون، تعتمد معايير كاليفورنيا الأساسية المشتركة وتكيّفها مع سياق دبي. صفحة التوظيف تستقبل السير للعام 2026-2027 وتطلب رخصة تدريس أو مؤهلاً، ونتيجة IELTS لغير الناطقين بالإنجليزية، وخبرة تدريس لا تقل عن سنتين.",
+  "facts": [
+   "منهج أمريكي (California CCSS)",
+   "في واحة دبي للسيليكون",
+   "التوظيف مفتوح للعام 2026-2027",
+   "يُطلب IELTS لغير الناطقين بالإنجليزية وخبرة سنتين"
+  ],
+  "url": "https://visdubai.com/en/",
+  "limited": false,
+  "warn": "صفحة التوظيف لا تذكر إيميلاً؛ الإيميل المنشور في صفحة التواصل هو admissions@visdubai.com (له MX). الصفحة تطلب IELTS لغير الناطقين بالإنجليزية ورخصة تدريس. لا وظيفة تربية خاصة محددة معلنة.",
+  "careers_url": "https://visdubai.com/en/careers/",
+  "vacancy": "",
+  "better_email": "admissions@visdubai.com",
+  "better_email_src": "https://visdubai.com/en/contact/",
+  "kind": "school_international_american",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "مدرسة دونكريست الأمريكية في دبي تتبع مجموعة Esol Education وتدرّس دبلوم البكالوريا الدولية في الصفين 11 و12 (المصدر: https://www.dunecrest.ae/).",
+  "about": "مدرسة دونكريست الأمريكية مدرسة تابعة لمجموعة Esol Education في دبي، تدرّس Creative Curriculum في الروضة ومعايير AERO Common Core Plus حتى الصف العاشر ثم دبلوم IB. لديها برنامج دمج (Inclusion Program) مكتوب يدعم الطلبة من أصحاب الهمم ويعمل مع المختصين وفق متطلبات KHDA.",
+  "facts": [
+   "تابعة لمجموعة Esol Education",
+   "منهج أمريكي AERO + دبلوم IB",
+   "برنامج دمج لأصحاب الهمم وفق KHDA"
+  ],
+  "url": "https://www.dunecrest.ae/inclusion-policy",
+  "limited": false,
+  "warn": "صفحتا التواصل والوظائف محجوبتان بحماية Cloudflare فلم أتحقق من ظهور hello@dunecrest.ae في الموقع (النطاق له MX من Google). التوظيف غالباً عبر بوابة Esol (esoleducation.com/careers). لا وظيفة تربية خاصة مؤكدة.",
+  "careers_url": "https://www.dunecrest.ae/about/careers/current-vacancies",
+  "vacancy": "",
+  "better_email": "hello@dunecrest.ae",
+  "better_email_src": "ملف الدولة (edarabia)؛ لم يُتحقق منه في الموقع",
+  "kind": "school_international_american",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "مدرسة ميبلوود الكندية الدولية في مدينة محمد بن زايد بأبوظبي تدرّس منهج ألبرتا من الحضانة إلى الصف 12 (المصدر: https://www.maplewood.school/).",
+  "about": "مدرسة ميبلوود الكندية الدولية مدرسة خاصة في مدينة محمد بن زايد بأبوظبي، تدرّس منهج مقاطعة ألبرتا الكندية من الحضانة حتى دبلوم ألبرتا للمرحلة الثانوية. تقييمها 'جيد' من ADEK، وصفحة التوظيف تطلب إرسال السيرة إلى careers@maplewood.school بعنوان Career enquiry.",
+  "facts": [
+   "منهج ألبرتا الكندي",
+   "تقييم جيد من ADEK",
+   "التقديم بالإيميل careers@maplewood.school"
+  ],
+  "url": "https://www.maplewood.school/careers",
+  "limited": false,
+  "warn": "وظائف التدريس الصفي تتطلب رخصة تدريس كندية (غالباً ألبرتا)؛ وظائف الدعم مثل مساعد صف تُعلن عند توفرها. لا وظيفة تربية خاصة معلنة. الموقع ينصح بعنوان الموضوع 'Career enquiry'.",
+  "careers_url": "https://www.maplewood.school/careers",
+  "vacancy": "",
+  "better_email": "careers@maplewood.school",
+  "better_email_src": "https://www.maplewood.school/careers",
+  "kind": "school_international_canadian",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "مدرسة المواهب البريطانية الخاصة في الشارقة تأسست عام 2004 ومعتمدة من Cambridge International Education (المصدر: https://www.ambps.com/).",
+  "about": "مدرسة المواهب البريطانية الخاصة في الشارقة تأسست عام 2004 وتدرّس المنهج البريطاني، وهي معتمدة من Cambridge International Education ولديها برنامج لتحفيظ القرآن الكريم. صفحة التوظيف تعرض وظائف معلنة ونموذج 'طلب عام' يرسل للموارد البشرية.",
+  "facts": [
+   "تأسست عام 2004 في الشارقة",
+   "منهج بريطاني ومعتمدة من كامبردج",
+   "صفحة توظيف فيها نموذج طلب عام"
+  ],
+  "url": "https://www.ambps.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف ambps@ambps.com غير منشور في الموقع؛ الموقع ينشر info@ambps.com (له MX). الوظائف المعلنة لا تشمل تربية خاصة أو دعم تعلم؛ يوجد نموذج General Application على صفحة التوظيف يمكن للمستخدم استخدامه أيضاً.",
+  "careers_url": "https://www.ambps.com/careers",
+  "vacancy": "",
+  "better_email": "info@ambps.com",
+  "better_email_src": "https://www.ambps.com/contact",
+  "kind": "school_international_british",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "",
+  "about": "",
+  "facts": [],
+  "url": "http://www.knes.edu.kw",
+  "limited": false,
+  "warn": "مكرر: Kuwait National English School موجودة في طابور المكتب بالإيميل HR@knes.edu.kw (2026-12-03-0745-email-37، معتمدة).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_international_british",
+  "drop": true,
+  "drop_reason": "مكرر – نفس الجهة ونفس الإيميل (HR@knes.edu.kw) معتمدة في المكتب من دفعة 3/12"
+ },
+ {
+  "id": 27,
+  "fact": "مجموعة الوزان التعليمية تدير مدرسة نورث وست ثنائية اللغة ومدرسة One International School وحضانات J's Preschool في الكويت (المصدر: https://www.wazzanedu.com/schools).",
+  "about": "الوزان للتعليم شركة خاصة لعائلة الوزان تقدم تعليماً أمريكياً وبريطانياً وعربياً من الروضة حتى الثانوية في الكويت. تدير مدرسة نورث وست ثنائية اللغة (معتمدة من MSA) وOne International School وسلسلة حضانات J's Preschool التي تضم أكثر من 3000 طالب، وصفحة 'انضم لمدارسنا' تطلب إرسال السيرة إلى careers@wazzanedu.com.",
+  "facts": [
+   "تدير Northwest Bilingual School وOne International School وJ's Preschool",
+   "تعليم أمريكي وبريطاني وعربي",
+   "التقديم بالإيميل careers@wazzanedu.com"
+  ],
+  "url": "https://www.wazzanedu.com/join-our-schools",
+  "limited": false,
+  "warn": "جهة إدارية تدير مدارس (تحقق الشرط). الموقع يحيل أيضاً لبوابة توظيف menaitech ولينكدإن. لا وظيفة تربية خاصة معلنة رأيتها. لغة الرسالة إنجليزية (مدارس أمريكية/بريطانية ثنائية اللغة) بخلاف AR في selection.",
+  "careers_url": "https://www.wazzanedu.com/join-our-schools",
+  "vacancy": "",
+  "better_email": "careers@wazzanedu.com",
+  "better_email_src": "https://www.wazzanedu.com/join-our-schools",
+  "kind": "school_group_bilingual",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "مدرسة دسمان ثنائية اللغة تأسست عام 1996 ولديها قسم للاحتياجات الخاصة يضم وحدات الاحتياجات الخاصة والتوحد والتأهيل المهني (المصدر: https://www.dbs.edu.kw/special-needs-education/).",
+  "about": "مدرسة دسمان ثنائية اللغة في الكويت تأسست عام 1996 وتجمع المنهجين الأمريكي والعربي، وهي ضمن مجموعة Cognita ومعتمدة من CIS وNEASC. لديها قسم احتياجات خاصة بوحدات للتوحد والتأهيل المهني، يقدم علاج النطق والعلاج الوظيفي والطبيعي ومعالج سلوك، ومساعداً ثنائي اللغة في كل صف.",
+  "facts": [
+   "تأسست 1996، منهج أمريكي وعربي",
+   "قسم احتياجات خاصة: وحدة التوحد ووحدة مهنية",
+   "صفحة التوظيف تذكر دمج الطلبة ذوي الاحتياجات الخاصة",
+   "HR: hr@dasmanschool.com.kw"
+  ],
+  "url": "https://www.dbs.edu.kw/special-needs-education/",
+  "limited": false,
+  "warn": "جهة مناسبة جداً (قسم تربية خاصة وتوحد). hr@dasmanschool.com.kw منشور في صفحة التوظيف ونطاقه له MX (Outlook). لغة الرسالة إنجليزية بخلاف AR في selection.",
+  "careers_url": "https://www.dbs.edu.kw/careers/",
+  "vacancy": "",
+  "better_email": "hr@dasmanschool.com.kw",
+  "better_email_src": "https://www.dbs.edu.kw/careers/",
+  "kind": "school_bilingual_american_sen",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "",
+  "about": "",
+  "facts": [],
+  "url": "http://tdiq8.com/",
+  "limited": false,
+  "warn": "معهد تدريب تكنولوجي، الإيميل شخصي على me.com، والموقع لا يستجيب.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training_center",
+  "drop": true,
+  "drop_reason": "ليس جهة توظيف في التربية الخاصة (معهد تدريب تكنولوجي) والإيميل شخصي mshafie@me.com"
+ },
+ {
+  "id": 30,
+  "fact": "تقدم الجامعة الأمريكية في الشرق الأوسط للطلبة ذوي الاحتياجات الخاصة دعماً مخصصاً عبر شؤون الطلبة مثل الوقت الإضافي في الاختبارات وتسهيل الوصول للمباني (المصدر: https://www.aum.edu.kw/english/campus-life/well-being-and-inclusion/special-needs-services).",
+  "about": "الجامعة الأمريكية في الشرق الأوسط (AUM) جامعة خاصة في العقيلة بالكويت، فيها كليات إدارة الأعمال والهندسة والتكنولوجيا وقسم الآداب الحرة، وأعضاء هيئة تدريس وموظفون من أكثر من 60 دولة. لديها خدمات للطلبة ذوي الاحتياجات الخاصة عبر شؤون الطلبة تشمل وقتاً إضافياً في الاختبارات وتسهيلات الوصول.",
+  "facts": [
+   "كليات إدارة الأعمال والهندسة والآداب الحرة",
+   "خدمات للطلبة ذوي الاحتياجات الخاصة عبر شؤون الطلبة",
+   "التوظيف عبر قسم الموارد البشرية hr@aum.edu.kw"
+  ],
+  "url": "https://www.aum.edu.kw/english/career-at-aum",
+  "limited": false,
+  "warn": "ملاءمة منخفضة: لا كلية تربية ولا برنامج إعداد معلمين؛ الوظائف المعلنة هندسة وإدارة وذكاء اصطناعي. الصلة الوحيدة خدمات ذوي الاحتياجات الخاصة في شؤون الطلبة. hr@aum.edu.kw منشور في صفحة Career at AUM (أفضل من admissions@)، والنطاق له MX. التقديم الرسمي غالباً عبر نموذج الموقع.",
+  "careers_url": "https://www.aum.edu.kw/english/work-at-aum/apply/career-opportunities",
+  "vacancy": "",
+  "better_email": "hr@aum.edu.kw",
+  "better_email_src": "https://www.aum.edu.kw/english/career-at-aum",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

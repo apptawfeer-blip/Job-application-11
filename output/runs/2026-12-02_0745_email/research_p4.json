@@ -1,0 +1,210 @@
+[
+ {
+  "id": 31,
+  "fact": "مدرسة الشرق الأوسط العالمية (MEIS) مدرسة دولية بالإنجليزية في الرياض تأسست عام 1998 وتدرّس المنهج الأمريكي وIGCSE (المصدر: https://meis.sch.sa/).",
+  "about": "مدرسة الشرق الأوسط العالمية مدرسة دولية خاصة في وسط الرياض أسسها د. أحمد المطيب عام 1998 لخدمة أبناء الجاليات المقيمة. لغة التدريس الإنجليزية، وتدرّس المنهج الأمريكي وIGCSE للصفوف 9–12، ويذكر موقعها أن لديها أكثر من 3000 طالب.",
+  "facts": [
+   "تأسست 1998 في الرياض",
+   "المنهج الأمريكي + IGCSE",
+   "أكثر من 3000 طالب، أقسام بنين وبنات",
+   "التوظيف: إرسال السيرة لمنسق المرحلة/المادة"
+  ],
+  "url": "https://meis.sch.sa/",
+  "limited": false,
+  "warn": "الإيميل admin1@meis.sch.sa منشور في الموقع (صفحة التواصل) وللنطاق خادم بريد. صفحة التوظيف تطلب إرسال السيرة لمنسق المرحلة/المادة ولا يوجد منسق تربية خاصة في القائمة، وتشترط شهادة مصدّقة من الجهات السعودية وIELTS 6.5 أو ما يعادله. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://meis.sch.sa/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "مدرسة جواهر الرياض العالمية (JARIS) تدرّس من الروضة حتى الصف 12 في حرمين منفصلين للبنين والبنات، بقسمين أمريكي وبريطاني (المصدر: https://www.jawahirschool.com/contact).",
+  "about": "مدرسة جواهر الرياض العالمية تابعة لشركة جواهر الرياض التعليمية التي تأسست رسمياً عام 1998. تدرّس من الروضة حتى الصف الثاني عشر بأقسام للمنهج الأمريكي والبريطاني، ولها ارتباط بهيئات تعليمية بريطانية وباكستانية، وطلابها من 20 جنسية.",
+  "facts": [
+   "من الروضة حتى الصف 12",
+   "قسم أمريكي وقسم بريطاني، بنين وبنات",
+   "طلاب من 20 جنسية",
+   "3 فروع في الرياض"
+  ],
+  "url": "https://www.jawahirschool.com/",
+  "limited": false,
+  "warn": "الإيميل syed@jawahirschool.com أول إيميل في صفحة التواصل الرسمية (إيميل شخص لا قسم توظيف)، وللنطاق خادم بريد. لا صفحة توظيف ولا وظيفة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "Sands International School مدرسة دولية مختلطة في الرياض (المصدر: https://www.edarabia.com/sands-international-school-riyadh-saudi-arabia/).",
+  "about": "Sands International School مدرسة دولية خاصة مختلطة في الرياض. يذكر وصفها في دليل Edarabia أن رؤيتها تمكين الطلاب من تحقيق قدراتهم عبر منهج متكامل وبيئة تعلم جيدة.",
+  "facts": [
+   "مدرسة دولية مختلطة",
+   "الرياض"
+  ],
+  "url": "https://www.edarabia.com/sands-international-school-riyadh-saudi-arabia/",
+  "limited": true,
+  "warn": "موقع المدرسة sis.sch.sa لم يفتح (لا استجابة/502)، فالمعلومات من دليل Edarabia فقط. الإيميل sis@sis.sch.sa من الدليل ولم يُتحقق منه في الموقع، لكن للنطاق خادم بريد (Outlook). لغة التدريس غير مؤكدة؛ كُتبت بالإنجليزية لأنها مدرسة دولية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "المدرسة الألمانية العالمية في جدة (DISJ) مدرسة ألمانية معتمدة في الخارج من الروضة حتى البكالوريا الدولية (المصدر: https://disj.school/en/).",
+  "about": "المدرسة الألمانية العالمية في جدة مدرسة ألمانية معتمدة في الخارج قرب البحر الأحمر، تدرّس من الروضة حتى البكالوريا الدولية الألمانية (GIB)، وتركيزها الأساسي على تعليم اللغة. صفحة الوظائف تدعو المعلمين في الروضة والابتدائي والمتوسط للتقديم في كل المواد.",
+  "facts": [
+   "مدرسة ألمانية معتمدة في الخارج",
+   "من الروضة حتى GIB",
+   "صفحة الوظائف: إرسال السيرة إلى Jobs@disj.de",
+   "الإنجليزية شرط والألمانية ميزة (لبعض الوظائف)"
+  ],
+  "url": "https://disj.school/en/",
+  "limited": false,
+  "warn": "مدرسة لعائلات ناطقة بالألمانية؛ بعض وظائفها تفضّل معرفة الألمانية، وعامر لا يتقنها. صفحة الوظائف تطلب إرسال السيرة إلى Jobs@disj.de (منشور في الموقع، وللنطاق disj.de خادم بريد) بدلاً من office@disj.school. لا وظيفة تربية خاصة معلنة بالتحديد.",
+  "careers_url": "https://disj.school/en/about/stellenangebote",
+  "vacancy": "",
+  "better_email": "Jobs@disj.de",
+  "better_email_src": "https://disj.school/en/about/stellenangebote",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "مدرسة SISD في دبي مدرسة نهارية وداخلية ثنائية اللغة تقدم برامج البكالوريا الدولية، وهي ضمن مجموعة Nord Anglia (المصدر: https://www.nordangliaeducation.com/sisd-dubai).",
+  "about": "Swiss International Scientific School in Dubai مدرسة سويسرية دولية نهارية وداخلية ضمن مجموعة Nord Anglia Education، تقدم تعليماً ثنائي اللغة ببرامج البكالوريا الدولية من الطفولة المبكرة حتى الثانوية (IBDP وIBCP وBTEC).",
+  "facts": [
+   "ضمن مجموعة Nord Anglia",
+   "ثنائية اللغة (إنجليزي مع فرنسي/ألماني)",
+   "IB كامل + BTEC، نهاري وداخلي",
+   "التوظيف عبر بوابة Nord Anglia"
+  ],
+  "url": "https://www.nordangliaeducation.com/sisd-dubai",
+  "limited": false,
+  "warn": "الإيميل في الملف alison.roberts@sisd.ae شخصي وغير منشور في الموقع؛ الموقع ينشر hr@sisd.ae فاستُخدم بدلاً منه. صفحة التوظيف تحيل لبوابة وظائف Nord Anglia وتطلب خبرة في سياق دولي وغالباً بالفرنسية أو الألمانية للصفوف.",
+  "careers_url": "https://www.nordangliaeducation.com/sisd-dubai/careers",
+  "vacancy": "",
+  "better_email": "hr@sisd.ae",
+  "better_email_src": "https://www.nordangliaeducation.com/sisd-dubai",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 36,
+  "fact": "أكاديمية Ambassador International Academy في دبي لديها فريق دمج من المرشدين ومعلمي الدعم ومساعدي الدعم التعليمي (LSAs) (المصدر: https://aiadubai.com/inclusion-diversity-and-hpl).",
+  "about": "Ambassador International Academy مدرسة بكالوريا دولية في دبي تقدم البرامج الأربعة PYP وMYP وDP وCP للأعمار 3–18. لها قسم للدمج والتنوع، وفريق من المرشدين ومعلمي الدعم ومساعدي الدعم التعليمي، وهي مدرسة Unified Champion.",
+  "facts": [
+   "IB World School بالبرامج الأربعة",
+   "فريق دمج: مرشدون ومعلمو دعم وLSAs",
+   "مبادرة Unified Learning for All",
+   "الوظائف تُعلن على TES"
+  ],
+  "url": "https://aiadubai.com/",
+  "limited": false,
+  "warn": "لا إيميل توظيف في الموقع؛ المستخدم admissions@aiadubai.com (منشور في الموقع). الإيميل الثاني في الملف dmm@bridgeeducation.com لمجموعة الملاك وغالباً للتسويق فلم يُستخدم. الوظائف تُعلن عبر TES (رابط Careers في الموقع).",
+  "careers_url": "https://www.tes.com/jobs/search/embed/1182245",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 37,
+  "fact": "مدرسة International Indian School في أبوظبي تعلن في صفحة التوظيف عن وظيفة SEN/SPED Teachers (المصدر: https://www.iischoolabudhabi.com/careers/).",
+  "about": "International Indian School مدرسة خاصة في بني ياس غرب أبوظبي من الروضة حتى الصف 12. تقدم منهجاً دولياً في المراحل الأولى ومنهج CBSE في الصفوف 9–12.",
+  "facts": [
+   "بني ياس، أبوظبي",
+   "من Pre-KG حتى الصف 12",
+   "منهج دولي + CBSE للصفوف 9–12",
+   "وظيفة معلنة: SEN/SPED Teachers"
+  ],
+  "url": "https://www.iischoolabudhabi.com/",
+  "limited": false,
+  "warn": "وظيفة معلنة SEN/SPED Teachers في صفحة التوظيف (بلا موعد نهائي)، والتقديم بإرسال السيرة إلى careers@iischoolabudhabi.com (منشور في الصفحة، وللنطاق خادم بريد). من الشروط بكالوريوس تربية أو دبلوم تربية، وIELTS 6.5 ونظام ترخيص المعلمين (TLS) ميزة لا شرط.",
+  "careers_url": "https://www.iischoolabudhabi.com/careers/",
+  "vacancy": "SEN/SPED Teachers | https://www.iischoolabudhabi.com/careers/ | بلا موعد نهائي",
+  "better_email": "careers@iischoolabudhabi.com",
+  "better_email_src": "https://www.iischoolabudhabi.com/careers/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 38,
+  "fact": "مدرسة Shining Star International School مدرسة دولية في مصفح بأبوظبي تتبع منهج CBSE وتخدم الجاليات المقيمة (المصدر: https://ssis.ae/).",
+  "about": "Shining Star International School مدرسة دولية في الشعبية 12 بمصفح في أبوظبي، تتبع منهج CBSE الهندي ومعتمدة من دائرة التعليم في أبوظبي. في موقعها قسم لطلبة أصحاب الهمم والإرشاد.",
+  "facts": [
+   "مصفح، أبوظبي",
+   "منهج CBSE",
+   "قسم لأصحاب الهمم والإرشاد",
+   "التوظيف عبر نموذج في الموقع"
+  ],
+  "url": "https://ssis.ae/",
+  "limited": false,
+  "warn": "الإيميل الوحيد المنشور في الموقع info@ssis.ae (صفحة الموارد البشرية نموذج تواصل فقط)، وadmissions@ssis.ae غير منشور. للنطاق خادم بريد. تنبيه: الصفحة الرئيسية للموقع تحتوي نصاً دعائياً لكازينو (يبدو أن الموقع مخترق)، لكن المدرسة نفسها حقيقية.",
+  "careers_url": "https://ssis.ae/careers-at-ssis/",
+  "vacancy": "",
+  "better_email": "info@ssis.ae",
+  "better_email_src": "https://ssis.ae/other-contacts/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "مدرسة البيان ثنائية اللغة (BBS) تأسست عام 1977 كأول مدرسة ثنائية اللغة في منطقة الخليج (المصدر: https://www.edarabia.com/122662/al-bayan-bilingual-school-kuwait-city-kuwait/).",
+  "about": "مدرسة البيان ثنائية اللغة في حولي بالكويت تأسست عام 1977 وتصف نفسها بأنها أول مدرسة ثنائية اللغة في الخليج. تدرّس من Pre-K حتى الصف 12 بمنهج عربي وكندي، وسبق أن أعلنت عن وظائف Learning Support Specialist للمرحلتين الابتدائية والمتوسطة.",
+  "facts": [
+   "تأسست 1977، حولي",
+   "من Pre-K حتى الصف 12",
+   "منهج عربي + كندي، ثنائية اللغة",
+   "أعلنت سابقاً عن Learning Support Specialist (مغلقة 2025)"
+  ],
+  "url": "https://www.edarabia.com/122662/al-bayan-bilingual-school-kuwait-city-kuwait/",
+  "limited": true,
+  "warn": "موقع المدرسة bbs.edu.kw يحجب الوصول (Cloudflare 403) فلم يُتحقق من الإيميل bbsadmin@bbs.edu.kw في الموقع؛ للنطاق خادم بريد (Outlook). selection.json وضع AR وهي مدرسة ثنائية اللغة بمنهج كندي ← EN. إعلانات Learning Support Specialist على TeachAway مغلقة (2025).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "bilingual_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 40,
+  "fact": "مدرسة الرؤيا ثنائية اللغة مدرسة غير ربحية تأسست عام 1996 وتقع في منطقة صباح السالم (المصدر: https://www.edarabia.com/al-ruya-bilingual-school-hawalli-kuwait/).",
+  "about": "مدرسة الرؤيا ثنائية اللغة مدرسة غير ربحية في الكويت تأسست عام 1996 بنحو 400 طالب في حولي، ثم انتقلت إلى مبناها في صباح السالم عام 2000. تدرّس من الروضة حتى الصف 12، ويذكر الدليل نحو 2500 طالب و468 موظفاً.",
+  "facts": [
+   "تأسست 1996، غير ربحية",
+   "صباح السالم، الكويت",
+   "من الروضة حتى الصف 12",
+   "نحو 2500 طالب"
+  ],
+  "url": "https://www.edarabia.com/al-ruya-bilingual-school-hawalli-kuwait/",
+  "limited": true,
+  "warn": "موقع المدرسة alruya.edu.kw يحجب الوصول (Cloudflare 403) فلم يُتحقق من الإيميل support@alruya.edu.kw (قد يكون للدعم الفني لا التوظيف)؛ للنطاق خادم بريد (Outlook). selection.json وضع AR وهي مدرسة ثنائية اللغة ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "bilingual_school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

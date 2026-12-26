@@ -1,0 +1,211 @@
+[
+ {
+  "id": 1,
+  "fact": "أكاديمية الحضارات العالمية (UCA) تأسست في عمّان عام 2012 تحت مظلة الأكاديمية العربية الأمريكية ثنائية اللغة، وتقدم برنامج مونتيسوري لمرحلة الطفولة المبكرة (المصدر: https://www.uca.edu.jo).",
+  "about": "أكاديمية الحضارات العالمية مدرسة خاصة في عمّان تأسست عام 2012 تحت مظلة الأكاديمية العربية الأمريكية ثنائية اللغة التي أُنشئت في الكويت عام 1994. لها فرعان (طريق المطار وطارق/طبربور) وأكثر من 2000 طالب، وتقدم برنامج مونتيسوري لمرحلة الطفولة المبكرة، وفي موقعها قسم للخطة التعليمية الفردية (IEP) ضمن إرشاد الطلاب.",
+  "facts": [
+   "مدرسة خاصة في عمّان تأسست 2012",
+   "فرعان: طريق المطار وطارق",
+   "أكثر من 2000 طالب",
+   "برنامج مونتيسوري، وقسم IEP في الإرشاد"
+  ],
+  "url": "https://www.uca.edu.jo",
+  "limited": false,
+  "warn": "الإيميل reg@uca.edu.jo للتسجيل والقبول ومصدره دليل مدارسنا، ولا يظهر إيميل في الموقع الرسمي (MX يعمل). التوظيف عبر بوابة https://jobs.uca.edu.jo/ (الوظائف المعلنة الآن: فيزياء وعربي فقط).",
+  "careers_url": "https://jobs.uca.edu.jo/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 2,
+  "fact": "مدرسة بطريركية الروم الأرثوذكس المقدسية في حنينا (مادبا) واحدة من خمس وعشرين روضة ومدرسة تتبع البطريركية في الأردن (المصدر: https://gops.education/about/ourhistory).",
+  "about": "مدرسة حنينا في مادبا تتبع روضات ومدارس بطريركية الروم الأرثوذكس المقدسية، وهي مؤسسات غير ربحية عددها 25 في أنحاء الأردن، أُنشئت أولاها في الفحيص عام 1850. تدير المدارس إدارة مركزية في الصويفية بعمّان ولها صفحة وظائف ونموذج تقديم إلكتروني.",
+  "facts": [
+   "مادبا، شارع الهاشمي",
+   "تتبع بطريركية الروم الأرثوذكس (25 روضة ومدرسة)",
+   "مؤسسات غير ربحية، أول مدرسة 1850",
+   "صفحة وظائف ونموذج تقديم إلكتروني"
+  ],
+  "url": "https://gops.education/about/ourhistory",
+  "limited": false,
+  "warn": "الإيميل في الملف haninakg@gops.education (يبدو لروضة حنينا، من دليل مدارسنا). استُخدم بدلاً منه إيميل الموارد البشرية المركزي Human.Resources@gops.education المنشور في الموقع الرسمي. أُرسل سابقاً لمدرستين شقيقتين بإيميلاتهما الخاصة (الفحيص 1/12، السلط 4/12) لا لإيميل الموارد البشرية. الوظيفة الشاغرة الوحيدة الآن معلم إنجليزي روضة (غير مناسبة).",
+  "careers_url": "https://gops.education/careers/careersindex",
+  "vacancy": "",
+  "better_email": "Human.Resources@gops.education",
+  "better_email_src": "https://gops.education",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 3,
+  "fact": "نفّذت شركاء الأردن مشروع \"تعزيز التعليم الدامج في المجتمعات المستضيفة عبر عمليات المساءلة الاجتماعية التشاركية\" (المصدر: https://www.partners-jordan.org).",
+  "about": "شركاء الأردن (Partners-Jordan) منظمة مجتمع مدني أردنية غير ربحية تأسست عام 2005، تعمل في الحوكمة والمساءلة الاجتماعية والوساطة ومشاركة المواطنين، وهي عضو في شبكة Partners الدولية. نفّذت مشاريع في التعليم منها تعزيز التعليم الدامج في المجتمعات المستضيفة.",
+  "facts": [
+   "منظمة غير ربحية في الصويفية، عمّان، تأسست 2005",
+   "حوكمة ومساءلة اجتماعية ومناصرة",
+   "مشروع لتعزيز التعليم الدامج في المجتمعات المستضيفة",
+   "فريق صغير (5 موظفين بدوام كامل حسب موقعها)"
+  ],
+  "url": "https://www.partners-jordan.org/index.php/index/index/about/",
+  "limited": false,
+  "warn": "منظمة حوكمة ومناصرة صغيرة وليست جهة تربية خاصة؛ الصلة عبر مشاريع التعليم الدامج فقط، وقد تكون فرص التوظيف محدودة. صفحة الوظائف تطلب إرسال السيرة إلى careers@ (آخر إعلان فيها قديم 2019–2021).",
+  "careers_url": "https://www.partners-jordan.org/index.php/index/index/careers/",
+  "vacancy": "",
+  "better_email": "careers@partners-jordan.org",
+  "better_email_src": "https://www.partners-jordan.org/index.php/index/index/careers/",
+  "kind": "ngo",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 4,
+  "fact": "تضم مؤسسة الملك الحسين بين مؤسساتها مدرسة اليوبيل ومركز اليوبيل للتميز التربوي (المصدر: https://kinghusseinfoundation.org).",
+  "about": "مؤسسة الملك الحسين مؤسسة أردنية غير ربحية برئاسة جلالة الملكة نور الحسين، تعمل في التعليم والتمكين الاقتصادي وصحة الأسرة والبحث والثقافة. من مؤسساتها مدرسة اليوبيل ومركز اليوبيل للتميز التربوي ومعهد العناية بصحة الأسرة، الذي وقّع اتفاقية مع المجلس الأعلى لحقوق الأشخاص ذوي الإعاقة لتشخيص المتقدمين لبطاقاتهم.",
+  "facts": [
+   "مؤسسة غير ربحية في عمّان",
+   "تعليم وصحة أسرة وتمكين وثقافة",
+   "من مؤسساتها مدرسة اليوبيل ومركز اليوبيل للتميز التربوي",
+   "صفحة Work with us بنموذج لإرسال السيرة"
+  ],
+  "url": "https://kinghusseinfoundation.org",
+  "limited": false,
+  "warn": "الإيميل HR-committee@khf.org.jo من دليل jordanyp ولا يظهر في الموقع (الموقع لا ينشر إيميلاً، ونطاق khf.org.jo لا يفتح كموقع لكن MX يعمل). لا وظائف شاغرة الآن، والموقع يقبل السير عبر نموذج في صفحة Work with us.",
+  "careers_url": "https://kinghusseinfoundation.org/en/Home/Work-with-us",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "In Jordan, International Medical Corps trains caregivers in families with children who have developmental delays or limitations (source: https://internationalmedicalcorps.org/country/jordan/).",
+  "about": "الهيئة الطبية الدولية منظمة إنسانية دولية تأسست عام 1984. في الأردن هي ثاني أكبر مقدم لخدمات الصحة النفسية والدعم النفسي الاجتماعي بعد وزارة الصحة، وتقدم إدارة حالات حماية الطفل، وتدرّب مقدمي الرعاية في الأسر التي لديها أطفال بتأخر نمائي أو محدودية.",
+  "facts": [
+   "منظمة إنسانية دولية تأسست 1984",
+   "الصحة النفسية والدعم النفسي في الأردن ومخيمات اللاجئين",
+   "حماية الطفل وتمكين الشباب",
+   "تدريب مقدمي الرعاية لأطفال بتأخر نمائي"
+  ],
+  "url": "https://internationalmedicalcorps.org/country/jordan/",
+  "limited": false,
+  "warn": "منظمة طبية وإنسانية في الأساس، والصلة عبر برامج حماية الطفل وتدريب مقدمي الرعاية لأطفال بتأخر نمائي. الإيميل recruiter@ من دليل jordanyp (MX يعمل)، والتوظيف الرسمي غالباً عبر بوابة الوظائف في الموقع.",
+  "careers_url": "https://internationalmedicalcorps.org/work-with-us/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 12,
+  "fact": "أميديست/الأردن تقدم برامج اللغة الإنجليزية والتطوير المهني والاختبارات والمنح الدراسية والتبادل التعليمي مع الولايات المتحدة (المصدر: https://www.amideast.org/jordan).",
+  "about": "أميديست منظمة أمريكية غير ربحية لها مكتب في عبدون بعمّان، تقدم دورات اللغة الإنجليزية والتدريب المهني (مثل PMP) والاختبارات والإرشاد للدراسة في أمريكا والمنح.",
+  "facts": [
+   "مكتب عبدون، عمّان",
+   "دورات إنجليزي وتطوير مهني",
+   "اختبارات ومنح وتبادل تعليمي"
+  ],
+  "url": "https://www.amideast.org/jordan",
+  "limited": false,
+  "warn": "لا برامج تربية خاصة أو تعليم دامج، والتوظيف عبر بوابة jobs.amideast.org.",
+  "careers_url": "https://jobs.amideast.org/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "مؤسسة لتعليم الإنجليزية والاختبارات والمنح والتطوير المهني، بلا برامج تربية خاصة أو تعليم دامج، والإيميلات للاستفسارات والاختبارات لا للتوظيف."
+ },
+ {
+  "id": 15,
+  "fact": "BISJ has a Learning Support section in both its primary and secondary schools and teaches the International Primary Curriculum (IPC) in Years 1 to 6 (source: https://www.bis-jeddah.com/).",
+  "about": "المدرسة البريطانية الدولية في جدة (BISJ، المعروفة سابقاً بـ Conti) مدرسة بريطانية دولية عمرها نحو 50 عاماً، فيها أكثر من 1300 طالب من نحو 60 جنسية من الروضة حتى السادس الثانوي. لها قسم دعم تعلم (Learning Support) في المرحلتين الابتدائية والثانوية، وتدرّس منهج IPC في الابتدائي.",
+  "facts": [
+   "جدة، حي المحمدية",
+   "مدرسة بريطانية من الروضة حتى Sixth Form",
+   "أكثر من 1300 طالب من نحو 60 جنسية",
+   "قسم Learning Support في الابتدائي والثانوي"
+  ],
+  "url": "https://www.bis-jeddah.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف director@conti.sch.sa شخصي لمدير المدرسة؛ استُخدم بدلاً منه info@conti.sch.sa المنشور في الموقع الرسمي الحالي bis-jeddah.com (النطاق conti.sch.sa هو نطاق المدرسة، MX يعمل). الموقع القديم bisj.sch.sa متوقف. التوظيف الخارجي عبر TES؛ الوظائف المعلنة الآن ليس بينها دعم تعلم.",
+  "careers_url": "https://www.bis-jeddah.com/employment-opportunities/current-vacancies",
+  "vacancy": "",
+  "better_email": "info@conti.sch.sa",
+  "better_email_src": "https://www.bis-jeddah.com/employment-opportunities/current-vacancies",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 16,
+  "fact": "Al Waha International School was founded in 1992 and offers an English-medium, Cambridge-accredited education from KG1 through Grade 12 (source: https://www.alwahaschool.com/).",
+  "about": "مدرسة الواحة العالمية في جدة تأسست عام 1992 كحضانة صغيرة، وتضم اليوم أكثر من 1600 طالب من 25 جنسية. تدرّس بالإنجليزية منهج كامبردج من KG1 حتى الصف الثاني عشر، ومعتمدة من Cognia ومدرسة مشاركة لكامبردج.",
+  "facts": [
+   "جدة، حي الرحاب",
+   "تأسست 1992",
+   "منهج كامبردج بالإنجليزية من KG1 حتى الصف 12",
+   "أكثر من 1600 طالب من 25 جنسية"
+  ],
+  "url": "https://www.alwahaschool.com/",
+  "limited": false,
+  "warn": "الموقع في الملف alwahaschool.net نطاق معروض للبيع؛ الموقع الرسمي alwahaschool.com وينشر الإيميل office@alwahaschool.org (MX يعمل) فاستُخدم بدل office@alwahaschool.com. لا صفحة وظائف في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "office@alwahaschool.org",
+  "better_email_src": "https://www.alwahaschool.com/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "MGIS is a Cognia-accredited American international school in Riyadh that uses the IB framework, serving boys and girls from Nursery to Grade 9 on its Qortuba and Digital City campuses (source: https://mgis-sa.com/).",
+  "about": "مدارس مودرن جلوبال العالمية (MGIS) مدرسة أمريكية دولية في الرياض معتمدة من Cognia، تعتمد إطار البكالوريا الدولية (IB) وتخدم البنين والبنات من الحضانة حتى الصف التاسع في حرمي قرطبة والمدينة الرقمية، منذ 2017. تعلن عن حرم ثالث في الازدهار من الروضة حتى الصف 12.",
+  "facts": [
+   "الرياض، حرم المدينة الرقمية",
+   "منهج أمريكي بإطار IB",
+   "من الحضانة حتى الصف التاسع",
+   "صفحة توظيف بنموذج إلكتروني"
+  ],
+  "url": "https://mgis-sa.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف global@ لحرم قرطبة؛ حرم المدينة الرقمية إيميله في الموقع global-dc@menadev.edu.sa فاستُخدم. صفحة التوظيف بنموذج (لا وظيفة دعم تعلم معلنة، يوجد خيار Other Positions).",
+  "careers_url": "https://mgis-sa.com/join-our-team/",
+  "vacancy": "",
+  "better_email": "global-dc@menadev.edu.sa",
+  "better_email_src": "https://mgis-sa.com/join-our-team/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "ISG schools, including American School Dhahran, use a Multi-Tiered System of Supports (MTSS) framework for learning support (source: https://www.isg.edu.sa/about/student-support).",
+  "about": "المدرسة الأمريكية في الظهران تتبع مجموعة المدارس الدولية (ISG) التي تأسست عام 1962 وتضم مدارس أمريكية وبريطانية في المنطقة الشرقية بأكثر من 2600 طالب. تعتمد المجموعة نظام الدعم متعدد المستويات (MTSS) لدعم التعلم، ولكل مدرسة مرشدون.",
+  "facts": [
+   "الظهران، المنطقة الشرقية",
+   "تتبع ISG (تأسست 1962)",
+   "نظام MTSS لدعم التعلم",
+   "التوظيف عبر بوابة ISG (SkoolSpot)"
+  ],
+  "url": "https://www.isg.edu.sa/about/student-support",
+  "limited": false,
+  "warn": "وظيفة معلنة مناسبة: Learning Support Teacher في المدرسة البريطانية بالظهران (مدرسة شقيقة في ISG)، آخر موعد 8/12/2026، والتقديم عبر البوابة فقط، فيلزم التقديم عبر الرابط قبل الموعد. الإيميل asd.admissions.esms@ للقبول ولا يوجد إيميل موارد بشرية منشور.",
+  "careers_url": "https://www.isg.edu.sa/careers/available-positions",
+  "vacancy": "Learning Support Teacher (British School Dhahran, ISG) | https://international-schools-group.skoolspotrecruit.com/job/1074258/learning-support-teacher | 2026-12-08",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

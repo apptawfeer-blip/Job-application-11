@@ -1,0 +1,794 @@
+[
+ {
+  "id": 1,
+  "fact": "",
+  "about": "كلية أهلية في الرياض للدراسات الطبية (طب، صيدلة، علوم صحية).",
+  "facts": [
+   "كلية طبية أهلية",
+   "تخصصات طبية وصحية فقط"
+  ],
+  "url": "https://ibnsina.edu.sa/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "كلية للدراسات الطبية (طب وصيدلة وعلوم صحية) بلا برنامج تربية أو تربية خاصة، فهي غير ذات صلة."
+ },
+ {
+  "id": 2,
+  "fact": "",
+  "about": "كلية صناعية تقنية تابعة للهيئة الملكية في الجبيل.",
+  "facts": [
+   "كلية صناعية تقنية",
+   "الهيئة الملكية بالجبيل"
+  ],
+  "url": "https://www.jic.edu.sa/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "كلية صناعية تقنية بلا برنامج تربية، والنطاق jic.edu.sa بلا MX، فهي غير ذات صلة."
+ },
+ {
+  "id": 3,
+  "fact": "",
+  "about": "كلية جامعية في الجبيل تابعة للهيئة الملكية بتخصصات الأعمال والهندسة والحاسب.",
+  "facts": [
+   "الجبيل",
+   "أعمال وهندسة وحاسب"
+  ],
+  "url": "https://www.ucj.edu.sa/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "النطاق ucj.edu.sa لم يعد موجوداً (لا موقع ولا MX) فالإيميل سيرتد، والكلية بلا برنامج تربية أو تربية خاصة."
+ },
+ {
+  "id": 4,
+  "fact": "أسست جامعة تبوك قسم التربية الخاصة في كلية التربية والآداب منذ العام الجامعي 1429/1430هـ، ويقدم القسم بكالوريوس وماجستير في التربية الخاصة بمسارات التوحد والإعاقة العقلية وصعوبات التعلم (المصدر: https://www.ut.edu.sa/faculty-of-education-and-arts/special-education).",
+  "about": "جامعة حكومية في تبوك. في كلية التربية والآداب قسم للتربية الخاصة تأسس عام 1429/1430هـ، يقدم البكالوريوس والماجستير (مسارات التوحد والإعاقة العقلية وصعوبات التعلم)، وأطلق ماجستير التدخل المبكر والطفولة المبكرة. حصل برنامج ماجستير التربية الخاصة على الاعتماد الكامل من هيئة تقويم التعليم والتدريب.",
+  "facts": [
+   "جامعة حكومية في تبوك",
+   "قسم التربية الخاصة منذ 1429/1430هـ",
+   "بكالوريوس وماجستير تربية خاصة (توحد، إعاقة عقلية، صعوبات تعلم)",
+   "ماجستير معتمد اعتماداً كاملاً"
+  ],
+  "url": "https://www.ut.edu.sa/faculty-of-education-and-arts/special-education",
+  "limited": false,
+  "warn": "استُخدم إيميل كلية التربية والآداب dart@ut.edu.sa (منشور في صفحة تواصل الكلية) وحُذف president@. توظيف المحاضرين عبر نظام الجامعة gate.ut.edu.sa (رابط من صفحة التوظيف). MX يعمل.",
+  "careers_url": "https://www.ut.edu.sa/career",
+  "vacancy": "",
+  "better_email": "dart@ut.edu.sa",
+  "better_email_src": "https://www.ut.edu.sa/faculty-of-education-and-arts/contact-us/contact",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "تضم كلية التربية في جامعة الإمام عبدالرحمن بن فيصل بالدمام قسماً للتربية الخاصة (المصدر: https://www.iau.edu.sa/en/colleges/college-of-education/departments/special-education-department).",
+  "about": "جامعة حكومية في الدمام. تضم كلية التربية فيها قسماً للتربية الخاصة، وللقسم برنامج ماجستير في التربية الخاصة (صعوبات التعلم) بحسب دليل البرنامج المنشور في موقع الجامعة.",
+  "facts": [
+   "جامعة حكومية في الدمام",
+   "كلية تربية فيها قسم تربية خاصة",
+   "ماجستير تربية خاصة (صعوبات التعلم)"
+  ],
+  "url": "https://www.iau.edu.sa/en/colleges/college-of-education/departments/special-education-department",
+  "limited": true,
+  "warn": "موقع الجامعة لم يفتح وقت البحث (502)، فأُخذ إيميل قسم التربية الخاصة cedd.se@iau.edu.sa من صفحة القسم الرسمية عبر نتائج البحث. MX للنطاق يعمل. استُبعد pr@ وhelpdesk@.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "cedd.se@iau.edu.sa",
+  "better_email_src": "https://www.iau.edu.sa/en/colleges/college-of-education/departments/special-education-department",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "تضم كلية التربية في جامعة حفر الباطن قسماً للتربية الخاصة، وتأسست الكلية عام 1412/1413هـ باسم الكلية المتوسطة للبنات (المصدر: https://www.uhb.edu.sa/en/colleges/college-of-education).",
+  "about": "جامعة حكومية في حفر الباطن (نطاقها الحالي uhb.edu.sa). كلية التربية فيها تأسست عام 1412/1413هـ باسم الكلية المتوسطة للبنات، وتضم أقسام التربية الخاصة والتربية وعلم النفس والمناهج ورياض الأطفال. للجامعة وحدة للتوظيف الأكاديمي تحت وكالة الشؤون الأكاديمية.",
+  "facts": [
+   "جامعة حكومية في حفر الباطن",
+   "كلية تربية منذ 1412/1413هـ",
+   "قسم تربية خاصة",
+   "وحدة توظيف أكاديمي"
+  ],
+  "url": "https://www.uhb.edu.sa/en/colleges/college-of-education",
+  "limited": false,
+  "warn": "الإيميل في الملف pr.uohb@uohb.edu.sa على نطاق قديم بلا MX (سيرتد). استُخدم إيميل إدارة التوظيف Hr.maf@uhb.edu.sa (المنشور تحت Recruitment Department في صفحة الإدارة العامة للموارد البشرية). MX يعمل.",
+  "careers_url": "https://www.uhb.edu.sa/en/units/academic-recruitment-unit",
+  "vacancy": "",
+  "better_email": "Hr.maf@uhb.edu.sa",
+  "better_email_src": "https://www.uhb.edu.sa/en/university-departments/General-Administration-of-Human-Resources",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "في كلية التربية بجامعة الجوف قسم للتربية الخاصة، رسالته إعداد وتأهيل كفاءات علمية وتقديم أنشطة بحثية ومجتمعية في مجال التربية الخاصة (المصدر: https://www.ju.edu.sa/ar/department-special-education).",
+  "about": "جامعة حكومية في منطقة الجوف. تضم كلية التربية فيها قسماً للتربية الخاصة رسالته إعداد وتأهيل كفاءات علمية وتقديم أنشطة بحثية ومجتمعية في المجال.",
+  "facts": [
+   "جامعة حكومية في الجوف",
+   "كلية تربية فيها قسم تربية خاصة",
+   "إيميل الكلية منشور في صفحتها"
+  ],
+  "url": "https://www.ju.edu.sa/ar/department-special-education",
+  "limited": false,
+  "warn": "الإيميل في الملف ju@ju.edu.sa لا يظهر في الموقع. استُخدم إيميل كلية التربية coledub@ju.edu.sa (منشور في صفحة الكلية). MX يعمل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "coledub@ju.edu.sa",
+  "better_email_src": "https://www.ju.edu.sa/ar/college-education",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 8,
+  "fact": "يقدم قسم الصحة والعلوم السلوكية في جامعة دار الحكمة برنامج ماجستير العلوم في تحليل السلوك التطبيقي (المصدر: https://www.dah.edu.sa/en/academics/Pages/Department-of-Health-and-Behavioral-Sciences.aspx).",
+  "about": "جامعة أهلية في جدة. تضم كلية التربية والصحة والعلوم السلوكية قسم التربية (ماجستير القيادة التربوية بمساراته) وقسم الصحة والعلوم السلوكية (علم النفس، علوم النطق واللغة والسمع، ماجستير تحليل السلوك التطبيقي). لها صفحة وظائف وإيميل توظيف jobs@dah.edu.sa.",
+  "facts": [
+   "جامعة أهلية في جدة",
+   "كلية التربية والصحة والعلوم السلوكية",
+   "ماجستير تحليل السلوك التطبيقي",
+   "صفحة وظائف وإيميل jobs@"
+  ],
+  "url": "https://www.dah.edu.sa/en/academics/Pages/Department-of-Health-and-Behavioral-Sciences.aspx",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف jobs@dah.edu.sa (صفحة Careers > Contact Us) بدل admissions@. الوظائف المعلنة الآن ليست في التربية الخاصة. جامعة للطالبات أساساً. MX يعمل.",
+  "careers_url": "https://www.dah.edu.sa/en/careers/Pages/default.aspx",
+  "vacancy": "",
+  "better_email": "jobs@dah.edu.sa",
+  "better_email_src": "https://www.dah.edu.sa/en/careers/Pages/Contact-Us.aspx",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 9,
+  "fact": "",
+  "about": "جامعة حكومية في جازان، في كلية التربية قسم للتربية الخاصة.",
+  "facts": [
+   "جامعة حكومية في جازان",
+   "قسم تربية خاصة"
+  ],
+  "url": "https://jazanu.edu.sa/en/colleges/college-education/special-education",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "لا يوجد إيميل مناسب: الإيميلان elc@ (مركز اللغة الإنجليزية) وwebmaster@، والموقع يرفض الوصول (403) فلا يمكن التحقق من إيميل الكلية. نتائج البحث تذكر إيميل رئيس قسم التربية الخاصة mwadaani@jazanu.edu.sa في صفحة مجلس الكلية لكنه شخصي وقد يكون قديماً."
+ },
+ {
+  "id": 10,
+  "fact": "",
+  "about": "كلية أمنية حكومية في الرياض.",
+  "facts": [
+   "كلية أمنية"
+  ],
+  "url": "https://www.kfsc.edu.sa/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "كلية أمنية بلا برنامج تربية أو تربية خاصة، فهي غير ذات صلة."
+ },
+ {
+  "id": 11,
+  "fact": "",
+  "about": "جامعة المجمعة جامعة حكومية سعودية تضم كلية للتربية فيها قسم للتربية الخاصة يمنح البكالوريوس.",
+  "facts": [
+   "جامعة حكومية في المجمعة",
+   "كلية التربية تضم قسم التربية الخاصة"
+  ],
+  "url": "https://www.mu.edu.sa/",
+  "limited": true,
+  "warn": "الإيميل الوحيد في الملف rector@mu.edu.sa لمكتب مدير الجامعة (من دليل edarabia). موقع الجامعة محجوب بحماية Cloudflare فلم يُعثر على إيميل منشور لكلية التربية أو قسم التربية الخاصة أو الموارد البشرية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "لا يوجد إيميل مناسب: الإيميل الوحيد لمكتب مدير الجامعة (rector@)، ولم يُعثر على إيميل رسمي لكلية التربية أو الموارد البشرية (الموقع محجوب)."
+ },
+ {
+  "id": 12,
+  "fact": "تضم كلية التربية في جامعة نجران أربعة أقسام: رياض الأطفال، والتربية وعلم النفس، والمناهج وطرق التدريس، والتربية الخاصة (المصدر: https://portal.nu.edu.sa/ar/web/education-college).",
+  "about": "جامعة نجران جامعة حكومية في جنوب السعودية. تضم كلية التربية فيها أربعة أقسام منها قسم التربية الخاصة، ويذكر موقع القسم أنه من أوائل الأقسام في الجامعة وتأسس في العام الجامعي 1434/1435هـ، ويعدّ معلمي التربية الخاصة.",
+  "facts": [
+   "جامعة حكومية في نجران",
+   "كلية التربية: 4 أقسام منها التربية الخاصة",
+   "قسم التربية الخاصة تأسس 1434/1435هـ",
+   "نحو 100 عضو هيئة تدريس و800 طالب في الكلية (حسب موقعها)"
+  ],
+  "url": "https://portal.nu.edu.sa/ar/web/education-college",
+  "limited": false,
+  "warn": "الإيميلان في الملف (webmaster@ وinfo@nu.edu.sa) عامان للموقع والجامعة. استُخدم بدلاً منهما إيميل كلية التربية edu-college@nu.edu.sa المنشور في صفحة اتصل بنا للكلية (MX يعمل). لا صفحة توظيف ولا وظيفة معلنة؛ التوظيف في الجامعات السعودية غالباً عبر إعلانات الجامعة الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "edu-college@nu.edu.sa",
+  "better_email_src": "https://portal.nu.edu.sa/ar/web/education-college/contact-us",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 13,
+  "fact": "يقدم قسم التربية الخاصة في جامعة الحدود الشمالية برنامجاً بمسارات منها الإعاقة الفكرية وصعوبات التعلم والاضطرابات السلوكية والتوحد والموهبة والتفوق، وتأسس عام 1409هـ (المصدر: https://education-college.nbu.edu.sa/en/special-education/more-special-education).",
+  "about": "جامعة الحدود الشمالية جامعة حكومية مقرها عرعر. قسم التربية الخاصة فيها تأسس عام 1409هـ مع كلية المعلمين السابقة، ويقدم برنامجاً بمسارات الإعاقة الفكرية وصعوبات التعلم والاضطرابات السلوكية والتوحد والموهبة والتفوق، ويشارك في تدريس الدبلوم التربوي العام.",
+  "facts": [
+   "جامعة حكومية في عرعر",
+   "قسم التربية الخاصة تأسس 1409هـ",
+   "مسارات: الإعاقة الفكرية، صعوبات التعلم، الاضطرابات السلوكية، التوحد، الموهبة",
+   "له صفحة وظائف: careers.nbu.edu.sa"
+  ],
+  "url": "https://education-college.nbu.edu.sa/en/special-education/more-special-education",
+  "limited": false,
+  "warn": "الإيميل في الملف Registration@nbu.edu.sa للتسجيل والقبول (من دليل edarabia). استُخدم بدلاً منه إيميل الكلية ucs-edu@nbu.edu.sa، وهو الإيميل الوحيد المنشور في صفحة اتصل بنا للكلية لكنه موجه أساساً لاستفسارات الطلاب (MX يعمل). للجامعة بوابة وظائف careers.nbu.edu.sa (لم تُفتح من هنا).",
+  "careers_url": "https://careers.nbu.edu.sa/ar",
+  "vacancy": "",
+  "better_email": "ucs-edu@nbu.edu.sa",
+  "better_email_src": "https://education-college.nbu.edu.sa/contact-us",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 14,
+  "fact": "",
+  "about": "جامعة الأمير سطام بن عبدالعزيز جامعة حكومية في الخرج، وفي كلية التربية بالخرج قسم للتربية الخاصة.",
+  "facts": [
+   "جامعة حكومية في الخرج",
+   "كلية التربية تضم قسم التربية الخاصة"
+  ],
+  "url": "https://psau.edu.sa/",
+  "limited": true,
+  "warn": "الإيميل في الملف webmaster@psau.edu.sa لإدارة الموقع. لا يوجد إيميل منشور لقسم التربية الخاصة أو كلية التربية أو الموارد البشرية؛ دليل الكلية يعرض تحويلات هاتفية فقط (رئيس القسم 7434)، والإيميل العام pr@psau.edu.sa للعلاقات العامة. موقع الجامعة لا يستجيب من هنا (503).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "لا يوجد إيميل مناسب: المتاح webmaster@ وpr@ فقط، ولا إيميل منشور لكلية التربية أو الموارد البشرية."
+ },
+ {
+  "id": 15,
+  "fact": "",
+  "about": "الجامعة السعودية الإلكترونية جامعة حكومية في الرياض للتعليم الإلكتروني، كلياتها: الحوسبة والمعلوماتية، والعلوم الإدارية والمالية، والعلوم الصحية، والعلوم والدراسات النظرية، والكلية التطبيقية.",
+  "facts": [
+   "جامعة حكومية للتعليم الإلكتروني، الرياض",
+   "لا كلية تربية ولا برنامج تربية خاصة"
+  ],
+  "url": "https://www.seu.edu.sa/ar/",
+  "limited": false,
+  "warn": "الإيميل care@seu.edu.sa لخدمة المستفيدين.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "غير ذي صلة: لا توجد كلية تربية ولا برنامج تربية خاصة في الجامعة، والإيميل لخدمة المستفيدين."
+ },
+ {
+  "id": 16,
+  "fact": "يقدم قسم التربية الخاصة في كلية التربية بجامعة الطائف برامج ماجستير في الإعاقة الفكرية واضطراب طيف التوحد وصعوبات التعلم والإعاقة السمعية (المصدر: https://www.tu.edu.sa/En/College-of-Education/94/Pages/20926/Department-of-Special-Education).",
+  "about": "جامعة الطائف جامعة حكومية في الطائف. قسم التربية الخاصة في كلية التربية افتُتح بقرار عام 1426هـ، ويقدم برامج ماجستير في الإعاقة الفكرية، واضطراب طيف التوحد، وصعوبات التعلم (الرياضيات واللغة العربية)، والإعاقة السمعية.",
+  "facts": [
+   "جامعة حكومية في الطائف",
+   "قسم التربية الخاصة افتُتح 1426هـ",
+   "ماجستير: الإعاقة الفكرية، التوحد، صعوبات التعلم، الإعاقة السمعية"
+  ],
+  "url": "https://www.tu.edu.sa/En/College-of-Education/94/Pages/20926/Department-of-Special-Education",
+  "limited": false,
+  "warn": "الإيميل في الملف websupport@tu.edu.sa للدعم الفني للموقع. استُخدم بدلاً منه eduquality@tu.edu.sa، وهو الإيميل الوحيد المنشور في صفحة معلومات الاتصال لكلية التربية (اسمه يدل على وحدة الجودة، MX يعمل). لا صفحة توظيف ولا وظيفة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "eduquality@tu.edu.sa",
+  "better_email_src": "https://www.tu.edu.sa/Ar/College-of-Education/94/Pages/20383/contact-information",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "تضم كلية التربية في جامعة حائل ثمانية أقسام أكاديمية، منها قسم التربية الخاصة وقسم الصفوف الأولية وقسم الطفولة المبكرة (المصدر: https://www.uoh.edu.sa/Ar/Colleges/Education-Arts/Pages/default.aspx).",
+  "about": "جامعة حائل جامعة حكومية في شمال السعودية تضم 14 كلية. كلية التربية فيها تضم ثمانية أقسام أكاديمية منها التربية الخاصة والمناهج وطرق التدريس وعلم النفس والطفولة المبكرة والصفوف الأولية، وتقع في المدينة الجامعية (مبنى 11).",
+  "facts": [
+   "جامعة حكومية في حائل (14 كلية)",
+   "كلية التربية: 8 أقسام منها التربية الخاصة",
+   "عميد الكلية: أ.د. تركي بن علي المطلق",
+   "التوظيف عبر الموارد البشرية ومنصة جدارات"
+  ],
+  "url": "https://www.uoh.edu.sa/Ar/Colleges/Education-Arts/Pages/default.aspx",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@uoh.edu.sa للقبول (من دليل edarabia). استُخدم بدلاً منه إيميل عمادة كلية التربية ced@uoh.edu.sa المنشور في صفحة الكلية ضمن بيانات التواصل مع العمادة (MX يعمل). لا صفحة وظائف خاصة؛ الموقع يحيل إلى الإدارة العامة للموارد البشرية ومنصة جدارات.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "ced@uoh.edu.sa",
+  "better_email_src": "https://www.uoh.edu.sa/Ar/Colleges/Education-Arts/Pages/default.aspx",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "",
+  "about": "جامعة الأمير سطام بن عبدالعزيز جامعة حكومية في الخرج (مكرر للصف 14).",
+  "facts": [
+   "مكرر لجامعة الأمير سطام (id 14)"
+  ],
+  "url": "https://psau.edu.sa/",
+  "limited": true,
+  "warn": "مكرر للجهة id 14. الإيميلان DES@ وDRGS@psau.edu.sa لعمادتين غير مرتبطتين بالتوظيف أو بكلية التربية (من دليل saudiayp)، والمدينة في الملف (جدة) خطأ؛ الجامعة في الخرج.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "مكرر لجامعة الأمير سطام (id 14)، ولا يوجد إيميل مناسب: الإيميلان لعمادتين غير مرتبطتين بكلية التربية أو التوظيف."
+ },
+ {
+  "id": 19,
+  "fact": "",
+  "about": "جامعة الملك عبدالله للعلوم والتقنية (كاوست) جامعة بحثية للدراسات العليا في العلوم والهندسة في ثول.",
+  "facts": [
+   "جامعة بحثية للعلوم والهندسة",
+   "لا كلية تربية ولا تربية خاصة"
+  ],
+  "url": "https://www.kaust.edu.sa",
+  "limited": false,
+  "warn": "الإيميلان admissions@ وglobal.pr@ للقبول والعلاقات العامة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "غير ذي صلة: جامعة علوم وهندسة فقط بلا كلية تربية أو تربية خاصة، والإيميلان للقبول والعلاقات العامة."
+ },
+ {
+  "id": 20,
+  "fact": "",
+  "about": "الجامعة الإسلامية بالمدينة المنورة جامعة حكومية كلياتها في العلوم الشرعية والعربية إضافة إلى كليات علمية (العلوم، الحاسب، الهندسة) وكليات للأنظمة والآداب.",
+  "facts": [
+   "جامعة حكومية في المدينة المنورة",
+   "كليات شرعية وعلمية، بلا كلية تربية"
+  ],
+  "url": "https://iu.edu.sa/en-us/Colleges",
+  "limited": false,
+  "warn": "الإيميل care@iu.edu.sa لخدمة المستفيدين (الوحيد في الموقع).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "غير ذي صلة: لا كلية تربية ولا برنامج تربية خاصة، والإيميل الوحيد لخدمة المستفيدين."
+ },
+ {
+  "id": 21,
+  "fact": "قسم الدمج في الليسيه الفرنسية الدولية جورج بومبيدو يعدّ خطط دعم فردية للطلبة ذوي الاحتياجات الخاصة (المصدر: https://lfigp.org/en/linclusion/).",
+  "about": "الليسيه الفرنسية الدولية جورج بومبيدو مدرسة فرنسية في دبي لها حرمان (عود ميثاء والمدينة الأكاديمية)، تدرّس المنهج الفرنسي من الروضة إلى الثانوية. فيها قسم للدمج يحدد احتياجات الطلبة ويعدّ خطط دعم فردية بالتعاون مع الأسر والمعلمين، والتوظيف مركزي عبر صفحة توظيف موحدة.",
+  "facts": [
+   "مدرسة فرنسية في دبي بحرمين: عود ميثاء والمدينة الأكاديمية",
+   "قسم دمج يعدّ خطط دعم فردية",
+   "صفحة توظيف مركزية بنموذج إلكتروني",
+   "وظيفة معلنة: Head of the Inclusion Department (المدينة الأكاديمية)"
+  ],
+  "url": "https://lfigp.org/en/linclusion/",
+  "limited": false,
+  "warn": "المؤسسة نفسها (LFIGP) جُهزت لها رسالة في تشغيل 7/12 (2026-12-07-0745-email-31) إلى accueil@lfigp.org، والتوظيف مركزي لكل الحرمين. الإيميلان في الملف (dir-oudmetha@lgp.ae للمدير وsecretaire-om@lgp.ae) من دليل edarabia ولا يظهران في الموقع (الموقع يعرض secretaire-om@lfigp.org). وظيفة معلنة مناسبة: Head of the Inclusion Department (Responsable du Pôle Inclusion) في حرم المدينة الأكاديمية الثانوي، نُشرت 30/11/2026، المباشرة بداية العام الدراسي 2027، التقديم عبر نموذج الموقع فقط، والإعلان بالفرنسية ويفضّل خبرة في مدرسة فرنسية ومعرفة بالنظام الفرنسي.",
+  "careers_url": "https://lfigp.org/en/recrutement-2/",
+  "vacancy": "Head of the Inclusion Department (Responsable du Pôle Inclusion) | https://lfigp.org/en/recrutement/responsable-du-pole-inclusion/ | لا موعد نهائي (نُشرت 30/11/2026، المباشرة 2027، التقديم عبر نموذج الموقع)",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: المؤسسة نفسها (الليسيه الفرنسية جورج بومبيدو) جُهزت لها رسالة 7/12 إلى accueil@lfigp.org والتوظيف مركزي للحرمين. وظيفة رئيس قسم الدمج المعلنة تُقدَّم عبر نموذج الموقع."
+ },
+ {
+  "id": 22,
+  "fact": "تقدم مدرسة نيولاندز تعليماً بريطانياً، ويجري فريق التربية الخاصة فيها تقييمات للطلبة عند ظهور صعوبات تعلم (المصدر: https://www.newlandsschool.ae/pages/send_provision).",
+  "about": "مدرسة نيولاندز في الورقاء بدبي مدرسة بمنهج بريطاني من مرحلة التأسيس حتى الثانوية. تصف نفسها بأنها مدرسة دامجة، ويجري فيها فريق مختص بالتربية الخاصة تقييمات عند القبول أو بإحالة من المعلمين أو الأهل، وتطبق إطار دبي للتعليم الدامج.",
+  "facts": [
+   "منهج بريطاني، الورقاء، دبي",
+   "فريق تربية خاصة يجري تقييمات للطلبة",
+   "تطبق إطار دبي للتعليم الدامج (KHDA)",
+   "صفحة وظائف تطلب إرسال السيرة إلى jobs@"
+  ],
+  "url": "https://www.newlandsschool.ae/pages/send_provision",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول فقط؛ استُبدل بإيميل التوظيف jobs@newlandsschool.ae المنشور في صفحة الوظائف (MX يعمل). لا وظائف معلنة الآن (تحيل إلى LinkedIn). اللغة عُدّلت إلى EN (مدرسة بريطانية).",
+  "careers_url": "https://www.newlandsschool.ae/pages/careers_at_newlands",
+  "vacancy": "",
+  "better_email": "jobs@newlandsschool.ae",
+  "better_email_src": "https://www.newlandsschool.ae/pages/careers_at_newlands",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "مدرسة JSS الخاصة في الصفا بدبي افتُتحت عام 2011 وتدرّس المنهج الهندي CBSE (المصدر: https://jsspsdubai.com/).",
+  "about": "مدرسة JSS الخاصة في منطقة الصفا بدبي مدرسة هندية تتبع منهج CBSE وتدرّس بالإنجليزية، افتُتحت عام 2011 ضمن مجموعة JSS. صفحة الوظائف تطلب إرسال السيرة إلى إيميل الموارد البشرية.",
+  "facts": [
+   "مدرسة هندية بمنهج CBSE، الصفا، دبي",
+   "افتُتحت 2011",
+   "التدريس بالإنجليزية",
+   "التوظيف عبر hr@jsspsdubai.com"
+  ],
+  "url": "https://jsspsdubai.com/",
+  "limited": false,
+  "warn": "الإيميلات في الملف للقبول والاستعلام؛ استُبدلت بإيميل الموارد البشرية hr@jsspsdubai.com المنشور في صفحة الوظائف (MX يعمل). لا وظائف معلنة. اللغة عُدّلت إلى EN (مدرسة هندية بالإنجليزية).",
+  "careers_url": "https://jsspsdubai.com/career-jssps/",
+  "vacancy": "",
+  "better_email": "hr@jsspsdubai.com",
+  "better_email_src": "https://jsspsdubai.com/career-jssps/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "مدرسة كينغز ند الشبا تدرّس المنهج البريطاني من الحضانة حتى الصف الحادي عشر (المصدر: https://kings-edu.com/).",
+  "about": "مدرسة كينغز ند الشبا إحدى مدارس مجموعة كينغز للتعليم البريطانية في دبي، للأعمار من سنتين إلى 15 سنة (من الحضانة حتى Year 11) وفيها أكثر من 1100 طالب. التوظيف مركزي لمدارس المجموعة الثلاث عبر careers@kings-edu.com.",
+  "facts": [
+   "منهج بريطاني، ند الشبا، دبي",
+   "من الحضانة حتى Year 11",
+   "أكثر من 1100 طالب",
+   "توظيف مركزي لمدارس كينغز الثلاث"
+  ],
+  "url": "https://kings-edu.com/",
+  "limited": false,
+  "warn": "لا يوجد إيميل توظيف خاص بالفرع؛ التوظيف مركزي عبر careers@kings-edu.com، فأُبقيت رسالة واحدة للمجموعة (id 29 كينغز البرشاء).",
+  "careers_url": "https://kings-edu.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: مدارس كينغز تتوظف مركزياً عبر careers@kings-edu.com، وأُبقيت رسالة واحدة (كينغز البرشاء id 29)."
+ },
+ {
+  "id": 25,
+  "fact": "مدرسة بروفيدنس الإنجليزية الخاصة في الشارقة معتمدة من مجلس المدارس الدولية CIS وتدرّس من مرحلة EYFS حتى Sixth Form (المصدر: https://www.peps.ae/).",
+  "about": "مدرسة بروفيدنس الإنجليزية الخاصة (PEPS) في الشارقة مدرسة تدرّس بالإنجليزية من مرحلة التأسيس EYFS حتى Sixth Form، ومعتمدة من مجلس المدارس الدولية (CIS)، وفي موقعها صفحة للدمج. تنشر وظائفها في صفحة الوظائف وتطلب إرسال السيرة إلى career@pepsschool.ae.",
+  "facts": [
+   "مدرسة إنجليزية خاصة، الشارقة",
+   "معتمدة من CIS",
+   "من EYFS حتى Sixth Form",
+   "صفحة وظائف: الشواغر الحالية إنجليزي وأخصائي اجتماعي وتربية إسلامية"
+  ],
+  "url": "https://www.peps.ae/",
+  "limited": false,
+  "warn": "الإيميلات في الملف (contact@, admin@) عامة؛ استُبدلت بإيميل التوظيف career@pepsschool.ae المنشور في صفحة الوظائف (نطاق مختلف عن peps.ae، MX Google يعمل). الوظائف المعلنة غير مناسبة (إنجليزي، أخصائي اجتماعي، تربية إسلامية) وتشترط خبرة في الإمارات. اللغة عُدّلت إلى EN.",
+  "careers_url": "https://www.peps.ae/career.php",
+  "vacancy": "",
+  "better_email": "career@pepsschool.ae",
+  "better_email_src": "https://www.peps.ae/career.php",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "مدرسة دوايت دبي تقدم مسار البكالوريا الدولية IB كاملاً من PreK حتى الصف الثاني عشر، ولديها برنامج Quest للدمج (المصدر: https://dwight.ae/).",
+  "about": "مدرسة دوايت دبي في مدينة دبي الرياضية مدرسة بكالوريا دولية (IB) تقدم المسار الكامل من PreK حتى الصف الثاني عشر، وتتبع شبكة مدارس دوايت التي تأسست في نيويورك عام 1872. لديها برنامج Quest للدمج، وتنشر وظائفها في موقعها وعلى TES فقط.",
+  "facts": [
+   "مدرسة IB كاملة من PreK حتى Grade 12",
+   "مدينة دبي الرياضية",
+   "برنامج Quest للدمج",
+   "الوظائف في موقعها وعلى TES فقط"
+  ],
+  "url": "https://dwight.ae/",
+  "limited": false,
+  "warn": "الإيميل admissions@dwight.ae للقبول فقط ولا يوجد إيميل توظيف منشور (MX يعمل). صفحة الوظائف تقول لا شواغر الآن، والوظائف تُنشر في الموقع أو على TES فقط. اللغة عُدّلت إلى EN.",
+  "careers_url": "https://dwight.ae/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "في الأكاديمية الملكية بعجمان يعمل معلمو تربية خاصة مع المعلمين لتحديد الطلبة ذوي صعوبات التعلم وإعداد خطة تربوية فردية (IEP) لهم (المصدر: https://www.royalacademyajman.com/inclusion).",
+  "about": "الأكاديمية الملكية في عجمان مدرسة هندية أسستها مجموعة لازار عام 1985 وتتبع اليوم North Point Education، وتدرّس منهج CBSE من الروضة حتى الصف الثاني عشر. لديها غرفة دمج فيها أخصائيون اجتماعيون ومساعدو دعم تعلم ومختص نفسي، ومعلمو تربية خاصة يعدّون خططاً تربوية فردية.",
+  "facts": [
+   "مدرسة هندية CBSE، عجمان، تأسست 1985",
+   "من الروضة حتى الصف 12",
+   "غرفة دمج ومعلمو تربية خاصة يعدّون IEP",
+   "التوظيف عبر نموذج في الموقع"
+  ],
+  "url": "https://www.royalacademyajman.com/inclusion",
+  "limited": false,
+  "warn": "الإيميل contactus@ عام وهو الوحيد في الموقع (MX يعمل). التوظيف عبر نموذج في صفحة الوظائف، والشواغر المعلنة الآن إدارية فقط. الموقع يذكر أن التعلم عن بعد ممدد حتى 17/4/2026 (إعلان قديم). اللغة عُدّلت إلى EN (مدرسة هندية بالإنجليزية).",
+  "careers_url": "https://www.royalacademyajman.com/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "مدرسة سمارت فيجن مدرسة بريطانية في البرشاء للأعمار 3 إلى 14 سنة، تقدم علاجات سريرية ومسارات بديلة للطلبة أصحاب الهمم (المصدر: https://www.svschool.ae/).",
+  "about": "مدرسة سمارت فيجن في البرشاء بدبي مدرسة بمنهج إنجلترا الوطني للأعمار من 3 إلى 14 سنة، وتتبع مجموعة International Schools Partnership (ISP). تذكر في موقعها دعماً تعليمياً متخصصاً وعلاجات سريرية ومسارات بديلة للطلبة أصحاب الهمم.",
+  "facts": [
+   "منهج بريطاني، البرشاء، دبي",
+   "الأعمار 3 إلى 14",
+   "ضمن مجموعة ISP",
+   "دعم تعلم متخصص وعلاجات سريرية لأصحاب الهمم"
+  ],
+  "url": "https://www.svschool.ae/",
+  "limited": false,
+  "warn": "الإيميل في الملف yasmeen.h@svschool.ae شخصي؛ استُبدل بإيميل الموارد البشرية hr@svschool.ae المنشور في صفحة الوظائف (MX يعمل). اللغة عُدّلت إلى EN.",
+  "careers_url": "https://www.svschool.ae/careers",
+  "vacancy": "",
+  "better_email": "hr@svschool.ae",
+  "better_email_src": "https://www.svschool.ae/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "مدرسة كينغز البرشاء تدرّس المنهج البريطاني لأكثر من 3000 طالب من عمر 3 إلى 18 سنة (المصدر: https://kings-edu.com/).",
+  "about": "مدرسة كينغز البرشاء أكبر مدارس مجموعة كينغز للتعليم في دبي، بمنهج بريطاني من FS1 حتى Year 13 وأكثر من 3000 طالب من أكثر من 70 جنسية. التوظيف مركزي لمدارس المجموعة عبر careers@kings-edu.com، وصفحة الوظائف تذكر وظائف مساعدي دعم التعلم.",
+  "facts": [
+   "منهج بريطاني، البرشاء، دبي",
+   "من FS1 حتى Year 13",
+   "أكثر من 3000 طالب",
+   "توظيف مركزي عبر careers@kings-edu.com"
+  ],
+  "url": "https://kings-edu.com/",
+  "limited": false,
+  "warn": "استُبدل إيميل القبول بإيميل التوظيف المركزي careers@kings-edu.com المنشور في صفحة الوظائف (MX يعمل)، وهو لمدارس كينغز الثلاث (أُسقطت كينغز ند الشبا id 24 كمكرر). الوظيفة المعلنة Learning Support Assistants & Classroom Learning Assistants برمز KEDLAS2018 (إعلان دائم بلا موعد)، ويمكن التقديم أيضاً عبر https://kings.webhr.co/jobs/home/. الصفحة تحذر من عروض توظيف مزيفة باسم المدرسة. اللغة عُدّلت إلى EN.",
+  "careers_url": "https://kings-edu.com/careers/",
+  "vacancy": "Learning Support Assistants & Classroom Learning Assistants (Ref. KEDLAS2018) | https://kings-edu.com/careers/ | لا موعد نهائي (إعلان دائم)",
+  "better_email": "careers@kings-edu.com",
+  "better_email_src": "https://kings-edu.com/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "مدرسة كلاريون في القوز بدبي مدرسة بمنهج أمريكي تأسست عام 2016 (المصدر: https://www.edarabia.com/114372/clarion-school-dubai-uae/).",
+  "about": "مدرسة كلاريون في القوز بدبي مدرسة بمنهج أمريكي تأسست عام 2016 وتديرها مجموعة Scholars International Group. موقعها الرسمي لا يعمل حالياً، ودليل Bayut يذكر أن المدرسة ستُغلق في يوليو 2026.",
+  "facts": [
+   "منهج أمريكي، القوز، دبي",
+   "تأسست 2016",
+   "الموقع الرسمي لا يعمل (502 / تحويل لموقع آخر)",
+   "تقارير بإغلاق المدرسة في يوليو 2026"
+  ],
+  "url": "https://www.edarabia.com/114372/clarion-school-dubai-uae/",
+  "limited": true,
+  "warn": "الموقع clarionschooldubai.com لا يعمل (502، ونسخة http تحوّل إلى موقع مدونة غير متعلق). نتيجة بحث تنسب للموقع إيميل careers@clarionschool.com (MX يعمل) لكن لم يمكن التحقق منه، وBayut يذكر إغلاق المدرسة في يوليو 2026.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "الموقع الرسمي لا يعمل وتقارير بإغلاق المدرسة في يوليو 2026، ولا يمكن التحقق من إيميل رسمي."
+ },
+ {
+  "id": 31,
+  "fact": "أكاديمية بلومنغتون أول مؤسسة بمنهج بريطاني في إمارة عجمان، وهي معتمدة من Cambridge Assessment International Education وتتبع منهج كامبردج (المصدر: https://thebloomingtonacademy.com/about-us).",
+  "about": "أكاديمية بلومنغتون مدرسة خاصة في عجمان، وتقول إنها أول مؤسسة بمنهج بريطاني في الإمارة. تتبع منهج كامبردج (CAIE) من مرحلة الطفولة المبكرة EYFS حتى الثانوية، وطلابها من أكثر من 70 جنسية. في موقعها صفحة للدمج تذكر تعليم طلبة التربية الخاصة مع زملائهم في الصفوف العادية.",
+  "facts": [
+   "عجمان، منهج بريطاني (كامبردج CAIE)",
+   "أول مدرسة بمنهج بريطاني في عجمان حسب موقعها",
+   "طلاب من أكثر من 70 جنسية",
+   "صفحة للدمج ودعم اللغة الإنجليزية EAL"
+  ],
+  "url": "https://thebloomingtonacademy.com/about-us",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول ولا يظهر في الموقع. استُخدم contactus@thebloomingtonacademy.com (الإيميل العام المنشور في الموقع، MX يعمل). لا صفحة توظيف في الموقع الرسمي، وإيميلات التوظيف المتداولة (careers@) من مواقع إعلانات غير رسمية فلم تُستخدم.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "contactus@thebloomingtonacademy.com",
+  "better_email_src": "https://thebloomingtonacademy.com/about-us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "أطلقت مدرسة أمباسادور في دبي عام 2016 برنامج «Helping Hand» للدمج، القائم على دعم الأقران للطلبة أصحاب الهمم (المصدر: https://www.ambassadorschool.com/learning/2/13/inclusive-learning).",
+  "about": "مدرسة أمباسادور مدرسة هندية خاصة في المنخول ببر دبي تأسست عام 2010 وتدرّس منهج ICSE من الروضة حتى الثانوية. أطلقت عام 2016 برنامج «Helping Hand» للتعليم الدامج، يقوم على دعم الأقران (نظام الرفيق) للطلبة أصحاب الهمم. تتبع مجموعة مدارس أمباسادور التي تضم أيضاً مدرسة أمباسادور الشارقة (CBSE).",
+  "facts": [
+   "بر دبي (المنخول)، تأسست 2010",
+   "منهج هندي ICSE، تدريس بالإنجليزية",
+   "برنامج دمج «Helping Hand» منذ 2016 بدعم الأقران",
+   "صفحة وظائف تطلب الإرسال إلى careers@"
+  ],
+  "url": "https://www.ambassadorschool.com/learning/2/13/inclusive-learning",
+  "limited": false,
+  "warn": "مدرسة شقيقة لمدرسة أمباسادور الشارقة (id 37) في نفس الدفعة، بإيميل توظيف مختلف. صفحة الوظائف تذكر وظائف معلمين عامة (شرط B.Ed و3 سنوات خبرة) بلا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://www.ambassadorschool.com/about--asd/1/16/careers---ambassador",
+  "vacancy": "",
+  "better_email": "careers@ambassadorschool.com",
+  "better_email_src": "https://www.ambassadorschool.com/about--asd/1/16/careers---ambassador",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "مدرسة كابيتال تأسست عام 2014 في القصيص بدبي وتدرّس المنهج الوطني الإنجليزي من مرحلة التأسيس حتى السادس الثانوي (المصدر: https://capitalschooluae.com/about-us/).",
+  "about": "مدرسة كابيتال مدرسة خاصة بمنهج بريطاني (المنهج الوطني لإنجلترا) في القصيص بدبي، تأسست عام 2014 وفيها أكثر من 500 طالب من أكثر من 60 جنسية. تقييمها من KHDA «جيد» (2024) ولديها اعتماد BSO، وتعلن وظائفها على موقع Tes.",
+  "facts": [
+   "القصيص، دبي، تأسست 2014",
+   "منهج بريطاني من FS1 حتى A-Level",
+   "أكثر من 500 طالب و60 جنسية",
+   "تقييم KHDA جيد، والوظائف عبر Tes"
+  ],
+  "url": "https://capitalschooluae.com/about-us/",
+  "limited": false,
+  "warn": "الإيميل الوحيد في الموقع admissions@capitalschooluae.com (للقبول، MX يعمل)؛ info@ في الملف من الدليل ولا يظهر في الموقع. صفحة التوظيف تحيل لإعلانات Tes ولا وظيفة معلنة الآن.",
+  "careers_url": "https://capitalschooluae.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "تحمل أكاديمية عجمان علامة الجودة «المدارس الصديقة لعسر القراءة» من الجمعية البريطانية لعسر القراءة، وتضع خطط دعم تعلم (LSPs) للطلبة (المصدر: https://www.ajmanacademy.com/inclusion).",
+  "about": "أكاديمية عجمان مدرسة دولية خاصة في عجمان تقدم برامج البكالوريا الدولية للسنوات الابتدائية والمتوسطة (PYP وMYP) ثم IGCSE وA Levels. في قسم الدمج تضع خطط دعم تعلم (LSPs) وتكييفات صفية للطلبة أصحاب الهمم وذوي صعوبات التعلم، وتحمل علامة الجودة للمدارس الصديقة لعسر القراءة من الجمعية البريطانية لعسر القراءة.",
+  "facts": [
+   "عجمان، برامج IB (PYP/MYP) ثم IGCSE وA Levels",
+   "قسم دمج بخطط دعم تعلم LSPs",
+   "علامة جودة المدارس الصديقة لعسر القراءة (BDA)",
+   "صفحة وظائف مع إيميل employment@"
+  ],
+  "url": "https://www.ajmanacademy.com/inclusion",
+  "limited": false,
+  "warn": "صفحة الوظائف تقول حالياً إنه لا توجد وظائف شاغرة. استُخدم إيميل التوظيف المنشور employment@ajmanacademy.com بدل school@ (MX يعمل).",
+  "careers_url": "https://www.ajmanacademy.com/careers",
+  "vacancy": "",
+  "better_email": "employment@ajmanacademy.com",
+  "better_email_src": "https://www.ajmanacademy.com/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "أكاديمية الربيع مدرسة خاصة ثنائية اللغة في مدينة محمد بن زايد بأبوظبي، افتتحت عام 2017 وتدرّس المنهج الوطني الإنجليزي إلى جانب العربية من FS1 حتى Year 13 (المصدر: https://alrabeehacademy.ae/vacancies/).",
+  "about": "أكاديمية الربيع مدرسة خاصة ثنائية اللغة في مدينة محمد بن زايد بأبوظبي، افتتحت في أغسطس 2017 ضمن شبكة مدارس الربيع المعروفة في المدينة منذ 1979. تدرّس المنهج الوطني الإنجليزي إلى جانب العربية من FS1 حتى Year 13، وهي عضو في رابطة المدارس البريطانية في الشرق الأوسط (BSME)، وحصلت على تقييم «جيد جداً» من دائرة التعليم والمعرفة 2025 و«متميز» في تفتيش BSO.",
+  "facts": [
+   "أبوظبي، مدينة محمد بن زايد، افتُتحت 2017",
+   "منهج إنجليزي وطني + العربية، FS1 حتى Year 13",
+   "ADEK جيد جداً (2025) وBSO متميز",
+   "صفحة وظائف مع hr@ وإعلانات Tes"
+  ],
+  "url": "https://alrabeehacademy.ae/vacancies/",
+  "limited": false,
+  "warn": "صفحة الوظائف (إعلان 2024-2025 لمعلمين عامين) تشترط جواز سفر من دولة ناطقة بالإنجليزية وخبرة سنتين في المنهج الإنجليزي، فقد لا تنطبق على عامر. استُخدم إيميل الموارد البشرية hr@alrabeehacademy.ae المنشور في صفحة الوظائف بدل reception@.",
+  "careers_url": "https://alrabeehacademy.ae/vacancies/",
+  "vacancy": "",
+  "better_email": "hr@alrabeehacademy.ae",
+  "better_email_src": "https://alrabeehacademy.ae/vacancies/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 37,
+  "fact": "أطلقت مجموعة أمباسادور فرعها في الشارقة عام 2016، وتدرّس فيه منهج المجلس المركزي للتعليم الثانوي الهندي (CBSE) (المصدر: https://sharjahambassadorschool.com/about-sas/1/16/an-overview).",
+  "about": "مدرسة أمباسادور الشارقة مدرسة هندية خاصة في مويلح بالشارقة، افتتحت عام 2016 وتدرّس منهج CBSE من الروضة حتى الصف الثاني عشر. تتبع مجموعة مدارس أمباسادور التي تضم مدرسة أمباسادور دبي (ICSE) وأكاديمية أمباسادور الدولية (IB).",
+  "facts": [
+   "مويلح، الشارقة، افتُتحت 2016",
+   "منهج هندي CBSE، تدريس بالإنجليزية",
+   "تتبع مجموعة مدارس أمباسادور",
+   "صفحة وظائف مع careers@"
+  ],
+  "url": "https://sharjahambassadorschool.com/about-sas/1/16/an-overview",
+  "limited": false,
+  "warn": "مدرسة شقيقة لمدرسة أمباسادور دبي (id 32) في نفس الدفعة، بإيميل توظيف مختلف. الموقع بـ www لا يعمل (502)، والنطاق بدونها يعمل. استُخدم careers@sharjahambassadorschool.com المنشور في صفحة الوظائف بدل admissions@ (MX يعمل).",
+  "careers_url": "https://sharjahambassadorschool.com/about-sas/1/10/careers---ambassador",
+  "vacancy": "",
+  "better_email": "careers@sharjahambassadorschool.com",
+  "better_email_src": "https://sharjahambassadorschool.com/about-sas/1/10/careers---ambassador",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 38,
+  "fact": "حصلت مدرسة السلام المجتمعية على جائزة الدمج لذوي الاحتياجات التعليمية الخاصة والإعاقة (SEND Inclusion Award) للفترة 2026-2028 (المصدر: https://www.alsalamcommunity.ae/excellence-in-inclusion-ascs-awarded-the-send-inclusion-award-2026-2028/).",
+  "about": "مدرسة السلام المجتمعية مدرسة خاصة بمنهج بريطاني في دبي، من مرحلة التأسيس (3 سنوات) حتى السادس الثانوي، وشعارها «كل طفل مميز». لديها قسم دمج يقدم الدعم والتكييفات والتعديلات المنهجية للطلبة أصحاب الهمم، وحصلت على جائزة SEND Inclusion Award البريطانية للفترة 2026-2028.",
+  "facts": [
+   "دبي، منهج بريطاني من FS حتى Post-16",
+   "قسم دمج لأصحاب الهمم والموهوبين",
+   "جائزة SEND Inclusion Award (2026-2028)",
+   "صفحة «انضم لفريقنا» مع careers@"
+  ],
+  "url": "https://www.alsalamcommunity.ae/excellence-in-inclusion-ascs-awarded-the-send-inclusion-award-2026-2028/",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف careers@alsalamcommunity.ae المنشور في صفحة Join our Team بدل admissions@ (MX يعمل).",
+  "careers_url": "https://www.alsalamcommunity.ae/our-people-strategy/join-our-team/",
+  "vacancy": "",
+  "better_email": "careers@alsalamcommunity.ae",
+  "better_email_src": "https://www.alsalamcommunity.ae/our-people-strategy/join-our-team/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "مدرسة سيتيزنز في دبي افتتحت عام 2022 بمنهج بريطاني يضيف ريادة الأعمال والتعلم القائم على المشاريع، ولديها مراحل من التأسيس حتى Year 10 (المصدر: https://citizens.me/about/).",
+  "about": "مدرسة سيتيزنز مدرسة خاصة بمنهج بريطاني في دبي افتتحت عام 2022، ولها حضانة من 3 أشهر ثم مراحل من التأسيس حتى Year 10 تتوسع سنوياً. تقوم على «إطار سيتيزنز للمستقبل» الذي يضيف ريادة الأعمال والمشاريع متعددة التخصصات والثقافة الرقمية، ويسمي المعلمين «مرشدين».",
+  "facts": [
+   "دبي، افتُتحت 2022",
+   "منهج بريطاني + ريادة أعمال ومشاريع",
+   "من الحضانة حتى Year 10",
+   "وظائف عبر Tes وإيميل recruitment@"
+  ],
+  "url": "https://citizens.me/about/",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف recruitment@citizens.me المنشور في صفحة الوظائف بدل admissions@ (MX يعمل).",
+  "careers_url": "https://citizens.me/careers/",
+  "vacancy": "",
+  "better_email": "recruitment@citizens.me",
+  "better_email_src": "https://citizens.me/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 40,
+  "fact": "الأكاديمية الأولى في عجمان تأسست عام 1998 وتدرّس المنهج الأمريكي من الروضة حتى الصف الثاني عشر، مع منهج وزارة التربية للمواد العربية (المصدر: https://www.edarabia.com/105765/the-first-academy-ajman-uae/).",
+  "about": "الأكاديمية الأولى مدرسة خاصة في الحميدية بعجمان تأسست عام 1998، وتدرّس المنهج الأمريكي من KG1 حتى الصف الثاني عشر إلى جانب منهج وزارة التربية والتعليم للمواد العربية. يذكر دليل إدارابيا أن فيها غرفة مصادر لطلبة الاحتياجات التعليمية الخاصة.",
+  "facts": [
+   "الحميدية، عجمان، تأسست 1998",
+   "منهج أمريكي KG1 حتى الصف 12",
+   "منهج الوزارة للمواد العربية",
+   "غرفة مصادر لطلبة SEN (حسب الدليل)"
+  ],
+  "url": "https://www.edarabia.com/105765/the-first-academy-ajman-uae/",
+  "limited": true,
+  "warn": "الموقع الرسمي firstacademy.org محجوب بحماية Cloudflare فلم يُتحقق منه؛ المعلومات من دليل إدارابيا. الإيميل registration@ للتسجيل ومن الدليل (MX يعمل). إيميل jobs@firstacademy.org يظهر فقط في موقع عقارات (Squareyards) غير رسمي فلم يُستخدم.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

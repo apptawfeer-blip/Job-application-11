@@ -1,0 +1,664 @@
+[
+ {
+  "id": 1,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم تربية خاصة، مدارس المحمدية | عامر السعايدة",
+  "paras": [
+   "السادة إدارة مدارس وروضة المحمدية المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. تقع مدارس وروضة المحمدية في شفا بدران بعمّان، وتضم روضة أطفال ومدرسة."
+  ],
+  "items": [
+   "حققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية.",
+   "أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم تربية خاصة أو معلم غرفة مصادر أو معلم ظل. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 2,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم دعم وتمكين، المدارس العمرية | عامر السعايدة",
+  "paras": [
+   "السادة إدارة المدارس العمرية المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. تأسست المدارس العمرية عام 1987، ولها فرعان في عمّان والزرقاء."
+  ],
+  "items": [
+   "حسّنت طرق التدريس في غرفة المصادر بطرق بديلة وإبداعية، فانخفضت نسبة التحاق الطلبة بها 10% بين 2018 و2022.",
+   "أدرت إعداد قوائم الطلبة المستهدفين بخدمات غرفة المصادر والتعليم الدامج، وبنيت خطة تربوية فردية (IEP) لكل طالب."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم دعم وتمكين في القسم الدولي أو وظيفة تعليم مساند في عمّان، المعلنتين في موقعكم. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 3,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم تربية خاصة، أكاديمية السباقون | عامر السعايدة",
+  "paras": [
+   "السادة إدارة أكاديمية السباقون التعليمية المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. تقع أكاديمية السباقون التعليمية في جبل الزهور بعمّان، وتضم أكثر من 1200 طالب وطالبة."
+  ],
+  "items": [
+   "قدت تدريب المعلمين العاديين ومعلمي التعليم الدامج على التعامل مع الطلبة ذوي الإعاقات العقلية والتوحد والإعاقات السمعية والبصرية والحركية.",
+   "قدّمت ورشة تفاعلية لأولياء الأمور عن تشتت الانتباه والنشاط الزائد (ADHD) في عمّان، بتقييم ممتاز."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم تربية خاصة أو معلم غرفة مصادر أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 6,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم تربية خاصة، مدارس الراجح | عامر السعايدة",
+  "paras": [
+   "السادة إدارة روضة ومدارس الراجح المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. تأسست روضة ومدرسة الراجح في عمّان عام 2018 كأول مدرسة تابعة لشركة الراجح للخدمات التعليمية."
+  ],
+  "items": [
+   "قدّمت لإدارة المدرسة توصيات دراسة علمية أجريتها حول مشكلات التحاق الطلبة بغرفة المصادر والتعليم الدامج.",
+   "حققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم تربية خاصة أو معلم غرفة مصادر أو معلم ظل. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 7,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم تربية خاصة، مدارس الدرة الشريفة | عامر السعايدة",
+  "paras": [
+   "السادة إدارة مدارس الدرة الشريفة المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. لمدارس الدرة الشريفة فرعان في عمّان، الأول في البيادر والثاني على طريق المطار."
+  ],
+  "items": [
+   "أدرت إعداد قوائم الطلبة المستهدفين بخدمات غرفة المصادر والتعليم الدامج، وبنيت خطة تربوية فردية (IEP) لكل طالب.",
+   "قدّمت دورات في تعديل السلوك والتعامل مع ذوي الهمم في جامعة عمّان الأهلية وجامعة البتراء."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم تربية خاصة أو معلم غرفة مصادر أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 8,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم تربية خاصة، مدارس الفارس | عامر السعايدة",
+  "paras": [
+   "السادة إدارة مدارس الفارس المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. تدرّس مدارس الفارس في عمّان البرنامج الوطني والبرنامج الدولي."
+  ],
+  "items": [
+   "أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب.",
+   "قدت تدريب المعلمين العاديين ومعلمي التعليم الدامج على التعامل مع الطلبة ذوي الإعاقات العقلية والتوحد والإعاقات السمعية والبصرية والحركية."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 10,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم تعليم مساند، مدارس الحصاد التربوي | عامر السعايدة",
+  "paras": [
+   "السادة إدارة مدارس الحصاد التربوي المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. تأسست مدارس الحصاد التربوي عام 2003، ومن خدماتها المذكورة في موقعها التعليم المساند."
+  ],
+  "items": [
+   "حسّنت طرق التدريس في غرفة المصادر بطرق بديلة وإبداعية، فانخفضت نسبة التحاق الطلبة بها 10% بين 2018 و2022.",
+   "قدّمت في المبتكرون للإرشاد وإعادة التأهيل تدريباً في تعديل السلوك للأطفال ذوي الإعاقة وصعوبات التعلم وفي إعداد معلمي الظل."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم تعليم مساند أو معلم غرفة مصادر أو معلم ظل. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 11,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم تربية خاصة، أكاديمية الحفاظ | عامر السعايدة",
+  "paras": [
+   "السادة إدارة أكاديمية الحفاظ المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. تأسست أكاديمية الحفاظ في عمّان عام 2003، وتدرّس المسار الوطني والمسار الدولي إلى جانب حفظ القرآن الكريم."
+  ],
+  "items": [
+   "حققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية.",
+   "قدّمت ورشة تفاعلية لأولياء الأمور عن تشتت الانتباه والنشاط الزائد (ADHD) في عمّان، بتقييم ممتاز."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو معلم ظل. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 12,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم تربية خاصة، مدارس الجزيرة | عامر السعايدة",
+  "paras": [
+   "السادة إدارة مدارس الجزيرة المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. لمدارس الجزيرة مدرسة للبنين في خلدا ومدرسة للبنات في التلاع الشمالي بعمّان."
+  ],
+  "items": [
+   "قدّمت لإدارة المدرسة توصيات دراسة علمية أجريتها حول مشكلات التحاق الطلبة بغرفة المصادر والتعليم الدامج.",
+   "قدت تدريب المعلمين العاديين ومعلمي التعليم الدامج على التعامل مع الطلبة ذوي الإعاقات العقلية والتوحد والإعاقات السمعية والبصرية والحركية."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم تربية خاصة أو معلم غرفة مصادر أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 14,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم تربية خاصة، أكاديمية المجد | عامر السعايدة",
+  "paras": [
+   "السادة إدارة أكاديمية المجد المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. أكاديمية المجد مدرسة مختلطة في عمّان تدرّس البرنامج الوطني من الروضة حتى الصف العاشر."
+  ],
+  "items": [
+   "أدرت إعداد قوائم الطلبة المستهدفين بخدمات غرفة المصادر والتعليم الدامج، وبنيت خطة تربوية فردية (IEP) لكل طالب.",
+   "قدّمت في المبتكرون للإرشاد وإعادة التأهيل تدريباً في تعديل السلوك للأطفال ذوي الإعاقة وصعوبات التعلم وفي إعداد معلمي الظل."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم تربية خاصة أو معلم غرفة مصادر أو معلم ظل. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 15,
+  "lang": "AR",
+  "cv": "NoPhD",
+  "subject": "طلب توظيف | معلم تربية خاصة، مدارس التنوير | عامر السعايدة",
+  "paras": [
+   "السادة إدارة مدارس التنوير المحترمين،",
+   "أنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية، وعملت في قطر أخصائياً للتربية الخاصة. تأسست مدارس التنوير في عمّان عام 1999، وفيها إلى جانب البرنامج الوطني قسم دولي يتبع برنامج IG."
+  ],
+  "items": [
+   "قدّمت دورات في تعديل السلوك والتعامل مع ذوي الهمم في جامعة عمّان الأهلية وجامعة البتراء.",
+   "حسّنت طرق التدريس في غرفة المصادر بطرق بديلة وإبداعية، فانخفضت نسبة التحاق الطلبة بها 10% بين 2018 و2022."
+  ],
+  "after": [
+   "أتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+  ]
+ },
+ {
+  "id": 16,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Learning Support Teacher, AIS-Al-Wadi | Amer AlSaaideh",
+  "paras": [
+   "Dear AIS-Al-Wadi Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. AIS-Al-Wadi in Riyadh, founded in 2013 and managed by SABIS, offers Learning Support as part of its Student Support Service."
+  ],
+  "items": [
+   "Managed formal and informal assessments to identify each student's strengths and needs.",
+   "Led training for general and inclusion teachers on working with students with intellectual disabilities, autism, and hearing, visual and physical disabilities."
+  ],
+  "after": [
+   "I am applying for a Learning Support Teacher, SEN Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم دعم تعلّم، مدرسة عبد العزيز العالمية (الوادي) | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة عبد العزيز العالمية (الوادي) المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تأسست مدرسة عبد العزيز العالمية (الوادي) في الرياض عام 2013 وتديرها سابيس (SABIS)، وتقدّم دعم التعلّم (Learning Support) ضمن خدمة دعم الطلبة.\n- أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب.\n- قدت تدريب المعلمين العاديين ومعلمي التعليم الدامج على التعامل مع الطلبة ذوي الإعاقات العقلية والتوحد والإعاقات السمعية والبصرية والحركية.\nأتقدم لوظيفة معلم دعم تعلّم أو معلم احتياجات تعليمية خاصة أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 18,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, ARIS Al Ahsa | Amer AlSaaideh",
+  "paras": [
+   "Dear Al-Reeyada International School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Al-Reeyada International School in Al Ahsa is accredited by AdvancED and licensed by Cambridge as an international examination centre."
+  ],
+  "items": [
+   "Achieved full inclusion of students with disabilities for the first time in a public school.",
+   "Delivered an interactive ADHD workshop for parents in Amman, rated Excellent."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Learning Support Teacher or Resource Room Teacher role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة الريادة العالمية بالأحساء | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة الريادة العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. مدرسة الريادة العالمية في الأحساء معتمدة من AdvancED، ومرخصة من كامبردج مركزاً للامتحانات الدولية.\n- حققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية.\n- قدّمت ورشة تفاعلية لأولياء الأمور عن تشتت الانتباه والنشاط الزائد (ADHD) في عمّان، بتقييم ممتاز.\nأتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو معلم غرفة مصادر. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 19,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, Alfarabi School | Amer AlSaaideh",
+  "paras": [
+   "Dear Alfarabi International School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Alfarabi International School in Riyadh, founded in 2015, offers an American program from preschool through Grade 9."
+  ],
+  "items": [
+   "Delivered recommendations to school management from a research study I conducted on problems of student enrollment in resource rooms and inclusive education.",
+   "Delivered training in behavior modification for children with disabilities and learning difficulties and in shadow teacher preparation at Al-Mubtakiroun for Counseling and Rehabilitation."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Learning Support Teacher or Shadow Teacher role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة الفارابي العالمية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة الفارابي العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تأسست مدرسة الفارابي العالمية في الرياض عام 2015، وتقدّم برنامجاً أمريكياً من مرحلة ما قبل المدرسة حتى الصف التاسع.\n- قدّمت لإدارة المدرسة توصيات دراسة علمية أجريتها حول مشكلات التحاق الطلبة بغرفة المصادر والتعليم الدامج.\n- قدّمت في المبتكرون للإرشاد وإعادة التأهيل تدريباً في تعديل السلوك للأطفال ذوي الإعاقة وصعوبات التعلم وفي إعداد معلمي الظل.\nأتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو معلم ظل. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 20,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | SEN Teacher, Nada International School | Amer AlSaaideh",
+  "paras": [
+   "Dear Nada International School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Nada International School, opened in September 2002, supports students with Special Educational Needs through its Inclusion at NIS approach."
+  ],
+  "items": [
+   "Managed the lists of students eligible for resource room and inclusive education services, and built an Individualized Education Plan (IEP) for each student.",
+   "Improved resource room teaching with alternative and creative methods, which reduced resource room enrollment by 10% between 2018 and 2022."
+  ],
+  "after": [
+   "I am applying for a SEN Teacher, Learning Support Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم احتياجات تعليمية خاصة، مدرسة ندى العالمية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة ندى العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. افتُتحت مدرسة ندى العالمية في سبتمبر 2002، وتدعم الطلبة ذوي الاحتياجات التعليمية الخاصة من خلال نهج الدمج في المدرسة (Inclusion at NIS).\n- أدرت إعداد قوائم الطلبة المستهدفين بخدمات غرفة المصادر والتعليم الدامج، وبنيت خطة تربوية فردية (IEP) لكل طالب.\n- حسّنت طرق التدريس في غرفة المصادر بطرق بديلة وإبداعية، فانخفضت نسبة التحاق الطلبة بها 10% بين 2018 و2022.\nأتقدم لوظيفة معلم احتياجات تعليمية خاصة أو معلم دعم تعلّم أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 21,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, RISY Yanbu | Amer AlSaaideh",
+  "paras": [
+   "Dear Radhwa International School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Radhwa International School, founded in Yanbu in 2004, has an American Section (IB PYP and MYP) and an Indian Section (CBSE)."
+  ],
+  "items": [
+   "Achieved full inclusion of students with disabilities for the first time in a public school.",
+   "Managed formal and informal assessments to identify each student's strengths and needs."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher or Learning Support Teacher role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة رضوى العالمية بينبع | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة رضوى العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تأسست مدرسة رضوى العالمية في ينبع عام 2004، وفيها قسم أمريكي (برنامجا البكالوريا الدولية PYP وMYP) وقسم هندي (CBSE).\n- حققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية.\n- أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب.\nأتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 23,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, Wisdom International School | Amer AlSaaideh",
+  "paras": [
+   "Dear Wisdom International School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Wisdom International School is a private school in Al Sulaymania, Riyadh."
+  ],
+  "items": [
+   "Achieved full inclusion of students with disabilities for the first time in a public school.",
+   "Managed formal and informal assessments to identify each student's strengths and needs."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Resource Room Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة الحكمة العالمية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة الحكمة العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. مدرسة الحكمة العالمية مدرسة خاصة في حي السليمانية بالرياض.\n- حققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية.\n- أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب.\nأتقدم لوظيفة معلم تربية خاصة أو معلم غرفة مصادر أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 24,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, Al-Etehaad International School | Amer AlSaaideh",
+  "paras": [
+   "Dear Al-Etehaad International School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Al-Etehaad International School in Jeddah was established in 1999, teaches the American curriculum from Pre-K to Grade 12 and is accredited by Cognia."
+  ],
+  "items": [
+   "Led training for general and inclusion teachers on working with students with intellectual disabilities, autism, and hearing, visual and physical disabilities.",
+   "Delivered an interactive ADHD workshop for parents in Amman, rated Excellent."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Learning Support Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة الإتحاد العالمية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة الإتحاد العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تأسست مدرسة الإتحاد العالمية في جدة عام 1999، وتدرّس المنهج الأمريكي من مرحلة ما قبل الروضة حتى الصف الثاني عشر، وهي معتمدة من Cognia.\n- قدت تدريب المعلمين العاديين ومعلمي التعليم الدامج على التعامل مع الطلبة ذوي الإعاقات العقلية والتوحد والإعاقات السمعية والبصرية والحركية.\n- قدّمت ورشة تفاعلية لأولياء الأمور عن تشتت الانتباه والنشاط الزائد (ADHD) في عمّان، بتقييم ممتاز.\nأتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 26,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, Al Forsan Schools | Amer AlSaaideh",
+  "paras": [
+   "Dear Al Forsan International Schools Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Al Forsan International Schools serve students aged 3 to 18 on campuses in Riyadh, Jeddah and Al Khobar, and follow the American curriculum (CCSS and NGSS)."
+  ],
+  "items": [
+   "Managed the lists of students eligible for resource room and inclusive education services, and built an Individualized Education Plan (IEP) for each student.",
+   "Improved resource room teaching with alternative and creative methods, which reduced resource room enrollment by 10% between 2018 and 2022."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Learning Support Teacher or Shadow Teacher role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدارس الفرسان العالمية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدارس الفرسان العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تخدم مدارس الفرسان العالمية الطلبة من عمر 3 إلى 18 سنة في فروع بالرياض وجدة والخبر، وتتبع المنهج الأمريكي (CCSS وNGSS).\n- أدرت إعداد قوائم الطلبة المستهدفين بخدمات غرفة المصادر والتعليم الدامج، وبنيت خطة تربوية فردية (IEP) لكل طالب.\n- حسّنت طرق التدريس في غرفة المصادر بطرق بديلة وإبداعية، فانخفضت نسبة التحاق الطلبة بها 10% بين 2018 و2022.\nأتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو معلم ظل. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 28,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, Yusr International Schools | Amer AlSaaideh",
+  "paras": [
+   "Dear Yusr International Schools Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Yusr International Schools in Jeddah teach from Pre-KG to Grade 12 on separate boys' and girls' campuses."
+  ],
+  "items": [
+   "Delivered training in behavior modification for children with disabilities and learning difficulties and in shadow teacher preparation at Al-Mubtakiroun for Counseling and Rehabilitation.",
+   "Delivered recommendations to school management from a research study I conducted on problems of student enrollment in resource rooms and inclusive education."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Learning Support Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدارس يسر العالمية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدارس يسر العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تدرّس مدارس يسر العالمية في جدة من مرحلة ما قبل الروضة حتى الصف الثاني عشر، في حرمين منفصلين للبنين والبنات.\n- قدّمت في المبتكرون للإرشاد وإعادة التأهيل تدريباً في تعديل السلوك للأطفال ذوي الإعاقة وصعوبات التعلم وفي إعداد معلمي الظل.\n- قدّمت لإدارة المدرسة توصيات دراسة علمية أجريتها حول مشكلات التحاق الطلبة بغرفة المصادر والتعليم الدامج.\nأتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 29,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Learning Support Teacher, Abaq Al Ilm School | Amer AlSaaideh",
+  "paras": [
+   "Dear Abaq Al Ilm International School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Abaq Al Ilm International School in Jeddah, established in 2006, is a Cambridge International School that follows a British curriculum."
+  ],
+  "items": [
+   "Managed formal and informal assessments to identify each student's strengths and needs.",
+   "Delivered behavior modification courses at Al-Ahliyya Amman University and a behavior modification workshop at the University of Petra."
+  ],
+  "after": [
+   "I am applying for a Learning Support Teacher, SEN Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم دعم تعلّم، مدرسة عبق العلم العالمية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة عبق العلم العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. مدرسة عبق العلم العالمية في جدة، التي تأسست عام 2006، مدرسة كامبردج دولية تتبع المنهج البريطاني.\n- أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب.\n- قدّمت دورات في تعديل السلوك في جامعة عمّان الأهلية، وورشة في فنيات تعديل السلوك في جامعة البتراء.\nأتقدم لوظيفة معلم دعم تعلّم أو معلم احتياجات تعليمية خاصة أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 30,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Learning Support Teacher, Inspire Academy | Amer AlSaaideh",
+  "paras": [
+   "Dear Inspire International Academy Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Inspire International Academy in Al Khobar was established in 2000, teaches British and American curricula and is accredited by Cognia."
+  ],
+  "items": [
+   "Improved resource room teaching with alternative and creative methods, which reduced resource room enrollment by 10% between 2018 and 2022.",
+   "Led training for general and inclusion teachers on working with students with intellectual disabilities, autism, and hearing, visual and physical disabilities."
+  ],
+  "after": [
+   "I am applying for a Learning Support Teacher, SEN Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم دعم تعلّم، أكاديمية إنسباير | عامر السعايدة",
+  "body_ar": "فريق التوظيف في أكاديمية إنسباير العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تأسست أكاديمية إنسباير العالمية في الخبر عام 2000، وتدرّس المنهجين البريطاني والأمريكي، وهي معتمدة من Cognia.\n- حسّنت طرق التدريس في غرفة المصادر بطرق بديلة وإبداعية، فانخفضت نسبة التحاق الطلبة بها 10% بين 2018 و2022.\n- قدت تدريب المعلمين العاديين ومعلمي التعليم الدامج على التعامل مع الطلبة ذوي الإعاقات العقلية والتوحد والإعاقات السمعية والبصرية والحركية.\nأتقدم لوظيفة معلم دعم تعلّم أو معلم احتياجات تعليمية خاصة أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 31,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, Baniyas International School | Amer AlSaaideh",
+  "paras": [
+   "Dear Baniyas International Private School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Baniyas International Private School in Abu Dhabi teaches from kindergarten to the secondary stage, with separate boys' and girls' sections."
+  ],
+  "items": [
+   "Achieved full inclusion of students with disabilities for the first time in a public school.",
+   "Delivered training in behavior modification for children with disabilities and learning difficulties and in shadow teacher preparation at Al-Mubtakiroun for Counseling and Rehabilitation."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Resource Room Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة بني ياس الدولية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة بني ياس الدولية الخاصة المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تدرّس مدرسة بني ياس الدولية الخاصة في أبوظبي من الروضة حتى المرحلة الثانوية، بقسمين منفصلين للبنين والبنات.\n- حققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية.\n- قدّمت في المبتكرون للإرشاد وإعادة التأهيل تدريباً في تعديل السلوك للأطفال ذوي الإعاقة وصعوبات التعلم وفي إعداد معلمي الظل.\nأتقدم لوظيفة معلم تربية خاصة أو معلم غرفة مصادر أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 32,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Educator, Global Indian School Ajman | Amer AlSaaideh",
+  "paras": [
+   "Dear Global Indian School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Global Indian School Ajman was established in 1988 as Indian School Ajman and follows the CBSE curriculum."
+  ],
+  "items": [
+   "Managed the lists of students eligible for resource room and inclusive education services, and built an Individualized Education Plan (IEP) for each student.",
+   "Delivered an interactive ADHD workshop for parents in Amman, rated Excellent."
+  ],
+  "after": [
+   "I am applying for a Special Educator or Resource Room Teacher role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، المدرسة الهندية العالمية في عجمان | عامر السعايدة",
+  "body_ar": "فريق التوظيف في المدرسة الهندية العالمية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تأسست المدرسة الهندية العالمية في عجمان عام 1988 باسم المدرسة الهندية في عجمان، وتتبع منهج CBSE.\n- أدرت إعداد قوائم الطلبة المستهدفين بخدمات غرفة المصادر والتعليم الدامج، وبنيت خطة تربوية فردية (IEP) لكل طالب.\n- قدّمت ورشة تفاعلية لأولياء الأمور عن تشتت الانتباه والنشاط الزائد (ADHD) في عمّان، بتقييم ممتاز.\nأتقدم لوظيفة معلم تربية خاصة (Special Educator) أو معلم غرفة مصادر. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 33,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Educator, IIS Sharjah | Amer AlSaaideh",
+  "paras": [
+   "Dear India International School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. India International School in Sharjah follows the CBSE curriculum and uses the Montessori system in its KG programme."
+  ],
+  "items": [
+   "Delivered recommendations to school management from a research study I conducted on problems of student enrollment in resource rooms and inclusive education.",
+   "Achieved full inclusion of students with disabilities for the first time in a public school."
+  ],
+  "after": [
+   "I am applying for a Special Educator, Inclusion Coordinator or Shadow Teacher role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة الهند الدولية بالشارقة | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة الهند الدولية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. مدرسة الهند الدولية في الشارقة تتبع منهج CBSE، وتطبق نظام مونتيسوري في برنامج الروضة.\n- قدّمت لإدارة المدرسة توصيات دراسة علمية أجريتها حول مشكلات التحاق الطلبة بغرفة المصادر والتعليم الدامج.\n- حققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية.\nأتقدم لوظيفة معلم تربية خاصة (Special Educator) أو منسق تعليم دامج أو معلم ظل. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 34,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, Al Kamal American School | Amer AlSaaideh",
+  "paras": [
+   "Dear Al Kamal American Private International School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Al Kamal American Private International School in Al Ramtha, Sharjah, was established in 2003, teaches the American curriculum and is accredited by Cognia."
+  ],
+  "items": [
+   "Delivered behavior modification courses at Al-Ahliyya Amman University and a behavior modification workshop at the University of Petra.",
+   "Managed the lists of students eligible for resource room and inclusive education services, and built an Individualized Education Plan (IEP) for each student."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Learning Support Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة الكمال الأمريكية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة الكمال الأمريكية الخاصة الدولية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تأسست مدرسة الكمال الأمريكية الخاصة الدولية في الرمثاء بالشارقة عام 2003، وتدرّس المنهج الأمريكي، وهي معتمدة من Cognia.\n- قدّمت دورات في تعديل السلوك في جامعة عمّان الأهلية، وورشة في فنيات تعديل السلوك في جامعة البتراء.\n- أدرت إعداد قوائم الطلبة المستهدفين بخدمات غرفة المصادر والتعليم الدامج، وبنيت خطة تربوية فردية (IEP) لكل طالب.\nأتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 35,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, APS Kalba | Amer AlSaaideh",
+  "paras": [
+   "Dear American Private School of Kalba Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. American Private School of Kalba is on the east coast of the UAE and serves students from Kalba and the nearby coastal communities."
+  ],
+  "items": [
+   "Led training for general and inclusion teachers on working with students with intellectual disabilities, autism, and hearing, visual and physical disabilities.",
+   "Managed formal and informal assessments to identify each student's strengths and needs."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Learning Support Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، المدرسة الأمريكية في كلباء | عامر السعايدة",
+  "body_ar": "فريق التوظيف في المدرسة الأمريكية الخاصة في كلباء المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تقع المدرسة الأمريكية الخاصة في كلباء على الساحل الشرقي للإمارات، وتخدم طلبة كلباء والمناطق الساحلية المجاورة.\n- قدت تدريب المعلمين العاديين ومعلمي التعليم الدامج على التعامل مع الطلبة ذوي الإعاقات العقلية والتوحد والإعاقات السمعية والبصرية والحركية.\n- أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب.\nأتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 36,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Educator, Grace Valley Indian School | Amer AlSaaideh",
+  "paras": [
+   "Dear Grace Valley Indian School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Grace Valley Indian School in Al Ain was founded in 2011, runs classes from kindergarten to Grade 12 and is affiliated to CBSE, New Delhi."
+  ],
+  "items": [
+   "Improved resource room teaching with alternative and creative methods, which reduced resource room enrollment by 10% between 2018 and 2022.",
+   "Delivered training in behavior modification for children with disabilities and learning difficulties and in shadow teacher preparation at Al-Mubtakiroun for Counseling and Rehabilitation."
+  ],
+  "after": [
+   "I am applying for a Special Educator or Resource Room Teacher role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة جريس فالي الهندية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة جريس فالي الهندية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تأسست مدرسة جريس فالي الهندية في العين عام 2011، وتدرّس من الروضة حتى الصف الثاني عشر، وهي تابعة لمجلس CBSE في نيودلهي.\n- حسّنت طرق التدريس في غرفة المصادر بطرق بديلة وإبداعية، فانخفضت نسبة التحاق الطلبة بها 10% بين 2018 و2022.\n- قدّمت في المبتكرون للإرشاد وإعادة التأهيل تدريباً في تعديل السلوك للأطفال ذوي الإعاقة وصعوبات التعلم وفي إعداد معلمي الظل.\nأتقدم لوظيفة معلم تربية خاصة (Special Educator) أو معلم غرفة مصادر. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 37,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Learning Support Teacher, PACE Springfield | Amer AlSaaideh",
+  "paras": [
+   "Dear PACE Springfield International School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. PACE Springfield International School in Al Awir follows a British curriculum from FS1 to Year 8 and has an Inclusion programme for students with SEND."
+  ],
+  "items": [
+   "Managed the lists of students eligible for resource room and inclusive education services, and built an Individualized Education Plan (IEP) for each student.",
+   "Achieved full inclusion of students with disabilities for the first time in a public school."
+  ],
+  "after": [
+   "I am applying for a Learning Support Teacher, SEN Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم دعم تعلّم، مدرسة بيس سبرينغفيلد | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة بيس سبرينغفيلد الدولية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تتبع مدرسة بيس سبرينغفيلد الدولية في العوير منهجاً بريطانياً من FS1 حتى Year 8، ولديها برنامج للدمج لطلبة الاحتياجات التعليمية الخاصة والإعاقة (SEND).\n- أدرت إعداد قوائم الطلبة المستهدفين بخدمات غرفة المصادر والتعليم الدامج، وبنيت خطة تربوية فردية (IEP) لكل طالب.\n- حققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية.\nأتقدم لوظيفة معلم دعم تعلّم أو معلم احتياجات تعليمية خاصة أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 38,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Learning Support Teacher, SIPS | Amer AlSaaideh",
+  "paras": [
+   "Dear Sharjah International Private School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Sharjah International Private School has a British curriculum section and a UAE Ministry of Education curriculum section."
+  ],
+  "items": [
+   "Led training for general and inclusion teachers on working with students with intellectual disabilities, autism, and hearing, visual and physical disabilities.",
+   "Delivered recommendations to school management from a research study I conducted on problems of student enrollment in resource rooms and inclusive education."
+  ],
+  "after": [
+   "I am applying for a Learning Support Teacher, SEN Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم دعم تعلّم، مدرسة الشارقة الدولية الخاصة | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة الشارقة الدولية الخاصة المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. لمدرسة الشارقة الدولية الخاصة قسم للمنهج البريطاني وقسم لمنهج وزارة التربية والتعليم الإماراتية.\n- قدت تدريب المعلمين العاديين ومعلمي التعليم الدامج على التعامل مع الطلبة ذوي الإعاقات العقلية والتوحد والإعاقات السمعية والبصرية والحركية.\n- قدّمت لإدارة المدرسة توصيات دراسة علمية أجريتها حول مشكلات التحاق الطلبة بغرفة المصادر والتعليم الدامج.\nأتقدم لوظيفة معلم دعم تعلّم أو معلم احتياجات تعليمية خاصة أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 39,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Educator, Springdale Indian School | Amer AlSaaideh",
+  "paras": [
+   "Dear Springdale Indian School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Springdale Indian School in Sharjah follows the CBSE curriculum from KG I to Grade X."
+  ],
+  "items": [
+   "Managed formal and informal assessments to identify each student's strengths and needs.",
+   "Delivered an interactive ADHD workshop for parents in Amman, rated Excellent."
+  ],
+  "after": [
+   "I am applying for a Special Educator or Resource Room Teacher role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة سبرينغديل الهندية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة سبرينغديل الهندية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تتبع مدرسة سبرينغديل الهندية في الشارقة منهج CBSE من KG I حتى الصف العاشر.\n- أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب.\n- قدّمت ورشة تفاعلية لأولياء الأمور عن تشتت الانتباه والنشاط الزائد (ADHD) في عمّان، بتقييم ممتاز.\nأتقدم لوظيفة معلم تربية خاصة (Special Educator) أو معلم غرفة مصادر. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 41,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Learning Support Teacher, VISS Khorfakkan | Amer AlSaaideh",
+  "paras": [
+   "Dear Hiring Team at Victoria International School of Sharjah, Khorfakkan,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Victoria International School of Sharjah in Khorfakkan is a K-9 school that teaches the Australian curriculum."
+  ],
+  "items": [
+   "Achieved full inclusion of students with disabilities for the first time in a public school.",
+   "Delivered behavior modification courses at Al-Ahliyya Amman University and a behavior modification workshop at the University of Petra."
+  ],
+  "after": [
+   "I am applying for a Learning Support Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم دعم تعلّم، مدرسة فكتوريا الدولية في خورفكان | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة فكتوريا الدولية في الشارقة (فرع خورفكان) المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. مدرسة فكتوريا الدولية في الشارقة، فرع خورفكان، مدرسة من الروضة حتى الصف التاسع تدرّس المنهج الأسترالي.\n- حققت الدمج الكلي للطلبة ذوي الإعاقة لأول مرة في مدرسة حكومية.\n- قدّمت دورات في تعديل السلوك في جامعة عمّان الأهلية، وورشة في فنيات تعديل السلوك في جامعة البتراء.\nأتقدم لوظيفة معلم دعم تعلّم أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 42,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Educator, Al Sabah Indian School | Amer AlSaaideh",
+  "paras": [
+   "Dear Al Sabah Indian Private School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Al Sabah Indian Private School in Sharjah was founded in 2003 and follows the CBSE curriculum."
+  ],
+  "items": [
+   "Delivered training in behavior modification for children with disabilities and learning difficulties and in shadow teacher preparation at Al-Mubtakiroun for Counseling and Rehabilitation.",
+   "Managed the lists of students eligible for resource room and inclusive education services, and built an Individualized Education Plan (IEP) for each student."
+  ],
+  "after": [
+   "I am applying for a Special Educator, Inclusion Coordinator or Shadow Teacher role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة الصباح الهندية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة الصباح الهندية الخاصة المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تأسست مدرسة الصباح الهندية الخاصة في الشارقة عام 2003، وتتبع منهج CBSE.\n- قدّمت في المبتكرون للإرشاد وإعادة التأهيل تدريباً في تعديل السلوك للأطفال ذوي الإعاقة وصعوبات التعلم وفي إعداد معلمي الظل.\n- أدرت إعداد قوائم الطلبة المستهدفين بخدمات غرفة المصادر والتعليم الدامج، وبنيت خطة تربوية فردية (IEP) لكل طالب.\nأتقدم لوظيفة معلم تربية خاصة (Special Educator) أو منسق تعليم دامج أو معلم ظل. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 43,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Educator, ISF | Amer AlSaaideh",
+  "paras": [
+   "Dear Indian School Fujairah Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Indian School Fujairah was established in 1980."
+  ],
+  "items": [
+   "Improved resource room teaching with alternative and creative methods, which reduced resource room enrollment by 10% between 2018 and 2022.",
+   "Managed formal and informal assessments to identify each student's strengths and needs."
+  ],
+  "after": [
+   "I am applying for a Special Educator or Resource Room Teacher role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، المدرسة الهندية في الفجيرة | عامر السعايدة",
+  "body_ar": "فريق التوظيف في المدرسة الهندية في الفجيرة المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تأسست المدرسة الهندية في الفجيرة عام 1980.\n- حسّنت طرق التدريس في غرفة المصادر بطرق بديلة وإبداعية، فانخفضت نسبة التحاق الطلبة بها 10% بين 2018 و2022.\n- أدرت تطبيق الاختبارات الرسمية وغير الرسمية لتحديد نقاط القوة والاحتياجات لدى كل طالب.\nأتقدم لوظيفة معلم تربية خاصة (Special Educator) أو معلم غرفة مصادر. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 44,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, KHAS | Amer AlSaaideh",
+  "paras": [
+   "Dear Khalifah Al Hamzah American School Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Khalifah Al Hamzah American School in Al Madam, Sharjah, teaches an American curriculum aligned with the Common Core State Standards and enriched by the UAE National Framework."
+  ],
+  "items": [
+   "Delivered an interactive ADHD workshop for parents in Amman, rated Excellent.",
+   "Led training for general and inclusion teachers on working with students with intellectual disabilities, autism, and hearing, visual and physical disabilities."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Learning Support Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة خليفة الحمزة الأمريكية | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة خليفة الحمزة الأمريكية المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. تدرّس مدرسة خليفة الحمزة الأمريكية في المدام بالشارقة منهجاً أمريكياً متوافقاً مع معايير Common Core ومعززاً بالإطار الوطني الإماراتي.\n- قدّمت ورشة تفاعلية لأولياء الأمور عن تشتت الانتباه والنشاط الزائد (ADHD) في عمّان، بتقييم ممتاز.\n- قدت تدريب المعلمين العاديين ومعلمي التعليم الدامج على التعامل مع الطلبة ذوي الإعاقات العقلية والتوحد والإعاقات السمعية والبصرية والحركية.\nأتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ },
+ {
+  "id": 45,
+  "lang": "EN",
+  "cv": "NoPhD",
+  "subject": "Application | Special Education Teacher, LISG | Amer AlSaaideh",
+  "paras": [
+   "Dear Liwa International School for Girls Hiring Team,",
+   "I am Amer Abdeljalil, a special education teacher with an MA in Special Education (Excellent) and over five years as a resource room teacher and inclusion coordinator in Jordanian Ministry of Education schools. I also worked in Qatar as a special education specialist. Liwa International School for Girls in Al Ain, established in 2016, is an all-girls American school rated Very Good by ADEK."
+  ],
+  "items": [
+   "Managed the lists of students eligible for resource room and inclusive education services, and built an Individualized Education Plan (IEP) for each student.",
+   "Delivered recommendations to school management from a research study I conducted on problems of student enrollment in resource rooms and inclusive education."
+  ],
+  "after": [
+   "I am applying for a Special Education Teacher, Learning Support Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "subject_ar": "طلب توظيف | معلم تربية خاصة، مدرسة ليوا الدولية للبنات | عامر السعايدة",
+  "body_ar": "فريق التوظيف في مدرسة ليوا الدولية للبنات المحترمين،\nأنا عامر عبد الجليل، معلم تربية خاصة أحمل ماجستير التربية الخاصة بتقدير امتياز، ولي أكثر من خمس سنوات معلماً لغرفة المصادر ومنسقاً للتعليم الدامج في مدارس وزارة التربية والتعليم الأردنية. وعملت أيضاً في قطر أخصائياً للتربية الخاصة. مدرسة ليوا الدولية للبنات في العين، التي تأسست عام 2016، مدرسة أمريكية للبنات حصلت على تقييم \"جيد جداً\" من ADEK.\n- أدرت إعداد قوائم الطلبة المستهدفين بخدمات غرفة المصادر والتعليم الدامج، وبنيت خطة تربوية فردية (IEP) لكل طالب.\n- قدّمت لإدارة المدرسة توصيات دراسة علمية أجريتها حول مشكلات التحاق الطلبة بغرفة المصادر والتعليم الدامج.\nأتقدم لوظيفة معلم تربية خاصة أو معلم دعم تعلّم أو منسق تعليم دامج. سيرتي الذاتية مرفقة."
+ }
+]

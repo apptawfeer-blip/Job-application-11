@@ -1,0 +1,224 @@
+[
+ {
+  "id": 3,
+  "fact": "كلية العلوم التربوية في جامعة الحسين بن طلال أُنشئت بقرار مجلس الأمناء عام 1999، وتذكر صفحتها دعم الطلبة ذوي الاحتياجات التربوية الخاصة (المصدر: https://ahu.edu.jo/EN-article-41037).",
+  "about": "جامعة الحسين بن طلال جامعة حكومية في معان جنوب الأردن (النطاق ahu.edu.jo). تضم كلية للعلوم التربوية أُنشئت عام 1999، وتذكر صفحتها التربية الخاصة ودعم الطلبة ذوي الاحتياجات التربوية الخاصة.",
+  "facts": [
+   "جامعة حكومية في معان",
+   "كلية العلوم التربوية منذ 1999",
+   "تذكر الكلية دعم ذوي الاحتياجات الخاصة"
+  ],
+  "url": "https://ahu.edu.jo/EN-article-41037",
+  "limited": true,
+  "warn": "الاسم في الملف 'AHU University' والمدينة عمّان من دليل مدارسنا، لكن النطاق ahu.edu.jo لجامعة الحسين بن طلال في معان. الموقع الرسمي لا يفتح الآن (503/خطأ شهادة)، فالمعلومة مأخوذة من صفحة الكلية عبر البحث. الإيميل ahu@ahu.edu.jo عام ومن الدليل ولم أتحقق من ظهوره في الموقع (MX يعمل). التعيين في الجامعات الحكومية غالباً عبر إعلانات رسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 8,
+  "fact": "كلية الملكة رانيا للطفولة في الجامعة الهاشمية تضم قسماً للتربية الخاصة (SECoordinator@hu.edu.jo) وروضة الجامعة الهاشمية الدامجة (المصدر: https://hu.edu.jo/facnew/departments.aspx?unitid=81000000).",
+  "about": "الجامعة الهاشمية جامعة حكومية في الزرقاء. تضم كلية الملكة رانيا للطفولة وفيها قسم التربية الخاصة وقسم الطفولة المبكرة وروضة دامجة، وكلية العلوم التربوية والتنمية البشرية التي تقدم الدبلوم العالي لإعداد المعلمين. وحدة الموارد البشرية فيها بريد خاص لشؤون الهيئة التدريسية.",
+  "facts": [
+   "جامعة حكومية في الزرقاء",
+   "قسم التربية الخاصة في كلية الملكة رانيا للطفولة",
+   "روضة الجامعة الهاشمية الدامجة",
+   "إعلانات الوظائف في صفحة الموارد البشرية"
+  ],
+  "url": "https://hu.edu.jo/facnew/departments.aspx?unitid=81000000",
+  "limited": false,
+  "warn": "الإيميل في الملف huniv@hu.edu.jo عام. استُخدم بريد شؤون الهيئة التدريسية في وحدة الموارد البشرية من الموقع الرسمي. بديل: قسم التربية الخاصة SECoordinator@hu.edu.jo. الإعلانات الحالية (1/12) لطب الأسنان فقط، والتعيين عادة عبر إعلان رسمي.",
+  "careers_url": "https://hu.edu.jo/unitcenter/jobadv.aspx",
+  "vacancy": "",
+  "better_email": "AcadmicStaff@hu.edu.jo",
+  "better_email_src": "https://hu.edu.jo/unitCenter/index.aspx?typ=53&unitid=30000000",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 13,
+  "fact": "أكاديمية نون في جدة مدرسة دولية ثنائية اللغة معتمدة من مجلس المدارس الدولية (CIS)، ومدرسة عالمية معتمدة لبرنامج دبلوم البكالوريا الدولية (المصدر: https://nunacademy.com/).",
+  "about": "أكاديمية نون مدرسة دولية خاصة ثنائية اللغة في جدة (حي الزهراء)، معتمدة من CIS، وتقدم منهجاً متوافقاً مع كامبريدج من مرحلة الطفولة المبكرة حتى دبلوم البكالوريا الدولية. فيها نحو 1266 طالباً و126 معلماً.",
+  "facts": [
+   "جدة، حي الزهراء",
+   "معتمدة من CIS ومدرسة IB للدبلوم",
+   "من الطفولة المبكرة حتى الثانوية",
+   "1266 طالباً و126 معلماً"
+  ],
+  "url": "https://nunacademy.com/",
+  "limited": false,
+  "warn": "الإيميل admissions@ للقبول (منشور في الموقع، MX يعمل)، ولا يوجد إيميل توظيف. الوظائف المعلنة الآن (مساعد معلم، فن، استقبال، عربي) لا تشمل التربية الخاصة، والتقديم عليها بنماذج Google. مدرسة دولية ثنائية اللغة واللغة في الاختيار عربية.",
+  "careers_url": "https://www.nunacademy.com/current-opportunities/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "OWIS Al Jazeera هي الحرم الثاني لمدارس One World International School في الرياض، وتدرّس منهجاً أمريكياً من KG 1 حتى الصف الخامس (المصدر: https://owis.org/sa/owis-american-academy/).",
+  "about": "مدرسة OWIS الجزيرة في الرياض تابعة لمجموعة Global Schools Group (سنغافورة) التي تدير 64 حرماً في 11 دولة. تدرّس المنهج الأمريكي (Common Core وNGSS) من الروضة حتى الصف الخامس، وتصف منهجها بأنه دامج ويناسب المتعلمين المختلفين.",
+  "facts": [
+   "الرياض، حي الجزيرة",
+   "منهج أمريكي من KG1 حتى الصف 5",
+   "تتبع Global Schools Group"
+  ],
+  "url": "https://owis.org/sa/owis-american-academy/",
+  "limited": false,
+  "warn": "الإيميل adm.owisaaruh@ للقبول (منشور في موقع المدرسة، MX يعمل). التوظيف عبر بوابة GSG ولا وظيفة تربية خاصة معلنة الآن. نفس مجموعة GSG التي تتبعها GIIS أبوظبي (id 48).",
+  "careers_url": "https://careers.globalschools.com/gsg",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "",
+  "about": "مدارس دار البراح الأهلية في الرياض كانت تابعة لتدريس القابضة بين 2009 و2021 ثم بيعت.",
+  "facts": [],
+  "url": "https://tadreesholding.com/about-us/our-history/",
+  "limited": false,
+  "warn": "ahameed@tadreesholding.com شخصي ولشركة باعت المدرسة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "الإيميل ahameed@tadreesholding.com شخصي ويتبع تدريس القابضة التي باعت دار البراح عام 2021 (حسب موقعها)، فلم يعد للمدرسة، ولم أجد موقعاً أو إيميلاً رسمياً للمدرسة."
+ },
+ {
+  "id": 28,
+  "fact": "تدير مدرسة دبي الأمريكية برنامج Life Centered Education (سابقاً التربية الخاصة) للطلبة ذوي الاحتياجات العقلية والنمائية الأشد، إلى جانب برنامج دعم التعلم (المصدر: https://www.asdubai.org/learning/learning-support-services).",
+  "about": "مدرسة دبي الأمريكية مدرسة مستقلة غير ربحية تدرّس المنهج الأمريكي من الروضة حتى الصف 12. لديها برنامج دعم تعلم دامج، وبرنامج Life Centered Education للطلبة ذوي الاحتياجات العقلية والنمائية الأشد، وأخصائي نفسي ومعالج نطق.",
+  "facts": [
+   "دبي، منهج أمريكي PreK-12",
+   "مدرسة غير ربحية",
+   "برنامج دعم التعلم وبرنامج Life Centered Education",
+   "التوظيف عبر Search Associates وTES"
+  ],
+  "url": "https://www.asdubai.org/learning/learning-support-services",
+  "limited": false,
+  "warn": "أولوية: وظيفة معلنة. الإيميلات في الملف للقبول والخريجين؛ استُخدم asdadmin@asdubai.org المنشور في الموقع. التقديم الرسمي عبر Search Associates أو TES فقط، فيلزم أن يقدّم المستخدم عبر المنصة أيضاً.",
+  "careers_url": "https://www.asdubai.org/work-at-asd",
+  "vacancy": "Learning Support Teacher (High School) + Elementary School Life Centered Education | https://www.asdubai.org/work-at-asd | نُشرت 27/11/2026 و29/10/2026، لا موعد نهائي معلن، التقديم عبر Search Associates أو TES",
+  "better_email": "asdadmin@asdubai.org",
+  "better_email_src": "https://www.asdubai.org/work-at-asd",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "Forest Oasis حضانة للطفولة المبكرة في أم سقيم بدبي تعتمد نهج المدرسة في الطبيعة (Forest School) وإطار EYFS، وتستقبل الأطفال من 45 يوماً حتى 5 سنوات (المصدر: https://childrensoasisnursery.com/).",
+  "about": "موقع Children's Oasis Nursery يعرض الآن الحضانة باسم Forest Oasis Nursery في أم سقيم بدبي. حضانة بريطانية (EYFS) تعتمد التعلم في الطبيعة، وتستقبل الأطفال من 45 يوماً حتى 5 سنوات، وتذكر 30 عاماً من الخبرة.",
+  "facts": [
+   "دبي، أم سقيم",
+   "إطار EYFS ونهج Forest School",
+   "من 45 يوماً حتى 5 سنوات"
+  ],
+  "url": "https://childrensoasisnursery.com/",
+  "limited": false,
+  "warn": "الحضانة غيّرت اسمها على ما يبدو إلى Forest Oasis Nursery (نفس النطاق). الإيميل في الملف jennifer@ شخصي ومن الدليل؛ استُخدم info.burj@childrensoasisnursery.com الظاهر في صفحات الموقع (MX يعمل)، وقد يكون لفرع آخر. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info.burj@childrensoasisnursery.com",
+  "better_email_src": "https://childrensoasisnursery.com/about",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 38,
+  "fact": "تذكر The Indian Academy Dubai أنها تعدّ خططاً تربوية فردية (IEPs) للطلبة ذوي الاحتياجات التربوية الخاصة أو الإعاقة، ولديها معلمو مصادر وتربية خاصة (المصدر: https://indianacademydubai.com/student-care-support/).",
+  "about": "الأكاديمية الهندية في دبي (محيصنة 4) مدرسة منهج CBSE من ما قبل الروضة حتى الصف 12، تتبع مجموعة LEAMS Education. تعدّ خططاً تربوية فردية للطلبة ذوي الاحتياجات الخاصة، ولديها خدمات دعم تعلم ومعلمو تربية خاصة.",
+  "facts": [
+   "دبي، محيصنة 4",
+   "منهج CBSE من Pre-KG حتى الصف 12",
+   "خطط IEP ودعم التعلم",
+   "تتبع مجموعة LEAMS"
+  ],
+  "url": "https://indianacademydubai.com/student-care-support/",
+  "limited": false,
+  "warn": "أولوية: وظيفة SEN Teacher معلنة في بوابة مجموعة LEAMS (دبي، المدرسة غير محددة)؛ قدّم عبر الرابط أيضاً. الإيميل admission@ للقبول؛ استُخدم info@ المنشور في الموقع. نفس مجموعة Apple International Community School (id 37 في دفعة 5/12).",
+  "careers_url": "https://leamseducation.com/career/",
+  "vacancy": "SEN Teacher (LEAMS Education، دبي، المدرسة غير محددة) | https://leamseducation.com/career/#op-708830-sen-teacher- | لا موعد نهائي معلن",
+  "better_email": "info@indianacademydubai.com",
+  "better_email_src": "https://indianacademydubai.com/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 43,
+  "fact": "تدرّس المدرسة البريطانية الدولية في أبوظبي المنهج الوطني الإنجليزي وCambridge IGCSE ودبلوم البكالوريا الدولية، وهي ضمن مدارس Nord Anglia (المصدر: https://www.nordangliaeducation.com/bis-abu-dhabi).",
+  "about": "المدرسة البريطانية الدولية في أبوظبي من مدارس Nord Anglia، تقبل من الحضانة حتى الثانوية، وتدرّس المنهج الوطني الإنجليزي وIGCSE ودبلوم IB وBTEC. مصنفة متميزة من دائرة التعليم والمعرفة، وتنشر بريداً خاصاً لاستفسارات الوظائف.",
+  "facts": [
+   "أبوظبي، Nord Anglia",
+   "المنهج الإنجليزي وIGCSE وIB",
+   "مصنفة متميزة من ADEK",
+   "بريد للوظائف hr@bisad.ae"
+  ],
+  "url": "https://www.nordangliaeducation.com/bis-abu-dhabi",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول؛ استُخدم hr@bisad.ae المنشور في الموقع لاستفسارات الوظائف. الوظائف المعلنة الآن مواد أكاديمية فقط (لا SEN).",
+  "careers_url": "https://www.nordangliaeducation.com/bis-abu-dhabi/careers",
+  "vacancy": "",
+  "better_email": "hr@bisad.ae",
+  "better_email_src": "https://www.nordangliaeducation.com/bis-abu-dhabi",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 48,
+  "fact": "تدرّس مدرسة GIIS في أبوظبي منهج CBSE من الصف الأول حتى الثاني عشر، ولها برنامج Global Montessori للروضة (المصدر: https://globalindianschool.org/abudhabi/about).",
+  "about": "مدرسة جلوبال إنديان الدولية في أبوظبي (بني ياس الشرقية) تتبع Global Schools Group. تدرّس منهج CBSE من الصف الأول حتى الثاني عشر وبرنامج مونتيسوري للروضة، وتأسست شبكتها عام 2002.",
+  "facts": [
+   "أبوظبي، بني ياس الشرقية",
+   "منهج CBSE ومونتيسوري للروضة",
+   "تتبع Global Schools Group"
+  ],
+  "url": "https://globalindianschool.org/abudhabi/about",
+  "limited": false,
+  "warn": "الإيميل relations.abudhabi@ من الدليل ولا يظهر في الموقع (الموقع ينشر admission.dxb2@ فقط)، ونطاقه يعمل (MX). التوظيف عبر بوابة GSG ولا وظيفة تربية خاصة معلنة. نفس مجموعة OWIS (id 18).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 53,
+  "fact": "تدير مدرسة بلفيدير البريطانية في أبوظبي حضانة Belvedere British Nursery التي تتبع الإطار البريطاني EYFS (المصدر: https://belvederebritishschool.ae/).",
+  "about": "مدرسة بلفيدير البريطانية في أبوظبي مدرسة منهج بريطاني شعارها 'الإعداد للحياة'، ولها حضانة تتبع EYFS. لديها صفحة 'انضم إلينا' تطلب إرسال السير إلى بريد الموارد البشرية.",
+  "facts": [
+   "أبوظبي، منهج بريطاني",
+   "حضانة تتبع EYFS",
+   "صفحة دمج في الموقع",
+   "السير إلى bbs.hr@"
+  ],
+  "url": "https://belvederebritishschool.ae/",
+  "limited": false,
+  "warn": "الإيميلات في الملف للاستفسارات والقبول؛ استُخدم bbs.hr@belvederebritishschool.com المنشور في صفحة Join us. صفحة الدمج في الموقع بلا محتوى.",
+  "careers_url": "https://belvederebritishschool.ae/join-us/",
+  "vacancy": "",
+  "better_email": "bbs.hr@belvederebritishschool.com",
+  "better_email_src": "https://belvederebritishschool.ae/join-us/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "id": 4,
+  "fact": "",
+  "about": "مدرسة ابتدائية بريطانية في تبوك أُنشئت لأبناء موظفي BAE Systems (حسب دليل Edarabia). موقعها المسجل لا يعمل ونطاق إيميلها بلا خادم بريد.",
+  "facts": [
+   "مدرسة ابتدائية بمنهج بريطاني في تبوك",
+   "المصدر دليل Edarabia فقط"
+  ],
+  "url": "https://www.edarabia.com/tabuk-primary-school-tabuk-saudi-arabia/",
+  "limited": true,
+  "warn": "tabukprimaryschool.edu.sa غير موجود (NXDOMAIN)، وtabukprimaryschool.com بلا MX وبلا موقع. قد تكون BISR Tabuk (https://bisr.com.sa/tabuk) خليفتها لكن لم يتأكد ذلك.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "نطاق الإيميل بلا خادم بريد (MX) والموقع الرسمي لا يعمل، ولا يوجد إيميل رسمي بديل مؤكد."
+ },
+ {
+  "id": 9,
+  "fact": "",
+  "about": "مركز تدريب في جدة مسجل في دليل Edarabia. نطاق موقعه وإيميله cptc.edu.sa غير موجود.",
+  "facts": [
+   "مركز تدريب في جدة",
+   "النطاق غير موجود"
+  ],
+  "url": "https://www.edarabia.com/comprehensive-prevention-training-center-jeddah-saudi-arabia/",
+  "limited": true,
+  "warn": "cptc.edu.sa لا يوجد في DNS (NXDOMAIN).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "النطاق cptc.edu.sa غير موجود (لا موقع ولا خادم بريد)، ولا إيميل رسمي بديل، ولا دليل على صلته بالتربية الخاصة."
+ },
+ {
+  "id": 14,
+  "fact": "",
+  "about": "Global Knowledge (التابعة لـ Skillsoft) شركة تدريب في تقنية المعلومات والشهادات المهنية التقنية، ولها مكتب في الرياض.",
+  "facts": [
+   "تدريب تقنية معلومات وشهادات تقنية",
+   "تابعة لـ Skillsoft"
+  ],
+  "url": "http://www.globalknowledge.com/en-sa/",
+  "limited": true,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "غير ذي صلة: شركة تدريب في تقنية المعلومات بلا تربية خاصة أو تعليم."
+ },
+ {
+  "id": 19,
+  "fact": "",
+  "about": "كليات عنيزة كليات أهلية في عنيزة بالقصيم بدأت عام 2016/2017، وتضم ثلاث كليات: العلوم الإنسانية والإدارية، والهندسة وتقنية المعلومات، والتمريض.",
+  "facts": [
+   "عنيزة، القصيم، تأسست 2016",
+   "20 برنامج بكالوريوس في الإدارة والقانون وعلم النفس والهندسة والتمريض",
+   "لا يوجد برنامج تربية أو تربية خاصة"
+  ],
+  "url": "https://www.oc.edu.sa/en/about",
+  "limited": false,
+  "warn": "oc@oc.edu.sa لا يظهر في صفحة التواصل الرسمية (MX يعمل). لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "غير ذي صلة: لا يوجد فيها قسم أو برنامج للتربية أو التربية الخاصة (برامجها إدارة وقانون وعلم نفس وهندسة وتمريض)، فلا مكان لمحاضر تربية خاصة."
+ },
+ {
+  "id": 24,
+  "fact": "افتُتحت مدرسة الشويفات الدولية في مجمع دبي للاستثمار (ISC-DIP) في سبتمبر 2012، وهي مدرسة نهارية مختلطة غير انتقائية تدرّس بالإنجليزية وتتبع شبكة SABIS (المصدر: https://iscdip.sabis.net/contact-us).",
+  "about": "مدرسة الشويفات الدولية في مجمع دبي للاستثمار عضو في شبكة SABIS العالمية، افتُتحت عام 2012، وهي مدرسة نهارية مختلطة غير انتقائية تدرّس بالإنجليزية من الروضة حتى الثانوية. لديها خدمات دعم للطلبة تشمل دعم التعلم ومتابعة الفجوات التعليمية لكل طالب.",
+  "facts": [
+   "دبي، مجمع دبي للاستثمار 1",
+   "افتُتحت سبتمبر 2012، شبكة SABIS",
+   "مختلطة غير انتقائية، من الروضة حتى الثانوية",
+   "خدمات دعم التعلم للطلبة"
+  ],
+  "url": "https://iscdip.sabis.net/contact-us",
+  "limited": false,
+  "warn": "الإيميل iscdip@iscdip.sabis.net منشور في الموقع الرسمي (MX يعمل). التوظيف أيضاً عبر بوابة SABIS (https://careers.sabis.net). فرع آخر من SABIS (الدوحة) أُرسل له 27/11 بإيميله الخاص.",
+  "careers_url": "https://careers.sabis.net/educational-services/asia/u-a-e-oman-qatar-bahrain/u-a-e-oman-qatar-bahrain",
+  "vacancy": "",
+  "better_email": "iscdip@iscdip.sabis.net",
+  "better_email_src": "https://iscdip.sabis.net/contact-us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "في مدرسة ستار الدولية في مردف يعمل فريق الدمج مع الطلبة في مجموعات صغيرة داخل الغرفة الحسية، ولديها مساعدو دعم تعلم (المصدر: https://www.starmirdifschool.com/school-life/kindness-and-inclusivity).",
+  "about": "مدرسة ستار الدولية في مردف بدبي مدرسة بريطانية تتبع المنهج الوطني الإنجليزي للأعمار 3 إلى 18، وهي ضمن شبكة International Schools Partnership (ISP). تقدم دعم التعلم للطلبة ذوي الاحتياجات التعليمية والموهوبين ومتعلمي الإنجليزية كلغة إضافية، ولديها غرفة حسية يعمل فيها فريق الدمج مع الطلبة في مجموعات صغيرة.",
+  "facts": [
+   "دبي، مردف، منهج بريطاني للأعمار 3–18",
+   "ضمن شبكة ISP",
+   "غرفة حسية وفريق دمج ومساعدو دعم تعلم",
+   "طلبة من أكثر من 80 جنسية"
+  ],
+  "url": "https://www.starmirdifschool.com/school-life/kindness-and-inclusivity",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول. استُخدم بدلاً منه reception@starmirdif.com المنشور في الموقع الرسمي (MX يعمل). التوظيف الرسمي عبر بوابة ISP (Workday)، ولم يمكن فحص الوظائف المعلنة فيها آلياً.",
+  "careers_url": "https://www.starmirdifschool.com/careers",
+  "vacancy": "",
+  "better_email": "reception@starmirdif.com",
+  "better_email_src": "https://www.starmirdifschool.com/contact-us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "تأسست أكاديمية المستقبل الدولية في العين عام 2010، وتتبع المنهج الأمريكي (US Common Core) من الروضة حتى الصف الثاني عشر (المصدر: https://fia.fischools.com/about-fia/).",
+  "about": "أكاديمية المستقبل الدولية مدرسة خاصة في العين تأسست عام 2010 ضمن مجموعة Future International Education، وتتبع المنهج الأمريكي من الروضة حتى الصف 12 مع برامج AP. من أهدافها المعلنة توفير فرص الدمج والمساعدة التربوية الخاصة للطلبة ذوي الاحتياجات الخاصة.",
+  "facts": [
+   "العين، تأسست 2010",
+   "منهج أمريكي US Common Core وبرامج AP",
+   "من الروضة حتى الصف 12",
+   "هدف معلن: الدمج والمساعدة التربوية الخاصة"
+  ],
+  "url": "https://fia.fischools.com/about-fia/",
+  "limited": false,
+  "warn": "ليست نفس Emirates Future International Academy (أبوظبي، منهج CBSE، efiaschool.com) التي أُرسل لها 6/12. صفحة التوظيف تنشر إيميلين: recruitment@fischools.com وjobs2025@fischools.com (اختير الأول، النطاق MX يعمل).",
+  "careers_url": "https://fia.fischools.com/careers/",
+  "vacancy": "",
+  "better_email": "recruitment@fischools.com",
+  "better_email_src": "https://fia.fischools.com/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "تأسست مدرسة ليوا الدولية في فلج هزاع بالعين عام 1992، وتقدم تعليماً دولياً أمريكياً لأكثر من 3300 طالب (المصدر: https://liwaschool.ae/aboutus/).",
+  "about": "مدرسة ليوا الدولية في فلج هزاع بالعين تأسست عام 1992 وتتبع مجموعة ليوا للتعليم، وتقدم منهجاً أمريكياً دولياً لأكثر من 3300 طالب من الروضة حتى الثانوية. تقييمها من دائرة التعليم والمعرفة (ADEK) جيد جداً، وفيها مركز مصادر ولها سياسة دمج منشورة.",
+  "facts": [
+   "العين، فلج هزاع، تأسست 1992",
+   "منهج أمريكي، أكثر من 3300 طالب",
+   "تقييم ADEK: جيد جداً",
+   "ضمن مجموعة ليوا للتعليم (عدة مدارس وحضانات)"
+  ],
+  "url": "https://liwaschool.ae/aboutus/",
+  "limited": false,
+  "warn": "careercounselor@ للإرشاد المهني للطلبة، فاستُخدم Info@liwaschool.com المنشور في الموقع (MX يعمل). liwaschool.com لا يعمل والموقع الحالي liwaschool.ae. في بوابة ليوا وظيفة Inclusion Teacher بفرع البطين للبنات لكنها للمواطنين الإماراتيين فقط (غير مناسبة).",
+  "careers_url": "https://liwaeducation.com/careers/",
+  "vacancy": "",
+  "better_email": "info@liwaschool.com",
+  "better_email_src": "https://liwaschool.ae/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

@@ -1,0 +1,208 @@
+[
+ {
+  "id": 41,
+  "fact": "أصبحت International Digital Private School مدرسة معتمدة لبرنامج السنوات الابتدائية IB PYP في ديسمبر 2023 (المصدر: https://www.dps.edu.om/).",
+  "about": "International Digital Private School (IDPS) مدرسة خاصة مختلطة في بوشر بمسقط تقدم برامج البكالوريا الدولية PYP وMYP وبرنامج الدبلوم، إضافة إلى دبلوم التعليم العام العُماني. يذكر موقعها أنها مدرسة دامجة، وأن عدد الطلبة في الصف لا يتجاوز 20.",
+  "facts": [
+   "مدرسة IB معتمدة لبرنامج PYP منذ ديسمبر 2023 وتقدم MYP",
+   "تقدم أيضاً دبلوم التعليم العام (GED) العُماني",
+   "الحد الأقصى 20 طالباً في الصف",
+   "تصف نفسها بأنها مدرسة مختلطة ودامجة"
+  ],
+  "url": "https://www.dps.edu.om/",
+  "limited": false,
+  "warn": "الإيميل الوحيد في الموقع info@dps.edu.om؛ admissions@dps.edu.om من الدليل فقط وغير ظاهر في الموقع، فاستُخدم info@. للنطاق خادم بريد (Google). لا صفحة توظيف. selection.json وضع AR وهي مدرسة IB دولية ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@dps.edu.om",
+  "better_email_src": "https://www.dps.edu.om/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 42,
+  "fact": "Oman Private School مدرسة كامبريدج في مسقط تأسست عام 1977 وتستقبل الطلبة من 3 إلى 19 سنة (المصدر: https://omanprivateschool.com/about-oman-school/).",
+  "about": "Oman Private School مدرسة خاصة في مسقط تدرّس منهج كامبريدج من الروضة حتى الصف الثاني عشر، وتجمع بين التعليم الدولي والقيم الإسلامية. تأسست عام 1977، ويذكر موقعها أن طلابها من 28 جنسية ومتوسط حجم الصف 18 طالباً.",
+  "facts": [
+   "مدرسة كامبريدج، من الروضة حتى الصف 12",
+   "تأسست عام 1977",
+   "طلاب من 28 جنسية، ومتوسط الصف 18",
+   "صفحة التوظيف تطلب إرسال السيرة إلى careers@omanprivateschool.com"
+  ],
+  "url": "https://omanprivateschool.com/",
+  "limited": false,
+  "warn": "الوظائف المنشورة في صفحة التوظيف قديمة (2022/2023) وليست تربية خاصة، لكن الصفحة تطلب إرسال السير إلى careers@omanprivateschool.com. للنطاق خادم بريد. selection.json وضع AR وهي مدرسة كامبريدج دولية ← EN.",
+  "careers_url": "https://omanprivateschool.com/career/",
+  "vacancy": "",
+  "better_email": "careers@omanprivateschool.com",
+  "better_email_src": "https://omanprivateschool.com/career/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 43,
+  "fact": "أنشأت Pakistan School Muscat مركزاً للتربية الخاصة (Centre for Special Education) عام 2012 يخدم طلبة من الروضة حتى الصف الثامن (المصدر: https://www.pakistanschool.edu.om/index.php/specialised-education/).",
+  "about": "Pakistan School Muscat مدرسة باكستانية في روي بمسقط تأسست عام 1975 وتعمل تحت إشراف وزارة التربية والتعليم العُمانية، ولها فروع في عدة مدن عُمانية. أنشأت عام 2012 مركزاً للتربية الخاصة يخدم 18 طالباً من الروضة حتى الصف الثامن، فيه أربعة معلمين للتربية الخاصة وصفوف للصم.",
+  "facts": [
+   "تأسست عام 1975، ولها فروع في السيب وصلالة وصحار والسويق والبريمي ونزوى",
+   "مركز التربية الخاصة منذ 2012: 18 طالباً وأربعة معلمين تربية خاصة",
+   "صفوف للطلبة الصم",
+   "التقديم على الوظائف المعلنة عبر نموذج Google في صفحة Career"
+  ],
+  "url": "https://www.pakistanschool.edu.om/",
+  "limited": false,
+  "warn": "حقل الإيميل في الملف فيه نسخة معطوبة (http://). الموقع يذكر principal.psm@pakistanschool.edu.om لمدير المدرسة في صفحة التواصل، وgulrahim@ في التذييل؛ استُخدم principal.psm@. إعلان المعلمين في صفحة Career لمواد عامة وانتهى موعده (24 يونيو 2026) ويُقدَّم عبر نموذج Google. للنطاق خادم بريد (Google).",
+  "careers_url": "https://www.pakistanschool.edu.om/index.php/career/",
+  "vacancy": "",
+  "better_email": "principal.psm@pakistanschool.edu.om",
+  "better_email_src": "https://www.pakistanschool.edu.om/index.php/contact-us/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 44,
+  "fact": "Al Khalili Group مجموعة شركات عُمانية في المقاولات والكهرباء والتقنية والنفط والغاز (المصدر: https://www.alkhalili.com/).",
+  "about": "Al Khalili Group مجموعة شركات في عُمان والإمارات وقطر تعمل في المقاولات والأعمال الكهربائية والتقنية والخدمات اللوجستية والنفط والغاز. ليست مدرسة ولا جهة تربية خاصة.",
+  "facts": [
+   "مجموعة شركات مقاولات وتجارة",
+   "ليست جهة تعليمية"
+  ],
+  "url": "https://www.alkhalili.com/",
+  "limited": false,
+  "warn": "شركة مقاولات، صُنّفت خطأً مدرسة في ملف الدولة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "company",
+  "drop": true,
+  "drop_reason": "شركة مقاولات وتجارة وليست جهة تعليم أو تربية خاصة (مستبعد – غير ذي صلة)."
+ },
+ {
+  "id": 45,
+  "fact": "Ibn Al Hytham Islamic School مدرسة تتبع منهج CBSE في البحرين تأسست عام 1989 (المصدر: https://www.ihisbahrain.com/).",
+  "about": "Ibn Al Hytham Islamic School (IHIS) مدرسة إسلامية تتبع منهج CBSE الهندي في منطقة المقشع بالبحرين، تأسست عام 1989 وتدرّس من الصف الأول حتى الثاني عشر. يذكر موقعها أن فيها أكثر من 180 معلماً ويديرها مجلس أمناء.",
+  "facts": [
+   "منهج CBSE، من الصف 1 حتى 12",
+   "تأسست عام 1989، حرم المقشع",
+   "أكثر من 180 معلماً"
+  ],
+  "url": "https://www.ihisbahrain.com/",
+  "limited": false,
+  "warn": "الموقع الحالي يذكر فقط info@ihisbahrain.com وsecretary@ihisbahrain.com؛ chairman@ وprincipal@ من الدليل وغير ظاهرين في الموقع، فاستُخدم info@. للنطاق خادم بريد (Outlook). لا صفحة توظيف. selection.json وضع AR وهي مدرسة CBSE بالإنجليزية ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@ihisbahrain.com",
+  "better_email_src": "https://www.ihisbahrain.com/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 46,
+  "fact": "New Millennium School مدرسة تتبع منهج CBSE في البحرين منذ 2004، ويصفها موقعها بأنها أول مدرسة CBSE في البحرين بتقييم Outstanding (المصدر: https://www.nms.edu.bh/).",
+  "about": "New Millennium School (NMS) مدرسة هندية تتبع منهج CBSE في البحرين، تأسست عام 2004. يذكر موقعها أن فيها أكثر من 2000 طالب ونسبة طالب إلى معلم 15 إلى 1، وأنها حصلت على تقييم Outstanding.",
+  "facts": [
+   "منهج CBSE منذ 2004",
+   "أكثر من 2000 طالب",
+   "تقييم Outstanding بحسب موقعها",
+   "نسبة 15 طالباً لكل معلم"
+  ],
+  "url": "https://www.nms.edu.bh/",
+  "limited": false,
+  "warn": "الإيميل الوحيد في الموقع nmsedu@nms.edu.bh (عام)، وللنطاق خادم بريد (Google). لا صفحة توظيف للمعلمين. selection.json وضع AR وهي مدرسة CBSE بالإنجليزية ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 47,
+  "fact": "Al Raja School مدرسة غير ربحية في المنامة تعلّم منذ 1899، وتدرّس منهج وزارة التربية البحرينية مع منهج أمريكي من الروضة حتى الصف 12 (المصدر: https://www.alrajabahrain.org/).",
+  "about": "Al Raja School مدرسة غير ربحية في المنامة بدأت عام 1899 مدرسةً مرتبطة بمستشفى الإرسالية الأمريكية. تدرّس منهج وزارة التربية والتعليم مع منهج أمريكي بالإنجليزية من الصف الثالث ومساقات AP اختيارية، وفيها أكثر من 700 طالب و110 معلمين، وقيّمتها هيئة جودة التعليم والتدريب (BQA) بتقدير جيد.",
+  "facts": [
+   "تأسست عام 1899، غير ربحية",
+   "منهج الوزارة + منهج أمريكي ومساقات AP",
+   "أكثر من 700 طالب من KG1 حتى الصف 12، و110 معلمين",
+   "تقييم BQA: جيد"
+  ],
+  "url": "https://www.alrajabahrain.org/",
+  "limited": false,
+  "warn": "الموقع يذكر hr@alrajabahrain.org للتوظيف، وهو أفضل من admin.english@ وadmin.arabic@ في الملف. للنطاق خادم بريد (Google). المدرسة ثنائية اللغة (الإنجليزية لغة التدريس الأساسية من الصف الثالث) ← EN بحسب تعليمات الدفعة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "hr@alrajabahrain.org",
+  "better_email_src": "https://www.alrajabahrain.org/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 48,
+  "fact": "KG Kids Pre-School روضة في جري الشيخ بالبحرين تتبع منهج EYFS البريطاني للأطفال من 12 شهراً حتى 6 سنوات (المصدر: https://www.kgkids.com/).",
+  "about": "KG Kids Pre-School حضانة وروضة ثنائية اللغة في جري الشيخ بالبحرين، تتبع منهج المرحلة التأسيسية البريطاني (EYFS) من عمر 12 شهراً حتى 6 سنوات. ينشر موقعها رسوم \"خدمات التربية الخاصة\" (Special Education Provision) لعام 2027-28.",
+  "facts": [
+   "منهج EYFS البريطاني، من 12 شهراً حتى 6 سنوات",
+   "حضانة وروضة ثنائية اللغة",
+   "تذكر خدمات تربية خاصة (Special Education Provision) في رسومها",
+   "صفحة التوظيف: أرسل السيرة إلى operations.manager@kgkids.com"
+  ],
+  "url": "https://www.kgkids.com/careers-1",
+  "limited": false,
+  "warn": "صفحة التوظيف تطلب إرسال السيرة إلى operations.manager@kgkids.com بدل hello@ الموجود في الملف. للنطاق خادم بريد (Google). الموقع يذكر جري الشيخ لا الرفاع. selection.json وضع AR وهي روضة بريطانية ثنائية اللغة ← EN.",
+  "careers_url": "https://www.kgkids.com/careers-1",
+  "vacancy": "",
+  "better_email": "operations.manager@kgkids.com",
+  "better_email_src": "https://www.kgkids.com/careers-1",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 49,
+  "fact": "لدى Nadeen School مركز \"Inclusion & Thrive Achievement Centre\" للدمج، وتدرّس المنهج الوطني الإنجليزي منذ تأسيسها عام 1978 (المصدر: https://nadeenschool.com/the-nadeen-way/).",
+  "about": "Nadeen School مدرسة بريطانية في البحرين تأسست عام 1978 وتدرّس المنهج الوطني لإنجلترا من الحضانة حتى Year 11، وانتقلت إلى حرم جديد في ديلمونيا. لديها مركز Inclusion & Thrive Achievement Centre يتبع نهجاً قائماً على نقاط القوة في الدمج ويهتم بالتنوع العصبي.",
+  "facts": [
+   "تأسست عام 1978، منهج إنجلترا الوطني",
+   "من الحضانة حتى Year 11، حرم في ديلمونيا",
+   "مركز Inclusion & Thrive Achievement Centre للدمج",
+   "الوظائف تُعلن عبر TES"
+  ],
+  "url": "https://nadeenschool.com/the-nadeen-way/",
+  "limited": false,
+  "warn": "الموقع يحيل كل الوظائف إلى صفحة المدرسة على TES (https://www.tes.com/jobs/employer/nadeen-school-1062752، لم تُفتح من هنا). الإيميلات في الموقع admissions@ وinfo@ فقط؛ استُخدم info@nadeenschool.com بدل admissions@. للنطاق خادم بريد. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "https://www.tes.com/jobs/employer/nadeen-school-1062752",
+  "vacancy": "",
+  "better_email": "info@nadeenschool.com",
+  "better_email_src": "https://nadeenschool.com/contact-us/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 50,
+  "fact": "Quest School Bahrain مدرسة بريطانية دولية معتمدة من كامبريدج تدرّس من الحضانة حتى IGCSE (المصدر: https://questschoolbh.com/).",
+  "about": "Quest School Bahrain مدرسة بريطانية دولية حديثة التأسيس في البحرين، معتمدة من كامبريدج، تدرّس من الحضانة حتى IGCSE وتخطط لإضافة صفوف أعلى. يذكر موقعها أن معلميها من بريطانيا وإيرلندا ونيوزيلندا وجنوب أفريقيا والبحرين.",
+  "facts": [
+   "منهج كامبريدج البريطاني، من الحضانة حتى IGCSE",
+   "مدرسة حديثة التأسيس",
+   "صفحة Join Our Team فيها نموذج لرفع السيرة"
+  ],
+  "url": "https://questschoolbh.com/join-our-team/",
+  "limited": false,
+  "warn": "لا يوجد أي إيميل منشور في الموقع؛ admissions@questschoolbh.com من الدليل فقط (للنطاق خادم بريد Outlook). صفحة Join Our Team تعرض قائمة وظائف 2026-27 (بدء أغسطس 2026) منها Learning Support Teacher، لكنها تعرض أيضاً تنبيه \"لا توجد وظائف حالياً\"، فلم تُسجَّل كوظيفة معلنة. يمكن رفع السيرة عبر نموذج الصفحة. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "https://questschoolbh.com/join-our-team/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

@@ -1,0 +1,229 @@
+[
+ {
+  "id": 3,
+  "fact": "يدير ليسيه لويس ماسينيون في أبوظبي وحدة للدمج (Pôle inclusion) تدعم الطلبة ذوي الاحتياجات التربوية الخاصة، وفيها مرافقون للطلبة ذوي الإعاقة (AESH) (المصدر: https://llm.education/pole-inclusion/).",
+  "about": "ليسيه لويس ماسينيون مدرسة فرنسية دولية في أبوظبي منذ 1972، عضو في شبكة الوكالة الفرنسية للتعليم في الخارج (AEFE)، وتدرّس من الروضة حتى الثانوية بالفرنسية مع الإنجليزية والعربية وقسم دولي بريطاني. لديها وحدة دمج (Pôle inclusion) تضم أخصائيين ومرافقين للطلبة ذوي الإعاقة وخططاً فردية (PAP, PPS).",
+  "facts": [
+   "مدرسة فرنسية دولية في أبوظبي منذ 1972",
+   "شبكة AEFE، من الروضة حتى الثانوية",
+   "وحدة دمج مع مرافقين للطلبة ذوي الإعاقة (AESH)",
+   "توظيف محلي وطلبات عفوية عبر نموذج إلكتروني"
+  ],
+  "url": "https://llm.education/pole-inclusion/",
+  "limited": false,
+  "warn": "مدرسة فرنسية: لغة العمل الأساسية الفرنسية. الإيميل assdir@llm.education هو سكرتارية الإعدادي والثانوي في صفحة التواصل الرسمية (MX يعمل). التوظيف المحلي عبر صفحة التوظيف ونموذج طلب عفوي (jotform)، ولا وظائف شاغرة الآن.",
+  "careers_url": "https://llm.education/recrutement-contrats-locaux/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "لدى New Academy School غرفة مصادر للدمج (Inclusion Resource Room) يعمل فيها مساعدو دعم التعلم مع الطلبة فردياً أو في مجموعات صغيرة (المصدر: https://www.newacademyschool.com/academics/inclusion/).",
+  "about": "مدرسة أمريكية المنهج في الرفاعة ببر دبي تأسست عام 1990، معتمدة من NEASC ومصنفة \"جيد\"، وتدرّس من KG1 حتى الصف الثاني عشر طلاباً من 46 جنسية. لديها فريق دعم للدمج ومساعدو دعم تعلم بدوام كامل وغرفة مصادر للدمج.",
+  "facts": [
+   "منهج أمريكي، تأسست 1990، بر دبي",
+   "KG1 حتى الصف 12، 46 جنسية",
+   "فريق دمج ومساعدو دعم تعلم وغرفة مصادر",
+   "صفحة توظيف بنموذج رفع سيرة"
+  ],
+  "url": "https://www.newacademyschool.com/academics/inclusion/",
+  "limited": false,
+  "warn": "الإيميل admissions@ للقبول (منشور في صفحة التواصل الرسمية، MX يعمل)، ولا إيميل توظيف منشور؛ صفحة التوظيف نموذج إلكتروني.",
+  "careers_url": "https://www.newacademyschool.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 11,
+  "fact": "مدرسة الشارقة الإنجليزية تأسست عام 1974، وهي من أقدم المدارس غير الربحية في الإمارات وتدرّس المنهج البريطاني (المصدر: https://www.sharjahenglishschool.org/about-us).",
+  "about": "مدرسة بريطانية غير ربحية في الشارقة تأسست عام 1974، معتمدة كمدرسة بريطانية في الخارج (BSO)، ونحو 1000 طالب من 3 إلى 18 سنة.",
+  "facts": [
+   "تأسست 1974، غير ربحية",
+   "منهج بريطاني، معتمدة BSO",
+   "وظيفة Inclusion Teacher معلنة على TES حتى 4/1/2027"
+  ],
+  "url": "https://www.sharjahenglishschool.org/about-us",
+  "limited": false,
+  "warn": "صفحة التوظيف تقول صراحة: لا تُقبل السير المرسلة بالإيميل. التقديم عبر TES/Schrole فقط. وظيفة معلنة: Inclusion Teacher (أغسطس 2027، تطلب مؤهل SEN وQTS أو PGCE)، آخر موعد 4/1/2027.",
+  "careers_url": "https://www.sharjahenglishschool.org/careers",
+  "vacancy": "Inclusion Teacher | https://www.tes.com/jobs/vacancy/inclusion-teacher-sharjah-english-school-uae-united-arab-emirates-2360459 | 04/01/2027",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "المدرسة تنص في صفحة التوظيف الرسمية على أنها لا تقبل السير المرسلة بالإيميل، والتقديم عبر TES فقط. توجد وظيفة Inclusion Teacher معلنة حتى 4/1/2027 للتقديم عبر الرابط."
+ },
+ {
+  "id": 15,
+  "fact": "تتبع حضانة Kids Kingdom منهج المرحلة التأسيسية للسنوات المبكرة (EYFS) للأطفال من عمر 45 يوماً حتى 5 سنوات، في فروعها في بزنس باي وأبراج بحيرات جميرا وIMPZ (المصدر: https://kidskingdom.ae/).",
+  "about": "Kids Kingdom سلسلة حضانات ومراكز تعلم مبكر بدأت في الإمارات ولها فروع في الهند، وفروعها في دبي في بزنس باي وأبراج بحيرات جميرا ومدينة دبي للإنتاج (IMPZ). تتبع منهج EYFS البريطاني مستلهماً من نهج ريجيو إميليا، للأطفال من 45 يوماً حتى 5 سنوات.",
+  "facts": [
+   "حضانة في دبي: بزنس باي، JLT، IMPZ",
+   "منهج EYFS ونهج ريجيو إميليا",
+   "من 45 يوماً حتى 5 سنوات",
+   "صفحة توظيف عامة: التواصل مع مديرة المركز"
+  ],
+  "url": "https://kidskingdom.ae/",
+  "limited": false,
+  "warn": "الحضانة في دبي لا في الشارقة كما في ملف الدولة. الإيميل enquiry.IMPZ@kidskingdom.ae منشور في الموقع الرسمي لفرع IMPZ (MX يعمل). لا إيميل توظيف؛ صفحة التوظيف تطلب التواصل مع مديرة المركز.",
+  "careers_url": "https://kidskingdom.ae/careers-volunteer-services/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 19,
+  "fact": "تقدم مدرسة جميرا بكالوريا برنامجي Inspire وAspire كمسارات بديلة إلى جانب برامج البكالوريا الدولية (المصدر: https://jbschool.ae/academic/inclusion/).",
+  "about": "مدرسة جميرا بكالوريا (JBS) في دبي من مدارس تعليم، معتمدة بالكامل لبرامج البكالوريا الدولية (IB) ومعتمدة من مجلس المدارس الدولية. لديها فريق دمج ورئيسة للدمج والرفاه، وبرامج بديلة (Inspire and Aspire, ASDAN, BTEC)، وشراكة مع مركز TDCC لعلاج النطق والعلاج الوظيفي داخل المدرسة.",
+  "facts": [
+   "مدرسة IB في دبي، من مدارس تعليم",
+   "فريق دمج وبرامج بديلة Inspire and Aspire",
+   "أخصائيو نطق وعلاج وظيفي داخل المدرسة (TDCC)",
+   "التوظيف عبر بوابة تعليم"
+  ],
+  "url": "https://jbschool.ae/academic/inclusion/",
+  "limited": false,
+  "warn": "الإيميل admissionsadmin@jbschool.ae منشور في الموقع الرسمي (MX يعمل)، واستُبعد npringle@ لأنه شخصي. رئيسة الدمج Bethan Williams إيميلها bwilliams@jbschool.ae منشور في صفحة الدمج (يمكن للمستخدم استخدامه إن أراد). التوظيف عبر بوابة تعليم المركزية.",
+  "careers_url": "https://careers.taaleem.ae/en/job-search-results/?keyword=&job_city=ae,4,0&trigger=company_name&company_name=Jumeira%20Baccalaureate%20School",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "Spring Fields Preschools حضانة في منطقة الدانة بأبوظبي تتبع إطار المرحلة التأسيسية البريطاني للسنوات المبكرة (EYFS) (المصدر: https://springfieldspreschools.com/).",
+  "about": "حضانة خاصة في الدانة بأبوظبي (شارع النجدة) تتبع منهج EYFS البريطاني القائم على التعلم باللعب، مع صفوف صغيرة ورعاية بعد الدوام، وتهيئ الأطفال للانتقال إلى المدرسة الابتدائية.",
+  "facts": [
+   "حضانة في الدانة، أبوظبي",
+   "منهج EYFS البريطاني",
+   "صفوف صغيرة ورعاية نهارية كاملة"
+  ],
+  "url": "https://springfieldspreschools.com/",
+  "limited": false,
+  "warn": "الإيميل administration@springfieldspreschools.com منشور في الموقع الرسمي (MX يعمل). الإيميل الثاني في الملف john@doe.com وهمي واستُبعد. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "يصمم فريق الدمج في مدرسة بريستين الخاصة برامج تعلم شخصية وخططاً تربوية فردية (IEPs) للطلبة الذين يحتاجونها (المصدر: https://pristineschool.com/learning/inclusion/).",
+  "about": "مدرسة بريستين الخاصة في دبي (النهدة) تأسست عام 1992، تدرّس المنهج البريطاني من المرحلة التأسيسية حتى A Level لطلاب من أكثر من 60 جنسية. لديها فريق دمج يقدم الدعم داخل الصف وجلسات فردية ودعماً تعليمياً بدوام كامل وخططاً فردية.",
+  "facts": [
+   "مدرسة بريطانية في دبي تأسست 1992",
+   "من المرحلة التأسيسية حتى A Level",
+   "فريق دمج وخطط IEP ودعم فردي",
+   "وظيفة Learning Support Assistant معلنة حتى 26/12/2026"
+  ],
+  "url": "https://pristineschool.com/learning/inclusion/",
+  "limited": false,
+  "warn": "أولوية: وظيفة Learning Support Assistant معلنة (FS2، بدء فوري، يُفضَّل المقيم في الإمارات قرب النهدة)، آخر موعد 26/12/2026، يُقدَّم عليها أيضاً عبر الرابط. الإيميل في الملف admissions@؛ استُخدم careers@pristineschool.com المنشور في صفحة التواصل الرسمية (MX يعمل).",
+  "careers_url": "https://careers.pristinegroup.ae/",
+  "vacancy": "Learning Support Assistant | https://careers.pristinegroup.ae/en/uae/jobs/learning-support-assistant-5500811/ | 26/12/2026",
+  "better_email": "careers@pristineschool.com",
+  "better_email_src": "https://pristineschool.com/contact-us/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "تعطي مدرسة جيمس نيو ميلينيوم في دبي هيلز الأولوية في القبول لإخوة الطلبة ذوي الاحتياجات التربوية الخاصة والإعاقة (SEND) (المصدر: https://www.gemsnewmillenniumschool-dubaihills.com/Curriculum/Student-Care-and-Support/Inclusion).",
+  "about": "مدرسة هندية المنهج من مجموعة جيمس على شارع الخيل في دبي هيلز، تقدم منهجي CBSE وIGCSE من الروضة حتى الصف الثاني عشر، ومصنفة \"جيد جداً\". تستقبل الطلبة ذوي الإعاقة في صفوف مشتركة مع أقرانهم، وتطلب الخطط الفردية والتقارير المتخصصة عند القبول.",
+  "facts": [
+   "مدرسة جيمس في دبي هيلز",
+   "منهجا CBSE وIGCSE",
+   "دمج الطلبة ذوي الإعاقة في الصفوف العادية",
+   "التوظيف عبر بوابة جيمس المركزية"
+  ],
+  "url": "https://www.gemsnewmillenniumschool-dubaihills.com/Curriculum/Student-Care-and-Support/Inclusion",
+  "limited": false,
+  "warn": "لا إيميل منشور في موقع المدرسة. الإيميلان من دليل edarabia: parents@gemseducation.com (مركزي لجيمس) وpre_nms@gemsedu.com (خاص بالمدرسة، MX يعمل)؛ اختير الثاني. التوظيف في جيمس عبر بوابتها المركزية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "pre_nms@gemsedu.com",
+  "better_email_src": "https://www.edarabia.com/gems-new-millennium-school-dubai-hills-dubai-uae/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "تأسست مدرسة البحث العلمي (SRS) في دبي عام 1998، وتقدم المنهجين البريطاني والأمريكي (المصدر: https://srsdubai.ae/).",
+  "about": "مدرسة البحث العلمي (SRS) مدرسة خاصة في دبي تأسست عام 1998، تقدم المنهج البريطاني حتى IGCSE وA Level والمنهج الأمريكي مع مواد AP، إلى جانب العربية والتربية الإسلامية. لها صفحة توظيف وترحب بالمتقدمين من خارج الإمارات.",
+  "facts": [
+   "مدرسة خاصة في دبي تأسست 1998",
+   "منهجان بريطاني وأمريكي",
+   "صفحة توظيف، خبرة الإمارات مفضلة لا شرط"
+  ],
+  "url": "https://srsdubai.ae/",
+  "limited": false,
+  "warn": "لا إيميل منشور في الموقع الرسمي srsdubai.ae؛ infoprimary@srs.ae من دليل edarabia، والنطاق srs.ae له MX يعمل (Proofpoint) لكن موقعه لا يفتح. صفحة التوظيف بلا وظائف ظاهرة.",
+  "careers_url": "https://srsdubai.ae/career/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "ICS Al Danah حرم للمنهج البريطاني في أبوظبي يتبع مجموعة مدارس المجتمع الدولية (ICS) التي تضم مدارس بمنهجين بريطاني وأمريكي (المصدر: https://aldanah.icschools.ae/).",
+  "about": "ICS Al Danah مدرسة بريطانية المنهج في أبوظبي تتبع مجموعة مدارس المجتمع الدولية (International Community Schools) التي تدير مدارس بمنهجين بريطاني وأمريكي. للمجموعة صفحة توظيف مركزية للمعلمين والإداريين.",
+  "facts": [
+   "مدرسة بريطانية في أبوظبي",
+   "تتبع مجموعة ICS",
+   "صفحة توظيف مركزية للمجموعة"
+  ],
+  "url": "https://aldanah.icschools.ae/",
+  "limited": false,
+  "warn": "الإيميل في الملف br1info@icschool-uae.com على نطاق قديم؛ استُخدم aldanah@icschools.ae المنشور في صفحة التواصل الرسمية (MX يعمل). التوظيف عبر صفحة المجموعة.",
+  "careers_url": "https://www.icschools.ae/careers/",
+  "vacancy": "",
+  "better_email": "aldanah@icschools.ae",
+  "better_email_src": "https://aldanah.icschools.ae/contact-us/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 43,
+  "fact": "لدى مدرسة العين الناطقة بالإنجليزية قسم للدمج يعمل مع معلمي الصفوف ومعلمي المواد وأولياء الأمور لدعم الطلبة (المصدر: https://aaess.org/eal-and-learning-support/).",
+  "about": "مدرسة بريطانية المنهج في مدينة العين تأسست عام 1978، تتبع مجموعة Cognita، وفيها أكثر من 2000 طالب من 3 إلى 18 سنة من أكثر من 60 جنسية، ومصنفة \"جيد جداً\" في تقييم إرتقاء. لديها قسم دمج وبرنامج للغة الإنجليزية لغير الناطقين بها.",
+  "facts": [
+   "مدرسة بريطانية في العين منذ 1978",
+   "أكثر من 2000 طالب، مجموعة Cognita",
+   "قسم دمج ودعم تعلم",
+   "صفحة توظيف"
+  ],
+  "url": "https://aaess.org/eal-and-learning-support/",
+  "limited": false,
+  "warn": "الموقع القديم aaess.com لا يعمل؛ الموقع الرسمي الحالي aaess.org. الإيميل school@aaess.sch.ae مذكور في صفحة الترحيب الرسمية للاستفسارات العامة (MX يعمل).",
+  "careers_url": "https://aaess.org/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

@@ -19299,7 +19299,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0752_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 164,
   "name": "Abdulaziz International Schools Al Wadi",
@@ -19310,7 +19310,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-26"
  },
  {
   "date": "2026-12-23",

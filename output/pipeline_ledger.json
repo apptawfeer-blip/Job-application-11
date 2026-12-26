@@ -20351,5 +20351,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-26",
+  "run": "2026-12-23-0744-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 139,
+  "name": "Gulf International School",
+  "email": "career@gis.edu.sa",
+  "phone": "",
+  "subject": "Application | Special Education Teacher, GIS Al Khobar | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-26"
  }
 ]

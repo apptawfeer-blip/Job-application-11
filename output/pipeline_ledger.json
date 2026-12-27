@@ -16940,7 +16940,7 @@
   "date": "2026-12-20",
   "run": "2026-12-20_0744_email",
   "channel": "email",
-  "status": "sent",
+  "status": "replied",
   "country": "Oman",
   "row": 54,
   "name": "A'Sharqiyah University",
@@ -16952,7 +16952,9 @@
   "cv": "NoPhD",
   "type": "جامعة",
   "send_day": 1,
-  "sent_date": "2026-12-24"
+  "sent_date": "2026-12-24",
+  "reply_date": "2026-12-27",
+  "reply_subject": "RE: طلب توظيف | محاضر في التربية الخاصة، جامعة الشرقية | عامر السعايدة"
  },
  {
   "date": "2026-12-20",
@@ -19320,7 +19322,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0752_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 166,
   "name": "Al-Reeyada International School",
@@ -19331,7 +19333,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-27"
  },
  {
   "date": "2026-12-23",
@@ -20377,5 +20380,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-26"
+ },
+ {
+  "date": "2026-12-27",
+  "run": "2026-12-23-0744-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 142,
+  "name": "Mariya International Schools",
+  "email": "info@mariya.edu.sa",
+  "phone": "",
+  "subject": "Application | Special Education Teacher, Mariya Schools | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-27"
  }
 ]

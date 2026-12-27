@@ -1116,7 +1116,7 @@ def replies_export(a):
     # user 29/11: replies that send us to a web page / portal (TES, careers page, "apply online", "no vacancies, check our page")
     # become a careers doc with from_reply=true -> own section "ردود تطلب التقديم عبر الموقع" in the desk
     WEB = re.compile(r"\bTES\b|portal|careers? page|job openings|apply (?:online|through|via)|submitted through|website|work at|"
-                     r"عبر الموقع|المنصة|البوابة|رابط التقديم|صفحة الوظائف", re.I)
+                     r"عبر الموقع|عن طريق الموقع|عن طريق الرابط|المنصة|البوابة|رابط التقديم|صفحة الوظائف", re.I)
     cdir = os.path.join(DESK, "careers"); os.makedirs(cdir, exist_ok=True); cidx = []
     for r in found:
         fr = log_tool.norm_email(re.sub(r".*<([^>]+)>.*", r"\1", str(r.get("from", ""))))

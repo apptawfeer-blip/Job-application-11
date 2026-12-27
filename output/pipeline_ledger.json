@@ -17717,7 +17717,7 @@
   "date": "2026-12-22",
   "run": "2026-12-22_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 956,
   "name": "Ejadah for School Improvement – Qatar Foundation (إجادة لتطوير المدارس)",
@@ -17728,7 +17728,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "منظمة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-27"
  },
  {
   "date": "2026-12-22",
@@ -19341,7 +19342,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0752_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 167,
   "name": "Alfarabi International School",
@@ -19352,7 +19353,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-27"
  },
  {
   "date": "2026-12-23",

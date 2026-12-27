@@ -12547,7 +12547,7 @@
   "date": "2026-12-12",
   "run": "2026-12-12_1500_email_reserve",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 311,
   "name": "Qatar University - Doha",
@@ -12558,13 +12558,14 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "جامعة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-27"
  },
  {
   "date": "2026-12-12",
   "run": "2026-12-12_1500_email_reserve",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 953,
   "name": "Learnovate Training Centre – مركز ليرنوفيت للتدريب",
@@ -12575,7 +12576,8 @@
   "lang": "AR",
   "cv": "Full",
   "type": "مركز تدريب",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-27"
  },
  {
   "date": "2026-12-12",

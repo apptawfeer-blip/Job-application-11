@@ -17699,7 +17699,7 @@
   "date": "2026-12-22",
   "run": "2026-12-22_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 844,
   "name": "Moony land Nursery",
@@ -17710,7 +17710,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-27"
  },
  {
   "date": "2026-12-22",
@@ -20392,6 +20393,24 @@
   "email": "info@mariya.edu.sa",
   "phone": "",
   "subject": "Application | Special Education Teacher, Mariya Schools | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-27"
+ },
+ {
+  "date": "2026-12-27",
+  "run": "2026-12-23-0744-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 151,
+  "name": "Rand International School",
+  "email": "info@randschools.edu.sa",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, Rand Schools | Amer AlSaaideh",
   "draft_id": "",
   "lang": "EN",
   "cv": "NoPhD",

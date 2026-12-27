@@ -19835,7 +19835,7 @@
   "date": "2026-12-26",
   "run": "2026-12-26_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 964,
   "name": "مركز آي كان للأشخاص ذوي الإعاقة",
@@ -19846,13 +19846,14 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-27"
  },
  {
   "date": "2026-12-26",
   "run": "2026-12-26_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 969,
   "name": "مركز سكيلز للأشخاص ذوي الإعاقة",
@@ -19863,7 +19864,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-27"
  },
  {
   "date": "2026-12-26",

@@ -18785,7 +18785,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 154,
   "name": "Victory International Schools",
@@ -18796,7 +18796,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-27"
  },
  {
   "date": "2026-12-23",
@@ -19360,7 +19361,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0752_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 173,
   "name": "Nada International School (NIS)",
@@ -19371,7 +19372,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-27"
  },
  {
   "date": "2026-12-23",

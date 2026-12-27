@@ -742,7 +742,7 @@ def send_plan(a):
     lw = load_workbook(log_tool.LOG, read_only=True)["Applications"]; C = log_tool.C
     sent_today += sum(1 for r in lw.iter_rows(min_row=2, values_only=True) if str(r[C["التاريخ"] - 1] or "")[:10] == t
                       and str(r[C["طريقة الإرسال"] - 1] or "") in ("Email", "Both") and log_tool.norm_email(r[C["الإيميل"] - 1]) not in inled)
-    approved = sorted([d for d in docs if d.get("status") == "approved"], key=lambda d: (0 if d.get("priority") else 1, suspect_email(d.get("to"), verify=d.get("verify", "")), str(d.get("approved_at", "")), d.get("n", 0)))  # doubtful last (user 28/11)
+    approved = sorted([d for d in docs if d.get("status") == "approved"], key=lambda d: (0 if d.get("priority") else 1, suspect_email(d.get("to"), verify=d.get("verify", "")), d.get("country") != "Qatar", str(d.get("approved_at", "")), d.get("n", 0)))  # doubtful last (user 28/11); Qatar before the older backlog (user 27/12)
     remaining = max(0, daily_max - sent_today); runs_left = max(1, 24 - now.hour)
     per_run = 2 if daily_max <= 48 else 3   # 50+/day needs up to 3 per hourly round (still 2-5 min apart)
     # spread the day's quota evenly until the last round (user 27/11): send round(remaining / rounds left), halves rounded down,

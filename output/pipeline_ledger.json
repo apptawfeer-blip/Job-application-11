@@ -20516,7 +20516,7 @@
   "date": "2026-12-28",
   "run": "2026-12-28_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 616,
   "name": "Doha College",
@@ -20527,7 +20527,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-28"
  },
  {
   "date": "2026-12-28",

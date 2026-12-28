@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-28 20:59",
+ "generated": "2026-12-28 22:02",
  "quota": {
   "email": {
    "allowed": 30,
    "week": 5,
-   "used": 40
+   "used": 41
   },
   "whatsapp": {
    "allowed": 20,
@@ -13,19 +13,19 @@
   }
  },
  "today": {
-  "email_drafted": 40,
-  "email_sent": 25,
+  "email_drafted": 41,
+  "email_sent": 27,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 46,
+  "email_sent": 48,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 202,
+  "drafted": 201,
   "queued": 10,
-  "sent": 889,
+  "sent": 891,
   "replied": 24,
   "bounced": 56
  },
@@ -36,7 +36,7 @@
    "whatsapp_ready": 351
   },
   "Qatar": {
-   "remaining": 444,
+   "remaining": 442,
    "email_ready": 78,
    "whatsapp_ready": 116
   },
@@ -276,14 +276,14 @@
   },
   {
    "date": "2026-12-28",
-   "email_prepared": 40,
-   "email_sent": 25,
+   "email_prepared": 41,
+   "email_sent": 27,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 202,
+  "drafts_waiting_send": 201,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -689,7 +689,7 @@
   ]
  },
  "alerts": [
-  "202 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.7 يوم إرسال بالحصة الحالية)"
+  "201 مسودة إيميل جاهزة لم تُرسل بعد (≈ 6.7 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

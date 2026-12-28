@@ -38,23 +38,6 @@
   },
   {
    "country": "Qatar",
-   "row": 574,
-   "name": "مدرسة التمكن الشاملة",
-   "type": "مدرسة",
-   "email": "info@tamakon.edu.qa",
-   "whatsapp": "",
-   "phone": "+97444660466",
-   "city": "الدوحة",
-   "website": "http://tamakon.org/",
-   "careers": "https://tamakon.edu.qa/recruitment/",
-   "source": "https://www.abadc.com.sa/directory/%d9%85%d8%af%d8%b1%d8%b3%d8%a9-%d8%a7%d9%84%d8%aa%d9%85%d9%83%d9%86-%d8%a7%d9%84%d8%b4%d8%a7%d9%85%d9%84%d8%a9/",
-   "lang": "AR",
-   "cv": "NoPhD",
-   "relevance": "متوسطة",
-   "id": 3
-  },
-  {
-   "country": "Qatar",
    "row": 987,
    "name": "Edison Global Academy - Lusail",
    "type": "مدرسة",
@@ -252,7 +235,7 @@
    "website": null,
    "careers": "",
    "source": "https://madaresonajo.com/en/institutions/English-Talents-School",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 15
@@ -273,23 +256,6 @@
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 16
-  },
-  {
-   "country": "Jordan",
-   "row": 455,
-   "name": "Ghudat Al-Eilm Academy",
-   "type": "مدرسة",
-   "email": "info@gea.edu.jo",
-   "whatsapp": "",
-   "phone": null,
-   "city": "عمّان",
-   "website": null,
-   "careers": "",
-   "source": "https://madaresonajo.com/en/institutions/Ghudat-Al-Eilm-Academy",
-   "lang": "AR",
-   "cv": "NoPhD",
-   "relevance": "متوسطة",
-   "id": 17
   },
   {
    "country": "Jordan",
@@ -320,34 +286,17 @@
    "website": null,
    "careers": "",
    "source": "https://madaresonajo.com/en/institutions/Ibn-Rushd-National-Academy",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 19
   },
   {
    "country": "Jordan",
-   "row": 495,
-   "name": "Infinity Academy Schools",
-   "type": "مدرسة",
-   "email": "info@infinityacademyschools.com",
-   "whatsapp": "",
-   "phone": null,
-   "city": "عمّان",
-   "website": null,
-   "careers": "",
-   "source": "https://madaresonajo.com/en/institutions/Infinity-Academy-Schools",
-   "lang": "AR",
-   "cv": "NoPhD",
-   "relevance": "متوسطة",
-   "id": 20
-  },
-  {
-   "country": "Jordan",
    "row": 504,
    "name": "Irbid Model School",
    "type": "مدرسة",
-   "email": "info@ims.edu.jo",
+   "email": "Irbid.modelschool@ims.edu.jo",
    "whatsapp": "",
    "phone": null,
    "city": "إربد",
@@ -357,7 +306,8 @@
    "lang": "AR",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 21
+   "id": 21,
+   "old_email": "info@ims.edu.jo"
   },
   {
    "country": "Jordan",
@@ -490,7 +440,7 @@
    "website": "http://kaism.org/",
    "careers": "",
    "source": "https://www.edarabia.com/king-abdulaziz-schools-madina-saudi-arabia/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 30
@@ -545,23 +495,6 @@
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 33
-  },
-  {
-   "country": "Saudi",
-   "row": 1650,
-   "name": "Eliteminds",
-   "type": "مدرسة",
-   "email": "Info@eliteminds.co",
-   "whatsapp": "",
-   "phone": "(966) 54294 9593",
-   "city": "Jeddah",
-   "website": "http://eliteminds.co/",
-   "careers": "",
-   "source": "https://www.saudiayp.com/company/247580/Eliteminds ",
-   "lang": "AR",
-   "cv": "NoPhD",
-   "relevance": "متوسطة",
-   "id": 34
   },
   {
    "country": "UAE",
@@ -636,7 +569,7 @@
    "row": 86,
    "name": "Amity International School, Abu Dhabi",
    "type": "مدرسة",
-   "email": "info@amityabudhabi.ae",
+   "email": "careers@amityabudhabi.ae",
    "whatsapp": "",
    "phone": "+97125039000",
    "city": "أبوظبي",
@@ -646,14 +579,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 41
+   "id": 41,
+   "old_email": "info@amityabudhabi.ae"
   },
   {
    "country": "UAE",
    "row": 119,
    "name": "Abu Dhabi International School, MBZ",
    "type": "مدرسة",
-   "email": "admin@aisuae.com",
+   "email": "resume@aisuae.com",
    "whatsapp": "",
    "phone": "+97122057999",
    "city": "أبوظبي",
@@ -663,14 +597,15 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 42
+   "id": 42,
+   "old_email": "admin@aisuae.com"
   },
   {
    "country": "UAE",
    "row": 164,
    "name": "International Indian School Ajman",
    "type": "مدرسة",
-   "email": "info@habitatschool.org",
+   "email": "info@iisajman.org",
    "whatsapp": "",
    "phone": "+97167315151",
    "city": "عجمان",
@@ -680,7 +615,8 @@
    "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
-   "id": 43
+   "id": 43,
+   "old_email": "info@habitatschool.org"
   },
   {
    "country": "UAE",

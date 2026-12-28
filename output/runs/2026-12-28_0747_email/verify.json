@@ -112,13 +112,6 @@
   "reason": ""
  },
  {
-  "doc_id": 17,
-  "to": "info@gea.edu.jo",
-  "name": "Ghudat Al-Eilm Academy",
-  "verdict": "ok",
-  "reason": ""
- },
- {
   "doc_id": 18,
   "to": "info@isoeducation.edu.jo",
   "name": "ISO Schools",
@@ -133,15 +126,8 @@
   "reason": ""
  },
  {
-  "doc_id": 20,
-  "to": "info@infinityacademyschools.com",
-  "name": "Infinity Academy Schools",
-  "verdict": "ok",
-  "reason": ""
- },
- {
   "doc_id": 21,
-  "to": "info@ims.edu.jo",
+  "to": "Irbid.modelschool@ims.edu.jo",
   "name": "Irbid Model School",
   "verdict": "ok",
   "reason": ""
@@ -166,13 +152,6 @@
   "name": "North City Academy",
   "verdict": "ok",
   "reason": ""
- },
- {
-  "doc_id": 25,
-  "to": "info@qm-schools.com",
-  "name": "Qirwan Schools",
-  "verdict": "risky",
-  "reason": "النطاق qm-schools.com لا يستقبل بريداً (لا يوجد خادم بريد)"
  },
  {
   "doc_id": 26,
@@ -231,27 +210,6 @@
   "reason": ""
  },
  {
-  "doc_id": 34,
-  "to": "Info@eliteminds.co",
-  "name": "Eliteminds",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": 35,
-  "to": "info@qobolak.com",
-  "name": "Qobolak",
-  "verdict": "ok",
-  "reason": ""
- },
- {
-  "doc_id": 36,
-  "to": "info@careerbuilders.in",
-  "name": "careerbuilders",
-  "verdict": "ok",
-  "reason": ""
- },
- {
   "doc_id": 37,
   "to": "info@madarschool.ae",
   "name": "MADAR International School",
@@ -281,21 +239,21 @@
  },
  {
   "doc_id": 41,
-  "to": "info@amityabudhabi.ae",
+  "to": "careers@amityabudhabi.ae",
   "name": "Amity International School, Abu Dhabi",
   "verdict": "ok",
   "reason": ""
  },
  {
   "doc_id": 42,
-  "to": "admin@aisuae.com",
+  "to": "resume@aisuae.com",
   "name": "Abu Dhabi International School, MBZ",
   "verdict": "ok",
   "reason": ""
  },
  {
   "doc_id": 43,
-  "to": "info@habitatschool.org",
+  "to": "info@iisajman.org",
   "name": "International Indian School Ajman",
   "verdict": "ok",
   "reason": ""
@@ -318,6 +276,13 @@
   "doc_id": 46,
   "to": "info@maisschool.net",
   "name": "The Modern American International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 47,
+  "to": "jobs@misqatar.com",
+  "name": "Middle East International School (MIS)",
   "verdict": "ok",
   "reason": ""
  }

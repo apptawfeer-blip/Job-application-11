@@ -19997,7 +19997,7 @@
   "date": "2026-12-26",
   "run": "2026-12-26_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 965,
   "name": "مركز انترناشونال للأشخاص ذوي الإعاقة",
@@ -20008,7 +20008,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مركز تربية خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-28"
  },
  {
   "date": "2026-12-26",

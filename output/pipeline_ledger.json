@@ -19464,7 +19464,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0752_email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "Saudi",
   "row": 83,
   "name": "Yusr International Schools",

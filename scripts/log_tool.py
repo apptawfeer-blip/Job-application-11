@@ -110,7 +110,7 @@ def check(a):
 def add(a):
     if not os.path.exists(LOG): init()
     wb = load_workbook(LOG); ws = wb["Applications"]
-    today = datetime.date.today().isoformat()
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date().isoformat()
     strong = [(r, w) for r, w in find(ws, a.email, a.phone, a.name) if w != ["اسم مشابه"]]
     if strong:
         r = strong[0][0]
@@ -139,7 +139,7 @@ def add(a):
 def status(a):
     wb = load_workbook(LOG); ws = wb["Applications"]
     ws.cell(a.row, C["الحالة"]).value = a.status
-    ws.cell(a.row, C["تاريخ آخر تحديث"]).value = datetime.date.today().isoformat()
+    ws.cell(a.row, C["تاريخ آخر تحديث"]).value = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date().isoformat()
     if a.notes:
         old = ws.cell(a.row, C["ملاحظات"]).value or ""
         ws.cell(a.row, C["ملاحظات"]).value = (old + " | " + a.notes).strip(" |")

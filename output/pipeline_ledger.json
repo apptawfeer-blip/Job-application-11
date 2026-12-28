@@ -17792,7 +17792,7 @@
   "date": "2026-12-22",
   "run": "2026-12-22_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 18,
   "name": "King's Academy",
@@ -17803,7 +17803,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-28"
  },
  {
   "date": "2026-12-22",
@@ -18863,7 +18864,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 167,
   "name": "Sabis International School - Aljada",
@@ -18874,7 +18875,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-28"
  },
  {
   "date": "2026-12-23",

@@ -20151,7 +20151,7 @@
   "date": "2026-12-26",
   "run": "2026-12-26_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 988,
   "name": "Newton British Academy - Al Dafna",
@@ -20162,7 +20162,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-29"
  },
  {
   "date": "2026-12-26",

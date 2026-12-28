@@ -1,0 +1,324 @@
+[
+ {
+  "doc_id": 1,
+  "to": "info@nisdring.com",
+  "name": "Newton International School - D Ring (Al Hilal)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 2,
+  "to": "enquiries@dohacollege.com",
+  "name": "Doha College",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 3,
+  "to": "info@tamakon.edu.qa",
+  "name": "مدرسة التمكن الشاملة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "lusail@edisonqatar.com",
+  "name": "Edison Global Academy - Lusail",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "alandalus.pri.boys@education.qa",
+  "name": "مدرسة الأندلس الابتدائية الخاصة للبنين",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 6,
+  "to": "afaq@education.qa",
+  "name": "مدرسة آفاق الابتدائية الخاصة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "cuddlecastle@education.qa",
+  "name": "حضانة كادل كاسل (Cuddle Castle Nursery)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "info@wellbeing.qa",
+  "name": "مركز الحياة الطيبة للتنمية المهنية والتدريب",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "info.training@maximize-qatar.net",
+  "name": "مركز ماكسيمايز للتدريب الإداري",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "shatharat-etc@education.qa",
+  "name": "مركز شذرات للتدريب التربوي",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "adbaltfeel-ec@education.qa",
+  "name": "مركز أدب الطفل للتدريب التربوي",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "eadad.tc@education.qa",
+  "name": "مركز إعداد التربوي للتدريب",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "tarbeya-ec@education.qa",
+  "name": "مركز تربية رواد الغد للتدريب التربوي",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "albaheej-ec@education.qa",
+  "name": "مركز البهيج للتدريب التربوي",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 15,
+  "to": "info@ets.edu.jo",
+  "name": "English Talents School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "info@eshraqschool.edu.jo",
+  "name": "Eshraq Educational Schools and Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "info@gea.edu.jo",
+  "name": "Ghudat Al-Eilm Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "info@isoeducation.edu.jo",
+  "name": "ISO Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 19,
+  "to": "info@ibnrushd.edu.jo",
+  "name": "Ibn Rushd National Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 20,
+  "to": "info@infinityacademyschools.com",
+  "name": "Infinity Academy Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "info@ims.edu.jo",
+  "name": "Irbid Model School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "info@kema.edu.jo",
+  "name": "Kingdom Echo Modern Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "info@lbsschools.com",
+  "name": "Luminous Buds School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 24,
+  "to": "info@nca.edu.jo",
+  "name": "North City Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "info@qm-schools.com",
+  "name": "Qirwan Schools",
+  "verdict": "risky",
+  "reason": "النطاق qm-schools.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 26,
+  "to": "info@fikr.edu.sa",
+  "name": "Dar Al Fikr Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "info@halajeddahschools.com",
+  "name": "Hala Jeddah Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "info@afsg.edu.sa",
+  "name": "Abdulrahman Fakieh School for Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "info@bloom.edu.sa",
+  "name": "Bloom Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "info@kaism.org",
+  "name": "King Abdulaziz Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 31,
+  "to": "info@ellesmerecollegeriyadh.com",
+  "name": "Ellesmere College Riyadh",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 32,
+  "to": "info@dawhataljazeera.edu.sa",
+  "name": "Dawhat Al-Jazeera School for Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "info@ataa.sa",
+  "name": "ATAA Educational Co",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 34,
+  "to": "Info@eliteminds.co",
+  "name": "Eliteminds",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 35,
+  "to": "info@qobolak.com",
+  "name": "Qobolak",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 36,
+  "to": "info@careerbuilders.in",
+  "name": "careerbuilders",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "info@madarschool.ae",
+  "name": "MADAR International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 38,
+  "to": "Info@falcon-school.com",
+  "name": "Emirates Falcon International Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "info@falconbritishnursery.com",
+  "name": "Falcon British Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 40,
+  "to": "info@futureinternationalnursery.com",
+  "name": "Future International Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 41,
+  "to": "info@amityabudhabi.ae",
+  "name": "Amity International School, Abu Dhabi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 42,
+  "to": "admin@aisuae.com",
+  "name": "Abu Dhabi International School, MBZ",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 43,
+  "to": "info@habitatschool.org",
+  "name": "International Indian School Ajman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 44,
+  "to": "info@summitschool.ae",
+  "name": "Summit International School, Abu Dhabi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 45,
+  "to": "info@alrowadbritishschool.com",
+  "name": "Alrowad British Pvt. School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 46,
+  "to": "info@maisschool.net",
+  "name": "The Modern American International School",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

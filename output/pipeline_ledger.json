@@ -22641,5 +22641,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-29"
+ },
+ {
+  "date": "2026-12-29",
+  "run": "2026-12-29-1730-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Qatar",
+  "row": 134,
+  "name": "Qatar Institute for Speech and Hearing (QISH) – أم صلال",
+  "email": "hr@qish.info",
+  "phone": "",
+  "subject": "Special Educator, Umm Salal | LinkedIn application, 27 December | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مركز تربية خاصة",
+  "send_day": 0,
+  "sent_date": "2026-12-29"
  }
 ]

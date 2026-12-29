@@ -22045,7 +22045,7 @@
   "date": "2026-12-29",
   "run": "2026-12-29_1005_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 1002,
   "name": "Autism Parents Platform – منصة أهالي التوحد",
@@ -22056,7 +22056,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "جمعية",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-30"
  },
  {
   "date": "2026-12-29",

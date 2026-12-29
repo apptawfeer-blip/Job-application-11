@@ -22618,5 +22618,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-29",
+  "run": "2026-12-23-0744-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 175,
+  "name": "Creative British School",
+  "email": "reception@cbsabudhabi.com",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, CBS | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-29"
  }
 ]

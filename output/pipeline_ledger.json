@@ -21323,7 +21323,7 @@
   "date": "2026-12-29",
   "run": "2026-12-29_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 31,
   "name": "Ranches Primary School",
@@ -21334,13 +21334,14 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-29"
  },
  {
   "date": "2026-12-29",
   "run": "2026-12-29_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 129,
   "name": "Advanced Learning Schools",
@@ -21351,7 +21352,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-29"
  },
  {
   "date": "2026-12-29",

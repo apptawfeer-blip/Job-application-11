@@ -15,5 +15,9 @@
  "priority": true,
  "vacancy": "SEN Teacher، آخر موعد: 31/12/2026",
  "web_note": "عاجل: بيسكّر 31/12/2026. وكالة توظيف، التقديم بنموذج موقعها.",
- "rank": 0
+ "rank": 0,
+ "applied": true,
+ "applied_at": "2026-12-29",
+ "applied_by": "Claude (بطلبك)",
+ "applied_note": "قُدّم بنموذج الموقع 29/12، وظهر التأكيد: Thank you for your application."
 }

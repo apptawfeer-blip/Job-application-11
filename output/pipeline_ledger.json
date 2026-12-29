@@ -20607,7 +20607,7 @@
   "date": "2026-12-28",
   "run": "2026-12-28_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 982,
   "name": "مركز شذرات للتدريب التربوي",
@@ -20618,7 +20618,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مركز تدريب",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-29"
  },
  {
   "date": "2026-12-28",

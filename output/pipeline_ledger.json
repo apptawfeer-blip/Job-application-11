@@ -21951,5 +21951,23 @@
   "cv": "NoPhD",
   "type": "مدرسة",
   "send_day": 1
+ },
+ {
+  "date": "2026-12-29",
+  "run": "2026-12-23-0744-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 174,
+  "name": "City American School",
+  "email": "hr@cityamericanschool.ae",
+  "phone": "",
+  "subject": "Application | Special Education Teacher, CAS Ajman | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-29"
  }
 ]

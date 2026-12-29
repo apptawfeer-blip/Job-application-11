@@ -21251,7 +21251,7 @@
   "date": "2026-12-29",
   "run": "2026-12-29_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 318,
   "name": "ABC Diagnostic & Learning Center",
@@ -21262,7 +21262,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "منظمة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-29"
  },
  {
   "date": "2026-12-29",

@@ -21167,5 +21167,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-28"
+ },
+ {
+  "date": "2026-12-29",
+  "run": "2026-12-23-0752-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 84,
+  "name": "Abaq Al Ilm International School",
+  "email": "cv@abaqalilm.com",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, Abaq Al Ilm School | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-29"
  }
 ]

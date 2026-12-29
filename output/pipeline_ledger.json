@@ -21269,7 +21269,7 @@
   "date": "2026-12-29",
   "run": "2026-12-29_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 334,
   "name": "Human Development Center",
@@ -21280,13 +21280,14 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "منظمة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-29"
  },
  {
   "date": "2026-12-29",
   "run": "2026-12-29_0746_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 88,
   "name": "Dar Al Marefa School",
@@ -21297,7 +21298,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-29"
  },
  {
   "date": "2026-12-29",

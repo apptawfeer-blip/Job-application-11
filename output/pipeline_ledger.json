@@ -21190,7 +21190,7 @@
   "date": "2026-12-29",
   "run": "2026-12-23-0752-email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "Saudi",
   "row": 140,
   "name": "Inspire International Academy",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 16:59",
+ "generated": "2026-12-29 17:32",
  "quota": {
   "email": {
    "allowed": 30,
@@ -1244,6 +1244,12 @@
    "kind": "خطأ",
    "op": "ارتداد إيميل: Inspire International Academy (administrator@inspire.edu.sa)",
    "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 115,
+   "kind": "خطأ",
+   "op": "تقديم MADAR Inclusion Teacher عبر الموقع",
+   "need": "تجربة النموذج من متصفح المستخدم"
   }
  ]
 }

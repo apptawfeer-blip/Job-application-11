@@ -21185,5 +21185,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2026-12-29"
+ },
+ {
+  "date": "2026-12-29",
+  "run": "2026-12-23-0752-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "Saudi",
+  "row": 140,
+  "name": "Inspire International Academy",
+  "email": "administrator@inspire.edu.sa",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, Inspire Academy | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2026-12-29"
  }
 ]

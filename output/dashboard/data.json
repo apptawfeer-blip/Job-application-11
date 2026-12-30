@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 16:59",
+ "generated": "2026-12-30 18:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 39,
-  "email_sent": 20,
+  "email_sent": 21,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 99,
+  "email_sent": 100,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 276,
+  "drafted": 275,
   "queued": 10,
-  "sent": 940,
+  "sent": 941,
   "replied": 24,
   "bounced": 58
  },
@@ -277,13 +277,13 @@
   {
    "date": "2026-12-30",
    "email_prepared": 39,
-   "email_sent": 20,
+   "email_sent": 21,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 276,
+  "drafts_waiting_send": 275,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -689,7 +689,7 @@
   ]
  },
  "alerts": [
-  "276 مسودة إيميل جاهزة لم تُرسل بعد (≈ 9.2 يوم إرسال بالحصة الحالية)"
+  "275 مسودة إيميل جاهزة لم تُرسل بعد (≈ 9.2 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -1249,6 +1249,12 @@
    "kind": "خطأ",
    "op": "تقديم MADAR Inclusion Teacher عبر الموقع",
    "need": "تجربة النموذج من متصفح المستخدم"
+  },
+  {
+   "row": 116,
+   "kind": "موافقة",
+   "op": "جولة إرسال 30/12 17:58: إيقاف إرسال 2026-12-29-1005-email-25 (Alashbal Primary, Ain Khaled)",
+   "need": "هل تريد إرسالها لإيميل info@alashbalprimaryschool.com أم تُستبعد؟"
   }
  ]
 }

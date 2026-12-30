@@ -1,0 +1,320 @@
+[
+ {
+  "id": 32,
+  "fact": "يقدم صندوق الأمان منحاً دراسية كاملة للشباب الأيتام بعد مغادرتهم دور الرعاية. (المصدر: https://alamanfund.jo/our-programs)",
+  "about": "صندوق غير ربحي في عمّان تأسس عام 2006 لدعم الشباب الأيتام بعد سن 18 بالمنح الجامعية والمعيشة والمهارات والدعم النفسي.",
+  "facts": [
+   "شباب أيتام فوق 18 سنة",
+   "منح جامعية ومهارات توظيف"
+  ],
+  "url": "https://alamanfund.jo/our-programs",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": true,
+  "drop_reason": "عمله منح جامعية ودعم معيشي لشباب فوق 18 سنة، ولا يظهر في صفحة برامجه عمل في التربية الخاصة أو الإعاقة أو تدريب المعلمين."
+ },
+ {
+  "id": 33,
+  "fact": "تعمل المؤسسة على تنمية اقتصادية واجتماعية مجتمعية في الشرق الأوسط وأفريقيا والقوقاز. (المصدر: https://neareast.org/)",
+  "about": "منظمة دولية للتنمية الاقتصادية وسبل العيش في مناطق الأزمات.",
+  "facts": [
+   "سبل عيش وتنمية اقتصادية"
+  ],
+  "url": "https://neareast.org/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "https://neareast.org/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": true,
+  "drop_reason": "غير ذات صلة: تنمية اقتصادية وسبل عيش، ولا عمل ظاهر في التعليم أو الإعاقة."
+ },
+ {
+  "id": 34,
+  "fact": "يضم جهد خمسين مركزاً لتنمية المجتمع في المملكة، ومدرسة الرجاء للصم منذ عام 1977. (المصدر: https://johud.org.jo/en/ecosystem/)",
+  "about": "الصندوق الأردني الهاشمي للتنمية البشرية (جهد) مؤسسة تنموية وطنية لها خمسون مركزاً لتنمية المجتمع في الأردن. تتبع له مدرسة الرجاء للطلبة الصم وضعاف السمع (منذ 1977)، ومعهد الملكة زين الشرف التنموي للتدريب والبحث.",
+  "facts": [
+   "خمسون مركزاً لتنمية المجتمع",
+   "مدرسة الرجاء للصم منذ 1977",
+   "معهد الملكة زين الشرف للتدريب"
+  ],
+  "url": "https://johud.org.jo/en/ecosystem/",
+  "limited": false,
+  "warn": "الإيميل مطابق للموقع. صفحة \"Get Involved\" فيها قسم وظائف ونموذج لقاعدة المرشحين (منها مجال التدريب وبناء القدرات)، ولا تعرض أي شواغر محددة.",
+  "careers_url": "https://johud.org.jo/en/get-involved/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "تقدم اللجنة المساعدة والحماية للمهاجرين واللاجئين. (المصدر: https://www.icmc.net/vacancies/)",
+  "about": "لجنة كاثوليكية دولية للهجرة واللاجئين مقرها جنيف.",
+  "facts": [
+   "هجرة ولاجئون",
+   "المقر: جنيف"
+  ],
+  "url": "https://www.icmc.net/contact/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "https://www.icmc.net/vacancies/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": true,
+  "drop_reason": "غير ذات صلة: هجرة ولاجئون. لا مكتب في الأردن ضمن صفحة التواصل، وصفحة الوظائف تقول إنه لا شواغر حالياً. الإيميل الثاني (applications@cimc-global.com) على نطاق جهة أخرى."
+ },
+ {
+  "id": 36,
+  "fact": "مركز Marifi مدرج في دليل الجهات العاملة مع الإعاقة في العالم العربي. (المصدر: https://disability-hub.com/arab-world-directory/page/6/)",
+  "about": "مركز في حي المروج بالسعودية، مصدره في قائمتنا دليل disability-hub للجهات العاملة في مجال الإعاقة. لم أتمكن من فتح موقعه لمعرفة خدماته.",
+  "facts": [
+   "حي المروج، السعودية",
+   "من دليل جهات الإعاقة"
+  ],
+  "url": "http://www.marifi-center.com/",
+  "limited": true,
+  "warn": "معلومات قليلة: موقع المركز يعرض صفحة تحقق ولا يفتح آلياً، وصفحة الدليل لم تعرض القائمة اليوم. لم أتأكد من خدماته ولا من ظهور الإيميل في موقعه، لكن الإيميل على نطاق الموقع نفسه وله خادم بريد. الاسم العربي غير مؤكد فاستُخدم الاسم الإنجليزي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 37,
+  "fact": "مركز Amaly مدرج في دليل الجهات العاملة مع الإعاقة في العالم العربي. (المصدر: https://disability-hub.com/arab-world-directory/page/2/)",
+  "about": "مركز في حي المصيف بالسعودية، مصدره في قائمتنا دليل disability-hub للجهات العاملة في مجال الإعاقة. لم أجد له موقعاً يعمل ولا صفحة تعريفية.",
+  "facts": [
+   "حي المصيف، السعودية",
+   "من دليل جهات الإعاقة"
+  ],
+  "url": "https://disability-hub.com/arab-world-directory/page/2/",
+  "limited": true,
+  "warn": "معلومات قليلة: موقع amalycenter.com صفحة فارغة وamaly.sa يعرض خطأ ربط نطاق، فقد يكون المركز متوقفاً. نطاق الإيميل (amaly.sa) مختلف عن الموقع المسجل، وله خادم بريد يعمل. الاسم العربي غير مؤكد فاستُخدم الاسم الإنجليزي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 38,
+  "fact": "يقدم المركز التدريب والشهادات والتقييم والتدقيق للشركات. (المصدر: https://www.edarabia.com/specialized-technicians-training-center-dammam-saudi-arabia/)",
+  "about": "مركز تدريب فني في الدمام يقدم التدريب والشهادات والتدقيق للشركات.",
+  "facts": [
+   "الدمام",
+   "تدريب فني للشركات"
+  ],
+  "url": "https://www.edarabia.com/specialized-technicians-training-center-dammam-saudi-arabia/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "غير ذات صلة: تدريب فني وتدقيق للشركات. والإيميل info@sttc.com على نطاق شركة إطارات شاحنات أمريكية (Service Tire Truck Centers) وليس المركز."
+ },
+ {
+  "id": 39,
+  "fact": "تدمج مدارس جسور العلاج بالتعليم داخل الصف للأطفال من 3 إلى 12 سنة، ولكل طفل خطة فردية. (المصدر: https://josour.sa/careers/)",
+  "about": "مدرسة متخصصة للأطفال ذوي الاحتياجات الإضافية في حي سدرة (روشن) بالرياض، للبنين والبنات من 3 إلى 12 سنة، بمنهج بريطاني. علاج النطق والوظيفي والنفسي والسلوكي جزء من اليوم الدراسي، ولكل طفل خطة فردية. وهي ضمن CareBridges، شراكة بين جزالة القابضة وCareTech.",
+  "facts": [
+   "مدرسة متخصصة لذوي الاحتياجات الإضافية",
+   "من الروضة إلى الصف السادس",
+   "منهج بريطاني",
+   "سدرة، الرياض"
+  ],
+  "url": "https://josour.sa/",
+  "limited": false,
+  "warn": "جهة مناسبة جداً رغم أن درجة صلتها في القائمة منخفضة. صفحة التوظيف لا تعلن شاغراً محدداً، لكنها تستقبل الطلبات طوال السنة، ومن الأدوار فيها معلم صف (يقبل مؤهل تربية خاصة) ومساعد معلم ومحلل سلوك، وتذكر TEACCH وPECS وABA. السيرة تُرسل على الإيميل نفسه info@josour.sa مع ذكر الفريق في الموضوع.",
+  "careers_url": "https://josour.sa/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 40,
+  "fact": "تقدم مدارس نكون في الخرج مسار تربية خاصة إلى جانب المسار الوطني والدبلومة الأمريكية. (المصدر: https://ncon.edu.sa/)",
+  "about": "مدارس أهلية في الخرج تأسست عام 1445هـ، من رياض الأطفال إلى الثانوية، بأقسام للبنين والبنات. فيها المسار العام الوطني والدبلومة الأمريكية وبرامج تربية خاصة، ومعهد تدريب مستقل.",
+  "facts": [
+   "مسار تربية خاصة",
+   "من الروضة إلى الثانوية، بنين وبنات",
+   "الخرج",
+   "تأسست عام 1445هـ"
+  ],
+  "url": "https://ncon.edu.sa/",
+  "limited": false,
+  "warn": "الإيميل مطابق للموقع. صفحة الوظائف نموذج عام يقبل غير السعوديين، بلا شواغر محددة.",
+  "careers_url": "https://ncon.edu.sa/jobs/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 41,
+  "fact": "يقدم المركز دورات NCFE CACHE لإعداد معلمي الطفولة المبكرة. (المصدر: https://skillszonetraining.com/)",
+  "about": "مركز تدريب في الرياض يقدم دورات لمعلمي الطفولة المبكرة (NCFE CACHE بالمستويات 1 و2 و3 و5)، ودورات في الرعاية الصحية والاجتماعية واللغات والمحاسبة.",
+  "facts": [
+   "دورات معلمي الطفولة المبكرة",
+   "رعاية صحية ولغات ومحاسبة",
+   "الرياض"
+  ],
+  "url": "https://skillszonetraining.com/",
+  "limited": false,
+  "warn": "مركز تدريب عام، والصلة من جهة دورات معلمي الطفولة المبكرة فقط، ولا دورات تربية خاصة ظاهرة فيه. الإيميل مطابق للموقع. الرقم في الموقع +966557197704 وليس +971 كما في القائمة. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 42,
+  "fact": "تقدم الأكاديمية تدريباً طبياً معتمداً للعاملين الصحيين. (المصدر: https://aos-ksa.com/en/about)",
+  "about": "أكاديمية تدريب طبي في الرياض وجدة.",
+  "facts": [
+   "تدريب طبي",
+   "الرياض وجدة"
+  ],
+  "url": "https://aos-ksa.com/en/about",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "غير ذات صلة: تدريب طبي وسلامة للعاملين الصحيين فقط."
+ },
+ {
+  "id": 43,
+  "fact": "تتبع مدرسة دلهي الخاصة في عجمان منهج CBSE من الروضة إلى المرحلة الثانوية العليا. (المصدر: https://dpsajman.com/)",
+  "about": "مدرسة هندية في عجمان ضمن مجموعة PACE التعليمية، بمنهج CBSE من الروضة إلى المرحلة الثانوية العليا.",
+  "facts": [
+   "منهج CBSE الهندي",
+   "من الروضة إلى الثانوية",
+   "مجموعة PACE",
+   "عجمان"
+  ],
+  "url": "https://dpsajman.com/",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى الإنجليزية لأنها مدرسة هندية. ضمن مجموعة PACE التي راسلنا مدارس أخرى منها: PACE International (25/12) وPace Modern British (26/12) وIndia International (29/12) وCreative British (29/12). التوظيف عبر بوابة PACE (بحساب)، وفيها 4 وظائف لهذه المدرسة ليس بينها تربية خاصة. الإيميل مطابق للموقع.",
+  "careers_url": "https://paceeducation.com/careers/index.php?school_id=4",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 44,
+  "fact": "تتبع مدرسة برايت رايدرز في أبوظبي منهج CBSE من الروضة إلى الصف الثاني عشر. (المصدر: http://www.brightriders.ae/about-us)",
+  "about": "مدرسة خاصة مختلطة في مدينة محمد بن زايد بأبوظبي، بمنهج CBSE الهندي من الروضة إلى الصف 12، وفيها نحو 3950 طالباً بحسب موقعها. تعرّف نفسها بأنها مدرسة دامجة تستقبل الطلبة بمختلف قدراتهم.",
+  "facts": [
+   "منهج CBSE الهندي",
+   "من الروضة إلى الصف 12",
+   "نحو 3950 طالباً",
+   "مدينة محمد بن زايد، أبوظبي"
+  ],
+  "url": "http://www.brightriders.ae/about-us",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى الإنجليزية لأنها مدرسة هندية. راسلنا مدرسة تحمل الاسم نفسه في دبي (recruitment@brightridersdubai.com) يوم 06/12. صفحة التوظيف نموذج عام بلا شواغر محددة. الإيميل مطابق للموقع.",
+  "careers_url": "http://www.brightriders.ae/career",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 45,
+  "fact": "في مدرسة إجنايت قسم دمج يعمل فيه معلم تربية خاصة ومساعدو دعم تعلم داخل الصفوف. (المصدر: https://igniteschool.ae/inclusion/)",
+  "about": "مدرسة أمريكية في الورقاء 3 بدبي من ما قبل الروضة إلى الصف 12. فيها قسم دمج، وأكثر من 9% من طلبتها من أصحاب الهمم، والدعم داخل الصف أولاً مع جلسات سحب قصيرة.",
+  "facts": [
+   "منهج أمريكي، حتى الصف 12",
+   "أكثر من 9% من الطلبة أصحاب همم",
+   "قسم دمج ومساعدو دعم تعلم",
+   "الورقاء 3، دبي"
+  ],
+  "url": "https://igniteschool.ae/inclusion/",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى الإنجليزية لأنها مدرسة أمريكية. صفحة التوظيف تستقبل طلبات 2026/2027 على careers@igniteschool.ae بلا مسميات محددة، وتطلب رخصة تدريس سارية وخبرة سنتين ورسالتي توصية مع الطلب (الناقص من عامر: رسالتا التوصية).",
+  "careers_url": "https://igniteschool.ae/careers/",
+  "vacancy": "",
+  "better_email": "careers@igniteschool.ae",
+  "better_email_src": "https://igniteschool.ae/careers/",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 46,
+  "fact": "تقدم مدرسة كراون الخاصة المنهج البريطاني للطلبة من 3 إلى 18 سنة. (المصدر: https://www.edarabia.com/crown-private-school-ajman-uae/)",
+  "about": "مدرسة خاصة مختلطة في عجمان تأسست عام 2015، بمنهج بريطاني للطلبة من 3 إلى 18 سنة.",
+  "facts": [
+   "منهج بريطاني",
+   "من 3 إلى 18 سنة",
+   "عجمان، تأسست 2015"
+  ],
+  "url": "https://www.edarabia.com/crown-private-school-ajman-uae/",
+  "limited": true,
+  "warn": "غيّرت اللغة إلى الإنجليزية لأنها مدرسة بريطانية المنهج. موقعها يعرض صفحة تحقق ولا يفتح آلياً، فالمعلومات من دليلي Edarabia وEdcare، والإيميل ظاهر فيهما وعلى نطاق الموقع. لم أجد شاغراً لها. وهي غير مدرسة Crown American في عجمان.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 47,
+  "fact": "تقدم أكاديمية دبي هايتس المنهج البريطاني من FS1 إلى Year 13، وفيها مسار منهج بديل بشهادات ASDAN وBTEC المستوى الأول. (المصدر: https://www.dubaiheightsacademy.com/academics/inclusion/)",
+  "about": "مدرسة بريطانية في البرشاء جنوب بدبي من FS1 إلى Year 13، تأسست عام 2017 وتقييمها من هيئة المعرفة \"جيد جداً\". فيها فريق دمج، وعلاج نطق ووظيفي داخل المدرسة، ومسار منهج بديل.",
+  "facts": [
+   "منهج بريطاني، FS1 إلى Year 13",
+   "فريق دمج وعلاج نطق ووظيفي",
+   "مسار ASDAN وBTEC",
+   "البرشاء جنوب، دبي"
+  ],
+  "url": "https://www.dubaiheightsacademy.com/academics/inclusion/",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى الإنجليزية لأنها مدرسة بريطانية. التوظيف عبر صفحتها في TES، وفيها وظائف لشهر 8/2027 (معلمو مراحل ومواد) ليس بينها تربية خاصة أو دمج. اخترت info@ لأنه المنشور في صفحتها على TES، والثاني للقبول.",
+  "careers_url": "https://www.tes.com/jobs/employer/dubai-heights-academy-1167754",
+  "vacancy": "",
+  "better_email": "info@dubaiheightsacademy.com",
+  "better_email_src": "https://www.tes.com/jobs/employer/dubai-heights-academy-1167754",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

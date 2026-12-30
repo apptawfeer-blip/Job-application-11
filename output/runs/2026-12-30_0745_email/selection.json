@@ -388,7 +388,7 @@
    "website": "https://alreyadahkindergarten.com/",
    "careers": "",
    "source": "https://mdares.ai/qa-en/schools/alreyada-international-kindergarten",
-   "lang": "EN",
+   "lang": "AR",
    "cv": "NoPhD",
    "relevance": "منخفضة",
    "id": 23
@@ -405,7 +405,7 @@
    "website": "https://www.alsanafer.qa/kindergarten/index.html#about",
    "careers": "",
    "source": "https://mdares.ai/qa-en/schools/alsanafer-international-kindergarten",
-   "lang": "EN",
+   "lang": "AR",
    "cv": "NoPhD",
    "relevance": "منخفضة",
    "id": 24
@@ -422,7 +422,7 @@
    "website": "https://www.alabqarialsaghir-kindergarten.com/",
    "careers": "",
    "source": "https://mdares.ai/qa-en/schools/al-abqari-al-saghir-international-kindergarten",
-   "lang": "EN",
+   "lang": "AR",
    "cv": "NoPhD",
    "relevance": "منخفضة",
    "id": 25
@@ -576,7 +576,7 @@
    "careers": "",
    "source": "https://www.jordanyp.com/company/321943/The_Jordanian_Hashemite_Fund_for_Human_DevelopmentJOHUD",
    "lang": "AR",
-   "cv": "Full",
+   "cv": "NoPhD",
    "relevance": "عالية",
    "id": 34
   },
@@ -610,7 +610,7 @@
    "careers": "",
    "source": "https://disability-hub.com/arab-world-directory/page/6/",
    "lang": "AR",
-   "cv": "Full",
+   "cv": "NoPhD",
    "relevance": "عالية",
    "id": 36
   },
@@ -627,7 +627,7 @@
    "careers": "",
    "source": "https://disability-hub.com/arab-world-directory/page/2/",
    "lang": "AR",
-   "cv": "Full",
+   "cv": "NoPhD",
    "relevance": "عالية",
    "id": 37
   },
@@ -695,7 +695,7 @@
    "careers": "",
    "source": "https://www.edarabia.com/skills-zone-training-centre-riyadh-saudi-arabia/",
    "lang": "AR",
-   "cv": "Full",
+   "cv": "NoPhD",
    "relevance": "منخفضة",
    "id": 41
   },
@@ -728,7 +728,7 @@
    "website": "http://www.dpsajman.com/",
    "careers": "",
    "source": "https://www.edarabia.com/105692/delhi-private-school-ajman-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 43
@@ -745,7 +745,7 @@
    "website": "http://www.brightriders.ae/",
    "careers": "",
    "source": "https://www.edarabia.com/112890/bright-riders-school-abu-dhabi-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 44
@@ -755,14 +755,14 @@
    "row": 108,
    "name": "Ignite School",
    "type": "مدرسة",
-   "email": "info@igniteschool.ae, admission@igniteschool.ae",
+   "email": "careers@igniteschool.ae",
    "whatsapp": "",
    "phone": "+971508915900 / 42110777",
    "city": "دبي",
    "website": "http://www.igniteschool.ae/",
    "careers": "",
    "source": "https://www.edarabia.com/ignite-school-dubai-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 45
@@ -779,7 +779,7 @@
    "website": "http://www.cpschool.uk/",
    "careers": "",
    "source": "https://www.edarabia.com/crown-private-school-ajman-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 46
@@ -789,14 +789,14 @@
    "row": 133,
    "name": "Dubai Heights Academy",
    "type": "مدرسة",
-   "email": "info@dubaiheightsacademy.com, admissions@dubaiheightsacademy.com",
+   "email": "info@dubaiheightsacademy.com",
    "whatsapp": "",
    "phone": "+97143563333 / +971585378634",
    "city": "دبي",
    "website": "http://www.dubaiheightsacademy.com/",
    "careers": "",
    "source": "https://www.edarabia.com/dubai-heights-academy-dubai-uae/",
-   "lang": "AR",
+   "lang": "EN",
    "cv": "NoPhD",
    "relevance": "متوسطة",
    "id": 47

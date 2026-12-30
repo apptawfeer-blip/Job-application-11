@@ -20196,7 +20196,7 @@
   "date": "2026-12-26",
   "run": "2026-12-26_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 996,
   "name": "Newton British School - Al Waab",
@@ -20207,7 +20207,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-31"
  },
  {
   "date": "2026-12-26",

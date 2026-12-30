@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 05:59",
+ "generated": "2026-12-30 06:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,18 +14,18 @@
  },
  "today": {
   "email_drafted": 0,
-  "email_sent": 7,
+  "email_sent": 8,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 86,
+  "email_sent": 87,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 250,
+  "drafted": 249,
   "queued": 10,
-  "sent": 927,
+  "sent": 928,
   "replied": 24,
   "bounced": 58
  },
@@ -277,13 +277,13 @@
   {
    "date": "2026-12-30",
    "email_prepared": 0,
-   "email_sent": 7,
+   "email_sent": 8,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 250,
+  "drafts_waiting_send": 249,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -689,7 +689,7 @@
   ]
  },
  "alerts": [
-  "250 مسودة إيميل جاهزة لم تُرسل بعد (≈ 8.3 يوم إرسال بالحصة الحالية)"
+  "249 مسودة إيميل جاهزة لم تُرسل بعد (≈ 8.3 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {

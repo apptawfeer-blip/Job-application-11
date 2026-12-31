@@ -8,6 +8,7 @@
  "country": "Qatar",
  "cv": "NoPhD",
  "cv_url": "/_blob/b0783bd3efacba2f16e3141aa542680a",
+ "deferred": "duplicate_check",
  "edited": false,
  "gmail_id": "",
  "lang": "EN",
@@ -18,13 +19,13 @@
  "row": 174,
  "send_name": "Amer_AlSaaideh_CV_English.pdf",
  "sent_at": "",
- "status": "approved",
+ "status": "waiting",
  "subject": "Application | Learning Support Practitioner (January 2027) | Amer AlSaaideh",
  "subject_ar": "",
  "subject_orig": "Application | Learning Support Practitioner (January 2027) | Amer AlSaaideh",
  "to": "recruitment@qis.org",
  "type": "مدرسة",
  "vacancy": "Learning Support Practitioner (January 2027)",
- "warn": "التقديم عبر الإيميل حسب صفحة الوظيفة مع السيرة الإنجليزية ورسالة تغطية. الجوانب المطلوبة في الإعلان (الشهادات المصدقة وشهادة السجل الجنائي) غير موجودة في الملفات بعد.",
+ "warn": "تطابق سابق: أُرسل إلى recruitment@qis.org بتاريخ 28/11/2026. لم يُرسل ليحدث الإرسال حتى يؤكد المستخدم.",
  "website": "https://www.qis.org/"
 }

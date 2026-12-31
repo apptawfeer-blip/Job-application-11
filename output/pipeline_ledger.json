@@ -22703,7 +22703,7 @@
   "date": "2026-12-30",
   "run": "2026-12-30_0745_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Saudi",
   "row": 4492,
   "name": "Josour International Schools",
@@ -22714,7 +22714,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة خاصة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-31"
  },
  {
   "date": "2026-12-30",

@@ -104,3 +104,11 @@
 - حُذف: في الأردن عملت معلماً لغرفة مصادر، وبنيت خطة تربوية فردية (IEP) لكل طالب، ودرّبت معلمي اضطراب طيف التوحد ومعلمي الظل. وفي عام 2025 عملت في قطر ضمن فريق متعدد التخصصات.
 - أصبح: في الأردن عملت معلماً لغرفة مصادر، وبنيت خطة تربوية فردية (IEP) لكل طالب، ودرّبت معلمي اضطراب طيف التوحد ومعلمي الظل. وعملت في قطر ضمن فريق متعدد التخصصات.
 
+<!-- 2026-12-31-qis-learning-support-01 -->
+### Qatar International School (Qatar, مدرسة)
+- حُذف: Kind regards,
+- حُذف: Amer Abdeljalil AlSaaideh
+- حُذف: Special Education Specialist | Inclusive Education Coordinator
+- حُذف: Phone / WhatsApp: +962 78 018 9766
+- حُذف: Email: amer.abdeljalil77@gmail.com
+

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 08:59",
+ "generated": "2026-12-31 09:59",
  "quota": {
   "email": {
    "allowed": 30,
@@ -14,20 +14,20 @@
  },
  "today": {
   "email_drafted": 0,
-  "email_sent": 5,
+  "email_sent": 6,
   "whatsapp_queued": 0,
   "whatsapp_sent": 0
  },
  "week": {
-  "email_sent": 110,
+  "email_sent": 111,
   "whatsapp_sent": 0
  },
  "totals": {
-  "drafted": 265,
+  "drafted": 264,
   "queued": 10,
   "sent": 951,
   "replied": 24,
-  "bounced": 58
+  "bounced": 59
  },
  "remaining": {
   "Jordan": {
@@ -277,13 +277,13 @@
   {
    "date": "2026-12-31",
    "email_prepared": 0,
-   "email_sent": 5,
+   "email_sent": 6,
    "whatsapp_prepared": 0,
    "whatsapp_sent": 0
   }
  ],
  "pending": {
-  "drafts_waiting_send": 265,
+  "drafts_waiting_send": 264,
   "whatsapp_ready": 10,
   "replies": [
    {
@@ -689,7 +689,8 @@
   ]
  },
  "alerts": [
-  "265 مسودة إيميل جاهزة لم تُرسل بعد (≈ 8.8 يوم إرسال بالحصة الحالية)"
+  "نسبة الارتداد 6% أعلى من 5% – الحد اليومي لا يرتفع (وينزل درجة إن كان أعلى من 30)؛ شغّل verify-emails ونظّف القوائم. لا إيقاف",
+  "264 مسودة إيميل جاهزة لم تُرسل بعد (≈ 8.8 يوم إرسال بالحصة الحالية)"
  ],
  "open_issues": [
   {
@@ -1255,6 +1256,36 @@
    "kind": "موافقة",
    "op": "جولة إرسال 30/12 17:58: إيقاف إرسال 2026-12-29-1005-email-25 (Alashbal Primary, Ain Khaled)",
    "need": "هل تريد إرسالها لإيميل info@alashbalprimaryschool.com أم تُستبعد؟"
+  },
+  {
+   "row": 117,
+   "kind": "خطأ",
+   "op": "إرسال إيميل حضانة كلمات (queue 2026-12-29-1005-email-34)",
+   "need": "إيميل بديل رسمي للحضانة من موقعها أو صفحتها الرسمية، أو استبعادها"
+  },
+  {
+   "row": 118,
+   "kind": "خطأ",
+   "op": "ارتداد إيميل: Kalimat Private Nursery (info@kalimatnursery.com)",
+   "need": "لا شيء – استُبعد الإيميل؛ جرّب الواتساب لهذه الجهة إن وُجد"
+  },
+  {
+   "row": 119,
+   "kind": "موافقة",
+   "op": "تقديم مركز الواحة (alwahaqa.com/en/join-us)",
+   "need": "ترفع الهوية بنفسك إن أردت التقديم، أو تقدم عليه بنفسك من الرابط"
+  },
+  {
+   "row": 120,
+   "kind": "موافقة",
+   "op": "تقديم Vision International School (vis.sch.qa/careers-apply/?job=2412)",
+   "need": "تقدم بنفسك من الرابط، أو تحل الكابتشا وأنا أكمل"
+  },
+  {
+   "row": 121,
+   "kind": "موافقة",
+   "op": "تقديم Qatar International School (Learning Support Practitioner)",
+   "need": "توافق أجهّز رسالة إيميل لهم في المكتب لتعتمدها"
   }
  ]
 }

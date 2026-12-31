@@ -22512,7 +22512,7 @@
   "date": "2026-12-29",
   "run": "2026-12-29_1005_email",
   "channel": "email",
-  "status": "sent",
+  "status": "bounced",
   "country": "Qatar",
   "row": 799,
   "name": "Kalimat Private Nursery",

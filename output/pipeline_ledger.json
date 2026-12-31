@@ -20512,7 +20512,7 @@
   "date": "2026-12-28",
   "run": "2026-12-28_0747_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 997,
   "name": "Newton International School - D Ring (Al Hilal)",
@@ -20523,7 +20523,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2027-01-01"
  },
  {
   "date": "2026-12-28",

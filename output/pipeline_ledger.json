@@ -22602,7 +22602,7 @@
   "date": "2026-12-29",
   "run": "2026-12-29_1005_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Qatar",
   "row": 742,
   "name": "Coventry Kindergarten",
@@ -22613,7 +22613,8 @@
   "lang": "AR",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2026-12-31"
  },
  {
   "date": "2026-12-29",

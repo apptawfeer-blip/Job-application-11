@@ -1,0 +1,358 @@
+[
+ {
+  "id": 16,
+  "fact": "أُنشئ قسم التربية الخاصة في كلية التربية بجامعة الملك سعود عام 1404/1405هـ (المصدر: https://education.ksu.edu.sa/ar/about-collage).",
+  "about": "جامعة الملك سعود في الرياض، وكلية التربية فيها بدأت عملها عام 1966/1967 ثم انضمت للجامعة عام 1967، وحصلت على اعتماد NCATE عام 1433هـ. قسم التربية الخاصة في الكلية أُنشئ عام 1404/1405هـ، وللكلية مركز للاحتياجات الخاصة في قسم الطالبات.",
+  "facts": [
+   "جامعة حكومية في الرياض",
+   "كلية التربية بدأت 1966/1967، واعتماد NCATE",
+   "قسم التربية الخاصة أُنشئ 1404/1405هـ",
+   "إيميل القسم sped@ksu.edu.sa منشور في صفحة التواصل"
+  ],
+  "url": "https://education.ksu.edu.sa/ar/about-collage",
+  "limited": false,
+  "warn": "الإيميلات في الملف (rectoroffice@ و info@) عامة لمكتب المدير. استُخدم بدلاً منها إيميل قسم التربية الخاصة sped@ksu.edu.sa المنشور في صفحة التواصل مع مسؤولي كلية التربية (MX يعمل). لا صفحة توظيف ولا وظيفة معلنة في موقع الكلية. توظيف أعضاء هيئة التدريس في الجامعات السعودية غالباً عبر إعلانات رسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "sped@ksu.edu.sa",
+  "better_email_src": "https://education.ksu.edu.sa/ar/college-officials",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "قسم التربية الخاصة ثاني أقسام كلية التربية بجامعة الملك عبدالعزيز تأسيساً، أُنشئ عام 1427هـ ويقدم برنامج الماجستير في التربية الخاصة والماجستير المهني (المصدر: https://kau.edu.sa/faculty/ar/education/page/department-of-special-education).",
+  "about": "جامعة الملك عبدالعزيز في جدة. قسم التربية الخاصة في كلية التربية أُنشئ عام 1427هـ امتداداً لبرامج الدبلوم العالي في التربية الخاصة، ويقدم الماجستير في التربية الخاصة (مقررات ورسالة) والماجستير المهني، وينفذ مبادرات لتمكين الأفراد ذوي الإعاقة وأسرهم.",
+  "facts": [
+   "جامعة حكومية في جدة",
+   "قسم التربية الخاصة أُنشئ 1427هـ",
+   "ماجستير التربية الخاصة والماجستير المهني",
+   "إيميل القسم foe-sed@kau.edu.sa في صفحة تواصل الكلية"
+  ],
+  "url": "https://kau.edu.sa/faculty/ar/education/page/department-of-special-education",
+  "limited": false,
+  "warn": "الإيميل في الملف cic@kau.edu.sa هو مركز الاتصال العام للجامعة. استُخدم بدلاً منه إيميل قسم التربية الخاصة foe-sed@kau.edu.sa المنشور في صفحة تواصل كلية التربية (MX يعمل). لا صفحة توظيف ولا وظيفة معلنة في موقع الكلية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "foe-sed@kau.edu.sa",
+  "better_email_src": "https://kau.edu.sa/faculty/en/education/page/contact-us",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 61,
+  "fact": "Virginia American School في مدينة شخبوط بأبوظبي تتبع المنهج الأمريكي (Virginia Standards of Learning وCommon Core وNGSS ومساقات AP)، وتصف نفسها بأنها معتمدة من NEASC و\"مركز تميز للدمج\" (المصدر: https://virginiaschool.ae/en/about-us/).",
+  "about": "مدرسة فرجينيا الأمريكية الخاصة (Virginia American School) في مدينة شخبوط بأبوظبي، تدرّس المنهج الأمريكي من ما قبل الروضة حتى الصف الثاني عشر، مع متطلبات وزارة التربية ومساقات AP. معتمدة من NEASC، وتقييمها من دائرة التعليم والمعرفة (ADEK) \"جيد\"، وتذكر في موقعها أنها مركز تميز للدمج.",
+  "facts": [
+   "أبوظبي، مدينة شخبوط",
+   "منهج أمريكي من Pre-KG حتى الصف 12",
+   "معتمدة من NEASC، تقييم ADEK جيد",
+   "تصف نفسها بمركز تميز للدمج"
+  ],
+  "url": "https://virginiaschool.ae/en/about-us/",
+  "limited": false,
+  "warn": "اختير info@virginia.sch.ae (العام، منشور في الموقع) بدلاً من PRE@ المخصص للاستفسارات والتسجيل. لا إيميل توظيف منشور، وصفحة careers فارغة. MX يعمل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@virginia.sch.ae",
+  "better_email_src": "https://virginiaschool.ae/en/contact-us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 66,
+  "fact": "مدرسة United International Private School في محيصنة 4 بدبي تعمل منذ 1992 وتتبع منهج K-12 الفلبيني (DepEd) وفق اشتراطات KHDA ووزارة التربية الإماراتية (المصدر: https://uips.online/page/curriculum-overview).",
+  "about": "مدرسة United International Private School في محيصنة بدبي منذ 1992، فيها نحو 1883 طالباً من الروضة حتى الصف الثاني عشر. تتبع منهج K-12 الصادر عن وزارة التعليم الفلبينية مع مواد وزارة التربية الإماراتية (العربية والدراسات الاجتماعية والتربية الإسلامية).",
+  "facts": [
+   "دبي، محيصنة 4، منذ 1992",
+   "منهج K-12 الفلبيني (DepEd)",
+   "نحو 1883 طالباً، KG1 حتى الصف 12",
+   "صفحة توظيف بإيميل uips_careers@uips.ae"
+  ],
+  "url": "https://uips.online/page/curriculum-overview",
+  "limited": false,
+  "warn": "الإيميلان في الملف (alanozo@ و dcrances@) شخصيان من دليل yello ولا يظهران في الموقع. استُخدم إيميل التوظيف الرسمي uips_careers@uips.ae من صفحة Careers (MX يعمل). الصفحة تقول إن المدرسة لا توظف حالياً وترحب بإرسال السيرة. مدرسة فلبينية المنهج، فاحتمال التوظيف أقل.",
+  "careers_url": "https://uips.online/page/careers",
+  "vacancy": "",
+  "better_email": "uips_careers@uips.ae",
+  "better_email_src": "https://uips.online/page/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 71,
+  "fact": "تتبع Royal Grammar School Guildford Dubai إطار دبي للتعليم الدامج (2017)، ويتلقى فيها الطلبة ذوو الاحتياجات التعليمية الخاصة (SEND) التعليم والدعم ضمن نهج تعاوني (المصدر: https://www.rgsgd.com/inclusion/).",
+  "about": "مدرسة بريطانية في دبي، شقيقة لمدرسة Royal Grammar School Guildford في بريطانيا التي تأسست عام 1509، وتتبع مجموعة Cognita. تدرّس المنهج البريطاني، ولها سياسة دمج تتبع إطار دبي للتعليم الدامج (2017) وتخدم الطلبة ذوي الاحتياجات التعليمية الخاصة (SEND) والموهوبين.",
+  "facts": [
+   "دبي، منهج بريطاني، مجموعة Cognita",
+   "شقيقة RGS Guildford (تأسست 1509)",
+   "سياسة دمج وفق إطار دبي 2017، دعم SEND",
+   "الوظائف عبر TES"
+  ],
+  "url": "https://www.rgsgd.com/inclusion/",
+  "limited": false,
+  "warn": "الإيميل الأول caterina.perlini@rgsgd.com شخصي من دليل edarabia ولا يظهر في الموقع؛ استُخدم admissions@rgsgd.com المنشور في صفحة التواصل (قبول، MX يعمل) لعدم وجود إيميل توظيف منشور. التوظيف عبر TES (الوظيفة المعلنة الآن: Prep Teacher – Maternity Cover فقط، غير مناسبة). أُرسل سابقاً للمدرسة الشقيقة في الدوحة (recruitment@rgsgq.com، 30/11)، وهذه مدرسة مختلفة في دبي. ملاحظة اللغة: الملف وضع AR لكن المدرسة بريطانية دولية، فكُتبت بالإنجليزية حسب قاعدة المستخدم.",
+  "careers_url": "https://www.rgsgd.com/careers/",
+  "vacancy": "",
+  "better_email": "admissions@rgsgd.com",
+  "better_email_src": "https://www.rgsgd.com/contact-us/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 74,
+  "fact": "فتحت Queen Elizabeth's School في دبي سبورتس سيتي أبوابها في 31 أغسطس 2026، وهي مستوحاة من Queen Elizabeth's School في بارنت بإنجلترا، وتدرّس المنهج البريطاني من المرحلة التأسيسية حتى Sixth Form (المصدر: https://www.qedubaisportscity.com/).",
+  "about": "مدرسة بريطانية جديدة في دبي سبورتس سيتي افتُتحت في 31 أغسطس 2026، ضمن مجموعة Queen Elizabeth's Global Schools المستوحاة من مدرسة Queen Elizabeth's School في بارنت بإنجلترا. تدرّس المنهج البريطاني لأعمار 2 إلى 18 سنة، ولها صفحة توظيف بإيميل careers@.",
+  "facts": [
+   "دبي سبورتس سيتي، افتُتحت 31/08/2026",
+   "منهج بريطاني، أعمار 2 إلى 18",
+   "مستوحاة من QE School Barnet",
+   "صفحة توظيف وإيميل careers@qedubaisportscity.com"
+  ],
+  "url": "https://www.qedubaisportscity.com/",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف careers@qedubaisportscity.com المنشور في صفحة Careers بدلاً من admissions@ (MX يعمل). الوظيفة المعلنة الآن Marketing Officer فقط (غير مناسبة). ملاحظة اللغة: الملف وضع AR لكن المدرسة بريطانية دولية، فكُتبت بالإنجليزية حسب قاعدة المستخدم.",
+  "careers_url": "https://www.qedubaisportscity.com/careers/",
+  "vacancy": "",
+  "better_email": "careers@qedubaisportscity.com",
+  "better_email_src": "https://www.qedubaisportscity.com/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "قسم التربية الخاصة في كلية التربية بجامعة القصيم يضم سبعة مسارات، منها صعوبات التعلم واضطرابات طيف التوحد واضطرابات النطق والكلام (المصدر: https://www.qu.edu.sa/colleges/coe/departments/coe-6/).",
+  "about": "جامعة القصيم جامعة حكومية سعودية في بريدة. تضم كلية التربية فيها (أُنشئت 1429هـ) قسماً للتربية الخاصة تأسس 1425-1426هـ، ويدرّس سبعة مسارات للبكالوريوس وبرنامج ماجستير في التربية الخاصة حاصلاً على الاعتماد الكامل من هيئة تقويم التعليم والتدريب.",
+  "facts": [
+   "جامعة حكومية في بريدة، القصيم",
+   "كلية التربية تضم قسماً للتربية الخاصة",
+   "سبعة مسارات: عقلية، سمعية، بصرية، صعوبات تعلم، موهبة، توحد، نطق",
+   "ماجستير تربية خاصة معتمد اعتماداً كاملاً"
+  ],
+  "url": "https://www.qu.edu.sa/colleges/coe/departments/coe-6/",
+  "limited": false,
+  "warn": "الإيميل في الملف admission@qu.edu.sa للقبول (من دليل edarabia). استُخدم بدلاً منه إيميل قسم التربية الخاصة الرسمي specialed@qu.edu.sa (MX يعمل). التوظيف الأكاديمي في الجامعات السعودية يمر غالباً عبر إعلانات الجامعة ومنصة جدارات، والإعلانات الحالية في صفحة التوظيف للنقل الوظيفي (قدرات/مسار) أو لحملة الدكتوراه، فلا وظيفة معلنة مناسبة الآن.",
+  "careers_url": "https://www.qu.edu.sa/jobs/",
+  "vacancy": "",
+  "better_email": "specialed@qu.edu.sa",
+  "better_email_src": "https://www.qu.edu.sa/colleges/coe/departments/coe-6/",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 59,
+  "fact": "مدرسة GEMS الدولية (GIS) في دبي هيلز على طريق الخيل، مدرسة IB بالبرامج الأربعة، ومعتمدة مركز تميز دولي في علامة جودة الدمج IQM (المصدر: https://gemsinternationalschool-dubaihills.com/inclusion/).",
+  "about": "مدرسة GEMS International School (المعروفة سابقاً باسم الخيل) في دبي هيلز، مدرسة بكالوريا دولية تقدم برامج IB الأربعة، ومعتمدة مركز تميز دولي في علامة جودة الدمج (IQM).",
+  "facts": [
+   "دبي هيلز، طريق الخيل",
+   "مدرسة IB بالبرامج الأربعة",
+   "مركز تميز دولي في الدمج (IQM)"
+  ],
+  "url": "https://gemsinternationalschool-dubaihills.com/inclusion/",
+  "limited": false,
+  "warn": "مكرر: نفس المدرسة (الموقع نفسه gemsinternationalschool-dubaihills.com) جُهّزت لها رسالة في تشغيل 2026-12-06_0744_email باسم GEMS International School, Dubai Hills إلى reception_gis@gemsedu.com. الإيميل m.arias_gis@gemsedu.com شخصي من دليل yello ولا يظهر في الموقع الرسمي.",
+  "careers_url": "https://www.gemseducation.com/en/Careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: هي نفسها GEMS International School, Dubai Hills (اسمها السابق الخيل، الموقع نفسه)، وجُهّزت لها رسالة في دفعة 6/12 إلى reception_gis@gemsedu.com."
+ },
+ {
+  "id": 62,
+  "fact": "مدرسة ويسغرين الدولية تأسست في الشارقة عام 1991، وتدرّس المنهج الوطني البريطاني وبرامج كامبردج حتى السنة 13 (المصدر: https://www.wesgreeninternationalschool-sharjah.com/en/About-Us/Our-School).",
+  "about": "مدرسة ويسغرين الدولية في الشارقة (مجموعة GEMS) تأسست عام 1991 ومعتمدة من مجلس المدارس الدولية (CIS). تدرّس من مرحلة الطفولة المبكرة حتى السنة 13 بالمنهج البريطاني وبرامج كامبردج (IGCSE وA-level)، ولها قسمان ثانويان للبنين والبنات.",
+  "facts": [
+   "الشارقة، المويلح التجاري",
+   "تأسست 1991، مجموعة GEMS",
+   "معتمدة من CIS",
+   "منهج بريطاني وكامبردج حتى السنة 13"
+  ],
+  "url": "https://www.wesgreeninternationalschool-sharjah.com/en/About-Us/Our-School",
+  "limited": false,
+  "warn": "الإيميلان في الملف (hr.verma_wgp@ وR.BHARATH_WGP@gemsedu.com) شخصيان من دليل yello ولا يظهران في الموقع الرسمي، فاستُخدم registrar_wgp@gemsedu.com وهو الإيميل الوحيد المنشور في الموقع (مكتب التسجيل، MX يعمل). صفحة Work With Us تدعو للتواصل دون انتظار إعلان. بوابة وظائف GEMS كانت متوقفة للتحديث وقت البحث.",
+  "careers_url": "https://careers.gemseducation.com/school/wesgreen-international-school",
+  "vacancy": "",
+  "better_email": "registrar_wgp@gemsedu.com",
+  "better_email_src": "https://www.wesgreeninternationalschool-sharjah.com/en/About-Us/Work-With-Us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 69,
+  "fact": "مدرسة أكويلا مدرسة بمنهج بريطاني في دبي لاند، وهي عضو في شبكة International Schools Partnership (ISP) (المصدر: https://www.theaquilaschool.com/our-school/about-isp).",
+  "about": "مدرسة أكويلا مدرسة خاصة بمنهج بريطاني في دبي لاند، تقدم أيضاً دبلوم البكالوريا الدولية (IB) لما بعد السادسة عشرة، وهي ضمن شبكة مدارس ISP العالمية. لديها خدمات دعم التعلم والإرشاد ودعم اللغة الإنجليزية بخطط فردية.",
+  "facts": [
+   "دبي لاند، دبي",
+   "منهج بريطاني + دبلوم IB",
+   "عضو شبكة ISP",
+   "دعم تعلم بمعلمين وكوادر متخصصة"
+  ],
+  "url": "https://www.theaquilaschool.com/our-school/about-isp",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول؛ استُخدم info@theaquilaschool.com المنشور في الموقع (MX يعمل). التوظيف عبر بوابة ISP (Workday). اللغة عُدّلت من AR إلى EN لأنها مدرسة بريطانية دولية (قاعدة المستخدم: الإنجليزية للمدارس الدولية/البريطانية/IB).",
+  "careers_url": "https://www.theaquilaschool.com/careers",
+  "vacancy": "",
+  "better_email": "info@theaquilaschool.com",
+  "better_email_src": "https://www.theaquilaschool.com/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 72,
+  "fact": "مدرسة سيتي في عجمان تدرّس منهج CBSE الهندي، وهي مشروع لمؤسسة R Education and Academic Development (READ) (المصدر: https://cityschool.ae/about-city-school/).",
+  "about": "مدرسة سيتي (City School) في عجمان مدرسة خاصة بمنهج CBSE الهندي من الروضة حتى الصف 12، مرخصة من وزارة التربية الإماراتية وتتبع مؤسسة READ. تضم طلاباً من أكثر من 50 جنسية، ولها صفحة وظائف وإيميل للتوظيف.",
+  "facts": [
+   "عجمان",
+   "منهج CBSE، الروضة حتى الصف 12",
+   "تتبع مؤسسة READ",
+   "أكثر من 50 جنسية"
+  ],
+  "url": "https://cityschool.ae/about-city-school/",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول؛ استُخدم careers@cityschool.ae المنشور في صفحة الوظائف (MX يعمل). الوظائف المعلنة الآن للروضة والعربية فقط. اللغة عُدّلت من AR إلى EN لأنها مدرسة هندية دولية تعمل بالإنجليزية (كالمدارس الهندية والباكستانية في دفعة 5/12).",
+  "careers_url": "https://cityschool.ae/careers/",
+  "vacancy": "",
+  "better_email": "careers@cityschool.ae",
+  "better_email_src": "https://cityschool.ae/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 75,
+  "fact": "مدرسة دلتا الإنجليزية في الشارقة تأسست عام 1992، وتدرّس منهج CBSE من الروضة حتى الصف 12 (المصدر: https://www.deltasch.com/delta-facts.html).",
+  "about": "مدرسة دلتا الإنجليزية (Delta English School) في المويلح التجاري بالشارقة تأسست عام 1992، وتدرّس منهج CBSE الهندي من الروضة حتى الصف 12 بموافقة وزارة التربية الإماراتية. صفحة الوظائف في موقعها تعلن عن عدة وظائف منها معلم تربية خاصة (SEN)، والتقديم بإرسال السيرة إلى careers@deltasch.com.",
+  "facts": [
+   "الشارقة، المويلح التجاري",
+   "تأسست 1992",
+   "منهج CBSE، الروضة حتى الصف 12",
+   "صفحة وظائف تعلن عن معلم تربية خاصة (SEN)"
+  ],
+  "url": "https://www.deltasch.com/delta-facts.html",
+  "limited": false,
+  "warn": "الإيميل في الملف launchpad@ لمكتب القبول؛ استُخدم careers@deltasch.com المذكور في صفحة الوظائف (MX يعمل). وظيفة Special Education (SEN) Teacher معلنة بلا تاريخ، والموقع يبدو غير محدّث (آخر أخبار 2021)، فقد تكون قديمة. الإعلان يطلب: خبرة 3 سنوات فأكثر، شهادات معادلة أو موافقة وزارة التربية، وإرسال السيرة مع صورة وإثبات المؤهلات والخبرة. اللغة عُدّلت من AR إلى EN (مدرسة هندية تعمل بالإنجليزية، والإعلان بالإنجليزية).",
+  "careers_url": "https://www.deltasch.com/position-open.html",
+  "vacancy": "Special Education (SEN) Teacher | https://www.deltasch.com/position-open.html | بلا موعد معلن",
+  "better_email": "careers@deltasch.com",
+  "better_email_src": "https://www.deltasch.com/position-open.html",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "كلية التربية بالمدينة المنورة في جامعة طيبة تضم قسماً للتربية الخاصة إلى جانب أقسام المناهج وعلم النفس التربوي وسياسات التعليم وعلوم الرياضة (المصدر: https://www.taibahu.edu.sa/college-of-education-in-al-madinah-al-munawwarah).",
+  "about": "جامعة طيبة جامعة حكومية سعودية مقرها المدينة المنورة ولها كليات في ينبع والعلا. تضم كلية التربية بالمدينة المنورة خمسة أقسام منها قسم التربية الخاصة، وتقدم الجامعة برنامج سنة تأهيلية للطلبة الصم وضعاف السمع لتهيئتهم للدراسة الجامعية.",
+  "facts": [
+   "جامعة حكومية في المدينة المنورة",
+   "كلية التربية فيها قسم للتربية الخاصة",
+   "سنة تأهيلية للطلبة الصم وضعاف السمع",
+   "التوظيف عبر منصة جدارات (عمادة الموارد البشرية)"
+  ],
+  "url": "https://www.taibahu.edu.sa/college-of-education-in-al-madinah-al-munawwarah",
+  "limited": false,
+  "warn": "الإيميل في الملف dar@taibahu.edu.sa من دليل edarabia ولم يظهر في الموقع الرسمي. استُخدم بدلاً منه إيميل عمادة الموارد البشرية Hr-tu@taibahu.edu.sa المنشور في صفحة التوظيف الإلكتروني (MX يعمل). التوظيف الرسمي في الجامعة عبر منصة جدارات الوطنية (موجهة غالباً للسعوديين)، ولم يظهر إيميل خاص بقسم التربية الخاصة.",
+  "careers_url": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
+  "vacancy": "",
+  "better_email": "Hr-tu@taibahu.edu.sa",
+  "better_email_src": "https://www.taibahu.edu.sa/e-service/e-recruitment-system",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 60,
+  "fact": "Nord Anglia International School Dubai in Al Barsha follows the National Curriculum of England, leading to IGCSE in Year 11 and IBDP or A-Level pathways in Sixth Form (source: https://www.nordangliaeducation.com/nas-dubai).",
+  "about": "مدرسة نورد أنجليا الدولية في دبي (NAS Dubai) مدرسة بريطانية المنهج في البرشاء 3 تتبع مجموعة نورد أنجليا للتعليم، وتستقبل الطلبة من 3 إلى 18 سنة. تدرّس المنهج الوطني الإنجليزي حتى IGCSE ثم مساري البكالوريا الدولية وA-Level، وفيها نحو 1880 طالباً من أكثر من 90 جنسية.",
+  "facts": [
+   "دبي، البرشاء 3، من 3 إلى 18 سنة",
+   "المنهج الوطني الإنجليزي ثم IGCSE وIBDP وA-Level",
+   "نحو 1880 طالباً من أكثر من 90 جنسية",
+   "جزء من مجموعة نورد أنجليا للتعليم"
+  ],
+  "url": "https://www.nordangliaeducation.com/nas-dubai",
+  "limited": false,
+  "warn": "الإيميل في الملف enquiries@nordanglia.com عام لمجموعة نورد أنجليا (من دليل yello) لا للمدرسة. استُخدم إيميل المدرسة العام communications@nasdubai.ae المنشور في صفحتي التواصل والتوظيف (MX يعمل؛ لا يوجد إيميل HR منشور، والبدائل admissions@ وfinance@). التوظيف الرسمي عبر بوابة careers.nordangliaeducation.com، والوظائف المعلنة الآن للمدرسة بلا وظيفة تربية خاصة. مدارس شقيقة أُرسل لها سابقاً: Nord Anglia Al Khor (قطر 29/11) وNord Anglia Abu Dhabi (1/12)، وهذه مدرسة مختلفة.",
+  "careers_url": "https://www.nordangliaeducation.com/nas-dubai/careers",
+  "vacancy": "",
+  "better_email": "communications@nasdubai.ae",
+  "better_email_src": "https://www.nordangliaeducation.com/nas-dubai/contact-us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 64,
+  "fact": "Future Leaders International Private School in Abu Dhabi offers an American curriculum from KG1 to Grade 11 based on the Virginia Standards of Learning (source: https://futureleaders.sch.ae/).",
+  "about": "مدرسة قادة المستقبل الدولية الخاصة في أبوظبي مدرسة بمنهج أمريكي لها ثلاثة فروع (بني ياس والرابدان ومدينة زايد). تدرّس من الروضة الأولى حتى الصف الحادي عشر وفق معايير ولاية فرجينيا مع NGSS ومنهج وزارة التربية، وهي معتمدة من AAIA.",
+  "facts": [
+   "أبوظبي: بني ياس، الرابدان، مدينة زايد",
+   "منهج أمريكي من KG1 حتى الصف 11 (معايير فرجينيا)",
+   "معتمدة من AAIA",
+   "صفحة وظائف تطلب إرسال السيرة إلى hr@"
+  ],
+  "url": "https://futureleaders.sch.ae/",
+  "limited": false,
+  "warn": "الإيميل في الملف ناقص (hr@futureleaders.sch). صُحح إلى hr@futureleaders.sch.ae كما في صفحة الوظائف الرسمية (MX يعمل). صفحة الوظائف قديمة (وظائف 2023-2024، بلا تربية خاصة).",
+  "careers_url": "https://futureleaders.sch.ae/career/",
+  "vacancy": "",
+  "better_email": "hr@futureleaders.sch.ae",
+  "better_email_src": "https://futureleaders.sch.ae/career/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 70,
+  "fact": "The WellSpring Private School opened in Ras Al Khaimah in 2015 and has a dedicated program for People of Determination (source: https://tws-rak.org/about).",
+  "about": "مدرسة ويل سبرينغ الخاصة مدرسة دولية بمنهج أمريكي (AP) في رأس الخيمة، تدرّس من ما قبل الروضة حتى الصف الثاني عشر، وتتبع مجموعة LifePlus، وهي معتمدة بامتياز من Cognia. افتُتحت عام 2015، ولها برنامج مخصص لأصحاب الهمم.",
+  "facts": [
+   "رأس الخيمة، من Pre-K حتى الصف 12",
+   "منهج أمريكي AP، اعتماد Cognia",
+   "افتُتحت 2015، تتبع LifePlus",
+   "برنامج مخصص لأصحاب الهمم"
+  ],
+  "url": "https://tws-rak.org/about",
+  "limited": false,
+  "warn": "وظيفة معلنة الآن تناسب عامر: Lower Elementary Special Needs Teacher (التقديم الرسمي عبر نموذج LifePlus في رابط الإعلان، والمطلوب بكالوريوس أو رخصة في التربية الخاصة). الإيميل في الملف admissions@tws-rak.org للقبول (من دليل edarabia)؛ استُخدم info@tws-rak.org المنشور في الموقع (MX يعمل). الرسالة بالإنجليزية لأن الإعلان بالإنجليزية والمدرسة دولية أمريكية (الاختيار الأصلي كان عربي).",
+  "careers_url": "https://lifeplusworldwide.com/careers",
+  "vacancy": "Lower Elementary Special Needs Teacher | https://lifeplusworldwide.com/careers/445-twps-learning-support-teacher | مطلوب بحلول 2027-08-01",
+  "better_email": "info@tws-rak.org",
+  "better_email_src": "https://tws-rak.org/contact",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 73,
+  "fact": "مدرسة The Scholars School في القوز بدبي تدرّس المنهج الوطني البريطاني (المصدر: https://scholarsschool.com/).",
+  "about": "مدرسة The Scholars School مدرسة خاصة جديدة في القوز بدبي تدرّس المنهج الوطني البريطاني من الطفولة المبكرة حتى المرحلة الثانوية والسادس الثانوي (Sixth Form). يقودها مدير مؤسس هو Kyle Knott، وتعتمد برنامج High Performance Learning.",
+  "facts": [
+   "دبي، القوز",
+   "المنهج الوطني البريطاني حتى Sixth Form",
+   "مدرسة جديدة بمدير مؤسس",
+   "برنامج High Performance Learning"
+  ],
+  "url": "https://scholarsschool.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@scholarsschool.com للقبول ومصدره دليل edarabia ولا يظهر في الموقع (MX يعمل على Outlook، والهاتف مطابق للموقع). الموقع ينشر info@tss.ae وadmissions@tss.ae لكن نطاق tss.ae بلا خادم بريد صالح (MX وهمي .invalid)، لذلك لم يُستخدم. لا صفحة توظيف. مدرسة بمنهج بريطاني، قد تناسبها الإنجليزية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

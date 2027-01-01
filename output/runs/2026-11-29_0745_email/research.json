@@ -1,0 +1,661 @@
+[
+ {
+  "id": 1,
+  "fact": "حضانة في الدوحة تأسست 2012 وتستقبل الأطفال من شهرين حتى 4 سنوات بمنهاج بريطاني كندي (المصدر: https://www.edarabia.com/126491/kidz-international-pre-school-kips-doha-qatar/).",
+  "about": "حضانة Kidz International Pre-School (KIPS) في منطقة الغرافة/الريان بالدوحة، تأسست 2012 بحسب Edarabia. تستقبل الأطفال من شهرين حتى 4 سنوات بمنهاج بريطاني (EYFS) وكندي مع العربية والفرنسية والتربية الإسلامية.",
+  "facts": [
+   "تأسست 2012 (Edarabia)",
+   "الأعمار من شهرين حتى 4 سنوات",
+   "منهاج بريطاني EYFS وكندي",
+   "موقعها kipsqatar.com منتهي ومعروض للبيع"
+  ],
+  "url": "https://www.edarabia.com/126491/kidz-international-pre-school-kips-doha-qatar/",
+  "limited": true,
+  "warn": "نطاق kipsqatar.com منتهي الصلاحية (الموقع يحوّل إلى expireddomains.com) ولا يوجد له خادم بريد (MX)، فالإيميل inquiry@kipsqatar.com سيرتد. لم أجد إيميلاً رسمياً بديلاً. الجهة حضانة لأطفال دون 4 سنوات، صلتها بالتربية الخاصة ضعيفة. الهاتف في الدليل: +97444793156.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": true,
+  "drop_reason": "نطاق الإيميل ميت (موقع منتهي ولا MX) ولا يوجد إيميل رسمي بديل؛ يمكن الاتصال هاتفياً إن رغب المستخدم."
+ },
+ {
+  "id": 2,
+  "fact": "تقع الحضانة بجانب The Cambridge School في الدوحة وتتبع منهاج المرحلة التأسيسية البريطاني (EYFS) (المصدر: https://littlecambridgenursery.com/our-curriculum/).",
+  "about": "Little Cambridge Nursery حضانة ومرحلة ما قبل المدرسة في شارع المعاضيد بالدوحة، تابعة لمجموعة طالب، وتقع بجانب The Cambridge School. تتبع منهاج المرحلة التأسيسية البريطاني (EYFS) وتذكر في موقعها التركيز على الرعاية الفردية والدمج.",
+  "facts": [
+   "بجانب The Cambridge School، شارع المعاضيد، الدوحة",
+   "منهاج EYFS البريطاني، فئتا Little Juniors وLittle Seniors",
+   "تابعة لمجموعة طالب (Taleb Group)",
+   "الدوام الأحد إلى الخميس 6:30 ص حتى 2:30 م"
+  ],
+  "url": "https://littlecambridgenursery.com/",
+  "limited": false,
+  "warn": "الإيميل admissions@littlecambridgenursery.com ظاهر في الموقع وللنطاق خادم بريد، لكنه إيميل قبول لا توظيف. موقع الحضانة (ووردبريس) فيه روابط سبام مزروعة لمواقع قمار في التذييل، أي أن الموقع مخترق غالباً. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 3,
+  "fact": "تتبع حضانات Redwood طريقة مونتيسوري، ولها في الدوحة فرعان في الوعب والدفنة إلى جانب فروعها في الإمارات (المصدر: https://www.theredwoodnursery.com/contact-us/).",
+  "about": "Redwood Montessori Nursery مجموعة حضانات تتبع طريقة مونتيسوري للأطفال حتى 6 سنوات، لها فروع كثيرة في دبي وأبوظبي وفرعان في الدوحة (الوعب والدفنة). حصلت على شهادة Great Place to Work وتقدم لموظفيها برنامج تطوير مهني.",
+  "facts": [
+   "طريقة مونتيسوري، أعمار حتى 6 سنوات",
+   "فرعا الدوحة: الوعب والدفنة",
+   "شهادة Great Place to Work",
+   "صفحة الوظائف تطلب إرسال السيرة إلى careers@theredwoodnursery.com"
+  ],
+  "url": "https://www.theredwoodnursery.com/careers/",
+  "limited": false,
+  "warn": "الإيميل في الملف info.alwaab@theredwoodnursery.com إيميل فرع الوعب (ظاهر في الموقع)، واستبدلته بإيميل التوظيف الرسمي careers@theredwoodnursery.com من صفحة الوظائف (النطاق له MX). المجموعة أغلب فروعها في الإمارات، فيُذكر فرع الوعب في الرسالة. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://www.theredwoodnursery.com/careers/",
+  "vacancy": "",
+  "better_email": "careers@theredwoodnursery.com",
+  "better_email_src": "https://www.theredwoodnursery.com/careers/",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 4,
+  "fact": "روضة خاصة للأطفال من 3 إلى 5 سنوات (KG وReception) تتبع منهاج المرحلة التأسيسية البريطاني (EYFS) وهي من مدارس Doha Academy (المصدر: https://dikg.sch.qa/our-provision/).",
+  "about": "روضة الدوحة الدولية (Doha International Kindergarten) روضة خاصة بدوام كامل في الدوحة للأطفال من 3 إلى 5 سنوات، ضمن مجموعة مدارس Doha Academy. تتبع منهاج EYFS البريطاني مع حصص للصوتيات والرياضيات وتعريف بالثقافة الإسلامية.",
+  "facts": [
+   "أعمار 3 إلى 5 سنوات: KG وReception",
+   "منهاج EYFS البريطاني",
+   "ضمن مجموعة Doha Academy",
+   "رؤية المجموعة تذكر تعليماً شاملاً للجميع (all-inclusive)"
+  ],
+  "url": "https://dikg.sch.qa/our-provision/",
+  "limited": false,
+  "warn": "الإيميل dohaintl.kg@education.qa ظاهر في موقع الروضة (نطاق وزارة التعليم وله MX)، وهو إيميل عام لا توظيف. لا صفحة توظيف في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "روضة Perfection International Preschool (PIPS) تتبع منهاج ما قبل المدرسة الأمريكي مع العربية والفرنسية والتربية الإسلامية (المصدر: https://www.pips-qatar.com/curriculum).",
+  "about": "Perfection International Preschool (PIPS) روضة خاصة في الدوحة تتبع المنهاج الأمريكي لما قبل المدرسة، وتدرّس العربية والفرنسية والتربية الإسلامية مع العلوم والهندسة والروبوت. مديرتها السيدة سارة سمارة بحسب الموقع.",
+  "facts": [
+   "منهاج أمريكي لما قبل المدرسة",
+   "العربية والفرنسية والتربية الإسلامية، وحصص علوم وروبوت",
+   "المديرة: Ms. Sara Samarah (رسالة المديرة في الموقع)",
+   "صفحة Career تطلب إرسال السيرة إلى perfection-kg@education.qa"
+  ],
+  "url": "https://www.pips-qatar.com/career",
+  "limited": false,
+  "warn": "الإيميل perfection-kg@education.qa هو نفسه المطلوب لإرسال السير في صفحة Career بالموقع (نطاق وزارة التعليم وله MX). الموقع صفحة Google Sites بسيطة. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://www.pips-qatar.com/career",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "روضة خاصة في منطقة المطار القديم بالدوحة تأسست عام 1996 وتتبع المنهاج البريطاني (المصدر: https://mdares.ai/qa-ar/schools/al-khulud-international-private-kindergarten).",
+  "about": "روضة الخلود الدولية الخاصة (El Khouloud International Private Kindergarten) في منطقة المطار القديم بالدوحة، تأسست عام 1996 بحسب دليل مدارس. تتبع المنهاج البريطاني في الإنجليزية والرياضيات والعلوم، مع العربية والفرنسية والتربية الإسلامية، وتقبل البنين والبنات.",
+  "facts": [
+   "تأسست 1996 (دليل مدارس mdares.ai)",
+   "المطار القديم، الدوحة",
+   "منهاج بريطاني مع العربية والفرنسية والتربية الإسلامية",
+   "مختلطة (بنين وبنات)"
+  ],
+  "url": "https://mdares.ai/qa-ar/schools/al-khulud-international-private-kindergarten",
+  "limited": true,
+  "warn": "لا موقع رسمي للروضة؛ المعلومات والإيميل alkhulud.kg@education.qa من دليل mdares.ai فقط (نطاق وزارة التعليم وله MX). لا تخلط بينها وبين حضانة الخلود (Al Khuloud Nursery) المؤسسة 1987.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "لدى قسم Learning Support في المدرسة خطة تربوية فردية (IEP) لكل طالب يتلقى الدعم من ذوي صعوبات التعلم البسيطة والمتوسطة (المصدر: https://www.kingscollegedoha.com/learning-support/).",
+  "about": "King's College Doha مدرسة بريطانية دولية تتبع King's College UK، ولها حرمان في الدوحة: الثمامة (Pre-Prep) ومسيمير (Prep وSenior وSixth Form). لديها قسم Learning Support يخدم الطلبة ذوي صعوبات التعلم البسيطة والمتوسطة بخطة IEP لكل طالب، إضافة إلى برنامج EAL.",
+  "facts": [
+   "مدرسة بريطانية تتبع King's College UK (تاريخ أكثر من 140 سنة)",
+   "حرمان: الثمامة ومسيمير",
+   "قسم Learning Support بخطة IEP لكل طالب، وجلسات فردية وجماعية صغيرة",
+   "الوظائف على TES أو عبر careers@kingscollegedoha.com"
+  ],
+  "url": "https://www.kingscollegedoha.com/learning-support/",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@kingscollegedoha.com إيميل القبول؛ استبدلته بإيميل التوظيف الرسمي careers@kingscollegedoha.com من صفحة Careers (النطاق له MX). لم أستطع فتح صفحة وظائفهم على TES (حماية الموقع)، فلم أتحقق من وجود وظيفة Learning Support معلنة؛ يُنصح المستخدم بفتح الرابط. الاختيار وضع اللغة AR، لكنها مدرسة بريطانية دولية فكتبتها بالإنجليزية حسب قاعدة CLAUDE.md.",
+  "careers_url": "https://www.kingscollegedoha.com/careers/",
+  "vacancy": "",
+  "better_email": "careers@kingscollegedoha.com",
+  "better_email_src": "https://www.kingscollegedoha.com/careers/",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 8,
+  "fact": "لدى Sherborne Qatar وحدة متخصصة اسمها Sherborne Qetaf في مدرسة بني هاجر للأطفال من 3 إلى 11 سنة من ذوي الاحتياجات الخاصة، منهم أطفال التوحد ومتلازمة داون (المصدر: https://www.sherborneqatar.org/inclusive-learning-support/qetaf-specialist-provision-for-children-with-special-educational-needs/welcome-to-sherborne-qetaf).",
+  "about": "Sherborne Qatar مجموعة مدارس بريطانية في الدوحة (بني هاجر، مول قطر، مدرسة البنين بالريان، مدرسة البنات بالعب). في مدرستها التحضيرية ببني هاجر وحدة Sherborne Qetaf المتخصصة للأطفال من 3 إلى 11 سنة ذوي الاحتياجات الخاصة (التوحد، متلازمة داون، تأخر النمو الشامل، الإعاقة العقلية، صعوبات النطق واللغة) بمنهاج للحياة يركز على التواصل والاستقلالية.",
+  "facts": [
+   "مجموعة مدارس بريطانية بأربعة فروع في الدوحة",
+   "وحدة Sherborne Qetaf للاحتياجات الخاصة (3 إلى 11 سنة) في بني هاجر",
+   "قسم Learning Support في كل المدارس",
+   "الوظائف تُعلن على TES Jobs فقط"
+  ],
+  "url": "https://www.sherborneqatar.org/inclusive-learning-support/qetaf-specialist-provision-for-children-with-special-educational-needs/welcome-to-sherborne-qetaf",
+  "limited": false,
+  "warn": "تنبيه مهم: صفحة Employment Opportunities تطلب صراحة عدم إرسال السير مباشرة والتقديم عبر TES Jobs فقط (https://www.sherborneqatar.org/our-story/employment-opportunities). الإيميل المستخدم office@sherborneqatar.org ظاهر في صفحة Contact بجانب نائبة المديرة لوحدة Qetaf (Julie Foot)، والنطاق له MX. قد يُفضّل المستخدم التقديم عبر TES بدل الإيميل. الاختيار وضع اللغة AR، لكنها مدرسة بريطانية فكتبتها بالإنجليزية حسب قاعدة CLAUDE.md.",
+  "careers_url": "https://www.sherborneqatar.org/our-story/employment-opportunities",
+  "vacancy": "",
+  "better_email": "office@sherborneqatar.org",
+  "better_email_src": "https://www.sherborneqatar.org/contact",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 9,
+  "fact": "تأسست مدرسة بيرلا العامة في الدوحة عام 2004 وتتبع منهاج CBSE الهندي، ومن مرافقها حصص علاجية (Remedial Classes) (المصدر: https://www.bpsdoha.com/about-us/the-bps).",
+  "about": "Birla Public School مدرسة هندية في مسيمير بالدوحة، أسستها مجموعة بيرلا عام 2004، وتدرّس منهاج CBSE من الروضة حتى الصف الثاني عشر. من مرافقها المذكورة في الموقع الحصص العلاجية (Remedial Classes).",
+  "facts": [
+   "تأسست 2004 بمبادرة من مجموعة بيرلا",
+   "منهاج CBSE الهندي، من KG حتى الصف 12",
+   "مسيمير، أبو هامور، الدوحة",
+   "صفحة Careers تطلب إرسال السير إلى careers@bpsdoha.com"
+  ],
+  "url": "https://www.bpsdoha.com/vacancy",
+  "limited": false,
+  "warn": "استبدلت bpsdoha@bpsdoha.com (الإيميل العام) بإيميل التوظيف الرسمي careers@bpsdoha.com من صفحة Careers (النطاق Google وله MX). الوظيفة الوحيدة المعلنة حالياً ممرض، ولا وظيفة تربية خاصة. المدرسة هندية وتفضّل غالباً المعلمين من الهند أو المقيمين في قطر. الاختيار وضع اللغة AR، لكنها مدرسة دولية (هندية) فكتبتها بالإنجليزية حسب قاعدة CLAUDE.md.",
+  "careers_url": "https://www.bpsdoha.com/vacancy",
+  "vacancy": "",
+  "better_email": "careers@bpsdoha.com",
+  "better_email_src": "https://www.bpsdoha.com/vacancy",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 10,
+  "fact": "",
+  "about": "Michael E. DeBakey High School for Health Professions at Qatar فرع لمدرسة هيوستن الأمريكية افتُتح 2008. تذكر المصادر أن وزارة التعليم قررت إغلاقها بعد العام الدراسي 2024–2025 أو أنها تحولت إلى International School for Medical Sciences and Engineering.",
+  "facts": [
+   "فرع لمدرسة DeBakey في هيوستن (2008)",
+   "مدرسة ثانوية للمهن الصحية",
+   "تقارير عن إغلاقها بقرار الوزارة بعد 2024–2025"
+  ],
+  "url": "https://en.wikipedia.org/wiki/DeBakey_High_School_for_Health_Professions",
+  "limited": true,
+  "warn": "موقع debakeyatqatar.org يحوّل الآن إلى موقع قمار (cipit88register.com)، أي أن النطاق لم يعد للمدرسة. المصادر تشير إلى إغلاق المدرسة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": true,
+  "drop_reason": "المدرسة مغلقة أو تحولت لاسم آخر (قرار الوزارة بعد 2024–2025)، وموقعها يحوّل إلى موقع قمار؛ الإيميل غير موثوق. وهي ثانوية مهن صحية لا تخص التربية الخاصة."
+ },
+ {
+  "id": 11,
+  "fact": "تدرّس المدرسة منهاج كامبردج الدولي البريطاني لأكثر من 4000 طالب في فروعها في الدوحة والوكرة والخور (المصدر: https://www.ems.sch.qa/).",
+  "about": "English Modern School (EMS) مدرسة خاصة في قطر عمرها أكثر من 30 سنة، تدرّس منهاج كامبردج الدولي البريطاني لأكثر من 4000 طالب من 3 إلى 18 سنة في فروع الدوحة والوكرة والخور. لديها صفحة وظائف فيها نموذج \"Submit a CV\" مفتوح.",
+  "facts": [
+   "أكثر من 30 سنة في قطر",
+   "منهاج كامبردج الدولي، أعمار 3 إلى 18",
+   "فروع: الدوحة والوكرة والخور وروضة الوكرة",
+   "صفحة وظائف بنموذج Submit a CV (المعلن حالياً: مدير ومساعد مدير)"
+  ],
+  "url": "https://www.ems.sch.qa/about-us/careers/",
+  "limited": false,
+  "warn": "الموقع القديم englishmodernschool.net يحوّل إلى ems.sch.qa، والإيميل hello@englishmodernschool.net غير ظاهر في الموقع الجديد (النطاق القديم ما زال له MX من Google). الموقع الجديد لا يعرض أي إيميل، والتقديم عبر نموذج Submit a CV: https://www.ems.sch.qa/job/submit-a-cv/ . لا وظيفة تربية خاصة معلنة. الاختيار وضع اللغة AR، لكنها مدرسة دولية بمنهاج كامبردج فكتبتها بالإنجليزية حسب قاعدة CLAUDE.md.",
+  "careers_url": "https://www.ems.sch.qa/about-us/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 12,
+  "fact": "مدرسة بريطانية دولية مستقلة في الدوحة للبنين والبنات من 3 إلى 17 سنة، تتبع المنهاج الوطني الإنجليزي مع IGCSE وA Level وBTEC.",
+  "about": "مدرسة Royal Grammar School Guildford Qatar (RGSGQ) مدرسة بريطانية دولية مستقلة في الدوحة، تحمل إرث مدرسة RGS Guildford في بريطانيا (منذ 1509). تستقبل البنين والبنات من 3 إلى 17 سنة، وتدرّس المنهاج الوطني الإنجليزي من EYFS حتى IGCSE وA Level وBTEC.",
+  "facts": [
+   "مدرسة بريطانية دولية، أعمار 3 إلى 17 سنة",
+   "المنهاج الوطني الإنجليزي: EYFS، ابتدائي، ثانوي، IGCSE، AS/A Level وBTEC",
+   "صفحة Join our team تطلب إرسال السيرة وخطاب التقديم إلى recruitment@rgsgq.com أو التقديم عبر TES"
+  ],
+  "url": "https://www.rgsgq.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@rgsgq.com للقبول، واستبدلته بـ recruitment@rgsgq.com المنشور في صفحة Join our team الرسمية (النطاق له خادم بريد Outlook). لا وظيفة تربية خاصة معلنة في الموقع؛ الوظائف المتاحة تُنشر على TES. اللغة: الاختيار وضعها AR لكنها مدرسة بريطانية دولية، فكتبتها بالإنجليزية حسب قاعدة CLAUDE.md.",
+  "careers_url": "https://www.rgsgq.com/community/join-our-team/",
+  "vacancy": "",
+  "better_email": "recruitment@rgsgq.com",
+  "better_email_src": "https://www.rgsgq.com/community/join-our-team/",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 13,
+  "fact": "للمدرسة عدة فروع في قطر منها روضة في النعيجة، ويقدّم طلابها امتحانات كامبردج IGCSE وA Level.",
+  "about": "The Next Generation School (TNG) مدرسة خاصة في قطر لها عدة فروع: الوكرة وعين خالد والوكير والضعاين، وروضة في النعيجة. تقدّم منهاج كامبردج، وحصل عدد من طلابها على جوائز Cambridge Outstanding Learner في امتحانات يونيو 2025، مع تركيز على القيم الإسلامية.",
+  "facts": [
+   "فروع: الوكرة، عين خالد، الوكير، الضعاين، وروضة النعيجة",
+   "امتحانات كامبردج IGCSE وInternational A Level",
+   "جوائز Cambridge Outstanding Learner لطلابها في يونيو 2025",
+   "حرم النعيجة روضة أطفال (KG)"
+  ],
+  "url": "https://tngqatar.com/Learnup/",
+  "limited": false,
+  "warn": "حرم النعيجة روضة أطفال. الإيميل في الملف frontdesk@tngqatar.com من دليل edarabia ولا يظهر في الموقع؛ استبدلته بـ information@tngqatar.com المنشور في الموقع الرسمي (النطاق له خادم بريد Outlook). صفحة Join TNG تتطلب حساباً ولا تعرض وظائف. اللغة: الاختيار وضعها AR لكنها مدرسة بمنهاج كامبردج تدرّس بالإنجليزية، فكتبتها بالإنجليزية.",
+  "careers_url": "https://tngqatar.com/Learnup/JoinTNG.php",
+  "vacancy": "",
+  "better_email": "information@tngqatar.com",
+  "better_email_src": "https://tngqatar.com/Learnup/",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 14,
+  "fact": "تقدّم المدرسة منذ أكثر من 50 عاماً تعليماً متعدد اللغات في حرمين: الدفنة بالمسار الإنجليزي والهتمي بالمسار الفرنسي.",
+  "about": "المدرسة اللبنانية في قطر (LSQ) مدرسة مجتمعية ذات هوية لبنانية في الدوحة، تعمل منذ أكثر من 50 عاماً. لها حرمان: الدفنة (المسار الإنجليزي) والهتمي (المسار الفرنسي)، وتذكر أربع جهات اعتماد واعتراف دولية.",
+  "facts": [
+   "أكثر من 50 عاماً في قطر",
+   "حرم الدفنة: مسار إنجليزي، حرم الهتمي: مسار فرنسي",
+   "قسم الموارد البشرية: hr@lsq.sch.qa (صفحة اتصل بنا)",
+   "التقديم على الوظائف عبر بوابة إلكترونية، والطلبات تُحفظ للفرص القادمة"
+  ],
+  "url": "https://lsq.sch.qa/",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@lsq.sch.qa للقبول؛ استبدلته بـ hr@lsq.sch.qa المنشور في صفحة اتصل بنا الرسمية (النطاق له خادم بريد Outlook). صفحة الوظائف تحيل إلى بوابة تقديم إلكترونية (stellarshell) لم أستطع فتحها (حماية Cloudflare)، فلم أتحقق من وجود وظيفة تربية خاصة معلنة. يمكن أيضاً التقديم عبر البوابة.",
+  "careers_url": "https://lsq.sch.qa/careers-lsq/",
+  "vacancy": "",
+  "better_email": "hr@lsq.sch.qa",
+  "better_email_src": "https://lsq.sch.qa/contact-us-lsq/",
+  "kind": "local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 16,
+  "fact": "مدرسة خاصة تدرّس بالإنجليزية منهاج CBSE الهندي في مسيمير، وتديرها مؤسسة المسند التعليمية ضمن شبكة Bharatiya Vidya Bhavan.",
+  "about": "مدرسة Bhavan's Public School مدرسة خاصة في مسيمير بالدوحة تدرّس بالإنجليزية منهاج CBSE الهندي بترخيص من وزارة التعليم في قطر. تديرها مؤسسة المسند التعليمية، وهي جزء من Bharatiya Vidya Bhavan التي تأسست في الهند عام 1938 وتدير أكثر من 400 مدرسة.",
+  "facts": [
+   "منهاج CBSE، لغة التدريس الإنجليزية",
+   "من الروضة (LKG) حتى الصف 12",
+   "تديرها مؤسسة المسند التعليمية، ضمن شبكة Bharatiya Vidya Bhavan",
+   "إيميل الوظائف في صفحة الاتصال: hr@bhavansqatar.org"
+  ],
+  "url": "https://bhavansqatar.org/?page_id=58",
+  "limited": false,
+  "warn": "الملف فيه إيميلان (school@ وadminassistant1@ للقبول)؛ استبدلتهما بـ hr@bhavansqatar.org المنشور في صفحة الاتصال الرسمية بعنوان Career (النطاق له خادم بريد Google). لا وظائف معلنة في الموقع. اللغة: الاختيار وضعها AR لكنها مدرسة هندية تدرّس بالإنجليزية، فكتبتها بالإنجليزية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "hr@bhavansqatar.org",
+  "better_email_src": "https://bhavansqatar.org/?page_id=86",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "مدرسة كندية معتمدة من وزارة التعليم في مقاطعة بريتش كولومبيا، تدرّس من ما قبل الروضة حتى الصف 12 ويحصل خريجوها على شهادة Dogwood الكندية.",
+  "about": "مدرسة Hayat Universal School (HUBS) في الدوحة مدرسة ثنائية اللغة من ما قبل الروضة حتى الصف 12، بدأت في قطر عام 2009 بعد فرعها في الكويت (2007). تطبّق برنامج وزارة التعليم في بريتش كولومبيا الكندية مع المنهاج القطري للغة العربية والتربية الإسلامية وتاريخ قطر، وحصلت على اعتماد CIS عام 2020.",
+  "facts": [
+   "مدرسة BC Offshore School كندية، شهادة Dogwood للخريجين",
+   "من Pre-KG حتى الصف 12، بدأت في قطر 2009",
+   "اعتماد CIS منذ يناير 2020",
+   "صفحة الوظائف: التقديم عبر Workable أو إيميل الوظائف"
+  ],
+  "url": "https://hayatschool.com/qatar/qatarmain.htm",
+  "limited": false,
+  "warn": "الإيميل في الملف info.qa@hayatschool.com من دليل edarabia ولا يظهر في الموقع. صفحة الوظائف الرسمية تطلب إرسال السيرة إلى hayat-universal-school-hubs@jobs.workablemail.com (بريد نظام التوظيف Workable، نطاقه له خادم بريد، وحساب Workable للمدرسة يعمل)، فاستخدمته. صفحة الوظائف قديمة (وظائف 2018/19) وتشترط للمعلمين رخصة تدريس من كندا أو أمريكا أو بريطانيا أو أستراليا أو نيوزيلندا أو جنوب أفريقيا، وقد لا تنطبق على عامر. اللغة: الاختيار وضعها AR لكنها مدرسة كندية دولية، فكتبتها بالإنجليزية.",
+  "careers_url": "https://hayatschool.com/qatar/careers.htm",
+  "vacancy": "",
+  "better_email": "hayat-universal-school-hubs@jobs.workablemail.com",
+  "better_email_src": "https://hayatschool.com/qatar/careers.htm",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "تأسست المدارس عام 2014 في شارع المطار بعمّان، وتعتمد البرنامج الوطني والبرنامج الدولي في مناهجها.",
+  "about": "مدارس المهارات الدولية (Almaharat International Schools) مدرسة خاصة في حي الصحابة على طريق المطار في عمّان، تأسست عام 2014. تدرّس البرنامج الوطني والبرنامج الدولي من الروضة، ويذكر موقعها 119 معلماً وأكثر من 660 طالباً.",
+  "facts": [
+   "تأسست 2014، طريق المطار، حي الصحابة، عمّان",
+   "برنامج وطني وبرنامج دولي",
+   "صفحة وظائف تعلن عن شواغر في كل التخصصات للبرنامجين، بنموذج تقديم إلكتروني"
+  ],
+  "url": "https://almaharatis.edu.jo/",
+  "limited": false,
+  "warn": "الإيميل في الملف jobs@almaharatis.edu.jo من دليل madaresonajo ولا يظهر في الموقع؛ استبدلته بـ info@almaharatis.edu.jo المنشور في الموقع الرسمي (النطاق له خادم بريد Outlook). صفحة الوظائف تعلن شواغر عامة في كل التخصصات بنموذج إلكتروني مع رفع السيرة، دون ذكر وظيفة تربية خاصة محددة. يُفضّل أن يقدّم المستخدم أيضاً عبر النموذج.",
+  "careers_url": "https://almaharatis.edu.jo/jobs",
+  "vacancy": "",
+  "better_email": "info@almaharatis.edu.jo",
+  "better_email_src": "https://almaharatis.edu.jo/",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 19,
+  "fact": "مدرسة من ما قبل الروضة حتى الصف 12 في دابوق، ومعتمدة مدرسةً عالمية من IB لبرامج PYP وMYP وDP.",
+  "about": "المدرسة الكندية الدولية في عمّان (CIS Amman) مدرسة خاصة في منطقة الفردوس بدابوق، من ما قبل الروضة حتى الصف 12. معتمدة IB World School لبرامج السنوات الابتدائية والمتوسطة والدبلوم، وتدرّس بالإنجليزية والعربية في بيئة قائمة على الاستقصاء.",
+  "facts": [
+   "IB World School: PYP وMYP وDP",
+   "Pre-KG حتى الصف 12، دابوق – الفردوس",
+   "صفحة Vacancies: السيرة ترسل إلى قسم الموارد البشرية hr@cis.edu.jo"
+  ],
+  "url": "https://cis.edu.jo/vacancies/",
+  "limited": false,
+  "warn": "الإيميل في الملف registration@cis.edu.jo للتسجيل؛ استبدلته بـ hr@cis.edu.jo الذي تطلبه صفحة Vacancies الرسمية (النطاق له خادم بريد Outlook). لا وظائف محددة معلنة في الصفحة.",
+  "careers_url": "https://cis.edu.jo/vacancies/",
+  "vacancy": "",
+  "better_email": "hr@cis.edu.jo",
+  "better_email_src": "https://cis.edu.jo/vacancies/",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 20,
+  "fact": "المدرسة عضو في شبكة SABIS وتدرّس من ما قبل الروضة حتى الصف 12، وتتابع تقدم كل طالب وتسد فجوات التعلم عبر قنوات دعم داخل المدرسة.",
+  "about": "المدرسة الدولية في الشويفات – عمّان (ISC-Amman) عضو في شبكة SABIS العالمية، وتدرّس من ما قبل الروضة حتى الثانوية. تذكر في قسم خدمات دعم الطلبة أن دعم التعلم جزء من نظام SABIS: يُتابع تقدم كل طالب، وعند ظهور فجوات تعلم تُعالج بمجموعات دراسة يقودها المعلمون ودعم من الطلبة المرشدين.",
+  "facts": [
+   "عضو شبكة SABIS، من Pre-KG حتى الصف 12",
+   "خدمات دعم الطلبة: Learning Support ومتابعة تقدم كل طالب",
+   "التوظيف عبر بوابة careers.sabis.net (الوظائف الحالية: حاسوب، روضة، موسيقى ودراما، استقبال، طبيب)"
+  ],
+  "url": "https://iscamman.sabis.net/academic-life/student-support-service",
+  "limited": false,
+  "warn": "الإيميل في الملف iscamman@sabis.net لا يظهر في الموقع؛ استبدلته بـ info@iscamman.sabis.net المنشور في الموقع الرسمي (النطاق له خادم بريد Outlook). شبكة SABIS توظف عبر بوابتها الإلكترونية، ولا وظيفة تربية خاصة معلنة حالياً لفرع عمّان؛ يمكن للمستخدم التقديم عبر General Application في البوابة. ملاحظة: أُرسل في 28/11 إلى فرع الشويفات في الدوحة (جهة مختلفة)، فلا تكرار.",
+  "careers_url": "https://careers.sabis.net/educational-services/asia/Jordan/Amman/The-International-School-of-Choueifat,-Amman",
+  "vacancy": "",
+  "better_email": "info@iscamman.sabis.net",
+  "better_email_src": "https://iscamman.sabis.net/contact-us",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 21,
+  "fact": "أول مركز للتوحد في المملكة، أنشأته الجمعية الفيصلية الخيرية النسوية في جدة عام 1993.",
+  "about": "مركز جدة للتوحد (مركز التوحد الأول بجدة) من مشاريع الجمعية الفيصلية الخيرية النسوية، أُنشئ عام 1414هـ / 1993، ويقدّم برامج تعليمية وتدريب المعلمين والإرشاد الأسري.",
+  "facts": [
+   "أُنشئ 1993، تابع للجمعية الفيصلية الخيرية النسوية",
+   "برامج تعليمية، تدريب معلمين، خدمة اجتماعية وإرشاد أسري"
+  ],
+  "url": "https://www.jacenter.org/",
+  "limited": true,
+  "warn": "نطاق jacenter.org بلا خادم بريد (لا MX، والعنوان على Cloudflare)، فـ HR@jacenter.org وinfo@jacenter.org سيرتدان. الموقع لم يُحدَّث منذ 2022، ورابط التوظيف يحيل إلى alfaisalya.org الذي لا يعمل ولا بريد له. إعلانات التوظيف السابقة (2017–2021) تشترط الجنسية السعودية. لا إيميل رسمي عامل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": true,
+  "drop_reason": "نطاق الإيميل jacenter.org بلا خادم بريد ولا يوجد إيميل رسمي بديل عامل؛ وإعلاناته السابقة تشترط الجنسية السعودية"
+ },
+ {
+  "id": 22,
+  "fact": "تأسس المركز عام 1418هـ في حي المعذر بالرياض، ويضم ست وحدات منها عيادة تشخيص التوحد والتدخل المبكر والتأهيل المهني.",
+  "about": "مركز الأمير ناصر بن عبدالعزيز للتوحد تابع للجمعية السعودية للتوحد، تأسس عام 1418هـ باسم أكاديمية التربية الخاصة، ويقع في حي المعذر بالرياض. يُعد أول مركز نموذجي للتوحد في المملكة، ويضم ست وحدات: عيادة شاملة لتشخيص التوحد، والتدخل المبكر، وتعليم البنين، والتأهيل المهني للفتيان والفتيات، والتوعية والتدريب.",
+  "facts": [
+   "تأسس 1418هـ، حي المعذر، الرياض",
+   "تابع للجمعية السعودية الخيرية للتوحد",
+   "ست وحدات: التشخيص، التدخل المبكر، تعليم البنين، التأهيل المهني للفتيان والفتيات، التوعية والتدريب",
+   "صفحة التوظيف: الطلبات إلى jobs@saautism.org.sa"
+  ],
+  "url": "https://saautism.org.sa/1/%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d8%b1-%d9%86%d8%a7%d8%b5%d8%b1-%d8%a8%d9%86-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d8%b9%d8%b2%d9%8a%d8%b2-%d9%84%d9%84%d8%aa%d9%88%d8%ad%d8%af/",
+  "limited": false,
+  "warn": "الإيميل jobs@saautism.org.sa مؤكد في صفحتي التوظيف والاتصال بموقع الجمعية الجديد saautism.org.sa (النطاق له خادم بريد Outlook)، وهو إيميل الجمعية لكل فروعها. الموقع القديم في الملف (saautism.org) ينقل للجديد. لا وظائف محددة معلنة.",
+  "careers_url": "https://saautism.org.sa/1/%d9%88%d8%b8%d8%a7%d8%a6%d9%81-%d8%b4%d8%a7%d8%ba%d8%b1%d8%a9/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "تأسست مدرسة يارا العالمية في الرياض عام 2003، وتدرّس منهاج CBSE الهندي.",
+  "about": "مدرسة يارا العالمية مدرسة خاصة في حي الديرة بالرياض، بدأت عام 2003 بـ79 طالباً لخدمة الجالية الهندية، وتضم اليوم نحو 2500 طالب. تتبع منهاج CBSE.",
+  "facts": [
+   "تأسست 2003 في الرياض",
+   "منهاج CBSE (الهندي)",
+   "نحو 2500 طالب بحسب Edarabia"
+  ],
+  "url": "https://www.edarabia.com/yara-international-school-riyadh-saudi-arabia/",
+  "limited": false,
+  "warn": "الإيميل في الملف support@yaraschool.net غير منشور في موقع المدرسة؛ الموقع ينشر admissions@yaraschool.net فقط (إيميل القبول، ليس توظيفاً) فاستخدمته. سجل MX للنطاق يشير إلى النطاق نفسه (yaraschool.net) وهو إعداد غير معتاد. صفحة /careers في الموقع لا تعرض وظائف. مدارس CBSE في الخليج غالباً تفضّل مؤهلات هندية للمعلمين. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "admissions@yaraschool.net",
+  "better_email_src": "https://yaraschool.net/contact",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "يعمل النور في دبي منذ أكثر من 40 عاماً، وأصبح منذ 2020 جمعية النور للتأهيل والرعاية لأصحاب الهمم.",
+  "about": "النور (Al Noor) في دبي جهة لأصحاب الهمم بدأت مركزاً للتدريب، وأكملت 40 عاماً في 2021، وتحولت عام 2020 بموافقة وزارة تنمية المجتمع إلى جمعية نفع عام. تقدّم مركز تدريب وبرنامج تدريب الوالدين والطفل والتدريب المهني وبرنامج التدخل الفردي (IIP).",
+  "facts": [
+   "أكثر من 40 عاماً في دبي، جمعية نفع عام منذ 2020",
+   "مركز تدريب، برنامج الوالدين والطفل، Work Placement، برنامج التدخل الفردي IIP",
+   "خدم أكثر من 500 طالب بحسب الموقع",
+   "صفحة الوظائف: السيرة إلى hr@alnoorpod.ae للفرص القادمة"
+  ],
+  "url": "https://alnoorpod.ae/",
+  "limited": false,
+  "warn": "نطاق alnooruae.org في الملف بلا خادم بريد (لا MX). الموقع alnoorspneeds.ae ينقل إلى alnoorpod.ae، وصفحة Career الرسمية تطلب إرسال السيرة إلى hr@alnoorpod.ae (النطاق له خادم بريد Outlook)، فاستخدمته. الوظيفة المعلنة الوحيدة Senior AI Specialist ولا تناسب. ملاحظة: الرقم 24 موجود أيضاً في research_p2.json/texts_p2.json بنفس الإيميل، فلا يُصدَّر مرتين.",
+  "careers_url": "https://alnoorpod.ae/career/",
+  "vacancy": "",
+  "better_email": "hr@alnoorpod.ae",
+  "better_email_src": "https://alnoorpod.ae/career/",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "افتُتح مركز راشد عام 1994، ويقدّم التعليم والعلاج للأطفال ذوي الاحتياجات الخاصة ببرنامج مصمم لكل طفل.",
+  "about": "مركز راشد للعلاج (Rashid Paediatric Therapy Centre) في البرشاء بدبي جهة إنسانية افتُتحت عام 1994، تقدم التعليم والعلاج للأطفال ذوي الاحتياجات الخاصة بنهج متعدد التخصصات، ولكل طفل برنامج مصمم لاحتياجاته مع إشراك الأهل.",
+  "facts": [
+   "افتُتح 1994، البرشاء خلف مول الإمارات",
+   "تعليم وعلاج للأطفال ذوي الاحتياجات الخاصة، نهج متعدد التخصصات",
+   "برنامج فردي لكل طفل ومشاركة الأهل",
+   "المديرة: السيدة مريم عثمان (بحسب Edarabia)"
+  ],
+  "url": "https://www.edarabia.com/137465/rashid-paediatric-therapy-centre-dubai-uae/",
+  "limited": false,
+  "warn": "موقع rashidc.ae حالياً متوقف للصيانة، والصفحة تنشر info@rashidc.ae (النطاق له خادم بريد Google)، فاستخدمته بدل الإيميل القديم rashidce@emirates.net.ae غير الموجود في الموقع. المعلومات من Edarabia. الجهة مركز تربية خاصة وعلاج (مصنفة مدرسة في الملف)، أبقيت NoPhD كما في الاختيار.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@rashidc.ae",
+  "better_email_src": "https://www.rashidc.ae/",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "تكيّف المدرسة منهاجها للطلبة ذوي الاحتياجات التعليمية الخاصة بنهج Quality First Teaching، وفق إطار سياسة التعليم الدامج في دبي (2017).",
+  "about": "مدرسة هورايزن الدولية في أم الشيف بجميرا، دبي، مدرسة بريطانية من مجموعة Cognita لأعمار 3 إلى 18 سنة (FS1 حتى Year 13). لها صفحة للتعليم الدامج تذكر قبول الطلبة أصحاب الهمم وتكييف المنهاج لهم.",
+  "facts": [
+   "منهاج بريطاني، FS1 حتى Year 13",
+   "ضمن مجموعة مدارس Cognita",
+   "صفحة تعليم دامج: Quality First Teaching وإطار دبي للتعليم الدامج 2017",
+   "الوظائف تُعلن على TES"
+  ],
+  "url": "https://hisdubai.ae/inclusive-education/",
+  "limited": false,
+  "warn": "reception@hisdubai.ae إيميل الاستقبال العام (منشور في صفحة التواصل، النطاق له خادم Outlook). صفحة Careers تحيل الوظائف إلى TES ومجموعة Cognita، والتقديم الرسمي عادة عبر TES؛ لم أستطع فتح صفحة TES للتحقق من وظيفة دعم تعلم معلنة.",
+  "careers_url": "https://hisdubai.ae/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "تتبع المدرسة المنهاج الوطني البريطاني بمراحل EYFS والابتدائي والثانوي.",
+  "about": "مدرسة نوتنغهام البريطانية في الكويت جزء من مجموعة مدارس خاصة تأسست عام 2015، ووصل عدد طلابها إلى 2150 في العام 2025-2026. تتبع المنهاج الوطني البريطاني بمراحله EYFS والابتدائي والثانوي.",
+  "facts": [
+   "مجموعة مدارس تأسست 2015",
+   "2150 طالباً في 2025-2026",
+   "المنهاج الوطني البريطاني، EYFS حتى الثانوي",
+   "الوظائف تُعلن على TES بعقود لسنتين قابلة للتجديد"
+  ],
+  "url": "https://nbs.edu.kw/",
+  "limited": false,
+  "warn": "GM@NBS.EDU.KW منشور في الموقع لكنه إيميل المدير العام (يوجد أيضاً INFO@NBS.EDU.KW). صفحة Employment FAQs تقول إن كل الوظائف تُعلن على TES وهو أفضل مكان للتقديم.",
+  "careers_url": "https://nbs.edu.kw/employment-faqs/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "المدرسة معتمدة من مجلس المدارس الدولية (CIS) وجمعية نيو إنجلاند (NEASC)، وتخدم الطلبة من مرحلة ما قبل المدرسة حتى الصف الثاني عشر.",
+  "about": "المدرسة الأمريكية العالمية (UAS) في الكويت مدرسة خاصة غير ربحية مختلطة تعدّ للجامعة، تخدم طلبة من جنسيات متعددة من Preschool حتى Grade 12، ويزيد عدد طلابها على 1800. معتمدة من CIS وNEASC.",
+  "facts": [
+   "غير ربحية، Preschool حتى Grade 12",
+   "أكثر من 1800 طالب ونحو 380 موظفاً",
+   "معتمدة من CIS وNEASC"
+  ],
+  "url": "https://www.edarabia.com/122610/universal-american-school-kuwait-city-kuwait/",
+  "limited": true,
+  "warn": "تعذر فتح موقع المدرسة uas.edu.kw (لا يستجيب عبر الشبكة هنا)، فلم أتحقق من ظهور eagles@uas.edu.kw فيه. الإيميل من Edarabia، والنطاق له خادم بريد Outlook. المعلومات من Edarabia. لم أجد صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "تدرّس المدرسة المنهاج العُماني ثنائي اللغة ومسار كامبردج (IGCSE وAS وA Level) من الحضانة حتى الصف الثاني عشر.",
+  "about": "مدرسة الجيل الحديث الدولية الخاصة (MGIS) في المعبيلة الجنوبية بمسقط، تجمع المنهاج الوطني العُماني ثنائي اللغة ومسار كامبردج (IGCSE وAS وAL) من الحضانة حتى الصف الثاني عشر، ولها حضانة للأطفال من 3 أشهر إلى 3 سنوات.",
+  "facts": [
+   "المعبيلة الجنوبية، مسقط",
+   "منهاج عُماني ثنائي اللغة + مسار كامبردج",
+   "من الحضانة (3 أشهر) حتى الصف 12"
+  ],
+  "url": "https://moderngps.edu.om/",
+  "limited": false,
+  "warn": "الإيميل contact@moderngps.edu.om منشور في الموقع (عام، ليس توظيفاً)، والنطاق له خادم Google. لا صفحة توظيف ولا قسم دعم تعلم ظاهر في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "تأسست المدرسة الهندية في دارسيت بمسقط عام 1992، وتتبع منهاج CBSE.",
+  "about": "المدرسة الهندية دارسيت (ISD) في مسقط مدرسة للجالية الهندية تأسست عام 1992، تتبع منهاج CBSE من الروضة حتى الصف الثاني عشر.",
+  "facts": [
+   "تأسست 1992 في دارسيت، مسقط",
+   "منهاج CBSE، من KG حتى الصف 12",
+   "صفحة Careers فيها نموذج تسجيل ورفع السيرة"
+  ],
+  "url": "https://www.isdoman.com/",
+  "limited": false,
+  "warn": "صفحة Careers تقول حالياً: لا وظائف متاحة، وفيها نموذج تسجيل برفع السيرة. office@isdoman.com منشور في الموقع (عام)، والنطاق له خادم Google. مدارس CBSE غالباً تشترط مؤهلات معترفاً بها هندياً.",
+  "careers_url": "https://www.isdoman.com/careers.php",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "يضم قسم السعادة والرفاه في المدرسة خدمة التربية الخاصة والدعم متعدد التخصصات.",
+  "about": "المدرسة الهندية في صلالة مدرسة CBSE للجالية الهندية في ظفار. لها قسم السعادة والرفاه (Happiness and Wellness) يقدم الإرشاد الفردي والجماعي، والتوجيه المهني، والتربية الخاصة والدعم متعدد التخصصات.",
+  "facts": [
+   "منهاج CBSE، صلالة",
+   "قسم Happiness and Wellness: إرشاد، توجيه، تربية خاصة ودعم متعدد التخصصات",
+   "تنشر إعلانات توظيف دورية في صفحة Vacancy"
+  ],
+  "url": "https://indianschoolsalalah.com/",
+  "limited": false,
+  "warn": "إعلان التوظيف للعام 2027-2028 تضمّن وظيفة Special Educator وBehavioural Therapist، لكن آخر موعد كان 30/09/2026 (انتهى)، والتقديم كان عبر Google Form، ويشترط مؤهلاً معترفاً به من RCI الهندي وخبرة سنتين في مدارس CBSE ويُفضَّل عمر أقل من 45. contactus@indianschoolsalalah.com منشور في الموقع، والنطاق له خادم Google.",
+  "careers_url": "https://indianschoolsalalah.com/vacancy/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "يدعم قسم دعم التعلم في المدرسة الطلبة من الصف الأول حتى الثاني عشر في اللغة الإنجليزية والرياضيات واللغة العربية.",
+  "about": "المدرسة الكندية في البحرين (ديار المحرق) أول مدرسة معتمدة لمنهاج كولومبيا البريطانية (BC) في البحرين، من الحضانة حتى الصف الثاني عشر. لها قسم دعم تعلم (Learning Support Department) يقدم الدعم الفردي والمجموعات الصغيرة والتدخل الموجّه.",
+  "facts": [
+   "أول مدرسة بمنهاج BC الكندي في البحرين",
+   "قسم دعم التعلم للصفوف 1–12: الإنجليزية والرياضيات والعربية",
+   "صفحة Working With Us تطلب السيرة على careers@canadianschoolbh.com"
+  ],
+  "url": "https://canadianschoolbh.com/academics-curriculum/learning-support-department/",
+  "limited": false,
+  "warn": "صفحة Working With Us تعلن وظائف (رياضيات، إنجليزي، علوم، Homeroom، ADST، عربي) ولا تشمل دعم التعلم، وتطلب إرسال السيرة إلى careers@canadianschoolbh.com مع ذكر الوظيفة، فاستخدمته وحده (النطاق له خادم Google).",
+  "careers_url": "https://canadianschoolbh.com/about-us/working-with-us/",
+  "vacancy": "",
+  "better_email": "careers@canadianschoolbh.com",
+  "better_email_src": "https://canadianschoolbh.com/about-us/working-with-us/",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "تأسست المدرسة الهندية في البحرين عام 1950، وهي مدرسة تابعة لمنهاج CBSE بنحو 12,000 طالب.",
+  "about": "المدرسة الهندية في البحرين (ISB) تأسست عام 1950 بجهود الجالية الهندية، وهي من أكبر المدارس المختلطة في الخليج بنحو 12,000 طالب، ولها حرمان في مدينة عيسى والرفاع. تتبع منهاج CBSE.",
+  "facts": [
+   "تأسست 1950",
+   "نحو 12,000 طالب، حرما مدينة عيسى والرفاع",
+   "منهاج CBSE",
+   "صفحة Careers فيها الوظائف المتاحة ونموذج إرسال السيرة"
+  ],
+  "url": "https://www.indianschool.bh/",
+  "limited": false,
+  "warn": "الوظائف المعلنة حالياً لمواد دراسية (آخر موعد 30/07/2026) وتشترط B.Ed وتصديق الشهادات؛ لا وظيفة تربية خاصة. recruit@indianschool.bh منشور في صفحة التواصل الرسمية، فاستخدمته وحده بدل الإيميلين (النطاق له خادم Outlook).",
+  "careers_url": "https://www.indianschool.bh/careers.php",
+  "vacancy": "",
+  "better_email": "recruit@indianschool.bh",
+  "better_email_src": "https://www.indianschool.bh/contact.php",
+  "kind": "international",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

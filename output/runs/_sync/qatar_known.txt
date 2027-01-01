@@ -1,0 +1,997 @@
+2|The Hamilton International School|مدرسة|+97433296569|admissions@this.qa|http://hamiltoninternationalschool.qa/|نعم – Email
+3|GEMS American Academy Qatar|مدرسة|+97440329000|registrar_aaq@gemsedu.com|http://www.gemsamericanacademy-qatar.com/|نعم – Email
+4|GEMS Wellington School|مدرسة|+97440417445|registrar_wsq@gemsedu.com|http://www.gemswellingtonschool-qatar.com/|نعم – Email
+5|Swiss International School (SISQ)|مدرسة|+97440363131|admissions@sisq.qa, info@sisq.qa|http://www.sisq.qa/|نعم – Email
+6|Arab International Academy – Doha|مدرسة|+97440414999|info@aia.qa, a.sabah@aia.qa|http://www.aia.qa/aia/|نعم – Email
+7|Kings College Doha|مدرسة|+97444965888|admissions@kingscollegedoha.com|http://www.kingscollegedoha.com/|نعم – Email
+8|Arab International Academy - Lusail|مدرسة|+97444954444|info@aialusail.qa, a.sabah@aia.qa|http://lusail.aia.qa/|مستبعد – نفس جهة AIA الدوحة المرسل لها 13/12
+9|ACS Doha International School|مدرسة|+97430266800 / 44749000|admissions@acsdoha.school|http://www.acsdoha.school/|نعم – Email
+10|International School of London - Qatar|مدرسة|+97444338600|admissions@islqatar.org, mail@islqatar.org|http://www.islqatar.org/|نعم – Email
+11|Nord Anglia International School Al Khor|مدرسة|+97444379600|admissions.naisak@nais.qa, infoalkhor@nais.qa|http://www.nordangliaeducation.com/our-schools/al-khor/|نعم – Email
+12|Northview International School|مدرسة|+97440417601|info@northview.school|http://www.northview.school/|نعم – Email
+13|Blyth Academy|مدرسة|+974444217553|admissions@blythacademyqatar.com, info@blythacademyqatar.com|http://www.blythacademyqatar.com/|نعم – Email
+14|Sherborne Qatar|مدرسة|+97444596400|Marketing@sherborneqatar.org, office@sherborneqatar.org|http://www.sherborneqatar.org/|نعم – Email
+15|Al Wataniya International School - AWIS|مدرسة|+97440174930|info@awisdoha.com|http://www.awisdoha.com/|نعم – Email
+16|American Academy School|مدرسة|+97440206900|info.thumama@americanacademy.sch.qa|http://aasfring.americanacademy.sch.qa/|نعم – Email
+17|Birla Public School|مدرسة|+97444676701|bpsdoha@bpsdoha.com|http://www.bpsdoha.com/|نعم – Email
+18|Michael E. DeBakey High School|مدرسة|+97444999851|admissions@debakeyatqatar.org|http://www.debakeyatqatar.org/|مستبعد – نطاق ميت (فحص 29/11)
+19|10 Amazing Summer Camps in Qatar|مدرسة||vcuqinfo@vcu.edu, info@kidzmondo.qa||مستبعد – ليس جهة توظيف: صفحة مقال عن المخيمات الصيفية، وإيميلاها لجامعة فنون (VCUarts) وم
+20|SEK International School Qatar|مدرسة|+97440127636|admissions@sek.qa, info@sek.qa|http://www.sek.qa/|نعم – Email
+21|Spectra Global School|مدرسة|+97466534333 / +97444813278|info@spectraschools.com, Admissions@spectraschools.com|http://www.spectraschools.com/|نعم – Email
+22|English Modern School|مدرسة|+97444883806 / 44883807 / 44883816|hello@englishmodernschool.net|http://www.englishmodernschool.net/|نعم – Email
+23|German International School Doha|مدرسة|+97444516836|info@ds-doha.de|http://www.ds-doha.de/en/|نعم – Email
+24|United School International|مدرسة|+97444048301|admissions@unitedschool.qa|http://unitedschool.qa/|نعم – Email
+25|Belgravia High School Doha|مدرسة|+97460088825|reception@belgraviadoha.com, info@belgravia.sch.qa|http://belgravia.sch.qa/|نعم – Email
+26|Pearling Season International School|مدرسة|+97440322408 / 40322407 / 77078282|info@Psisd.com.qa|http://www.psisd.sch.qa/|نعم – Email
+27|Queen's Qatar|مدرسة|+97444589000|info@queensqatar.school|http://www.queensqatar.school/|نعم – Email
+28|Doha Academy|مدرسة|+97440202700|info@dohaacademy.net|http://www.dohaacademy.sch.qa/|نعم – Email
+29|Pakistan International School|مدرسة|+97444683343 / 44683250|info@pisdoha.com|http://pisqdoha.com/|نعم – Email
+30|The Leaders International School|مدرسة|+97444820542|alqadahdoha@gmail.com, alqadah@education.qa|http://leadersinternationalschoolqatar.com/|مستبعد – موقع الجهة غير موجود والإيميل غير مؤكد
+31|The Scholars International School|مدرسة|+97444336311 / 44144600|info@scholarsqatar.com|http://www.scholarsqatar.com/|نعم – Email
+32|Royal Grammar School Guildford|مدرسة|+97440360450|admissions@rgsgq.com|http://www.rgsgq.com/|نعم – Email
+33|Alpha Cambridge School|مدرسة|+97444493888|registrar@acsqatar.net|http://www.acsqatar.net/|نعم – Email
+34|Global Academy International - Muaither|مدرسة|+97444011204205|info.lusail@gaiqatar.com|http://www.gaiqatar.com/|نعم – Email
+35|Noble International School|مدرسة|+97444162700|fds@nobleqatar.com|http://www.nobleqatar.com/|نعم – Email
+36|Al Khor International School|مدرسة|+97444733688|admissions.office@akis.sch.qa, enquiries@akis.sch.qa|http://www.akis.sch.qa/|نعم – Email
+37|Beta Cambridge School|مدرسة|+97444941200|registrar@betacambridge.com|http://betacambridge.com/|نعم – Email
+38|Cardiff International School|مدرسة|+97444114683|admissions@cardiffschooldoha.qa|http://cardiffschooldoha.qa/|نعم – Email
+39|Doha British School Al Wakra|مدرسة|+97440198080|info@dbswakra.com|http://www.dohabritishschool.com/wakra/|مستبعد – نفس جهة Doha British School المرسل لها 14/12
+40|Gheras International Schools|مدرسة|+97444422028 / 44422031|info@gherasschool.com|http://www.gherasschool.com/|نعم – Email
+41|Oryx International School|مدرسة|+97440360063|reception@oryxschool.qa, admissions@oryxschool.qa|http://oryxschool.qa/|نعم – Email
+42|Oxford English School|مدرسة|+97431307771 / 44862571|info@oxfordenglishschool1.com|http://oxfordschoolqatar.com/|نعم – Email
+43|Zenith Heights Academy|مدرسة|+97466215054 / 40374070|zenithheightsacademy2017@gmail.com|http://www.zhaqatar.com/|
+44|Al Arqam Academy For Girls|مدرسة|+97444234204 / 44234234 / 44234202|info@al-arqamacademy.com|http://www.alarqamacademy.sch.qa/|نعم – Email
+45|Al Maha Academy|مدرسة|+97444280777|almaha.boys@education.qa, infoboys@almahaacademy.com.qa|http://www.boys.almahaacademy.com.qa/|نعم – Email
+46|Alashbal International School|مدرسة|+97444161577 / +97444877858|info@yapisdoha.com|http://www.yapisdoha.com/|مستبعد – نطاق الإيميل yapisdoha.com غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولم يُعثر على موقع رسمي أو إيميل رسمي بديل للمدرسة. (13/12)
+47|Doha British School|مدرسة|+97440198000|info@dohabritishschool.com, admissions@dohabritishschool.com|http://www.dohabritishschool.com/|نعم – Email
+48|Loydence Academy|مدرسة|+97444918111 / 44918114|info@loydenceacademy.com, admissions@loydenceacademy.com|http://www.loydenceacademy.com/|نعم – Email
+49|Middle East International School|مدرسة|+97444449892|info@misqatar.com|http://www.misqatar.com/|نعم – Email
+50|Newton British Academy - Barwa City|مدرسة|+97433233806|registrar.nba@newtonschools.sch.qa, baydoun@nbabarwa.com|http://newtonschools.sch.qa/schools/nbs-al-waab/|نعم – Email
+51|The Next Generation School - Al Nuaija Campus|مدرسة|+97444912642 / +97444912646|frontdesk@tngqatar.com|http://www.tngqatar.com/|نعم – Email
+52|Al Nebras International Preschool|مدرسة|+97444358251|info@montessoriway.qa|http://www.montessoriway.qa/|نعم – Email
+53|Bright Future International School|مدرسة|+97444514516|info@bfis.qa|http://bfis.qa/|نعم – Email
+54|Cambridge International School|مدرسة|+97444659106 / 44671530|info@talebgroup.com|http://cisqatar.net/|نعم – Email
+55|Iqra English School for Boys|مدرسة|+97444694403 / +97444506734 / +97444936549|girls@iqraenglishschool.com, preschool@iqraenglishschool.com|http://www.iqraenglishschool.com/|نعم – Email
+56|Loyola International School|مدرسة|+97444311390|info@lisdoha.com|http://lisdoha.com/|نعم – Email
+57|Mesaieed Interantional School|مدرسة|+97440145757 / 40145906 / 40145735|Mis-admin@mis.qpschools.qa|http://www.mis.qp.qa/|نعم – Email
+58|Pak Shamaa School|مدرسة|+97444163712 / 44163713 / 44163718|pss@qatar.net.qa|http://pakshamaa.com/|نعم – Email
+59|Qatar Academy - Al Khor|مدرسة|+97444546775|qaalkhor@qf.org.qa|http://www.qak.edu.qa/|نعم – Email
+60|Qatar Academy Sidra|مدرسة|+97444542322 / 42561|qasidra@qf.org.qa|http://www.qasidra.com.qa/|نعم – Email
+61|The International School of Choueifat|مدرسة|+97444959595|iscdoha@iscdoha.sabis.net|http://iscdoha.sabis.net/|نعم – Email
+62|The Lebanese School - Qatar|مدرسة|+97444934545|admissions@lsq.sch.qa|http://lsq.sch.qa/|نعم – Email
+63|The Next Generation School - Al Daayen Campus|مدرسة|+97444880862|frontdeskad@tngqatar.com, exeadminad@tngqatar.com|http://www.tngqatar.com/|مكرر – نفس مجموعة TNG (Al Nuaija)
+64|West Virginia Academy|مدرسة|+97444142617|wv-academy@education.qa|http://westvirginia.academy/|نعم – Email
+65|Al Mahd International School (CLOSED)|مدرسة|+97444665499 / 44325673|info@amis.qa|http://amis.qa/|مستبعد – المدرسة مغلقة (CLOSED)
+66|Bhavan's Public School|مدرسة|+97444770770 / 44771100|school@bhavansqatar.org, adminassistant1@bhavansqatar.org|http://www.bhavansqatar.org/|نعم – Email
+67|Elite International School|مدرسة|+97444981133|info@eliteintschool.com, admissions@eliteintschool.net|http://www.eliteintschool.com/|نعم – Email
+68|Hayat Universal School|مدرسة|+97433459657 / +97474788681 / +97474788683|info.qa@hayatschool.com|http://www.hayatschool.com/qatar/qatarmain.htm/|نعم – Email
+69|International British School|مدرسة|+97444786837|ibsdoha@gmail.com|http://ibs-doha.com/|نعم – Email
+70|Iqra English School|مدرسة|+97444694403 / +97444506734 / +97444936549|senioradmin@iqraenglishschool.com|http://www.iqraenglishschool.com/|مكرر – Iqra راسلناها recruitment@ 28/11
+71|Noor Al Khaleej International School|مدرسة|+97444666110|office@nooralkahleej.com, the-a-team@nooralkhaleej.com|http://nooralkhaleej.com/|نعم – Email
+72|Qatar Academy Al Wakra|مدرسة|+97444547418 / +97444546865|qataracademyal-wakra@qf.org.qa|http://www.qaw.edu.qa/|نعم – Email
+73|Qatar Academy Msheireb|مدرسة|+97444542116|qamsheireb@qf.org.qa, qam.admissions@qf.org.qa|http://qam.qa/|نعم – Email
+74|Richmond International School|مدرسة|+97440171991 / 74767266|info@richmonddoha.com, admissions@richmonddoha.com|http://richmonddoha.com/|نعم – Email
+75|Stafford Sri Lankan School|مدرسة|+97444694869|admin@slsqatar.info|http://www.slsqatar.info/|نعم – Email
+76|The Next Generation School - Ain Khaled Campus|مدرسة|+97444621592 / +97450015169|exeadmin-ainkhalid@tngqatar.com|http://www.tngqatar.com/|مكرر – TNG راسلناها information@tngqatar.com
+77|The Next Generation School - Al Wakrah Campus|مدرسة|+97444919243 / +97477867003|frontdeskwakra@tngqatar.com|http://www.tngqatar.com/|مكرر – TNG راسلناها information@tngqatar.com
+78|The Next Generation School - Al Wukair Campus|مدرسة|+97444146156 / +97450243666|fdwukair2@tngqatar.com|http://www.tngqatar.com/|مكرر – TNG راسلناها information@tngqatar.com
+79|Vision International School|مدرسة|+97440364000|admissions@vis.qa|http://www.vis.qa/|نعم – Email
+80|Valley Forge Academy, Qatar|مدرسة|+97477895548|admissions@vfaqatar.com|http://vfaqatar.com/|نعم – Email
+81|Texas A & M University at Qatar|جامعة|+97444230043|admissions@qatar.tamu.edu|http://www.qatar.tamu.edu/|مستبعد – جامعة هندسة بلا تربية 3/12
+82|Carnegie Mellon University in Qatar|جامعة|+97444548500|ug-admission@qatar.cmu.edu|http://www.qatar.cmu.edu/|مستبعد – جامعة حاسوب/أعمال بلا تربية 3/12
+83|Doha Institute for Graduate Studies|جامعة|+97440356900|vpaf@dohainstitute.edu.qa, info@dohainstitute.edu.qa|http://www.dohainstitute.edu.qa/|مستبعد – لا يوجد برنامج تربية/تربية خاصة في المعهد، فلا مجال مناسب لع 3/12
+84|HEC Paris in Qatar|جامعة|+97441413200|qatar-admissions@hec.fr, qatar-info@hec.fr|http://www.qatar.exed.hec.edu/|مستبعد – كلية أعمال 3/12
+85|UCL Qatar (CLOSED)|جامعة|+442076792000|admissions.qatar@ucl.ac.uk|http://www.ucl.ac.uk/|مستبعد – مغلقة 3/12
+86|Weill Cornell Medical College in Qatar|جامعة|+97444928000|admissions@qatar-med.cornell.edu|http://www.qatar-weill.cornell.edu/|مستبعد – كلية طب 3/12
+87|Northwestern University in Qatar|جامعة|+97444545100|admissions@qatar.northwestern.edu|http://www.qatar.northwestern.edu/|مستبعد – جامعة إعلام بلا تربية 3/12
+88|City University Qatar / CUQ|جامعة|+97440198198|info@cuq-ulster.edu.qa, admissions@cuq-ulster.edu.qa|http://cuq-ulster.edu.qa/|مستبعد – جامعة بلا برامج تربية أو تعليم (أعمال وهندسة)
+89|Hamad Bin Khalifa University|جامعة|+97444541384|admissions.cis@hbku.edu.qa|http://hbku.edu.qa/|مستبعد – لا برامج تربية 3/12
+90|ICON Training Centre|مركز تدريب|+97440290244|info@icontrainingcentre.qa|http://icontrainingcentre.qa/|مستبعد – غير ذي صلة: دورات إدارة وسلامة ومحاسبة – 19/12
+91|Enertech Qatar Safety Training Center|مركز تدريب|+97444010888|admin@enertechqatar.com|http://www.enertechqatar.com/|مستبعد – غير ذي صلة: مركز تدريب سلامة صناعية
+92|Excellence Training Centre|مركز تدريب|+97444360225|info@excellence.qa|http://excellence.qa/|مستبعد – غير ذي صلة: دورات IELTS وACCA – 19/12
+93|IAID|مركز تدريب|+97444320974|enquire@iaidonline.org|http://www.iaidonline.org/|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+94|Arabian Info Tech|مركز تدريب|+97444553138|contact@arabianinfotech.qa|http://www.arabianinfotech.qa/|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+95|Bright Education Centre|مركز تدريب|+97430600679|info@bright-qatar.com|http://www.bright-qatar.com/|مستبعد – نطاق الإيميل غير موجود (لا خادم بريد) ولا موقع رسمي – 19/12
+96|CADD Arabia|مركز تدريب|+97440389056|info@caddarabia.com|http://www.caddarabia.com/|مستبعد – غير ذي صلة: تدريب برامج هندسية – 19/12
+97|DISS|مركز تدريب|+97444666792|info@diss.com.qa|http://diss.com.qa/|مستبعد – غير ذي صلة: تدريب الصحة والسلامة المهنية – 19/12
+98|Educare Training Center|مركز تدريب|+97444981190|info@educare-qatar.com|http://www.educare-qatar.com/|مستبعد – غير ذي صلة: تدريب إداري – 19/12
+99|Education Development Institute (EDI)|مركز تدريب|+97444542122|eventspd@qf.org.qa|http://edi.qa/en/|نعم – Email
+100|Elite Training and Consultancy|مركز تدريب|+97444880268|info@eliteqatar.qa|http://eliteqatar.qa/|مستبعد – غير ذي صلة: استشارات، الموقع فارغ – 19/12
+101|ExecuTrain Qatar|مركز تدريب|+97444550883|info@executrain.com.qa|http://www.executrainqatar.com/|مستبعد – غير ذي صلة: تدريب حاسوب وشركات، الموقع لا يعمل
+102|Ferrand Training Center|مركز تدريب|+97444889858|info@ferrandqatar.com|http://www.ferrandtrainingcenter.com/|مستبعد – نطاق الإيميل بلا خادم بريد والموقع لا يعمل
+103|Green International, Consulting & Training|مركز تدريب|+97444760135|info@greenintl.net, training@greenintl.net|http://greenintlupdaexamtraining.com/|مستبعد – غير ذي صلة: تدريب امتحانات هندسية UPDA
+104|Hamad International Training Centre|مركز تدريب|+97444397399|aabbass@hamad.qa|http://www.hamad.qa/EN/your%20health/Hamad%20International%20Training%20Center/Pages/default.aspx/|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+105|IPCS Automation Training Institute|مركز تدريب|+97466526664|qatar@ipcsautomation.com|http://ipcsautomation.com/|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+106|MMTI QATAR|مركز تدريب|+97444414412|info@mmtiqatar.com|http://www.mmt-institute.com/|مستبعد – نطاق الإيميل بلا خادم بريد والموقع غير صالح
+107|New Horizons Doha|مركز تدريب|+97444465000|courses.doha@newhorizons.com.qa|http://www.newhorizons.com.qa/|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+108|Niit Qatar|مركز تدريب|+97444551796|info@niitqatar.com|http://www.niitqatar.com/|مستبعد – غير ذي صلة: تدريب تقنية معلومات – 19/12
+109|Northfield Training Center|مركز تدريب|+97444877786|info@northfieldtraining.com|http://www.northfieldtraining.com/|مستبعد – نطاق الإيميل غير موجود (لا خادم بريد) ولا موقع رسمي – 19/12
+110|Qatar Driving Learning Institute|مركز تدريب|+97444141332|osama.qdli@yahoo.com|http://www.qatar-driving.com/|
+111|The Community College of Qatar|مركز تدريب|+97444011500|helpdesk@ccq.edu.qa|http://www.ccq.edu.qa/English/Pages/default.aspx/|مستبعد – لا إيميل توظيف رسمي (helpdesk@ دعم تقني)، والتوظيف عبر بوابة 3/12
+112|TUTIS Qatar|مركز تدريب|+97450048489|qatar@tutistraining.com, collin.p@tutistraining.com|http://www.tutistraining.com/|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+113|Doha Autism Center|مركز تربية خاصة|+974 7055 0099|||واتساب جاهز – 2026-11-27_1115_whatsapp
+114|Qatar Autism Center and Special Needs|مركز تربية خاصة|+974 4464 3711|info@qacsn.com|https://qacsn.com/en/|نعم – Email
+115|Doha International Center for Special Needs|مركز تربية خاصة|+974 4469 2920|info@dicspecialneeds.qa|http://dic-specialneeds.com/|مستبعد – نطاق الإيميل dicspecialneeds.qa غير موجود (لا DNS ولا MX) فسيرتد، والموقع الرسمي dic-specialneeds.com لا ينشر أي إيميل، ولم أجد إيميلاً رسمياً بديلاً. (13/12)
+116|Farah Special Needs Center|مركز تربية خاصة|+974 4450 2189|||
+117|Hand in Hand for Special Needs|مركز تربية خاصة|+974 5530 4013|info@hih-qa.com|https://www.facebook.com/handqatar/|واتساب جاهز – 2026-11-27_1115_whatsapp
+118|Ontario Center for Special Needs|مركز تربية خاصة|+974 4466 1651|info@ontario-center.com|https://ontario-center.com/|نعم – Email
+119|Roya Center for People with Special Needs|مركز تربية خاصة|+974 4414 2030|||
+120|Child Development Center for Special Needs (CDC)|مركز تربية خاصة|+974 6692 0199|||مكرر – نفس Child Development Center (صف 126/275)، أُرسل إيميل info@cdcenterqatar.com 26/11
+121|HMC – Special Education Department (Rumailah)|جهة حكومية|4439 5601|hmc.specialeducation@gmail.com||نعم – Email
+122|Qatar University – Inclusion and Special Needs Support Center|جامعة|4403 3333|specialneeds@qu.edu.qa|https://www.qu.edu.qa/ar/students/success-and-development/special-needs/Pages/assistive-technology.aspx|مستبعد – خدمات طلابية لا توظيف (QU)
+123|Al Tamakon for Comprehensive Education|مركز تربية خاصة|+974 4466-0466|tamakon@live.com||نعم – Email
+124|AAmal Center for Special Needs|مركز تربية خاصة|+97431700811, +97466815878|aamalqatar@gmail.com|https://aamal-qa.com/|نعم – Email
+125|Awsaj Academy|مركز تربية خاصة|+97444542111|awsajacademy@qf.org.qa, Awsajacademy@qf.org.qa|https://www.awsaj.qa/|نعم – Email
+126|Child Development Center|مركز تربية خاصة|+97444147283|info@cdcenterqatar.com|https://www.cdcenterqatar.com/|نعم – Email
+127|Family Hope Center for Special Needs|مركز تربية خاصة|+974 3123 2123|info@familyhope.qa|https://www.familyhope.qa/en|نعم – Email
+128|Glory Center for Special Needs|مركز تربية خاصة|+974 3042 5244|info@gloryqatar.com||مستبعد – نطاق الإيميل gloryqatar.com غير موجود (لا DNS ولا MX) فسيرتد، ولا موقع رسمي للمركز ولا إيميل بديل. (13/12)
+129|HOPE Qatar|مركز تربية خاصة|+9748004673, +97451284673|info@hope-qatar.org, hopeqatarcenter@gmail.com|http://hope-qatar.org/|نعم – Email
+130|I Can Center for Special Needs Qatar|مركز تربية خاصة|+974 4414 4244|||
+131|MADA-Qatar Assistive Technology Center|مركز تربية خاصة|+97444594050, +97444594060|atservice@mada.org.qa, info@mada.org.qa|https://mada.org.qa/|نعم – Email
+132|Omega Center for Special Needs Education School|مركز تربية خاصة|+97433695823|info@omegaqatar.org|http://www.omegaqatar.org/|نعم – Email
+133|Ontario Center for Special Needs Center|مركز تربية خاصة|+974 4466-1651|info@ontario-center.com||نعم – Email
+134|Qatar Foundation Rehabilitation for Special Needs|مركز تربية خاصة|+974 4404 1271|info@qsrn.org|https://qsrn.org/|نعم – Email
+135|Qatar Institute for Speech and Hearing|مركز تربية خاصة|+97444873909, +97444122742|hr@qish.info, r.manager@qish.info|http://www.qish.info/|نعم – Email
+136|Qatar Paralympic Organization|مركز تربية خاصة|+974 4041-0410|npcqatar@olympic.qa|https://qatarparalympic.org/|مستبعد – غير ذي صلة: منظمة رياضية
+137|Qatar Social and Cultural Center for the Blind|مركز تربية خاصة|+974 4487 7511|info@blind.gov.qa|https://www.blind.gov.qa/en|نعم – Email
+138|Qatar Social and Cultural center for the Deaf|مركز تربية خاصة|+974 4469-7700|deafcenter.qatar@gmail.com|https://qdeafctr.com/|نعم – Email
+139|Renad Academy|مركز تربية خاصة|+97444541974, +97444540000|info@qf.org.qa, pressoffice@qf.org.qa|https://www.qf.org.qa/education/renad-academy|نعم – Email
+140|Ministry of Education – Special Education Department|جهة حكومية|4404 5541||https://www.edu.gov.qa/en/Content/SpecialNeedsEducation|نعم – Email
+141|Al-Hidaya Special Needs School – Messila (Boys)|مركز تربية خاصة||alhidayah-almessila@edu.gov.qa||نعم – Email
+142|Shafallah Center|مركز تربية خاصة|+974 4495 6666|info@shafallah.org.qa|https://www.shafallah.org.qa/ar|نعم – Email
+143|Doha International Centre for Special Needs|مركز تربية خاصة|+974 4469 2920 / +974 5050 6659||http://dic-specialneeds.com/|واتساب جاهز – 2026-11-27_1115_whatsapp
+144|Step by Step Qatar|مركز تربية خاصة|+974 4475 7625 / +974 5592 7376|info@stepbystepqatar.com|https://www.stepbystepqatar.com/|نعم – Email
+145|Jumpstart Center|مركز تربية خاصة|+974 4442 5507 / +974 7757 1007|info@jscenterqa.com|https://jscenterqa.com/|واتساب جاهز – 2026-11-27_1115_whatsapp
+146|HOPE Qatar Centre|مركز تربية خاصة|+974 5538 5687|HopeQatarCenter@gmail.com||مكرر – نفس الجهة موجودة في batch_01
+147|The Little Hands Nursery|مدرسة|+974 44552030, +974 55151113||http://littlehandsnursery.com/|
+148|Al Mahd International School Doha - Qatar|مدرسة|+(974) 44665499, +(974) 44652971||http://www.facebook.com/AMISQtr/|
+149|Global Academy International School|مدرسة|+974 4465 5003, +974 4465 2860||http://www.gaiqatar.com/|
+150|Al Jazeera Academy|مدرسة|+974 4469 3777|info@aja.edu.qa, hrd@taalumgroup.com|http://aja.edu.qa/|نعم – Email
+151|Educate Learning Center|مركز تدريب|+974 4417 7103, +974 5014 5347|info@educate.com.qa|http://educate.com.qa/|مستبعد – غير ذي صلة: مركز لغات ودورات إدارية – 19/12
+152|Acorn Nursery - Ain Khalid|مدرسة|(+974) 403-87-684|ainkhalid@acornqatar.com, user@website.com|http://www.acornqatar.com/ain-khalid|نعم – Email
+153|Al Faleh Educational Holding|مدرسة|+974 4450 9917, +974 4465 7327|info@alfaleh.edu.qa, ir@alfaleh.edu.qa|http://alfaleh.edu.qa/|مستبعد – شركة قابضة لا مدرسة، ومدارسها سبق التواصل معها: أكاديمية الدوحة (recruitment@dohaacademy.net أُرسل 28/11) وروضة الدوحة ا
+154|AWIS - Al Wataniya International School|مدرسة|(+974) 4017-4930|info@awisdoha.com|http://awisdoha.com/|نعم – Email
+155|Cambridge International School for Girls|مدرسة|+974 44671530, +974 44659106||http://cisqatar.net/|
+156|DOHA DRIVING SCHOOL CENTER - Qatar|مدرسة|+974 44792263, +974 44792264|info@dohadrivingacademy.com, sales@dohadrivingacademy.com|http://dohadrivingacademy.com/|
+157|Cambridge School Doha - Qatar|مدرسة|+974 4469 6590|feedback@tcsqatar.com|http://www.tcsqatar.com/|نعم – Email
+158|Qatar Leadership Academy - Doha|مدرسة|(00974) 44742222, +974 4043 9293|qla@qf.org.qa, qlapr@qf.org.qa|http://www.qla.edu.qa|نعم – Email
+159|Silver Oaks International|مدرسة|(00974) 44680092, (+974)55160409||http://silveroaksinternational.com|
+160|Doha Modern Indian School - Qatar|مدرسة|44583121, 44583122||http://www.dmisqatar.com|
+161|Fairytales Nursery|مدرسة|(00974) 44178880, (00974) 33669620|Info@fairytalesdoha.com, info@fairytalesdoha.com|http://www.fairytalesdoha.com|نعم – Email
+162|Afterschoolclubs Qatar - Doha|مدرسة|+974 4493 1828||http://afterschoolclubs.me/|
+163|Kiddy Zone|مدرسة|(00974) 44690507, +974-6653-5414|info@kiddyzone.com, info@kiddyzone.om|http://www.kiddyzone.com/|مستبعد – الجهة متجر ألعاب أطفال (Premium Toys Online Store) وليست جهة تعليمية.
+164|Acorn Nursery|مدرسة|(00974) 44478333|ainkhalid@acornqatar.com, user@website.com|http://acornqatar.com|مكرر – نفس Acorn Nursery Ain Khalid (صف آخر)
+165|Vibgyor International|مدرسة|44513654, 33198587|info@vibgyorworld.net|http://www.vibgyorworld.net|مستبعد – الموقع الرسمي vibgyorworld.net لشركة تشطيبات داخلية وهندسة مدنية (Vibgyor Engineering) لا لمدرسة، فالإيميل info@vibgyorw
+166|Doha College - Qatar|جامعة|(00974) 44687379||http://www.dohacollege.com|
+167|Doha English Speaking School - Qatar|مدرسة|(00974) 44592750|secretary@dess.org|http://www.dess.org|نعم – Email
+168|DPS Modern Indian School|مدرسة|44499100 - 10|principal@dpsmisdoha.com|http://www.dpsmisdoha.com|نعم – Email
+169|Elder Tree Nursery|مدرسة|(00974) 44551020||http://www.elder-tree.com|
+170|Ideal Indian School|مدرسة|44684849, 44684929|hr@idealschoolqatar.com, accounts@idealschoolqatar.com|http://www.idealschoolqatar.com|نعم – Email
+171|Little Angels Academy|مدرسة|(00974) 44602713||http://www.littleacademy.qa|
+172|Park House English School|مدرسة|(00974) 44683800|hr&#64;parkhouseschool.com, hr@parkhouseschool.com|http://www.parkhouseschool.com|نعم – Email
+173|Philippine School Doha - Qatar|مدرسة|44181587, 44181596||http://www.psdqatar.com|
+174|Qatar International School - Doha|مدرسة|(00974) 44833456|recruitment@qis.org, recruitment@qis.orgMarketing|http://www.qis.org|نعم – Email
+175|Qatar Academy - Doha|مدرسة|44542000, 44542001||http://www.qataracademy.edu.qa|
+176|Qatar Canadian School - Doha|مدرسة|44217553, 44217554||http://www.qcs.edu.qa|
+177|The Gulf English School|مدرسة|44578777|hrhead@gulfenglishschool.com, Alumni@gulfenglishschool.com|http://www.gulfenglishschool.com|نعم – Email
+178|The Doha Independent School - Qatar|مدرسة|44684495||http://www.dohacollege.com|
+179|University Of Qatar - Doha|جامعة|44033333|careerservices@qu.edu.qa, QUMCC@qu.edu.qa|http://www.qu.edu.qa|مكرر – نفس جامعة قطر (Qatar University - Doha)
+180|AL-HASBA DRIVING SCHOOL|مدرسة|+974 4417 1662, +974 3131 5080|||
+181|Apple Tree Nursery|مدرسة|44812147|maeve@appletreedoha.com|http://www.appletreedoha.com|نعم – Email
+182|Busy Bees Nursery|مدرسة|(00974) 44472319, (00974) 66563265||http://www.busybees.com.qa|
+183|Philippine International School|مدرسة|44513364, 55003272|||
+184|Shantiniketan Indian School|مدرسة|44151524, 44362151|jobs@sisqatar.info, support@sisqatar.info|https://www.sisqatar.info/|نعم – Email
+185|The Cambridge School - Qatar|مدرسة|44696590|||نعم – Email
+186|Fun First Nursery|مدرسة|(00974) 44110953|cv@funfirstnursery.com, admin@funfirstnursery.com|https://www.funfirstnursery.com/|نعم – Email
+187|Jordanian School|مدرسة|(00974) 44356004|Info@jordanianschoolqatar.com|http://jordanianschoolqatar.com/|مستبعد – نطاق jordanianschoolqatar.com بلا MX والموقع لا يعمل (خطأ 523)، ولا إيميل رسمي بديل منشور. يمكن التواصل هاتفياً على 4435
+188|Qatar International Nursery - Doha|مدرسة|(00974) 44212630|||
+189|ABI OBAIDA IBN AL JARRAH EDATION SERVICES|مدرسة|00974 30062785, 00974 33502295|||
+190|Alaqsa Educational Centre - Qatar|مركز تدريب|44884262|||
+191|AL AHRAMAT EDUCATIONAL CENTRE|مركز تدريب|009744691625|||
+192|AL-ARABIA TRAINING CO.|مركز تدريب|009744666601|||
+193|AL ANDALUS EDUCATIONAL SERVICES|مدرسة|009744883940|||
+194|Alfaiha Primary & Preparatory Private Girls School - Qatar|مدرسة|44568866|||
+195|Al-Hekma International School - Qatar - Doha|مدرسة|(00974) 44935522|||
+196|Alkholoud Modern Kindergarten - Qatar|مدرسة|44699731|||
+197|ALMEHAR SCHOOL FOR EQUIPMENTS DRIVING & USING|مدرسة|009744664606|||
+198|Almajed Modern Kindergarten - Qatar|مدرسة|44370672|||
+199|Al Maha Academy For Boys - Qatar|مدرسة|44440122|||
+200|Al Maha Academy For Girls - Qatar|مدرسة|44440122|||
+201|Al Maha English School - Al Maha KG Maamoura - Qatar|مدرسة|44688039|||
+202|Al Maha Kindergarten|مدرسة|974 4699294|||
+203|AL-QUDS EDUCATIONAL CENTRE|مركز تدريب|009744808621, 4802412|||
+204|AL QUDS EDUCATIONAL CENTER|مركز تدريب|009744802412|||
+205|AL SADA GARAGE|مدرسة|009744601203|||
+206|American International School|مدرسة|974 4806770|||
+207|ARRAYA DRIVING SCHOOL|مدرسة|009744877774, 4877700|||
+208|CAMBRIDG SCHOOL|مدرسة|009744671530|||نعم – Email
+209|Central English Speaking Kinder Garden|مدرسة|974 4672570|||
+210|Compass International School - Doha - Qatar|مدرسة|(00974) 44877445|||
+211|DALAH DRIVING SCHOOL|مدرسة|009744321888|||
+212|Doha International School And Kinder Garden - Qatar|مدرسة|974 4360775|||نعم – Email
+213|DOHA INTERNATIONAL SCHOOL - Qatar|مدرسة|009744360775|info@dis-qatar.com|https://dis-qatar.com/|نعم – Email
+214|Finger Prints Kindergarten - Qatar|مدرسة|44676119|||
+215|International British School - Qatar|مدرسة|44786837|||
+216|International School Of Choueifad|مدرسة|974 4650053|||
+217|Kids 4 Care School - Qatar|مدرسة|44667702|||نعم – Email
+218|Little Angels Nursery - Qatar|مدرسة|44602713|||
+219|Little Steps Nursery - Qatar|مدرسة|44980124|||
+220|Little Village Nursery - Qatar|مدرسة|44217775|||
+221|QATAR DRIVING MORDEN SCHOOL - Doha|مدرسة|009744689083|||
+222|Royal International School - Qatar|مدرسة|44141319|info@royalschoolqatar.com|https://www.royalschoolqatar.com/|نعم – Email
+223|SCHOOL UNIFORM EST|مدرسة|009744357127|||
+224|Ta'allum Group - Qatar|مدرسة|44915440|||
+225|ADUHEL SCHOOL MODLE|مدرسة|009744836591|||
+226|AL AFKAR EDUCATION|مدرسة|009745507728|||
+227|Al Farah Nursery|مدرسة|(00974) 44551260|||
+228|Al Huda Kindergarten|مدرسة|(00974) 44443212|||
+229|Al Maha Primary English School|مدرسة|(00974) 44699294|||
+230|Al Maha English School - Al Maha KG Dafna - Qatar|مدرسة|44932614|||
+231|Al Numan Nursery|مدرسة|(00974) 44878575|||
+232|Al Saheen Kindergarten|مدرسة|(00974) 44791615|||
+233|Al Sama Nursery|مدرسة|(00974) 44792576|||
+234|Al Wakra Rodet Atfal|مدرسة|(00974) 44642742|||
+235|Bangladesh Mashhoor Ul Haq Memorial High School|مدرسة|(00974) 44435342|info@bdschoolqatar.com|https://www.bmhm-qa.org/|مستبعد – نطاق بلا خادم بريد (بحث 17/12)
+236|Care International School|مدرسة|(00974) 44871690|||
+237|Cedars Tutoring Center|مركز تدريب|(00974) 44688192|||
+238|Central English Speaking Kindergarten|مدرسة|(00974) 44135675|||
+239|Child Care Center|مركز تدريب|(00974) 44694927|||
+240|Creative Child Nursery School|مدرسة|(00974) 44795916|info@creativechildnursery.com|https://www.creativechildnursery.com/|نعم – Email
+241|Crescent Baby Care & Nursery|مدرسة|(00974) 44318532|||
+242|Dar Hanan Nursery|مدرسة|(00974) 44871594|||
+243|Doha International School & Kindergarten - Qatar|مدرسة|(00974) 44360775|||نعم – Email
+244|Doha Montessori & British School - Qatar|مدرسة|(00974) 44502257|||
+245|Doha Academy - Qatar|مدرسة|(00974) 44696477|||
+246|Egyptian Language School|مدرسة|(00974) 44681682|egyptian@education.qa|https://www.egylangsc.com/|نعم – Email
+247|First Step Nursery|مدرسة|(00974) 44375862|||
+248|French School|مدرسة|(00974) 44960303|||
+249|Ghanim Sowaid Mubarak Said|مدرسة|(00974) 44413494|||
+250|Giggles Day Care|مدرسة|(00974) 44804447|info@my-giggles.com|https://my-giggles.com/|نعم – Email
+251|Hadanat Alabrar|مدرسة|(00974) 44867048|||
+252|Hamad Bin Abdullah Bin Jassim School|مدرسة|(00974) 44807291|||
+253|International School of London Qatar - Doha|مدرسة|(00974) 44995196|||
+254|Japanese School|مدرسة|(00974) 44684234|||
+255|Kalabhavan Qatar - Doha|مدرسة|(00974) 44662980|||
+256|Koala Nursery|مدرسة|(00974) 44918811|info@koalanursery.com.qa|https://koalanursery.com.qa/en/|مكتب الإرسال – 2026-12-22_0744_email
+257|Lebanese School|مدرسة|(00974) 44934545|||نعم – Email
+258|Lifetime Nursery & Center|مدرسة|(00974) 44113023|||
+259|Little Step|مدرسة|(00974) 44980124|||
+260|Malak Alrahma Nursery|مدرسة|(00974) 44360149|||
+261|Mary Poppins Nursery|مدرسة|(00974) 44931793|manager@marypoppins.me|https://marypoppins.me/|نعم – Email
+262|Middle East Primary School|مدرسة|(00974) 44449892|||نعم – Email
+263|Mulberry Bush Nursery|مدرسة|(00974) 44502545|||
+264|Noble Indian Kindergarten|مدرسة|(00974) 44428624|||
+265|Nursery Home Box|مدرسة|(00974) 44620460|||
+266|Pak Shama School and College|مدرسة|(00974) 44654600|info-primary@pssmb.com|https://pri.pssmb.com/|نعم – Email
+267|Petits Pas|مدرسة|(00974) 44322639|info@petitspasqatar.com|http://petitspasqatar.com/|نعم – Email
+268|QAFCO Norwegian School|مدرسة|(00974) 44771323|||
+269|Rawdat Alfaisal|مدرسة|(00974) 44802690|||
+270|Rising Stars Kindergarten|مدرسة|(00974) 44673069|||
+271|Rouza|مدرسة|(00974) 44685865|||
+272|Sherborne Qatar - Doha|مدرسة|(00974) 44596400|||نعم – Email
+273|Star Fish Lane Kids|مدرسة|(00974) 44875939|sf1@starfishlanekids.com, enquiries@starfishlanekids.com|http://www.starfishlanekids.com/|نعم – Email
+274|Vinsys IT Services|مدرسة|+974 40197711|careers@vinsys.com, enquiry.qa@vinsys.com|https://www.vinsys.com/training/qa|مستبعد – غير ذي صلة: شركة تقنية
+275|Child Development Center for Special Needs|مركز تربية خاصة|+974 4414 7283, +974 6692 0199|info@cdcenterqatar.com|http://www.cdcenterqatar.com/|نعم – Email
+276|Expression English Training Center|مركز تدريب|+974 4446 5050||http://www.facebook.com/Expressionqa/|
+277|Artan Holding|مدرسة|+974 4403 8666|info@artanholding.com|http://www.artanholding.com/#!main|مستبعد – شركة قابضة غير تعليمية
+278|GSSG Holdings|مدرسة|+974 4499 5000|info@gssg.com, secc.sg@seccgroup.net|http://www.gssg.com/|مستبعد – شركة قابضة غير تعليمية
+279|History Adventures|مدرسة|+974-3397-6855|spencer.striker@northwestern.edu, spencerstriker@gmail.com|http://www.historyadventures.co/|مستبعد – غير ذي صلة: إيميل شخصي لجامعة أجنبية
+280|Loydence Group|مدرسة|+974 44818422||http://loydencegroup.com/|
+281|Ogoul Technology|مدرسة|+974 4478 3072, +974 4444 8846||http://ogoul.com|
+282|Qatar Finance and Business Academy - Doha|مدرسة|+974 4496 8333|info@qfba.edu.qa|http://www.qfba.edu.qa|مستبعد – أكاديمية مالية وأعمال غير ذات صلة
+283|Sidra Medicine|مدرسة|+974-400-333-33||http://sidra.org/|
+284|Texas A&M University|جامعة|+974-4423-0201, +974-4423-0010||http://www.qatar.tamu.edu|
+285|T-Force Corporate Training Solutions|مركز تدريب|+974 5598 4566||http://t-forcesolutions.com/|
+286|Mikitsune|مدرسة|+974 5050 0118|||
+287|Modaris|مدرسة|+974 4428 4428, +974 3343 9997|||
+288|Academia International Institute & Center|مركز تدريب|+97477772941||http://iacademia-edu.org/|
+289|Leaders Training Centre|مركز تدريب|0097444664321, 0097430532523|hr@leaders.qa, info@leaders.qa|https://leaders.qa/|نعم – Email
+290|GravitySkills - Institute of Health and Safety|مركز تدريب|44818840, 55981048||http://gravityskills.com/|
+291|AL ACADEMY BOOK HOUSE|مدرسة|009744672881, +974 44814276|customerservice@mybookqatar.com|http://www.mybookqatar.com|مستبعد – غير ذي صلة: مكتبة
+292|AL-BAKER TRADING CO.|مدرسة|+974 44551764|adverseq@al-baker.com|http://www.albakerq.com/|
+293|Conserve Green building|مدرسة|+974 4441 4412|careers@conservesolution.com, info@conservesolution.com|http://www.conservesolution.com/|مستبعد – غير ذي صلة: شركة
+294|AssignmentBro|مدرسة|+974 44410118||http://assignmentbro.com/qa/|
+295|Aura Properties|مدرسة|+923 111 333 765||http://aurabizz.com|
+296|Qatar Computing Research Institute - Doha|مركز تدريب|+97444540629|qcri@hbku.edu.qa|http://www.hbku.edu.qa/en/qcri|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+297|Family Computer Centre|مركز تدريب|009744435361, 4370779||http://familycomputercentre.com|
+298|MMTI|مدرسة|+974-4441 4412||http://www.mmt-institute.com/qatar/|
+299|Edutec Training Center - Qatar - Doha|مركز تدريب|(00974) 44215772, (00974) 55574988|info@edu-tec.net|http://edu-tec.net/|مستبعد – غير ذي صلة: معهد لغة إنجليزية و IELTS – 19/12
+300|Intelligent Partners- Teachers Recruitment Agency UAE - Qatar|مدرسة|97143686087|manager@intelligentpartners.com|http://www.intelligentpartners.com|نعم – Email
+301|Newforce Global Services|مدرسة|974 4454 7070|experts@newforceltd.com, marketingteam@newforceltd.com|http://www.newforceltd.com|مستبعد – غير ذي صلة: شركة
+302|Gravity Skills|مدرسة|6678 7858, 7762 2088||http://gravityskills.com/|
+303|Invensis Learning|مدرسة|2033223280|contact@invensislearning.com, contact@invensislearning.com\|http://www.invensislearning.com/qa-en/|مستبعد – غير ذي صلة: شركة تدريب تقنية
+304|University Bookshop|جامعة|+974 4486 2121|||
+305|Infocus Training Centre|مركز تدريب|+97440059393||http://infocusqa.com/|
+306|Tutis - Excellence in HSE Education|مدرسة|+97477488070|info@tutistraining.com, kuwait@tutistraining.com|http://www.tutistraining.com/|مستبعد – تدريب سلامة مهنية HSE غير ذي صلة
+307|QATAR FUEL ADDITIVES COMPANY LIMITED - QAFAC- - Doha|مدرسة|009744773400, (+974) 44766777||http://qafac.com.qa|
+308|Qatar Foundation - Doha|مدرسة|44540000|info@qf.org.qa, pressoffice@qf.org.qa|http://www.qf.org.qa|نعم – Email
+309|SAK TRADING & CONTRACTING|مدرسة|+974 40080000, +974 7723 3255||http://www.facebook.com/saktrades/|
+310|Aspire Academy for Sports Excellence|مدرسة|(00974) 44136000, +974 4-413-6570|info@aspire.qa|http://www.aspire.qa/home|مستبعد – أكاديمية رياضية غير ذات صلة
+311|Qatar University - Doha|جامعة|(00974) 44852222|careerservices@qu.edu.qa, QUMCC@qu.edu.qa|http://www.qu.edu.qa|نعم – Email
+312|study spanish in spain - Qatar|مدرسة|914-235-6551||http://www.ihspain.com/|
+313|Arabic Cultural Centre|مركز تدريب|44653363, 44653373||http://www.acctraining.net|
+314|Atlas Al Sharq Electronics|مدرسة|(00974) 44364310||http://www.atlassite.com|
+315|Carnegie Mellon University in Qatar - Doha|جامعة|44548400|mpr@qatar.cmu.edu, ug-admission@qatar.cmu.edu|http://www.qatar.cmu.edu|مستبعد – مكرر CMU 3/12
+316|CHN University|جامعة|44888116, 44888126||http://www.stenden.edu.qa|
+317|College of the North Atlantic - Qatar - Doha|جامعة|44952222||http://www.cna-qatar.com|
+318|GRC Masters - Qatar|مدرسة|44680093||http://www.grcmasters.com|
+319|Griffin Centre For Training & Management Development|مركز تدريب|44675800|shanghai-cs@griffinqatar.com|http://www.griffinqatar.com|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+320|IBN HAYAN PHARMACY|مدرسة|009744320906||http://www.qatarpharmacyest.com|
+321|Motivate Qatar for Educational Supplies - Doha|مدرسة|44419507, 44318523||http://www.learningtimenow.com|
+322|New Horizons Group|مدرسة|(00974) 44874505|antonihotel@yahoo.com, nama@contoh.com|http://www.nhggroup.org|
+323|Texas A & M University at Qatar - Doha|جامعة|44230010||http://www.qatar.tamu.edu|
+324|University Of Calgary Qatar - Doha|جامعة|44065200||http://www.qatar.ucalgary.ca|
+325|Al Qamra International Trade|مدرسة|(00974) 44410975, +974 44 33 93 57||http://al-qamra.com|
+326|British Council|مدرسة|(00974) 44251888||http://www.britishcouncil.org|
+327|Dr Malini Chandrasekharan|مدرسة|+974 4442 4300|||
+328|Britannic Book House LLC|مدرسة|44600212, 55532788|||
+329|Al Shahwani Library|مدرسة|(00974) 44423528|||
+330|Dar Al Thaqafah Bookshop|مدرسة|(00974) 44421132|||
+331|THE QATAR FOUNDATION FOR EDUCATION, SCIENCE & COMMUNITY DEVELOPMENT - Doha|مدرسة|974 4811644|||
+332|QATAR MODERN DRIVING SCHOOL - Doha|مدرسة|+974 4480 3717|||
+333|Elite Learning Center|مركز تدريب|66089537||http://www.elcqatar.org|
+334|College of North Atlantic Qatar - Qatar|جامعة|+974 4852222||http://www.cna-qatar.com|نعم – Email
+335|Academic Bridge Programme - Qatar|مدرسة|44411525|||
+336|AJJAJ TRADING & CONTRACTING EST ( TRADING DIVISION )|مدرسة|009744438260|||
+337|AL ASF TRADING & CONTRACTING|مدرسة|009744653616|||
+338|AL AMERYAH FOR COMPUTER & UNIVERCTIY SERVICES CENTRE|مركز تدريب|009744881510|||
+339|AL ARABIA TRADING & CONTRACTING EST|مدرسة|009744429182|||
+340|Al Ahlia Computer Services Co|مدرسة|009744621610, 4621614|||
+341|AL AHLI BANK OF QATAR - Doha|مدرسة|009744326611|||
+342|AL BASSAM GROUP LTD|مدرسة|009744441040|||
+343|AL-DARWISH UNITED CO.|مدرسة|009744657222, 4322216|||
+344|AL FATEH LIBRARY|مدرسة|009744419619|||
+345|AL HARMAIN LIBRARY|مدرسة|009744411545|||
+346|AL JASSIM EXPRESS PUBLIC RELATIONS|مدرسة|009744411912|||
+347|AL KAABI LIBRARY|مدرسة|009744865020|||
+348|Al Khulaifi Communication WLL|مدرسة|009744329184, 4444341|||
+349|AL NAEM TRADING CO|مدرسة|009744244036|||
+350|Alnoor Language School - Qatar|مدرسة|44501048|||
+351|Al Nasri Computers|مدرسة|009744868824, 4868918|||
+352|AL OBAIDLY MORDEN IMPORT & EXPORT EST|مدرسة|009744351994|||
+353|AL RAYADY TRADING CO|مدرسة|009744419555|||
+354|AL-SALEM ENGINEERING TRADING & CONT.|مدرسة|009744358772|||
+355|AL TAMADEN LIBRARY|مدرسة|009744650314|||
+356|AL-THAQAFA LIBRARY|مدرسة|009744621488, 4817306|||
+357|ALU NASA WORKSHOP|مدرسة|009744602791|||
+358|ANZ GRINDLAYS BANK|مدرسة|009744418222|||
+359|ARAB TRADING CO.|مدرسة|009744423184|||
+360|ARABIAN INTERNATIONAL TECHNICAL SERVICE CO|مدرسة|009744427484|||
+361|BADER & BROTHERS TRADING CO|مدرسة|009744351200|||
+362|BARDAWEEL SPECIALIZED CO.|مدرسة|009744433194, 4699436|||
+363|DABBAGH TRADING CO.|مدرسة|009745447805|||
+364|DOHA BANK ( MESAI'EED BRANCH ) - Qatar|مدرسة|009744771984, 4771985|||
+365|DOHA BANK ( AL KHERETIYAT BRANCH ) - Qatar|مدرسة|009744783397, 4783398|||
+366|DOHA EDUCATIONAL CENTRE - Qatar|مركز تدريب|009744411173, 4411173|||
+367|DOHA DRIVING CENTER - Qatar|مركز تدريب|009744792263|||
+368|Friendly Trading & Contracting W.L.L.|مدرسة|00974 44821150, 77580977|||
+369|GERMAN MEDICAL GROUP|مدرسة|009744448411|||
+370|GETTCO MEDICAL|مدرسة|009744370211|||
+371|GLOBAL EDUCATIONAL MANAGEMENT SYSTEMS LTD.|مدرسة|009744734307|||
+372|GULF GROUP TRADING & MARKTING CO.|مدرسة|009744460597|||
+373|IBN KHALDOON LIBRARY|مدرسة|009744868801|||
+374|INTERNATIONAL EDUCATION CENTRE|مركز تدريب|009744327555|||
+375|Integral Services Est|مدرسة|009744621331, 4621441|||
+376|ITS GROUP - INTERNATIONAL HOUSE FOR TRADING & SERVICES WLL|مدرسة|009744415951, 5829791|||
+377|KHALID MANUFACTURING CO. FOR AIR DISTRIBUTION SYSTEM|مدرسة|009744600293, 4433270|||
+378|LABINS|مدرسة|009744368700|||
+379|LAFFAN AIR CONDITION & REFRIGERATION CO.|مدرسة|009744421311|||
+380|MASA TRADING EST|مدرسة|009744601500|||
+381|Ministry of Education & Higher Studies|مدرسة|009744333444|||
+382|MISNAD BIN SAAD AL MISNAD TRADING EST.|مدرسة|009744877524, 4877514|||
+383|MODERN CHEMICALS CO.|مدرسة|009744421934|||
+384|MOHAMMED HAMAD AL MANA COMPANIES GOURP|مدرسة|009744689086|||
+385|Mohammed Siddique & Co|مدرسة|009745257440|||
+386|NEW HORIZONS CO.|مدرسة|009744666603, 4666601|||
+387|New Horizons Computer Learning Centre|مركز تدريب|009744358855|||
+388|OMAN BANK LTD|مدرسة|009744413213|||
+389|ORIENT INSULTION FACTORY|مدرسة|009744760961|||
+390|ORIGINS MEDICAL SERVICES|مدرسة|009744327989|||
+391|PHARMACEUTICAL TRADING CO|مدرسة|009744865545|||
+392|Qatari Computer Systems Corp - Doha|مدرسة|009744443385, 4427210|||
+393|Qatar Science & Tech Park Foundation - Doha|مدرسة|009744811644, 4927093|||
+394|QATAR PRINTING & SRVICES CO. - Doha|مدرسة|009744322236|||
+395|Q Visions (Al Khulaifi Group WLL)|مدرسة|009744418042|||
+396|SANA ALSHARK TRADING CO|مدرسة|009744422286|||
+397|STEEL FAB CO.|مدرسة|009744667782|||
+398|S T Hospital|مدرسة|009744927292|||
+399|Technology Solutions|مدرسة|009744469832|||
+400|THE CENTER|مركز تدريب|009744440202|||
+401|The Cambridge School Doha WLL - Qatar|مدرسة|009744696590, 4690520|||
+402|TRADING & AGENCY SERVICE LTD|مدرسة|009744432212|||
+403|UNITED DEVELOPMENT COMPANY|مدرسة|009744436542|||
+404|University of Qatar Sheraton Doha - Qatar|جامعة|009744892090|||
+405|VISION ADVERTISEMENT ARTS PUBLCATION PRODUCTION|مدرسة|009744319329|||
+406|Weill Cornell Med.College in Qatar - Doha|جامعة|009744928740|||
+407|Academic Bridge Program|مدرسة|(00974) 44927300|||
+408|AL MASEEKI REAL ESTATE & SERVICE|مدرسة|009744426252|||
+409|Al Sai Library|مدرسة|(00974) 44320888|||
+410|American Education Center|مركز تدريب|(00974) 44865311|||
+411|Arabic Cultural Center|مركز تدريب|009744432294|||
+412|ARAZANI INTERNATIONAL GROUP|مدرسة|009744651555|||
+413|Asia Translation & Services Centre|مركز تدريب|(00974) 44440943|||
+414|Berlitz Language Center|مركز تدريب|(00974) 44550506|||
+415|CAIRO UNIVERSITY SERVICE CENTER|جامعة|009744444977|||
+416|Cocorico Nursery - Qatar|مدرسة|44881583|||
+417|Dar Al Uloom Est|مدرسة|(00974) 44325900|||
+418|ELS Language Centers|مركز تدريب|(00974) 44699223|||
+419|FAJAR AL KHALEEJ FOR SERVICE & CLEANING & TRADING CO|مدرسة|009744441096|||
+420|Al Nasr Holding Co. W.L.L.|مركز تدريب|+974 4444 1367|info@alnasrholding.com, waleed@alnasrholding.com|http://alnasrholding.com/|مستبعد – غير ذي صلة: شركة قابضة
+421|Aegis Services L.L.C.|مركز تدريب|4466 2120|sales@aegis.qa, ahmed@company.com.qa|http://aegis.qa/|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+422|Averroes|مركز تدريب|+974 4421 9270|averroes@averroesadvisory.com|http://www.averroesadvisory.com|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+423|QGPRE|مركز تدريب|+ 974 40206274|info@qgre.com.qa, contactus@gdsqatar.com.qa|http://www.qgre.com.qa|مستبعد – غير ذي صلة: مدرسة قيادة ورحلات وفعاليات
+424|Foresight|مركز تدريب|+974 4495 4910|howaida@foresight.qa, karenvina@foresight.qa|http://www.foresight.qa/|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+425|Beam Reach Hospitality Consultancy & Training|مركز تدريب|00974 44693491, 0097433518693|info.doha@beamreachconsultancy.com, info@beamreachconsultancy.com|http://www.beamreachconsultancy.com|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+426|ECCO Gulf WLL|مركز تدريب|+974 4446 2600, +974 3999 5519||http://www.facebook.com/ECCOGulfWLL|
+427|Nehmeh Corporation LLC|مركز تدريب|(+974) 4434 3000, (+974) 5551 7642|hr@nehmeh.com, hr@nehmeh.com\|http://www.nehmeh.com/|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+428|Excelledia Quality Consulting|مركز تدريب|40164157, 70747882|info@excelledia.com, you@company.com|http://www.excelledia.com|مستبعد – غير ذي صلة: استشارات إدارية وجودة
+429|AGTech Convergence|مركز تدريب|+974 4431 3131|||
+430|Qatar Green Leaders - Doha|مركز تدريب|+974 4434 0477||http://www.qatargreenleaders.com|
+431|Quantum Global Solutions|مركز تدريب|+974 4431 2826|&#105;nf&#111;&#064;qgs&#046;&#103;l&#111;b&#097;l, i&#110;&#102;&#111;&#064;qgs.&#103;l&#111;bal|http://qgs.global|
+432|Netmetric Solutions Qatar W.L.L - Doha|مركز تدريب|+97444759328, +97470133740||http://www.netmetric-solutions.com/|
+433|Sedeer Medical|مركز تدريب|44885218, +974 4434 9191|compliance@sedeer.com, info@sedeer.com|http://sedeer.com/|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+434|Advanced Technical Services WLL Safety Training|مركز تدريب|(00974) 44878264, (00974) 77996422||http://www.atsqatar.net|
+435|INTERNATIONAL ACADEMIC SOCIETY, DOHA - Qatar|مركز تدريب|(00974) 44554068, 70166171||http://www.facebook.com/ias.doha|
+436|Skill Computer Centre|مركز تدريب|(00974) 44366631, (00974) 55743168||http://www.skillcc.webs.com|
+437|Yoga In Doha - Qatar|مركز تدريب|44986414, 31578505||http://www.yogaindoha.com|
+438|Qatar Quality Plus - Doha|مركز تدريب|44383823, 44383855||http://www.qatarqualityplus.com|
+439|Aptech Qatar Computer Education Centre - Doha|مركز تدريب|44673399, +974 44191111|hr@qcs-qatar.com, sales@qcs-qatar.com|http://qcs-qatar.com|
+440|ASDD|مركز تدريب|+974 44527988, +974 33304861||http://www.asdd-engineering.com|
+441|Karwa Transportation Training & Development Centre|مركز تدريب|(00974) 44588935, 44588644||http://www.mowasalat.com|
+442|BRITISH MANAGEMENT TRAINING|مركز تدريب|974 4675880||http://abchr.com|
+443|Spearhead Training|مركز تدريب|44369153, 44367810|auhinfo@spearhead-training.com, info@spearhead-training.com|http://www.spearhead-training.com|مستبعد – غير ذي صلة (تدريب عام/شركة) 3/12
+444|Syscoms Information Technology|مركز تدريب|44367601, 44326521||http://www.syscoms.edu.qa|
+445|Golden Trust Consultancy & Management Training|مركز تدريب|(00974), (00974) 66782672|training@gtrust.org, traini&#110;g&#64;&#103;&#116;r&#117;&#115;t.or&#103;|http://www.gtrust.org|مستبعد – تدريب عام 3/12
+446|SAP Training|مركز تدريب|6146202364|||
+447|QATARVAJ - Doha|مركز تدريب|33134031|||
+448|QATAR BANKING TRAINING INSTITUTE - Doha|مركز تدريب|974 4655121|||
+449|Quality Austria Gulf|مركز تدريب|(00974) 44383818, (00974) 55361165|||
+450|Madras Management Training Institute WLL - Qatar|مركز تدريب|44414412|||
+451|Mica Qatar Consulting Services - Qatar|مركز تدريب|44666780|||
+452|New Horizon Center - Qatar|مركز تدريب|44666601|||
+453|Advanced Computer Centre|مركز تدريب|(00974) 44312701|||
+454|Al Fursan Centre|مركز تدريب|(00974) 44873208|||
+455|Al Jazeera Childrens Channel|مركز تدريب|(00974) 44824333|||
+456|Al Jaber Education Centre|مركز تدريب|(00974) 44416485|||
+457|Aptech Computer Education Center|مركز تدريب|(00974) 44673399|||
+458|British Centre of Applied Studies|مركز تدريب|(00974) 44432878|||
+459|CompuKID|مركز تدريب|(00974) 44667030|||
+460|Cultural Development Centre|مركز تدريب|(00974) 44927000|||
+461|Doha Training Centre - Qatar|مركز تدريب|(00974) 44420707|||
+462|Executrain|مركز تدريب|(00974) 44550882|||
+463|First Aid Emergency Training Doha - Qatar|مركز تدريب|(00974) 44872752|||
+464|Global Training & Development Center|مركز تدريب|(00974) 44581745|||
+465|Inception Language Center|مركز تدريب|(00974) 44126660|||
+466|Infovision Consultants DTC|مركز تدريب|(00974) 44361245|||
+467|International Academy for Intercultural Development|مدرسة|(00974) 44320974|||
+468|Khalid Training Center|مركز تدريب|(00974) 44101775|||
+469|Leaders Premium Services|مركز تدريب|(00974) 44164458|||
+470|Madras Management Training LLC|مركز تدريب|(00974) 44414412|||
+471|Major Training Center|مركز تدريب|(00974) 44463277|||
+472|Middle East Center for Studies & Training|مركز تدريب|(00974) 44888392|||
+473|NIIT|مركز تدريب|(00974) 44551796|||
+474|Aladins Kingdom|مركز تربية خاصة|974 4831001|||مستبعد – غير ذي صلة (فحص 28/11)
+475|Gulf Center for Baby Care|مركز تدريب|(00974) 44355575|||
+476|Middle East Baby Care Home|مركز تربية خاصة|(00974) 44687707|||
+477|Qatar Science & Technology Park - Doha|جمعية|+974 4454 7011|communications@qstp.qa|http://qstp.org.qa/|مستبعد – غير ذي صلة: مجمع علوم وتقنية
+478|Qatari Businessmen Association - Doha|جمعية|+974-443-531-20|qba@qataribusinessmen.org|http://qataribusinessmen.org|مستبعد – غير ذي صلة: جمعية رجال أعمال
+479|Ashghal Public Works Authority|جمعية|+974 4495 0000, +974 4495 1111|customerservice@ashghal.gov.qa, info@ashghal.gov.qa|http://www.ashghal.gov.qa|مستبعد – غير ذي صلة: هيئة أشغال عامة
+480|American Chamber of Commerce in Qatar - Doha|جمعية|+974 4020 6038|admin@amchamqatar.org, info@amchamqatar.org|http://www.amchamqatar.org/|مستبعد – غير ذي صلة (فحص 28/11)
+481|Silatech|جمعية|+974 4499 4800, +974 4454 2424|info@eaa.org.qa|http://silatech.org/|نعم – Email
+482|Embrace Doha - Qatar|جمعية|+974-5-006-4472|comms@embracedoha.com, contact@embracedoha.com|http://embracedoha.com/|مستبعد – شركة جولات سياحية
+483|Ministry of Defence|جمعية|+974 4461 4111, +974 6611 1400|info@moci.gov.qa|http://moci.gov.qa|مستبعد – غير ذي صلة: وزارة الدفاع والإيميل لوزارة التجارة
+484|Reach Out To Asia|جمعية|(00974) 44800296, +974 4454 1603|info@eaa.org.qa|http://reachouttoasia.org/|نعم – Email
+485|Hamad Medical Corporation|جمعية|(00974) 44394444, +974 4439 5777|contactus@hamad.qa, nesmaak@hamad.qa|http://www.hamad.qa|مستبعد – غير ذي صلة: مستشفى عام بإيميل عام
+486|State Audit Bureau|جمعية|+974 4020 0400, +974 4438 2382||http://www.facebook.com/SABQatar/|مستبعد – غير ذي صلة (فحص 28/11)
+487|Qatar Electricity & Water Co - Doha|جمعية|(00974) 44858585||http://www.gewc.com|مستبعد – غير ذي صلة (فحص 28/11)
+488|Social Effects|جمعية|938812462|||مستبعد – غير ذي صلة (فحص 28/11)
+489|Qatar Museums & Antiques Authority - Doha|جمعية|(00974) 44859888, +974 4452 5555|volunteers@qm.org.qa|http://www.qm.org.qa/en|مستبعد – غير ذي صلة: هيئة متاحف
+490|Al Dana Club Hair And Beauty Salon|جمعية|+974 4834700|||مستبعد – غير ذي صلة (فحص 28/11)
+491|Public Prosecution|جمعية|+974 44843333|||مستبعد – غير ذي صلة (فحص 28/11)
+492|Al Jasra Cultural Club - Qatar|جمعية|44431273|||مستبعد – غير ذي صلة (فحص 28/11)
+493|Al Jasra Social And Cultural Club|جمعية|974 4324134|||مستبعد – غير ذي صلة (فحص 28/11)
+494|Almulla Plaza Grocery - Qatar|جمعية|44960600|||مستبعد – غير ذي صلة (فحص 28/11)
+495|Al-Zajel Land - Qatar|جمعية|44431273|||مستبعد – غير ذي صلة (فحص 28/11)
+496|Asas Trading Co|جمعية|0097446, 541|||مستبعد – غير ذي صلة (فحص 28/11)
+497|Falcon Club Hair Dressing|جمعية|974 4443701|||مستبعد – غير ذي صلة (فحص 28/11)
+498|Mman Al Sulaiti Trading & Contg Co - Qatar|جمعية|44866446|||مستبعد – غير ذي صلة (فحص 28/11)
+499|National king Of Qatar - Qatar|جمعية|44688835|||مستبعد – غير ذي صلة (فحص 28/11)
+500|Qatari Korean Knitting Co - Doha|جمعية|009745372496|||مستبعد – غير ذي صلة (فحص 28/11)
+501|Sal Shaqab Riding Club|جمعية|974 4812061|||مستبعد – غير ذي صلة (فحص 28/11)
+502|Saytel Co. - Qatar|جمعية|44694004|||مستبعد – غير ذي صلة (فحص 28/11)
+503|Youth Creative Art Center - Qatar|مركز تدريب|44688835|||
+504|Advisory Council|جمعية|(00974) 44413222|||مستبعد – غير ذي صلة (فحص 28/11)
+505|Al Arabi Sports Club|جمعية|(00974) 44673666|||مستبعد – غير ذي صلة (فحص 28/11)
+506|Al Mandaloun Restaurant|جمعية|(00974) 44353156|||مستبعد – غير ذي صلة (فحص 28/11)
+507|Al Shaqab Riding Academy|مدرسة|(00974) 44803353|||
+508|Central Municipal Council|جمعية|(00974) 44436177|||مستبعد – غير ذي صلة (فحص 28/11)
+509|Central Tenders Committee|جمعية|(00974) 44378111|||مستبعد – غير ذي صلة (فحص 28/11)
+510|Civil Servants Bureau|جمعية|(00974) 44841110|||مستبعد – غير ذي صلة (فحص 28/11)
+511|Customs & Port General Authority|جمعية|(00974) 44457457|||مستبعد – غير ذي صلة (فحص 28/11)
+512|Doha International Institute For Family Studies & Devt - Qatar|مركز تدريب|(00974) 44927000|||
+513|Doha Sailing Association - Qatar|جمعية|(00974) 44439840|||مستبعد – غير ذي صلة (فحص 28/11)
+514|Doha 2016 Olympic and Paralympic Bid Committee - Qatar|جمعية|(00974) 44172016|||مستبعد – غير ذي صلة (فحص 28/11)
+515|Falcon Club|جمعية|974 4443701|||مستبعد – غير ذي صلة (فحص 28/11)
+516|Gatar Investment Authority|جمعية|(00974) 44995900|||مستبعد – غير ذي صلة (فحص 28/11)
+517|General Retirement & Pension Authority|جمعية|(00974) 44242666|||مستبعد – غير ذي صلة (فحص 28/11)
+518|General Authorty for Minor's Affairs|جمعية|(00974) 44137777|||مستبعد – غير ذي صلة (فحص 28/11)
+519|General Secratariat for Development Planning|جمعية|(00974) 44958888|||مستبعد – غير ذي صلة (فحص 28/11)
+520|General Authority for Minors Affairs|جمعية|(00974) 44137777|||مستبعد – غير ذي صلة (فحص 28/11)
+521|ict Qatar - Doha|جمعية|(00974) 44995333|||مستبعد – غير ذي صلة (فحص 28/11)
+522|Institute of Administrative Development|مركز تدريب|(00974) 44406666|||
+523|Ministry of Finance Economy & Commerce|جمعية|(00974) 44461444|||مستبعد – غير ذي صلة (فحص 28/11)
+524|Ministry Of Municipality And Urban Planning|جمعية|(00974) 44336254|||مستبعد – غير ذي صلة (فحص 28/11)
+525|Ministry of Awqaf & Islamic|جمعية|(00974) 44470777|||مستبعد – غير ذي صلة (فحص 28/11)
+526|Ministry of Foreign Affairs|جمعية|(00974) 44334334|||مستبعد – غير ذي صلة (فحص 28/11)
+527|Ministry of Education|جمعية|(00974) 44941111|||مستبعد – غير ذي صلة (فحص 28/11)
+528|Ministry of Interior|جمعية|(00974) 44330000|||
+529|Ministry of Justice|جمعية|(00974) 44842222|||
+530|Ministry of Economy & Commerce Investment Promotion|جمعية|(00974) 44945522|||
+531|Ministry of Culture Arts and Heritage|جمعية|(00974) 44668777|||
+532|Ministry of Labor & Social Affairs|جمعية|(00974) 44841111|||
+533|Ministry Of Environment|جمعية|(00974) 44437171|||
+534|Ministry Of Endowments And Islamic Affairs|جمعية|(00974) 44470777|||
+535|Ministry of Energy and Industry|جمعية|(00974) 44846444|||
+536|National Council for Culture Arts & Heritage|جمعية|(00974) 44668777|||
+537|National Health Authority|جمعية|(00974) 44473111|||
+538|Qatar General Electricity & Water Corporation - Doha|جمعية|(00974) 44845550|||
+539|Qatar Automobiles & Touring Club - Doha|جمعية|(00974) 44413265|||
+540|Qatar National Olympic Committee - Doha|جمعية|(00974) 44944444|||
+541|Qatar Marine Sports Federation - Doha|جمعية|(00974) 44379744|||
+542|Qatar Broadcasting Corporation - Doha|جمعية|(00974) 44894444|||
+543|Qatar British Business Forum - Doha|جمعية|(00974) 44962080|||
+544|Qatar Rugby Football Centre - Doha|مركز تدريب|(00974) 44683771|||
+545|Qatar Diabetes Association - Doha|جمعية|(00974) 44874310|||
+546|Qatar Badminton Club - Doha|جمعية|(00974) 44683293|||
+547|Qatar Cycling Federation - Doha|جمعية|(00974) 44475834|||
+548|Qatar Fencing Federation - Doha|جمعية|(00974) 44838392|||
+549|Qatar Swimming Federation - Doha|جمعية|(00974) 44944216|||
+550|Qatar Amateur Athletic Federation - Doha|جمعية|(00974) 44454290|||
+551|Qatar Equestrian Federation - Doha|جمعية|(00974) 44810368|||
+552|Qatar Football Federation - Doha|جمعية|(00974) 44944411|||
+553|Qatar Gymnastics Federation - Doha|جمعية|(00974) 44655667|||
+554|Qatar Handball Federation - Doha|جمعية|(00974) 44944122|||
+555|Qatar Sailing & Rowing Federation - Doha|جمعية|(00974) 44420305|||
+556|Qatar Table Tennis Association - Doha|جمعية|(00974) 44944193|||
+557|Qatar Taekwondo Federation - Doha|جمعية|(00974) 44832731|||
+558|Qatar Weightlifting Federation - Doha|جمعية|(00974) 44944224|||
+559|Qatar Wrestling Federation - Doha|جمعية|(00974) 44454327|||
+560|Qatar Cricket Association - Doha|جمعية|(00974) 44408225|||
+561|Qatar Financial Centre - Doha|مركز تدريب|(00974) 44967777|||
+562|Qatar Endowment Authority - Doha|جمعية|(00974) 44470777|||
+563|Qatar General Organization For Standard & Metrology - Doha|جمعية|(00974) 44479805|||
+564|Qatar Authority for Charitable Activities - Doha|جمعية|(00974) 44309666|||
+565|Social Rehabilitation Center|مركز تربية خاصة|(00974) 44593444|||
+566|Supreme Council for Enviroment & Natural Reserves|جمعية|(00974) 44437171|||
+567|Supreme Council for Family Affairs|جمعية|(00974) 44628444|||
+568|أكاديمية ريناد|مركز تربية خاصة|+97444541974|||
+569|اكاديمية العوسج|مركز تربية خاصة|+97444542111|awsajacademy@qf.org.qa, Awsajacademy@qf.org.qa|https://www.awsaj.qa/|مكرر – نفس الجهة موجودة في batch_01
+570|الثقة لذوي الاحتياجات الخاصة-Trust Center|مركز تربية خاصة|+97470007342|Tspecial2000@gmail.com, tspecial2000@gmail.com|https://trustcenter.simplybook.me/v2/|نعم – Email
+571|الروضة التونسية الدوحة|مدرسة|+97444922752|||نعم – Email
+572|حضانة الهبة للاحتياجات الخاصة|مركز تربية خاصة|97446477|||
+573|مدرسة أوريكس العالمية- oryx|مدرسة|+97440360063|admissions@oryxschool.qa, reception@oryxschool.qa|https://oryxschool.qa/admissions/special-education-needs|نعم – Email
+574|مدرسة التمكن الشاملة|مدرسة|+97444660466|info@tamakon.edu.qa|http://tamakon.org/|مكرر – Al Tamakon أُرسل لها 01/12
+575|مدرسة الهداية لذوي الاحتياجات الخاصة- بنين|مدرسة|+97440369877|||
+576|مركز آمال لذوي الاحتياجات الخاصة|مركز تربية خاصة|+97440172414||http://www.aamal-qa.net/|
+577|مركز أوميجا لتعليم ذوي الاحتياجات الخاصة- Omega|مركز تربية خاصة|+97455639713|info@omegaqatar.org|http://www.omegaqatar.org/|نعم – Email
+578|مركز أونتاريو لذوي الاحتياجات الخاصة|مركز تربية خاصة|+97433483888|info@ontario-center.com|http://ontario-center.com/|نعم – Email
+579|مركز التقدم للتربية الخاصة|مركز تربية خاصة|+97444882044|||
+580|Qatar International School|مدرسة|+97444833456|||نعم – Email
+581|Tiny Town British Nursery|مدرسة|+97444834553, +97466028092|info@tinytown.com.qa|https://tinytown.com.qa/|نعم – Email
+582|Swiss International School - Qatar|مدرسة|+97440363131|||نعم – Email
+583|Qatar Academy for Science and Technology|مدرسة|+97430918502|qast@qf.org.qa|https://qast/qa|نعم – Email
+584|Durham School for Girls Doha|مدرسة|+97440362938|info@durhamqatar.com|https://durham.edu.qa/|نعم – Email
+585|Abdullah AlAthbah & Associates for Advocacy|جمعية|+97430796666, +97440060444|||
+586|Middle East International School (MIS)|مدرسة|+97444449892|||نعم – Email
+587|International School of London Qatar|مدرسة|+97444338600|||نعم – Email
+588|DPS Monarch International School, Qatar|مدرسة|+97440337200|admission@misdoha.com|https://misdoha.com/|نعم – Email
+589|Newton International School - Lagoon|مدرسة|+97444122254, +97450059697|registrar.lagoon@newtonschools.sch.qa|https://newtonschools.sch.qa/campuses/newton-international-school-lagoon/about-us-nis-lagoon/|نعم – Email
+590|International Arab Academy|مدرسة|+97440414999|||نعم – Email
+591|International School for Medical Science and Engineering|مدرسة|+97444999851|your@email|https://ismeqatar.org/|
+592|Qatari Businessmen Association|جمعية|+97444353120|||
+593|Qatari Businesswomen Association|جمعية|+97455896144|||
+594|Compass International School Doha|مدرسة|+97440349888|info.mk@nais.qa, admissions.cisd@nais.qa|http://www.cisdoha.com|نعم – Email
+595|Belgravia High School|مدرسة|+97460088825|||نعم – Email
+596|Vision International School Qatar|مدرسة|+97440364000|||نعم – Email
+597|Elite International School - Doha|مدرسة|+97444981133|||نعم – Email
+598|Doha English Speaking School|مدرسة|+97444592750|secretary@dess.org|http://www.dess.org|نعم – Email
+599|The Royal Grammar School Guildford Qatar|مدرسة|+97440360450|||نعم – Email
+600|Qatar-Finland International School|مدرسة|+97440127890|info@qfischool.com|https://qatarfinlandschool.com/|نعم – Email
+601|ACS International School Doha|مدرسة|+97430266800, +97444749000|||
+602|American Academy School Qatar|مدرسة|+97440206900|||
+603|ACS Doha School|مدرسة|+4401932867251||http://www.acs-schools.com|
+604|Al Hekma International School|مدرسة||recruitment@alhekma.com, finance@alhekma.com|http://www.alhekma.com|نعم – Email
+605|Al Maha Academy for Boys|مدرسة|||http://boys.almahaacademy.com.qa/|
+606|Al Maha Academy For Girls|مدرسة|+974 4428 0777|infog@amag.com.qa|http://girls.almahaacademy.com.qa|نعم – Email
+607|Al Qima Academy|مدرسة|||http://www.summitqatar.com/|
+608|American School of Doha|مدرسة|+97444591501|reception@asd.edu.qa|http://www.asd.edu.qa|نعم – Email
+609|Arab International Academy|مدرسة|+974 4041 4999|info@aia.qa|http://www.aia.qa/en|نعم – Email
+610|Al Wataniya International School|مدرسة|+97440174930|info@awisdoha.com|http://awisdoha.com|نعم – Email
+611|Al Ashbal International Kindergarten|مدرسة||info@aisdoha.net|https://www.alashbalkindergarten.com/|نعم – Email
+612|Brilliant Indian International School|مدرسة|+9742044930039, +9742055591141|Addressinfo@brilliantindianschool.com, info@brilliantindianschool.com|https://brilliantindianschool.com/|نعم – Email
+613|Bhavan's Public School - Airport|مدرسة||hr@bhavansqatar.org, adminassistant1@bhavansqatar.org|http://www.bhavansqatar.org|
+614|Doha Modern Indian School|مدرسة|+97455532478, +97433526567|dmis@education.qa|http://dmisqatar.com|نعم – Email
+615|DPS-Modern Indian School, Doha-Qatar|مدرسة|+97444499100|hr@dpsmisdoha.com, principal@dpsmisdoha.com|http://www.dpsmisdoha.com|
+616|Doha College|مدرسة|+974 4407 6777|enquiries@dohacollege.com|http://www.dohacollege.com|نعم – Email
+617|Dukhan English School|مدرسة|||http://www.des.com.qa|
+618|English Modern School - Doha|مدرسة|+97444883806, +97455369675|john@doe.com|http://www.emsdoha.net|مستبعد – مكرر: English Modern School أُرسل لها 30/11 (hello@englishmodernschool.net)، وال
+619|GEMS American Academy|مدرسة|97440329000, +97440329000||https://www.gemsamericanacademy-qatar.com|نعم – Email
+620|Iqraa English Kindergarten|مدرسة|44694403, 44506734|hr@iqraenglishschool.com, recruitment@iqraenglishschool.com|http://iqraenglishschool.com/|مستبعد – مكرر: روضة Iqraa English تابعة لنفس مجموعة Iqra English School ونفس النطاق، وأُر
+621|Japan School of Doha|مدرسة|+97455915772|jsd@live.jp|http://jsdqatar.com/|
+622|Lycée Franco-Qatarien Voltaire|مدرسة||animascol-salwa@voltairedoha.com, animascol-westbay@voltairedoha.com|http://www.lyceevoltaire.org/|مستبعد – مدرسة فرنسية المنهج: التوظيف المعلن لمعلمي الابتدائي بشرط معرفة النظام الفرنسي و
+623|Mesaieed International Private School|مدرسة|||http://mis.qp.qa/|
+624|Newton International School|مدرسة|+97473478040, +97450059697|registration@newtonschools.sch.qa|https://newtonschools.sch.qa/|نعم – Email
+625|Philippine School Doha|مدرسة||hr@psdqatar.com, hrkim@psdqatar.com|https://psd.sch.qa/|مستبعد – تشترط للمعلمين رخصة PRC فلبينية وشهادة LET/PBET (غير متوفرة لعامر)
+626|Philippine International  School-Qatar|مدرسة||philippineintl@education.qa|https://pis-qatar.com/|نعم – Email
+627|Qatar Academy|مدرسة|+97444542322, +974445442561|qasidra@qf.org.qa|http://www.qak.edu.qa|نعم – Email
+628|Qatar Canadian School|مدرسة|||http://www.qcs.edu.qa/|
+629|Rajagiri Public School|مدرسة|0097444885440, 0097444885441|hr@rajagiridoha.com, info@rajagiridoha.com|https://www.rajagiridoha.com/|نعم – Email
+630|The Scholars' International School|مدرسة|||http://www.scholarsqatar.com/|
+631|Tunisian School|مدرسة|||http://tunisianschoolindoha.com/|
+632|^|مدرسة|||http://www.mofa.gov.qa/en/Qatar/Pages/Education.aspx|
+633|Al Waha Center for Gifted and Special Needs – مركز الواحة للمتميزين وذوي الاحتياجات الخاصة|مركز تربية خاصة|+97444147020, +97450222066|info@alwahaqa.com|https://www.alwahaqa.com/en|نعم – Email
+634|Mind Center for Individuals with Disabilities (MCID) – مركز مايند لذوي الإعاقة|مركز تربية خاصة|+97444664273|mcsn@mindinstituteqatar.com|https://mindcenter.com.qa/|نعم – Email
+635|Mind Institute Qatar|مركز تربية خاصة|+97444181968|info@mindinstituteqatar.com|https://mindinstitutes.com/|مكرر – نفس جهة Mind Center (MCID)، أُرسل إيميل mcsn@mindinstituteqatar.com 27/11
+636|Himam Center for Persons with Disabilities – مركز همم للأشخاص ذوي الإعاقة|مركز تربية خاصة|60007772|himam@himam-qa.com|https://himam-qa.com/|نعم – Email
+637|Nada Learning Center for Special Needs – مركز نداء لذوي الاحتياجات الخاصة|مركز تربية خاصة|+97466677836, +97477266100|nedaacenter@yahoo.com|https://www.nadalearningcenter.com/index.html|نعم – Email
+638|Warif Academy – أكاديمية وارف|مركز تربية خاصة|+97470381845|warif@qf.org.qa|https://warifacademy.qa/|نعم – Email
+639|The Learning Center (TLC) – Qatar Foundation – مركز التعلم|مركز تربية خاصة|+97474002065, +97444542106|tlc@qf.org.qa|https://www.qf.org.qa/education/the-learning-center|نعم – Email
+640|Al Sanabel for Special Needs – السنابل لذوي الاحتياجات الخاصة|مركز تربية خاصة|+97470083700|info@alsanabel.qa|https://www.alsanabel.qa/ar/|مستبعد – الموقع الحالي لعيادة طب نفسي وطب أسنان (مركز السنابل التخصصي للصحة النفسية) بلا برامج تربية خاصة، فهي جهة طبية غير ذات صلة. (13/12)
+641|Al Noor Center for the Blind – مركز النور للمكفوفين|مركز تربية خاصة|44222777|info@alnoor.org.qa|https://www.alnoor.org.qa/|نعم – Email
+642|Best Buddies Qatar – بست باديز قطر|جمعية|44956000|bbq@bestbuddies.org.qa|https://www.bestbuddies.org.qa/|نعم – Email
+643|Al Hidaya Special Needs School – Al Thumama – مدرسة الهداية لذوي الاحتياجات الخاصة (الثمامة)|مدرسة|44996466|Hidaya-SN@edu.gov.qa|https://www.edu.gov.qa/ar/Content/SpecialNeedsEducation|نعم – Email
+644|Noor Center for Special Needs – مركز نور لذوي الاحتياجات الخاصة|مركز تربية خاصة|+97455628000||https://www.facebook.com/noorspecialcenter/|نعم – Email
+645|I Speak Center for Special Needs – مركز آي سبيك لذوي الاحتياجات الخاصة|مركز تربية خاصة|44440676||https://www.instagram.com/ispeakcenter.qatar/|
+646|Scales Center for Special Needs – مركز سكيلز لذوي الاحتياجات الخاصة|مركز تربية خاصة|33125355||https://www.facebook.com/ScalesCenter/|واتساب جاهز – 2026-11-27_1115_whatsapp
+647|Montessori Center for Special Needs – مركز مونتيسوري لذوي الاحتياجات الخاصة|مركز تربية خاصة|31323368|||نعم – Email
+648|M.E.S Indian School|مدرسة|+97444572888|info@mesqatar.org|https://mesqatar.org/|نعم – Email
+649|MES International School|مدرسة|+97444572666|info@mesisqatar.com|https://www.mesisqatar.com/|مكرر – نفس جهة M.E.S Indian School (نفس نموذج التوظيف)
+650|Greenwood International School|مدرسة|+97444929878|admin@greenwood.qa|https://greenwood.qa/|نعم – Email
+651|Olive International School|مدرسة|+97444584616|info@oliveschooldoha.com|https://www.oliveschooldoha.com/|نعم – Email
+652|Galileo International School|مدرسة|+97430313523|enquiry@galileois.com|https://galileo-is.com/|نعم – Email
+653|Podar Pearl School|مدرسة|+97444442555|info@pearlschool.org|https://podarpearlschool.org/|نعم – Email
+654|The Springfield Primary School (TSPS)|مدرسة|+97455291108, +97455961127|admin@tspsqatar.com|https://tspsqatar.com/|نعم – Email
+655|Etqan Global Academy|مدرسة|+97444350475|info@ega.qa|https://www.ega.qa/|نعم – Email
+656|Edison International Academy - Dahl Alhamam|مدرسة|+97440370653|dh_enquiry@edisonqatar.com||مكرر – نفس مجموعة Edison (أُرسل لـ hr2@edisonqatar.com 28/11)
+657|Edison International Academy - Al Markhiya|مدرسة|+97444887135, +97455919581|edison.dahlalhamam2@education.qa||مكرر – نفس مجموعة Edison (أُرسل لـ hr2@edisonqatar.com 28/11)
+658|Edison Global Academy|مدرسة|+97444516356|||مكرر – نفس مجموعة Edison (أُرسل لـ hr2@edisonqatar.com 28/11)
+659|Eadad International Academy - Ain khaled Branch|مدرسة|+97444366280|info@eadad.org|https://www.eadad.org/|نعم – Email
+660|Al Shoumoukh International Academy|مدرسة|+97444424220, +97450679764|info.alshoumoukhacademy@gmail.com||
+661|AL Faisal International Academy|مدرسة|+97466189581|HR@alfaisalinternational.com, alfaisal@alfaisalinternational.com|https://alfaisalinternational.com/|نعم – Email
+662|Al Faisal Private Kindergarten|مدرسة|+97455635612, +97450950007|alfaisel.kg@education.qa||نعم – Email
+663|Summit Private Academy|مدرسة|+97444688590|hr@summitacademyqatar.com, info@summitacademyqatar.com|https://www.summitacademyqatar.com/|نعم – Email
+664|Amjad International Academy|مدرسة|+97450555469|info@amjadacademy.qa|https://amjadacademy.qa/newsite/ar/|نعم – Email
+665|Medad International Kindergarten|مدرسة|+97444144451, +97444144415|info@medadkg.com|http://www.medadkg.com/|مستبعد – النطاق medadkg.com غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولم يوجد إيميل رسمي بديل.
+666|Oscar Academy Doha|مدرسة|+97444710060, +9730389900|oscaracademy2016@hotmail.com||
+667|Oscar Kindergarten - Ain Khaled|مدرسة|+97444163950|||
+668|Oscar Kindergarten - Abu Hamour|مدرسة|+97444654942|oscar_reg2020@hotmail.com||
+669|Brighton International Academy|مدرسة|+97444442786, +97450140005|info@brighton.qa|https://brighton.qa/|نعم – Email
+670|Shakespeare International Academy|مدرسة|+97460008861, +97440178058|info@shakespeare.edu.qa|https://www.shakespeare.edu.qa/|نعم – Email
+671|Noon International Academy|مدرسة|+97433482545|info@noonacademy.qa|http://noonacademy.qa/|نعم – Email
+672|Al Andalus Primary Private School|مدرسة|+97444011222|info@alandalusc-qa.com|https://alandalus.qa/|مستبعد – الموقع معطل والإيميل من الأدلة فقط (بحث 17/12)
+673|English Private Kindergarten|مدرسة|+97444829505|info@Tek.com.qa|https://tek.com.qa/|مستبعد – نطاق بلا خادم بريد (بحث 17/12)
+674|Tunisian Kindergarten - Al Maamoura|مدرسة|+97444922752|contact@tsd.education|https://tsdoha.com/page/homepage|نعم – Email
+675|Palestinian Schools|مدرسة|+97444581170|info@palschool.qa|https://www.palschool.qa/|نعم – Email
+676|Iranian School Preparatory and Secondary For Boys|مدرسة|+97444696464|iranian.sec.boys@education.qa||نعم – Email
+677|Turkish School|مدرسة|+97444902149, +97455660356||https://katar.meb.k12.tr/|
+678|Sudanese Schools|مدرسة|+97444813730, +97444935776|info@sudaneseschool.edu.qa|https://sudaneseschool.edu.qa/|نعم – Email
+679|Lycee Bonaparte School|مدرسة|+97444960300|secretariat@lycee-bonaparte.fr|https://lycee-bonaparte.fr/|نعم – Email
+680|M.E.S INDIAN SCHOOL - Abu hamour branch|مدرسة|+97444572666|infomesis@mesqatar.org|https://www.mesisqatar.com/#|مستبعد – نموذج التوظيف يشترط الجنسية الهندية، والموقع مخترق
+681|Ajyal Kindergarten|مدرسة|+97470503464, +97444365708|Ajyal.kindergarten@hotmail.com|https://ajyalkg.com/|
+682|Vantage International Kindergarten|مدرسة|+97444433400|Vantageinternationalkg@gmail.com|https://www.vantagekg.com/|
+683|Al Bustan Private Kindergarten|مدرسة|+97444642774|al.boustain.kindergarten@hotmail.com||
+684|Al Bashaer Private Kindergarten|مدرسة|+97444786531|||
+685|Al Tamiuz Kindergarten|مدرسة|+97444814072|info@altamiuzkg.com||مستبعد – نطاق الإيميل غير موجود (لا خادم بريد) ولا موقع رسمي – 19/12
+686|Al Thuraya International Kindergarten|مدرسة|+97444553913|info@althurayakg.com|https://althurayakg.com/|نعم – Email
+687|Al Joud International Kindergarten|مدرسة|+97433104941|aljoud_kindergarten@eis.qa|https://aljoud-kg.qa/|مكرر – مجموعة EIS (Ebla) أُرسل لها
+688|New Generation Kindergarten|مدرسة|+97444423336, +97424119487|aljeelaljadeed.kg@education.qa|https://www.aljeelaljadeed.com/|نعم – Email
+689|Al khazamaa Private kindergarten|مدرسة|+97444934459|alkhazamaa.alkhor@education.qa||مكرر – مكرر: روضة الخزامى الخاصة نفسها (id 3)؛ أُبقي الإيميل العام alkhazamaa.kg@educat
+690|Al Khazamaa Private Kindergarten - AlKhor branch|مدرسة|+9744763132|alkhazamaa.kg@education.qa||نعم – Email
+691|Al-Khulud International Private Kindergarten|مدرسة|+97444655035|alkhulud.kg@education.qa||نعم – Email
+692|Dafna International Kindergarten|مدرسة|+97455314175|dafnakg6@gmail.com|https://dafnaikg.com/|
+693|Doha International Kindergarten|مدرسة|+97444697908|dohaintl.kg@education.qa|https://dikg.sch.qa/|نعم – Email
+694|Alresalah Private Kindergarten|مدرسة|+97444278011|||
+695|Alreyada International Kindergarten|مدرسة|+97433111240|pioneershipnursery019@gmail.com|https://alreyadahkindergarten.com/|
+696|Little Flower Kindergarten|مدرسة|+97444448393|lfkqatar@gmail.com|https://www.littleflowerkindergarten.co/|
+697|Al-Salam Private Kindergarten|مدرسة|+97444684991, +97455663134|Alsalam.kg@education.qa|https://alsalamkindergarten.wixsite.com/mysite|نعم – Email
+698|ALSanafer international Kindergarten|مدرسة|+97466555282, +97430444544|info@alsanafer.qa|https://www.alsanafer.qa/kindergarten/index.html#about|مستبعد – نطاق alsanafer.qa بلا MX والموقع لا يعمل (502)، فالإيميل سيرتد ولا إيميل رسمي بديل.
+699|Aldiaa International Kindergarten|مدرسة|+97477991555, +97455738450|||
+700|Altala Kindergarten|مدرسة|+97444649259, +97477669551|altalaa.kg@education.qa|https://altalayea.com/|نعم – Email
+701|Al Abqari Al Saghir International Kindergarten|مدرسة|+97433673331, +97444420196|tomorrowkg@gmail.com|https://www.alabqarialsaghir-kindergarten.com/|
+702|Greenwood International School & Kindergarten|مدرسة|+97444479173, +97470404744|hm@greenwood.qa|https://greenwood.qa/|مكرر – Greenwood أُرسل لها
+703|Al Ghad Al Moshreq Kindergarten|مدرسة|+97431187228|Info@gmskindergarten.com||مستبعد – نطاق الإيميل غير موجود (لا خادم بريد) ولا موقع رسمي – 19/12
+704|Cairo Private School|مدرسة|+97430816037, +97455227709|cairo.kg@education.qa||نعم – Email
+705|Lotus Kindergarten|مدرسة|+97466949796|info@lotuskindergarten.qa|http://www.lotuskindergarten.qa/|مستبعد – نطاق بلا خادم بريد (بحث 17/12)
+706|Almadina International Kindergarten|مدرسة|+97444442949|info@almadina.qa|https://almadina.qa/|نعم – Email
+707|Almerifah Private Kindergarten|مدرسة|+97444186553|almaerifah2021@gmail.com|https://almaerifahkindergarten.com/|
+708|Al Noor Language Kindergarten – Al Naeija|مدرسة|+97444327031|admin@alnourls.qa|https://alnourls.qa/|نعم – Email
+709|Blue Nile Kindergarten|مدرسة|+97433656507|Bluenile.kg@gmail.com||
+710|Al Watan Private Kindergarten|مدرسة|+97444796671|nationalnak@gmail.com|https://nationalkindergarten.com/|
+711|Jasmine Private Nursery|مدرسة|+97450420252|||
+712|Awfaz Global Kindergarten - Duhail|مدرسة|+97444832181, +97470777241|Awfaz.pri@education.qa|https://awfazglobalschool.co/|مستبعد – تكرار: فرع من Awfaz Global School التي أُرسل لها 28/11 (hr@awfazglobalschool.co)
+713|Knowledge icon kindergarten|مدرسة|+97444372090, +97433444279|knowledge.icon.qa@gmail.com|https://knowledge-icon.com/|
+714|Pioneers International Kindergarten|مدرسة|+97444445651, +97433833200|info@pioneerskindergarten.com|https://www.pioneerskindergarten.com/|مستبعد – نطاق pioneerskindergarten.com بلا MX (الموقع على Wix بلا بريد)، فالإيميل الوحيد المنشور سيرتد ولا بديل رسمي. يمكن التواص
+715|Baraim Al-Khur Kindergarten|مدرسة|+97430186794, +97440173196|baraeemalkhor@yahoo.com||
+716|BRIGHT MINDS KINDERGARTEN|مدرسة|+97455124555, +97450024466|info@brightminds-qa.com|https://brightminds-qa.com/|نعم – Email
+717|Alyasameen Private Kindergarten|مدرسة|+97444874039, +97455276839|info@jasmine-kg.com|http://jasmine-kg.com/|مستبعد – نطاق بلا خادم بريد (بحث 17/12)
+718|Bright Horizon International Kindergarten|مدرسة|+97433898998, +97430311994|Brighthorizonkindergarten@gmail.com||
+719|Birmingham International Kindergarten|مدرسة|+97444435392, +97466517733|Birmingham.kg@gmail.com||
+720|Bayt aljadah walmarah Kindergarten|مدرسة|+97450278866|grandma.funhouse.kg@gmail.com|https://www.bayt-walmarah.com/|
+721|Perfection International Kindergarten|مدرسة|+97470690328, +97450605023|perfection-kg@education.qa|https://www.pips-qatar.com/|نعم – Email
+722|Tiny Talents Kindergarten|مدرسة|+97444652338|tinytalentskg@gmail.com||
+723|Jil Almustaqbal Kindergarten|مدرسة|+97444446036|info@jilqatar.com||مستبعد – نطاق الإيميل غير موجود (لا خادم بريد) ولا موقع رسمي – 19/12
+724|Haql Al Rabee Kindergarten (Old Airport)|مدرسة|+97444182829|admin@tskqatar.com|https://tskqatar.com/|نعم – Email
+725|Haql Al Rabee Kindergarten|مدرسة|+97444182829|haqlalrabee.wakra.kg@education.qa||نعم – Email
+726|The Springfield Primary School|مدرسة|+97455291108, +97444634826|adminw@tskqatar.com||مستبعد – مكرر: من مجموعة Springfield نفسها التي أُرسل لمدرستها الابتدائية TSPS (admin@tsp
+727|Danat Al Shamal Kindergarten|مدرسة|+97455744196|danatalshamal.kg@education.qa||نعم – Email
+728|Future Pioneers international Kindergarten|مدرسة|+97450005371|futurepioneers.kg@gmail.com||
+729|Robin Kindergarten|مدرسة|+97444149988|Robinkindergarten@gmail.com|https://robinekg.com/|
+730|ZUHUR ALMUSTAQBAL INTERNATIONAL KINDERGARTEN|مدرسة|+97450176699|info@zuhur-qatar.com|http://zuhur-qatar.com/|نعم – Email
+731|Step Forward Kindergarten|مدرسة|+97433771114|||
+732|Safeer International Kindergarten|مدرسة|+97444328285|info@safeeredu.com|https://www.safeeredu.com/|نعم – Email
+733|Smart International Kindergarten|مدرسة|+97450805805|admin@smartkidsqatar.com|https://www.smartkidsqatar.com/|نعم – Email
+734|Tofl Albilasan Private Kindergarten - Ain Khaled Branch|مدرسة|+97444984984|eldertreek@gmail.com||نعم – Email
+735|Eyalna Kindergarten - Al Hitmi Branch|مدرسة|+97466194333, +97444888493|ayalnakindergarten@gmail.com|https://www.ayalna.com/|
+736|Glorious International Kindergarten|مدرسة|+97455101076, +97450576702|gloriousikindergarten@gmail.com||
+737|Victory International Kindergarten|مدرسة|+97450255814, +97455877042|||
+738|Versailles International Kindergarten|مدرسة|+97450895037, +97440390622|admin@versailleskindergarten.com|https://versailleskindergarten.com/|مستبعد – النطاق versailleskindergarten.com غير موجود (لا موقع ولا MX)، والإيميل admin@ سيرتد، ولا إيميل رسمي بديل.
+739|Vila Kinder Welt Bilingual Kindergarten|مدرسة|+97433634291|info@germankindergartendoha.com|https://www.villakinderwelt.com/|نعم – Email
+740|Qurtoba International Kindergarten|مدرسة|+97444172447, +97430570778|info@qurtobakindergarten.com|https://qurtobakindergarten.com/|مستبعد – النطاق qurtobakindergarten.com غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولم يوجد إيميل رسمي بديل.
+741|Qatar Modern Kindergarten|مدرسة|+97444792529|qataralhadeetha.kg@education.qa||نعم – Email
+742|Coventry Kindergarten|مدرسة|+97444418812|Coventry.kindergarten.qa@gmail.com|https://coventrykindergarten.online/|
+743|Kid'n Around Kindergarten|مدرسة|+97444833836|admissions@kidnaroundkg.com|https://www.kidnaroundkg.com/en/|نعم – Email
+744|Kingdom Kindrgarten|مدرسة|+97444173669, +97466758373|info@kingdomkgqa.com|https://kingdomqa.com/|مستبعد – نطاق الإيميل kingdomkgqa.com غير موجود (لا DNS ولا MX) وموقع kingdomqa.com صار لشركة صينية لمولدات الكهرباء، ولا إيميل ر
+745|Lovedale International Kindergarten|مدرسة|+974774447607|info@lovedaledoha.com|https://www.lovedaledoha.com/index.php|نعم – Email
+746|My Little World Kindergarten|مدرسة|+97444124382|info@mylittleworldqatar.com|https://mylittleworldqatar.com/|نعم – Email
+747|Mu'eidhar Al-Hadeetha Private Kindergarten|مدرسة|+97444808751|Mueidharhadeethakg@education.qa|https://muathierkg.com/|نعم – Email
+748|Doha Minaret English Private Kindergarten|مدرسة|+97444791690|mdenglish.kg@hotmail.com|https://www.dohaminaretenglishkindergarten.com/|
+749|North Star International Kindergarten|مدرسة|+97444603172|info@northstarqatar.com|https://www.northstarqatar.com/|نعم – Email
+750|Knowledge Bridge International Kindergarten|مدرسة|+97444919365|info@knowledgebridge-edu.com|https://knowledgebridge-edu.com/|مستبعد – النطاق knowledgebridge-edu.com غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولا إيميل رسمي بديل.
+751|Naiseb Private Kindergarten|مدرسة|+97444274463|||
+752|Cairo Kindergarten Primary Preparatory School|مدرسة|+97466588289|cairo.pp@education.qa||مستبعد – مكرر: نفس مدرسة القاهرة الخاصة (العزيزية، المنهج المصري) الت 3/12
+753|Hilltop Kindergarten|مدرسة|+97474048359, +97444121650|info@hilltop-kinder.com||مستبعد – نطاق الإيميل غير موجود (لا خادم بريد) ولا موقع رسمي – 19/12
+754|Atfal Alghad Primary School|مدرسة|+97444148833, +97433138884|atfaalalghad.sc@gmail.com|https://www.atfaalalghad-schools.com/|
+755|Afaq primary private School|مدرسة|+97450283404|info@afaqschool-qa.com|https://afaqschool-qa.com/register.html%20https://afaqschool-qa.com/|مستبعد – نطاق afaqschool-qa.com غير موجود (لا DNS ولا MX) فالإيميل سيرتد، ولا موقع رسمي ولا إيميل بديل. الرقم +97450283404 جوال ي
+756|Academyati school|مدرسة|+97444541253|ail@qf.org.qa|https://academyati.qa/|نعم – Email
+757|Ethiopian Community International School – Doha|مدرسة|+97440207000, +97440081781|ecis.doha@gmail.com|https://www.ecisdoha.com/|
+758|The Syrian School|مدرسة|+97440127700|||
+759|Al Royal Crown School|مدرسة|+97444376539|info@royalcrown.school|https://www.royalcrown.school/en|مستبعد – نطاق royalcrown.school بلا MX (الموقع يعمل عبر Cloudflare لكن لا خادم بريد) فالإيميل info@royalcrown.school سيرتد، ولا إ
+760|Al Rayyan Private Schools|مدرسة|+97431117700|info@alrayyanprivateschools.com|https://www.alrayyanprivateschools.com/|نعم – Email
+761|The First Assalam School|مدرسة|+97440363819|inquiries@firstassalam.sch.qa|https://firstassalam.sch.qa/|نعم – Email
+762|The Third Assalam School|مدرسة|+97431656568, +97431656567|tasinfo@thirdassalam.sch.qa|https://www.thirdassalam.sch.qa/|نعم – Email
+763|The Fourth Assalam School|مدرسة|+97431656568, +97431656567|||نعم – Email
+764|The Second Assalam School|مدرسة|+97444683525|secondassalamschool@education.qa|https://www.second-assalamschool.com/|مكتب الإرسال – 2026-12-29_0746_email
+765|The Fifth Assalam School|مدرسة|+97444881656||https://www.fifth-assalamschool.com/|
+766|AL Fatat Al Muslima School for Girls|مدرسة|+97444788662|alfatathmuslima.pri@education.qa|https://63077d377a4ac.site123.me/|نعم – Email
+767|Al Forsan Private School|مدرسة|+97440392440|alforsan.school.qa@gmail.com||
+768|Al Furqan Primary School for Boys|مدرسة|+97444860110, +97444862445|alfurqan.pri@education.qa|https://www.alforqanschools.sch.qa/|نعم – Email
+769|Al-Furqan Preparatory School for Boys|مدرسة|+97466332702|info@alforqanschools.sch.qa|https://www.alforqanschools.sch.qa/|مستبعد – فرع من مجموعة مدارس الفرقان (نفس الموقع alforqanschools.sch.qa) وقد أُرسل لمدرسة الفرقان الابتدائية للبنين في 1/12 (alfu
+770|Al Fallah Primary Private School for Boys|مدرسة|+97455724960, +97455959241|alfallah@education.qa|https://alfalah.qa/|نعم – Email
+771|Al-Mujtama Private School for Girls|مدرسة|+97444888343, +97444865103|almogtamah@gmail.com||
+772|Al Manar International School|مدرسة|+97444071500, +97444071501|AMIS-Althameed@almanarqatar.com|https://almanarqatar.com/website/althameed/en/|نعم – Email
+773|Almanar International School - Aldafna branch|مدرسة|+97444935732, +97444935734|AMIS-Dafna@almanarqatar.com|https://almanarqatar.com/website/dafna/en/|مستبعد – نفس مدرسة المنار (فرع آخر) أُرسل لفرع الثمامة
+774|Awfaz Global School|مدرسة|+97446604460, +97444647366|hr@awfazglobalschool.co, info@awfazglobalschool.co|https://awfazglobalschool.co/|نعم – Email
+775|Ebla International Primary School|مدرسة|+97466771673|info@eis.qa|https://eis.qa/pages/|نعم – Email
+776|Beverly Hills International School|مدرسة|+97440123388|info@bhis-school.qa|https://www.bhis-school.qa/|نعم – Email
+777|Step One International School|مدرسة|+97444772228|admission@sis-qatar.com|https://www.sis-qatar.com/|نعم – Email
+778|Tariq Bin Ziad School|مدرسة|+97444542222|tbz@qf.org.qa|https://tbz.qa/|نعم – Email
+779|The Phoenix Private School|مدرسة|+97444420844|hresources@pps.sch.qa, reception@pps.sch.qa|https://www.thephoenixprivateschool.com/|نعم – Email
+780|Modern Knowledge School|مدرسة|+97444807154, +97450604518|modernknowledge521@gmail.com|https://www.modernknowledgeschool.com/|نعم – Email
+781|Hartford American School|مدرسة|+97444454555|mail@hasqatar.com|https://hasqatar.com/|نعم – Email
+782|Wiz Kidz Nursery|مدرسة|+97444918722|info@wizkidz.com.qa|http://www.wizkidz.com.qa/|مستبعد – الموقع معطل (503) والإيميل من الأدلة فقط (بحث 17/12)
+783|Happy Kids English Nursery|مدرسة|+97455882380|happykidsqatar1@gmail.com||
+784|ELE FRIENDS NURSERY|مدرسة|+97444726760|info@elefriendsnursery.com||مستبعد – نطاق الإيميل غير موجود (لا خادم بريد) ولا موقع رسمي – 19/12
+785|Bambinos Nursery|مدرسة|+97450001670, +97444441020|info1@bambinosnurseryqatar.com|https://bambinosnursery.qa/|مستبعد – الإيميل info1@bambinosnurseryqatar.com سيرتد (النطاق بلا خادم بريد)، والموقع متو
+786|Petits Papillons Nursery|مدرسة|+97450633663|info@petitspapillonsnursery.com|https://petitspapillonsnursery.com/|مستبعد – نطاق بلا خادم بريد (بحث 17/12)
+787|Care Bears Nursery|مدرسة|+97477779838, +97477770987|info1@carebearsnurseryqatar.com|https://carebearsnurseryqatar.com/|مستبعد – الموقع الرسمي لم يعد للحضانة (محتوى قمار)، والإيميل غير موجود في أي مصدر رسمي فل
+788|Dahl Al-Hamam Nursery|مدرسة|+97450550201, +97450689924|Lveme@hotmail.com||
+789|Future Vision Nursery|مدرسة|+97433390817, +9744870889|fvn2019r@gmail.com|https://fvnursery.weebly.com/|
+790|Montessori Steps Nursery|مدرسة|+97444341529|montessori.steps@gmail.com|https://ww38.montessoristeps.com/|
+791|Modern Caring World Nursery|مدرسة|+97444870430|info@mcwnursey.com|https://mcwnursery.com/ar/|مستبعد – نطاق الإيميل mcwnursey.com غير موجود (خطأ إملائي، لا MX)، والموقع الرسمي mcwnursery.com مخترق بمحتوى قمار ولا ينشر أي إيميل، فلا يوجد إيميل رسمي موثق بديل (لا نخمّن info@mcwnursery.com). (بحث 18/12)
+792|Baby Garden Nursery - Beta|مدرسة|+97450737313|babygardennursery@gmail.com|http://www.babygardennursery.com/|
+793|New Moon Nursery|مدرسة|+97444214523|newmoonnursery@gmail.com|http://www.newmoondoha.com/|
+794|Happy Faces nursery|مدرسة|+97430296969|info@happyfaces.kids|https://happyfacesnursery.kids/|مستبعد – النطاقان happyfaces.kids وhappyfacesnursery.kids غير موجودين، والنطاق القديم happy-faces-nursery.com غير موجود أيضاً، فلا موقع ولا إيميل رسمي يعمل. (بحث 18/12)
+795|Harmony nursery|مدرسة|+97466008898|n.harmony2020@gmail.com|http://ww7.harmony-nursery.com/|
+796|Sara nursery|مدرسة|+97444817738|saranursery@hotmail.com|http://saranursery.com/|
+797|Nour International Nursery|مدرسة|+97433705444|nour.nurseryqatar@gmail.com||
+798|Honey Pot Nursery|مدرسة|+97433477130|honeypot-oldairport@education.qa|https://honeypotqatar.net/|نعم – Email
+799|Kalimat Private Nursery|مدرسة|+97444147771|K.nursery22@gmail.com|https://www.kalimatnursery.com/home-ar.html|
+800|jawharat almustqbal Nursery|مدرسة|+97470347693|jawharatalmustqbal@gmail.com||
+801|Waqt Al Hayat Nursery|مدرسة|+97450554418|reception@lifetimenursery.com|https://www.lifetimenursery.qa/|نعم – Email
+802|Snow White Nursery|مدرسة|+97444441714|info@snowwhitenursery.com|https://www.snowwhitenursery.com/|نعم – Email
+803|Daffodils Nursey|مدرسة|+97444664573|daffodilsnursery.qa@gmail.com|https://daffodilsnurserydoha.com/|
+804|The Playhouse Nursery|مدرسة|+97455410127|info.playhouse.nursery@gmail.com|http://www.playhouseqatar.com/|
+805|The Springfield Nursery|مدرسة|+97444644865, +97433673366|admin10@tsnqatar.com|https://tsnqatar.com/|مستبعد – نطاق الإيميل tsnqatar.com بلا خادم بريد (MX) ولا إيميل رسمي بديل على نطاق آخر.
+806|Kids Garden Club Nursery|مدرسة|+97433133773, +97444905805|info@kidsgardenqatar.com|https://www.kidsgardenqatar.com/|نعم – Email
+807|Birds of Paradise Nusrery|مدرسة|+97444153252|||
+808|ABC Nursery|مدرسة|+97450566444||https://www.abcnursery.qa/ar|
+809|Qemam Kindergarten|مدرسة|+97444640442|abcwakra@education.qa|https://abc123kg8.wixsite.com/abckindergarten|نعم – Email
+810|Jungle palace Nursery|مدرسة|+97430818191|junglepalace@yahoo.com||
+811|Mickey Mouse Nursery|مدرسة|+97466878657|||
+812|Kidz International Pre-School Nursery|مدرسة|+97455945215, +97444793156|inquiry@kipsqatar.com|http://www.kipsqatar.com/|مستبعد – نطاق ميت (فحص 29/11)
+813|Kipina Al Gharafa Nursery|مدرسة|+97450012400, +97444626758|info@qatar.kipinakids.com|https://kipinakids.com/ar/kipina-preschool-doha-qatar/|مستبعد – يطلب فيديو + IELTS 8 (مراجعة 17/12)
+814|Carousel Nursery|مدرسة|+97444902121, +97450445929|info@carousel.qa||نعم – Email
+815|Wonder Bees Nursery|مدرسة|+97460066672, +97450383860|wonderbees.nursery@gmail.com||
+816|Al Manzil Nursery|مدرسة|+97450100073, +97450100074|||
+817|Toddler Town Nursery|مدرسة|+97444803746|toddlertown@outlook.com|https://toddlertownnursery.com/|
+818|The Toddler House Nursery|مدرسة|+97444889372|info@toddlerhouseqa.com|https://toddlerhouseqa.com/|مستبعد – يطلب معلمات إناث فقط (17/12)
+819|Bumblebee nursery|مدرسة|+97466968882, +97444444254|Bumblebee.qa@hotmail.com||
+820|Royal Kids Nursery|مدرسة|+97431069692|info@royalkidsnursery.com||نعم – Email
+821|Over the cloud Nursery|مدرسة|+97450009263, +97444375197|||
+822|Busy Hands Nursery|مدرسة|+97444873214, +97466552897|busyhands_nursery@hotmail.com|http://www.busyhandsnursery-qatar.com/|
+823|Bunny Bunny Nursery|مدرسة|+97444507102, +97433247971|bbenglishnursery@outlook.com||
+824|Grandma Nursery 1|مدرسة|+9744484008|info@grandmanursery.com|https://www.grandmanursery.com/index.html|نعم – Email
+825|PreScholars Nursery|مدرسة|+97444688520, +97455572533|info@prescholarsnursery.com|https://www.prescholarsnursery.com/index.php|مستبعد – توظيف إناث فقط (بحث 17/12)
+826|Creative kids Nursery|مدرسة|+97433175106|info@Creativekids-qa.com|https://creativekids-qa.com/|نعم – Email
+827|Kidzone Nursery|مدرسة|+97450565400|||
+828|Calgary International Pre-School|مدرسة|+97444660422|info@cips-qatar.com|https://cips-qatar.com/|نعم – Email
+829|Mommy's Bear Nursery|مدرسة|+97466565632||http://www.mommysbearnursery.com/|
+830|Juniors Nursery|مدرسة|+97466134242, +97444134242|info@juniorsnursery.com|https://www.juniorsnursery.com/index.html|نعم – Email
+831|Dreamers Nursery|مدرسة|+97470320204, +97477122200|||
+832|Baby Land Nursery|مدرسة|+97477243081, +97444182859|babylandnursery35@gmail.com||
+833|Little leaders nursery|مدرسة|+97466872266|little.leaders@outlook.com|http://www.littleleaders.net/|
+834|Mini Me Nursey|مدرسة|+97466565632|||
+835|Primrose Nursery 1|مدرسة|+97433554004|info@primrosenursery.com|https://www.primrosenursery.com/|نعم – Email
+836|Erin Mills Nursery|مدرسة|+97440174984, +97450743334|erinmillsnursery@gmail.com||
+837|Baby Star Nursery|مدرسة|+97444936282|||
+838|Barara Nursery|مدرسة|+97444816875, +97455225909|info@bararanursery.com|https://www.bararanursery.com/ar/home/|نعم – Email
+839|Little Cambridge Nursery|مدرسة|+97466479479|admissions@littlecambridgenursery.com|https://littlecambridgenursery.com/|نعم – Email
+840|Windsor english nursery|مدرسة|+97444122536, +97466538199|||
+841|Little Champions Nursery|مدرسة|+97444161497|enquiry@littlechampions.qa|https://www.littlechampions.qa/|نعم – Email
+842|Little Toddlers English Nursery|مدرسة|+97444436218|info@littletoddlersnursery.com|http://www.littletoddlersnursery.com/|مستبعد – النطاق littletoddlersnursery.com غير موجود (لا سجل DNS ولا MX) والموقع لا يعمل، والإيميل مصدره دليل فقط، ولا يوجد إيميل رسمي بديل منشور. (بحث 18/12)
+843|kiddy Corner Daycare Nursery|مدرسة|+97477731386|souhaila.alhadidi@kcthepearl.com|http://kcnthepearl.com/|نعم – Email
+844|Moony land Nursery|مدرسة|+97474498783|support@moonylandnursery.com|https://moonylandnursery.com/|نعم – Email
+845|Little Learners British Nursery Doha|مدرسة|+97444692594, +97466047745|info@littlelearnersqatar.com|http://www.littlelearnersqatar.com/|نعم – Email
+846|Shiningstars Nursery|مدرسة|+97477701861, +97433214566|Alshaikhsalwa7@gmail.com|https://shiningstarsnursery.qa/ar/index.html|
+847|The TLC Nursery|مدرسة|+97470698508|admissions@tlcecd.com||نعم – Email
+848|Woodland Nursery Qatar|مدرسة|+97450507035|||
+849|Twyla Nursery|مدرسة|+97450540313, +97444442017|info@twylanursery.qa|http://www.twylanursery.com/|نعم – Email
+850|Honoré de Balzac Nursery|مدرسة|+97450155302|contact@balzac-nursery.com||نعم – Email
+851|Little Montessori Nursery|مدرسة|+97444904058|info@littlemontessorinursery.com|https://littlemontessorinursery.com/|نعم – Email
+852|To Le Petit Prince Nursery|مدرسة|+9743001322|info@lepetitprincenursery.com|https://lepetitprincenursery.com/|نعم – Email
+853|Tree of Life Nursery|مدرسة|+97444643654, +97433441227|treeoflifenursery.qa@gmail.com||
+854|Cuddle Castle Nursery|مدرسة|+97470590999|cuddlecastle2015@gmail.com|https://cuddle-castle.qa/ar/|نعم – Email
+855|Perles d'Avenir Nursery|مدرسة|+97444817611|info@perlesdavenirqatar.com|https://www.perlesdavenirqatar.com/|نعم – Email
+856|Young Explorer Nursery|مدرسة|+97444113597, +97466142099|info@youngexplorer.net|https://www.youngexplorer.net/|مستبعد – النطاق youngexplorer.net غير موجود (لا سجل DNS ولا MX) والموقع لا يعمل، والإيميل مصدره دليل فقط، ولا يوجد إيميل رسمي بديل منشور. (بحث 18/12)
+857|Laugh and Learn Nursery|مدرسة|+97430287098|Info@laughnlearnnursery.com|http://www.laughnlearnnursery.com/|مستبعد – النطاق laughnlearnnursery.com غير موجود (لا سجل DNS ولا MX) والموقع لا يعمل، والإيميل مصدره دليل فقط، ولا يوجد إيميل رسمي بديل منشور. (بحث 18/12)
+858|Redwood Montessori International Nursery|مدرسة|+97431007117|info.alwaab@theredwoodnursery.com|https://www.theredwoodnursery.com/|نعم – Email
+859|Butterflies Nursery|مدرسة|+97440029903, +97433647262|info@butterflies.qa|https://www.butterflies.qa/#intro-section|نعم – Email
+860|The Nest Nursery|مدرسة|+97455348947|manager@thenestnursery.life||نعم – Email
+861|Clover Leaf Nursery|مدرسة|+97433774775, +97444440709|cloverleaf@education.qa|https://cloverleafnursery.qa/about-us/|نعم – Email
+862|Little Steamers Nursery|مدرسة|+97444110027, +97450436846|info@littleacademynursery.com|https://littleacademy.net/|نعم – Email
+863|Kanga’s Pouch Nursery|مدرسة|+97477886171|hello@kangaspouch.com|https://kangaspouch.com/|مستبعد – النطاق لم يعد للحضانة ولا يستقبل بريداً، ولا إيميل رسمي بديل.
+864|Bait Aljadah Nursery|مدرسة|+97455530930|||
+865|Ms Jona Nursery|مدرسة|+97450416667, +97433282018|info@msjonanursery.com|https://msjonanursery.com/lander|نعم – Email
+866|Little Cherubs Nursery|مدرسة|+97444113803, +97455779518|info@littlecherubsqatar.com|http://www.littlecherubsqatar.com/|مستبعد – الموقع littlecherubsqatar.com لا يعمل، والإيميل مصدره دليل فقط (لا يظهر في أي موقع رسمي)، ولا إيميل رسمي بديل. (بحث 18/12)
+867|Joury Nursery|مدرسة|+97433224449, +97444121211|||
+868|Second House Nursery|مدرسة|+97444780060|SecondHouse-Nursery@gmail.com||
+869|Little Seeds Nursery|مدرسة|+97444188243, +97430091999|littleseedsn@gmail.com|https://littleseeds.qa/ar/|
+870|Alami Almomtaie Nursery|مدرسة|+97433285500|alamialmomtaie1@gmail.com||
+871|AlReem Nursery|مدرسة|+97455758512|Alreemnursery@hotmail.com||
+872|Blossom Nursery|مدرسة|+974766669498, +97444472288|info2@blossomnurseryqatar.com|http://www.blossomnurseryqatar.com/|مستبعد – النطاق ميت (لا موقع ولا MX) ولا إيميل رسمي بديل.
+873|Aldana Modern Nursery|مدرسة|+97450971855|||
+874|Ohana Nursery|مدرسة|+97450666072, +97444867139|ohana.nursery@outlook.com||
+875|Mini Miracles Nursery|مدرسة|+97466464670, +97444342257|minimiracles@education.qa||نعم – Email
+876|Fun Yards Nursery|مدرسة||||
+877|Rosyland Nursery|مدرسة|+97455444987|||
+878|Twinkle Star Nursery|مدرسة|+97431505544|||
+879|Smurfs Nursery|مدرسة|+97433361393, +97444129731|alsanafer@education.qa|https://alsanafer.qa/newnursery/registration.php|نعم – Email
+880|Green Apple Nursery|مدرسة|+97444111421, +97433343221|||
+881|Little Treasures Nursery|مدرسة|+97444630870, +97433337005|||
+882|The Learning Tree Nursery|مدرسة|+97444212108|||
+883|Rayaheen Nursery|مدرسة|+97433598920||https://www.rayaheen.qa/|
+884|Zohor Nursery|مدرسة|+97433820256|||
+885|Little Feet Nursery|مدرسة|+97444176559, +97466129704|||
+886|Lemon Tree International Nursery|مدرسة|+97444321344|info@lemontree.qa|https://lemontree.qa/|مستبعد – النطاق lemontree.qa غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولم يوجد إيميل رسمي بديل.
+887|My mother Aisha's Nursery|مدرسة|+97433371710|ommy_aysha_nursery@outlook.com||
+888|Cambridge Stars Nursery|مدرسة|+97444865722|info@cambridgestars.com|http://cambridgestars.com/fee-policy|مستبعد – نطاق cambridgestars.com بلا MX ولا موقع يعمل، فالإيميل سيرتد ولا إيميل رسمي بديل.
+889|Take Care of My Baby Nursery|مدرسة|+97433670491||https://tcmb-qa.com/|
+890|Ecole Charlemagne (Maternelle)|مدرسة|+97444271665, +97477644243|communication@ecolecharlemagne.com|https://www.ecolecharlemagne.org/|مستبعد – مدرسة فرنسية المنهج، الوظائف المعلنة ليست تربية خاصة وتطلب سيرة بالفرنسية
+891|Iranian School for Girls|مدرسة|+97444696464||http://highschoolrajai.blogfa.com/|نعم – Email
+892|Iranian Elementary School for Boys|مدرسة|+97444696464|||نعم – Email
+893|Smart Baby Nursery|مدرسة|+97444885355|||
+894|Redwood Montessori Nursery|مدرسة|+97470939837|info.dafna@theredwoodnursery.com|http://www.theredwoodnursery.com/|نعم – Email
+895|Woodberry Nursery|مدرسة|+97440383830|info@woodberryqatar.com|http://www.woodberryqatar.com/|مستبعد – النطاق woodberryqatar.com غير موجود (لا سجل DNS ولا MX) والموقع لا يعمل، والإيميل مصدره دليل فقط، ولا يوجد إيميل رسمي بديل منشور. (بحث 18/12)
+896|Al Khuloud Nursery|مدرسة|+97444865405|marieferns22@hotmail.com|http://www.alkhuloud-nursery.com/|
+897|Al-Bateel International Kindergarten|مدرسة|+97444502168|info@albateelkindergarten.qa|http://www.albateelkindergarten.qa/|مستبعد – نطاق الإيميل albateelkindergarten.qa غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولا إيميل رسمي بديل منشور.
+898|Alshomooa Nursery|مدرسة|+97444675575|info@alshomooanursery.qa|http://www.alshomooanursery.qa/|مستبعد – النطاق alshomooanursery.qa غير موجود (لا سجل DNS ولا MX) والموقع لا يعمل، والإيميل مصدره دليل فقط، ولا يوجد إيميل رسمي بديل منشور. (بحث 18/12)
+899|Bright Beginning Nursery|مدرسة|+97444634630|info@qatarbrightbeginnings.com|http://www.qatarbrightbeginnings.com/|مستبعد – النطاق qatarbrightbeginnings.com غير موجود (لا سجل DNS ولا MX) والموقع لا يعمل، والإيميل مصدره دليل فقط، ولا يوجد إيميل رسمي بديل منشور. (بحث 18/12)
+900|Buckingham Babies Doha|مدرسة|+97466845685|info@buckinghambabies.co.uk|http://www.buckinghambabies.co.uk/|مستبعد – النطاق buckinghambabies.co.uk غير موجود (لا سجل DNS ولا MX) والموقع لا يعمل، والإيميل مصدره دليل فقط، ولا يوجد إيميل رسمي بديل منشور. (بحث 18/12)
+901|CESK Pre-School|مدرسة|+97444135675|info@ceskonline.com|http://www.ceskonline.com/|مستبعد – نطاق الإيميل ceskonline.com غير موجود (لا DNS ولا MX) فالإيميل سيرتد، والموقع الأحدث ceskpreschool.com لا يعمل وبلا MX، ولا إيميل رسمي بديل. (بحث 18/12)
+902|Dreamland Nursery|مدرسة|+97444839106|contact@dreamlandnursery.qa|http://www.dreamlandnursery.qa/|مستبعد – الإيميل contact@dreamlandnursery.qa سيرتد (النطاق بلا خادم بريد)، والموقع متوقف،
+903|Edison Nursery|مدرسة|+9744217118|edisonnursery.info@gmail.com|http://www.edisonnurserydoha.com/|مكرر – نفس مجموعة Edison (أُرسل لـ hr2@edisonqatar.com 28/11)
+904|Eldertree Nursery|مدرسة|+97444984984|info@elder-tree.com||نعم – Email
+905|Encyclopedic Child International Preschool|مدرسة|+97466107401|encyclopedicchild@gmail.com|http://www.encyclopedicchildpreschool.com/|
+906|Funjoy Nursery|مدرسة|+97433311832|info@funjoynursery.com|http://www.funjoynursery.com/|مستبعد – نطاق funjoynursery.com غير موجود (لا DNS ولا MX)، ولا موقع رسمي ولا إيميل بديل (الجهة تظهر في أدلة فقط). (بحث 18/12)
+907|Future Nursery|مدرسة|+97444501264|info@futurenursery.qa, admissions@futurenursery.qa|http://www.futurenursery.qa/|مستبعد – نطاق futurenursery.qa غير موجود (لا DNS ولا MX)، والنطاق البديل futurenursery.co المذكور في دليل تجاري غير موجود أيضاً، ولا إيميل رسمي. (بحث 18/12)
+908|Gulf English Nursery|مدرسة|+97444364756|admissions@gulfenglishnursery.com|http://www.gulfenglishnursery.com/|مستبعد – الموقع الرسمي متوقف والإيميل من دليل فقط، وتبدو مرتبطة بـ The Gulf English Schoo
+909|Kangaroo Kids International Preschool|مدرسة|+97466427000|info@kangarookidsqatar.com|http://www.kangarookidsqatar.com/|نعم – Email
+910|Kingsway Nursery|مدرسة|+97444729731|info@kingswaynursery.com|http://www.kingswaynursery.com/|مستبعد – النطاق kingswaynursery.com صار لمشتل أشجار في فلوريدا (Kingsway Ventures) ولا يخص الحضانة، وبلا MX، ولا إيميل رسمي بديل للحضانة. (بحث 18/12)
+911|Little Butterflies Nursery|مدرسة|+97444125187|littlebutterfliesnursery@hotmail.com|http://www.littlebutterfliesnursery.com/|
+912|Little Genius Nursery|مدرسة|+97444833591|info@littlegeniusnursery.com|http://www.littlegeniusnursery.com/|نعم – Email
+913|Little Lions English Nursery|مدرسة|+97444413094|info@littlelionsnursery.com|http://www.littlelionsnursery.com/|نعم – Email
+914|Little Panda’s Kindergarten|مدرسة|+97444342907|info@lpkqatar.com|http://www.lpkqatar.com/|مستبعد – نطاق lpkqatar.com غير موجود (لا DNS ولا MX)، ولا موقع رسمي ولا إيميل بديل. (بحث 18/12)
+915|Luxury International Nursery|مدرسة|+97451105565|info@lin-alkhor.com|http://www.lin-alkhor.com/|نعم – Email
+916|Mon Amour Bebe Nursery|مدرسة|+97455909494|monamourbebenursery@hotmail.com|http://www.monamourbebenursery.weebly.com/|
+917|Montezine Nursery|مدرسة|+97444661250|info@montezinenursery.com|http://www.montezinenursery.com/|مستبعد – نطاق montezinenursery.com بلا MX (الإيميل سيرتد) والموقع لا يستجيب، ولا إيميل رسمي بديل. (بحث 18/12)
+918|Rainbow Nursery|مدرسة|+97444810482||http://www.rainbownursery.com.qa/|
+919|Strawberry Nursery|مدرسة|+97433692938|info@strawberrynursery.net|http://www.strawberrynursery.net/|مستبعد – النطاق strawberrynursery.net غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولم يُعثر على موقع رسمي أو إيميل رسمي بديل. (بحث 18/12)
+920|We Care Nursery|مدرسة|+97433217621|wecarenursery2012@gmail.com|http://www.wecarenursery.com/|
+921|Leo Kanner Center – مركز ليو كانر|مركز تربية خاصة|+974 3311 1314|info@leokannerqa.com|https://leokannerqa.com/|نعم – Email
+922|Reenaz Specialized Center for Child Health – مركز رينز التخصصي لصحة الطفل|مركز تربية خاصة|+974 4435 6561|info@reenaz.qa|https://www.reenaz.qa/|واتساب جاهز – 2026-11-27_1115_whatsapp
+923|Inspire Special Needs Therapy Center – مركز إنسباير لذوي الاحتياجات الخاصة|مركز تربية خاصة|+974 4441 1435|||
+924|Lusail University|جامعة|97444011159|specialneeds@lu.edu.qa|https://lu.edu.qa/psychological-counseling-special-needs-students-arabic/|نعم – Email
+925|Ministry of Education and Higher Education - Special Needs Education|جهة حكومية|97444045541|info@edu.gov.qa|https://eduservices.edu.gov.qa/WebParts/Description/?serviceID=d28a36f6-df87-f011-9d07-0050569fe6fe#/|نعم – Email
+926|Qatar Society for Rehabilitation of Special Needs (QSRN)|جمعية|97444041271|info@qsrn.org|https://qsrn.org/|نعم – Email
+927|Qatar Foundation - Ability Friendly Program|منظمة|97444541398|abilityfriendly@qf.org.qa|https://resources.qf.org.qa/wc_accessibility_guide_arb#page/1|نعم – Email
+928|University of Doha for Science and Technology (UDST) - Accessibility Services|جامعة|44952212, 44952741|accessibility@udst.edu.qa|https://www.udst.edu.qa/ar/accessibility|نعم – Email
+929|Community College of Qatar - Counselling and Special Needs|كلية|97444011400|talabi@ccq.edu.qa|https://www.community.edu.qa/Arabic/Student-Life/Counselling-and-Special-Needs/Pages/default.aspx|مستبعد – خدمات طلابية لا توظيف
+930|Qatar Cultural Center for the Deaf|جمعية|97444697700|qa.deaf.center@hotmail.com|https://qdeafctr.com/|
+931|Roqayya Preparatory School for Girls|مدرسة|97444598500|roqayya@edu.gov.qa||نعم – Email
+932|Sherborne Qatar Schools|مدرسة|97444953444|office@sherborneqatar.org|https://www.sherborneqatar.org/inclusive-learning-support/specialist-provision-for-children-with-special-educational-needs/welcome-to-sherborne-qetaf|نعم – Email
+933|Park House English School - Doha|مدرسة|97444683800|info@parkhouseschool.com|https://parkhouseschool.com/|نعم – Email
+934|I Speak Center for Special Needs|مركز تربية خاصة|97444440676|||
+935|I Can Center for Special Needs|مركز تربية خاصة|97444144244 / 97450522211||https://icanqa.com/ar/|نعم – Email
+936|Trust Center for People with Special Needs|مركز تربية خاصة|97466683566||https://www.trustcenter-qa.com/|
+937|Scales Center for Special Needs|مركز تربية خاصة|97433125355|||
+938|Qish Center for Special Needs|مركز تربية خاصة|97477698288|||
+939|Montessori Center for Special Needs|مركز تربية خاصة|97431323368|||نعم – Email
+940|Neda Center for Special Needs|مركز تربية خاصة|97466677836 / 97477266100 / 97430533326|nedaacenter@yahoo.com|https://www.nadalearningcenter.com/index.html|نعم – Email
+941|Sanad Center – مركز سند|مركز تربية خاصة|+97460017577|info@sanadcenter.com|https://sanadcenter.com/|نعم – Email
+942|Qatari Autism Society – الجمعية القطرية للتوحد|جمعية|+97433649966|info@autism.org.qa|https://www.autism.org.qa/|نعم – Email
+943|Qatar Foundation for Social Work (QFSW) – المؤسسة القطرية للعمل الاجتماعي|جمعية|+97444040444|info@qatarsocial.org|https://www.qatarsocial.org/|نعم – Email
+944|Aman – Protection and Social Rehabilitation Center – مركز الحماية والتأهيل الاجتماعي (أمان)|جمعية|+97444090999|info@aman.org.qa|https://www.aman.org.qa/|مستبعد – مركز لحماية وتأهيل ضحايا العنف الأسري من النساء والأطفال، وليس في مجال الإعاقة أو التربية الخاصة، فهو غير ذي صلة. (13/12)
+945|Qatar Charity – قطر الخيرية|جمعية|+97444290000|info@qcharity.org|https://www.qcharity.org/|مستبعد – غير ذي صلة: إغاثة وتنمية إنسانية دولية – 19/12
+946|Qatar Red Crescent Society – الهلال الأحمر القطري|جمعية||info@qrcs.org.qa|https://www.qrcs.org.qa/|مستبعد – غير ذي صلة: إغاثة إنسانية وطبية – 19/12
+947|Special Olympics Qatar – الأولمبياد الخاص القطري|جمعية||s.o.qatar@hotmail.com|https://www.specialolympics.org/programs/middle-east-north-africa|
+948|Teach For Qatar – علّم لأجل قطر|جمعية|+97444442014|info@teachforqatar.org|https://teachforqatar.org/|نعم – Email
+949|Al Rayyan International University College (ARIU) – كلية الريان الجامعية الدولية|جامعة|+97444893377|careers@ariu.edu.qa|https://ariu.edu.qa/|نعم – Email
+950|AFG College with the University of Aberdeen – جامعة أبردين قطر|جامعة||info@afg-aberdeen.edu.qa|https://www.afg-aberdeen.edu.qa/|مستبعد – جامعة بلا برامج تربية أو تعليم (أعمال وحاسوب وقانون)
+951|Hearing Education Complex – مجمع التربية السمعية|مدرسة|+97444935141|attarbia-g@edu.gov.qa|https://yusr.msdf.gov.qa/service/%d9%85%d8%ac%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%85%d8%b9%d9%8a%d8%a9/|نعم – Email
+952|Al Ashbal Primary International School (Ain Khaled) – مدرسة الأشبال الابتدائية الدولية|مدرسة|+97444421147|careersalashbal2024@gmail.com|https://alashbalprimaryschool.com/|
+953|Learnovate Training Centre – مركز ليرنوفيت للتدريب|مركز تدريب|+97440012445|careers@learnovateqa.com|https://learnovateqa.com/|نعم – Email
+954|Educare International Academy (EIA)|مدرسة|+974 4466 7702|info@eia.qa, admissions@eia.qa|https://www.eia.qa/|نعم – Email
+955|UKM Qatar – Universiti Kebangsaan Malaysia Qatar|جامعة|+974 4428 0000|info@ukm.edu.qa|https://ukm.edu.qa/|نعم – Email
+956|Ejadah for School Improvement – Qatar Foundation (إجادة لتطوير المدارس)|منظمة|+974 4454 1926|ejadah@qf.org.qa|https://qf.org.qa/education/ejadah|نعم – Email
+957|مركز بصيرة للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 5012 6525|basira-pdc@education.qa||نعم – Email
+958|مركز آمال للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 4017 2414 / +974 6681 5878|aamal-pdc@education.qa|https://aamal-qa.com/|نعم – Email
+959|مركز بصمة قدراتي للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 3332 3841|basmat.pdc@education.qa||نعم – Email
+960|لافندر كير للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 6622 9080|lavender.pdc@education.qa||نعم – Email
+961|مركز هابي وورلد للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 5122 2680|happyworld.pdc@education.qa||نعم – Email
+962|مركز نور للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 5562 8000|noor-pdc@education.qa||نعم – Email
+963|مركز سنا الشمس للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 3992 7495|sanaalshams-pdc@education.qa||نعم – Email
+964|مركز آي كان للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 4414 4244 / +974 5052 2211|ican.pdc@education.qa|https://icanqa.com/ar/|نعم – Email
+965|مركز انترناشونال للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 7020 7288|international-pdc@education.qa||نعم – Email
+966|مركز آي سبيك للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 7777 4643 / +974 4444 0144|ispeak.pdc@education.qa||نعم – Email
+967|مركز مونتيسوري للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 3132 3368|montessori-pdc@education.qa||نعم – Email
+968|مركز التقدم للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 5506 8394 / +974 5552 4933|progress-pdc@education.qa||نعم – Email
+969|مركز سكيلز للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 5514 1579|scales-pdc@education.qa|https://www.facebook.com/ScalesCenter/|نعم – Email
+970|مركز الثقة للأشخاص ذوي الإعاقة - فرع الخور|مركز تربية خاصة|+974 6668 3566|trust-pdc@education.qa||مكرر – أُرسل لمركز الثقة إلى tspecial2000@gmail.com
+971|مركز الدحيل للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 5000 3167|duhail.pdc@education.qa||نعم – Email
+972|مركز سند للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 6001 7577 / +974 5507 2525|sanad-pdc@education.qa||نعم – Email
+973|مركز تكساس للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 3315 6273|texas-pdc@education.qa||نعم – Email
+974|مركز تنمية الطفل للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 4414 7283|careers@cdcenterqatar.com|https://www.cdcenterqatar.com/|مكرر – أُرسل إلى info@cdcenterqatar.com
+975|مركز مينيسوتا للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 3994 3299|mc@hiahealthcare.com|https://minnesota-center.com/|نعم – Email
+976|مركز نداء للأشخاص ذوي الإعاقة|مركز تربية خاصة|+974 3357 5401 / +974 7026 0660 / +974 7726 6100|nedaa.pdc@education.qa|https://www.nadalearningcenter.com/index.html|نعم – Email
+977|مركز الثقة للأشخاص ذوي الإعاقة - مدينة خليفة|مركز تربية خاصة|+974 6668 3566|trust-khalifa.pdc@education.qa||مكرر – أُرسل لمركز الثقة إلى tspecial2000@gmail.com
+978|مركز الحياة الطيبة للتنمية المهنية والتدريب|مركز تدريب|+974 3385 1964|info@wellbeing.qa|https://www.wellbeing.qa/|مكتب الإرسال – 2026-12-28_0747_email
+979|مركز ماكسيمايز للتدريب الإداري|مركز تدريب|+974 3055 7774|info.training@maximize-qatar.net|https://maximize-qatar.com/en/home-en/|مكتب الإرسال – 2026-12-28_0747_email
+980|مركز أدب الطفل للتدريب التربوي|مركز تدريب|+974 5550 2629|adbaltfeel-ec@education.qa||مكتب الإرسال – 2026-12-28_0747_email
+981|مركز إعداد التربوي للتدريب|مركز تدريب|+974 6677 4401|eadad.tc@education.qa||مكتب الإرسال – 2026-12-28_0747_email
+982|مركز شذرات للتدريب التربوي|مركز تدريب|+974 5565 4201|shatharat-etc@education.qa|https://shatharat.qa/|نعم – Email
+983|مركز تربية رواد الغد للتدريب التربوي|مركز تدريب|+974 3044 3049|tarbeya-ec@education.qa||مكتب الإرسال – 2026-12-28_0747_email
+984|مركز البهيج للتدريب التربوي|مركز تدريب|+974 7068 3738|albaheej-ec@education.qa||مكتب الإرسال – 2026-12-28_0747_email
+985|الجمعية القطرية لتأهيل ذوي الاحتياجات الخاصة|مركز تربية خاصة|+974 4404 1271 / +974 4404 1261||https://qsrn.org/|
+986|Edison International Academy - Muraikh|مدرسة|+974 4414 6132 / +974 3328 0438|office@edisonqatar.com|https://edison.academy/as/|نعم – Email
+987|Edison Global Academy - Lusail|مدرسة|+974 4451 6356 / +974 6692 9754|lusail@edisonqatar.com|https://edison.academy/ls/|نعم – Email
+988|Newton British Academy - Al Dafna|مدرسة|+974 4414 2294|reg.nba-dafna@newtonschools.sch.qa|https://newtonschools.sch.qa/campuses/newton-british-academy-al-dafna/|نعم – Email
+989|Newton International Academy - SMASH|مدرسة|+974 3016 0137 / +974 3016 2469|registrar.niasmash@newtonschools.sch.qa|https://newtonschools.sch.qa/campuses/newton-international-academy-smash/|مكتب الإرسال – 2026-12-26_0744_email
+990|مدرسة آفاق الابتدائية الخاصة|مدرسة|+974 4039 5372|afaq@education.qa||نعم – Email
+991|مدرسة الأندلس الابتدائية الخاصة للبنين|مدرسة|+974 4401 1222 / +974 4480 0091|alandalus.pri.boys@education.qa|https://alandalus.qa/|نعم – Email
+992|Compass International School - Themaid|مدرسة|+974 4034 6800|info.th@nais.qa|https://www.nordangliaeducation.com/cis-doha|نعم – Email
+993|Compass International School - Gharrafa|مدرسة|+974 4034 9666|compass.algarafa@education.qa|https://www.nordangliaeducation.com/cis-doha|مستبعد – صفحة الفروع الرسمية تذكر فرعين فقط الآن (مدينة خليفة والثميد)، وصفحة التواصل لا تذكر الغرافة، فالظاهر أن الفرع أُغلق أو دُمج. الإيميل compass.algarafa
+994|Mesaieed International School - Primary|مدرسة|+974 4014 5906|mis-admin@qpschools.qa|https://www.mis.qp.qa/|مكرر – أُرسل لمدرسة مسيعيد Mis-admin@mis.qpschools.qa
+995|Nord Anglia International School - Al Khor|مدرسة|+974 4437 9600|recruitment@nais.qa|https://www.nordangliaeducation.com/nais-al-khor|نعم – Email
+996|Newton British School - Al Waab|مدرسة|+974 4447 2427|Info.nbs@newtonschools.sch.qa|https://newtonschools.sch.qa/campuses/newton-british-school-al-waab/contact-us-nbs-al-waab/|مكتب الإرسال – 2026-12-26_0744_email
+997|Newton International School - D Ring (Al Hilal)|مدرسة|+974 4466 6246|info@nisdring.com|https://newtonschools.sch.qa/campuses/newton-international-school-d-ring/|مكتب الإرسال – 2026-12-28_0747_email
+998|حضانة كادل كاسل (Cuddle Castle Nursery)|روضة|+974 7059 0999|cuddlecastle@education.qa|https://cuddle-castle.qa/|نعم – Email

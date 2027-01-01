@@ -1,0 +1,182 @@
+[
+ {
+  "id": 27,
+  "fact": "",
+  "about": "المدرسة الأمريكية الألمانية في الفروانية بالكويت مدرسة خاصة ثلاثية اللغة (إنجليزي وألماني وعربي) من الروضة حتى الصف الثاني عشر بحسب الأدلة.",
+  "facts": [
+   "الفروانية، الكويت",
+   "من Pre-K إلى الصف 12 (حسب edarabia)"
+  ],
+  "url": "https://www.edarabia.com/american-german-school-al-farwaniyah-kuwait/",
+  "limited": true,
+  "warn": "النطاق ags.edu.kw غير موجود (NXDOMAIN) فلا موقع ولا بريد يعمل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "نطاق ags.edu.kw غير موجود (لا موقع ولا MX) فالإيميل info@ags.edu.kw سيرتد، ولم يُعثر على موقع أو إيميل رسمي بديل (قد تكون المدرسة غيّرت اسمها إلى New American School دون تأكيد)."
+ },
+ {
+  "id": 28,
+  "fact": "",
+  "about": "مدرسة هندية في جليب الشيوخ بالكويت على نطاق icskwt.com، وهو نفس نطاق مدرسة New Indian Central School.",
+  "facts": [
+   "جليب الشيوخ، الكويت",
+   "نطاق icskwt.com مشترك مع New Indian Central School"
+  ],
+  "url": "https://www.edarabia.com/indian-central-school-jeleeb-al-shuyoukh-kuwait/",
+  "limited": true,
+  "warn": "الموقع الرسمي يرد بخطأ 502.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: نفس مجموعة ونطاق New Indian Central School (icskt@icskwt.com) التي أُرسل لها في 2/12/2026 (السجل صف 201)."
+ },
+ {
+  "id": 29,
+  "fact": "المدرسة البريطانية الدولية في الفحيحيل تتبع المنهج الوطني الإنجليزي، وهي عضو في رابطة المدارس البريطانية في الشرق الأوسط (BSME) (المصدر: https://www.ibskuwait.com/en/AboutUs/Index).",
+  "about": "المدرسة البريطانية الدولية (IBS) مدرسة خاصة في الفحيحيل بالكويت تتبع المنهج الوطني الإنجليزي حتى IGCSE وAS/A Level (كامبردج وبيرسون إدكسل). اجتازت تفتيش المدارس البريطانية في الخارج (BSO) وهي عضو في BSME، ولها صفحة توظيف بنموذج إلكتروني.",
+  "facts": [
+   "الفحيحيل، الكويت",
+   "المنهج الوطني الإنجليزي حتى A Level",
+   "اعتماد BSO وعضوية BSME",
+   "نموذج توظيف إلكتروني في الموقع"
+  ],
+  "url": "https://www.ibskuwait.com/en/AboutUs/Index",
+  "limited": false,
+  "warn": "الإيميل info@ibskuwait.com منشور في الموقع (MX يعمل). التوظيف أيضاً عبر نموذج في صفحة Careers.",
+  "careers_url": "https://www.ibskuwait.com/en/Careers/Index",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "تأسست مدرسة الإبداع الدولية عام 2001، وتدرّس منهجاً أمريكياً من الروضة حتى الصف الثاني عشر (المصدر: https://ibdaa.edu.om/aboutus.php).",
+  "about": "مدرسة الإبداع الدولية الخاصة في مسقط أسسها مستثمرون عُمانيون عام 2001، وتدرّس منهجاً أمريكياً معتمداً من AdvancED وفق توجيهات وزارة التربية. فيها أكثر من 1000 طالب في 40 شعبة من الروضة حتى الصف الثاني عشر، ولها فرعان (بوشر والموالح).",
+  "facts": [
+   "مسقط، فرعا بوشر والموالح",
+   "تأسست 2001",
+   "منهج أمريكي معتمد من AdvancED",
+   "أكثر من 1000 طالب من الروضة حتى الصف 12"
+  ],
+  "url": "https://ibdaa.edu.om/aboutus.php",
+  "limited": false,
+  "warn": "اخترنا Info@Ibdaa.edu.om (الثاني لشؤون الطلبة). المنشور في الموقع، وMX يعمل. الموقع قديم (آخر أخبار 2019).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "مدرسة جبل المعرفة الدولية في واحة المعرفة بمسقط تتبع إطار كامبردج الدولي، وتستقبل حالياً الطلبة من الطفولة المبكرة حتى الصف السادس (المصدر: https://www.jabalmarifa.school/).",
+  "about": "مدرسة جبل المعرفة الدولية في واحة المعرفة بمسقط تقدم تعليماً بريطانياً بإطار كامبردج الدولي، وتستقبل الآن الطلبة من الطفولة المبكرة حتى الصف السادس مع خطة للتوسع سنوياً حتى الصف 12. تتبع مجموعة Artemis Education وهي عضو في COBIS، ولها صفحة توظيف.",
+  "facts": [
+   "واحة المعرفة، مسقط",
+   "منهج كامبردج الدولي، حتى الصف 6 حالياً",
+   "تتبع Artemis Education، عضو COBIS",
+   "صفحة توظيف في الموقع"
+  ],
+  "url": "https://www.jabalmarifa.school/",
+  "limited": false,
+  "warn": "مصدر الدليل كان صفحة Jebel View International School على edarabia، والإيميل info@jabalmarifa.school منشور في الموقع الرسمي (MX يعمل).",
+  "careers_url": "https://www.jabalmarifa.school/careers-at-jabal-al-marifa-international-school/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "",
+  "about": "مدرسة المدرسة الحديثة الدولية (MISO) خاصة في العذيبة بمسقط بحسب الأدلة، بدأت 2013.",
+  "facts": [
+   "العذيبة، مسقط (حسب الأدلة)"
+  ],
+  "url": "https://www.edarabia.com/modern-international-school-muscat-oman/",
+  "limited": true,
+  "warn": "موقع miso.om يعرض صفحة نطاق مركون/محوَّل (Contact Support) لا موقع المدرسة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "الموقع الرسمي miso.om لا يعمل (صفحة نطاق مركون تحيل لموقع غريب)، فلا يمكن التحقق من الإيميلين (info@ وprincipal@ من الدليل فقط)، ولم يُعثر على موقع أو إيميل رسمي بديل."
+ },
+ {
+  "id": 33,
+  "fact": "وحدة الدعم التعليمي في مدرسة حوار الدولية تقدم للطلبة تعليماً في مجموعات صغيرة وفق خطط تعليمية فردية (IEP) (المصدر: https://hawarschool.com/educational-support-unit/).",
+  "about": "مدرسة حوار الدولية في الرفاع الغربي بالبحرين أسسها تربويون بحرينيون عام 2001، وتقدم تعليماً ثنائي اللغة من الحضانة حتى الصف 12 ببرنامج البكالوريا الدولية (IB) ومنهج كامبردج. فيها وحدة دعم تعليمي (ESU) لذوي صعوبات التعلم والاحتياجات النمائية تعمل بخطط فردية (IEP) ودمج في بعض الحصص ومعلم ظل عند الحاجة.",
+  "facts": [
+   "الرفاع الغربي، البحرين، تأسست 2001",
+   "ثنائية اللغة، IB وكامبردج",
+   "وحدة دعم تعليمي بخطط IEP ومعلم ظل",
+   "تقبل طلبات توظيف مفتوحة (لا شواغر معلنة الآن)"
+  ],
+  "url": "https://hawarschool.com/educational-support-unit/",
+  "limited": false,
+  "warn": "صفحة التوظيف تطلب إرسال السيرة مع صورة ورسالة تغطية إلى recruitment@hawarschool.com، وكتابة المسمى في عنوان الإيميل، وبيانات مرجعين مهنيين. لا شواغر معلنة الآن، والطلبات تُحفظ سنة.",
+  "careers_url": "https://www.hawarschool.com/current-vacancies/",
+  "vacancy": "",
+  "better_email": "recruitment@hawarschool.com",
+  "better_email_src": "https://hawarschool.com/employment/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "",
+  "about": "مدرسة عبد الرحمن كانو ديار في ديار المحرق، فرع شقيق لمدرسة عبد الرحمن كانو الدولية (ARKIS) ضمن مجموعة ARKEDU، بمنهج بريطاني، ولها بوابة توظيف.",
+  "facts": [
+   "ديار المحرق، البحرين",
+   "فرع شقيق لـ ARKIS",
+   "بوابة توظيف career.arks.edu.bh"
+  ],
+  "url": "https://arks.edu.bh/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "https://career.arks.edu.bh/apply",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "فرع شقيق لمدرسة عبد الرحمن كانو الدولية (ARKIS) التي جُهّزت رسالتها في 14/12 (vacancy@arkis.edu.bh، في المكتب بانتظار المراجعة). يمكن التقديم عبر بوابة التوظيف https://career.arks.edu.bh/apply إن رغب المستخدم."
+ },
+ {
+  "id": 35,
+  "fact": "تأسست مدرسة الوسام عام 2004 مدرسةً مستقلة مختلطة، وأدخلت منهج كامبردج البريطاني عام 2009 (المصدر: https://awis.edu.bh/About/Our-History).",
+  "about": "مدرسة الوسام في البديع بالبحرين مدرسة خاصة مختلطة ثنائية اللغة تأسست عام 2004، وتدرّس منهج كامبردج البريطاني منذ 2009 حتى IGCSE وA Level. فيها أكثر من 1200 طالب من 40 جنسية، ومرشحة لاعتماد Middle States.",
+  "facts": [
+   "البديع، البحرين، تأسست 2004",
+   "ثنائية اللغة، منهج كامبردج منذ 2009",
+   "أكثر من 1200 طالب من 40 جنسية"
+  ],
+  "url": "https://awis.edu.bh/About/Our-History",
+  "limited": false,
+  "warn": "الإيميل info@awis.edu.bh منشور في الموقع (MX يعمل). لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

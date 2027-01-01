@@ -1,0 +1,472 @@
+[
+ {
+  "id": 21,
+  "fact": "تأسست مدارس إربد النموذجية عام 1970. (المصدر: https://ims.edu.jo/Home/About)",
+  "about": "مدارس إربد النموذجية مدرسة خاصة في إربد تأسست عام 1970، من الحضانة حتى الصف الثاني عشر. تدرّس البرنامج الوطني وبرنامجاً دولياً (كوجنيا).",
+  "facts": [
+   "إربد",
+   "تأسست عام 1970",
+   "من الحضانة حتى الصف 12",
+   "برنامج وطني ودولي"
+  ],
+  "url": "https://ims.edu.jo/Home/About",
+  "limited": false,
+  "warn": "الإيميل المسجل info@ims.edu.jo من دليل مدارسنا فقط، والموقع الرسمي ينشر Irbid.modelschool@ims.edu.jo (النطاق نفسه). صفحة الوظائف فيها نموذج تقديم عام، ولم أرَ فيها شاغراً معلناً.",
+  "careers_url": "https://ims.edu.jo/Home/Careers",
+  "vacancy": "",
+  "better_email": "Irbid.modelschool@ims.edu.jo",
+  "better_email_src": "https://ims.edu.jo/Home/Careers",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 22,
+  "fact": "أكاديمية صدى المملكة الحديثة مدرسة خاصة في دابوق بعمّان، من الروضة حتى الأول الثانوي. (المصدر: https://kema.edu.jo)",
+  "about": "أكاديمية صدى المملكة الحديثة (KEMA) مدرسة خاصة في دابوق بعمّان، من الروضة حتى الأول الثانوي. يذكر دليل مدارسنا أن رسالتها إعداد الطلبة لحل المشكلات مع إبراز مكانة اللغة العربية.",
+  "facts": [
+   "دابوق، عمّان",
+   "من الروضة حتى الأول الثانوي"
+  ],
+  "url": "https://kema.edu.jo",
+  "limited": false,
+  "warn": "الموقع الرسمي يعمل، لكن نصه لا يظهر كاملاً آلياً، فالمعلومات محدودة بوصف الموقع ودليل مدارسنا. الإيميل info@kema.edu.jo موجود في ملفات الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "تقع روضة ومدارس البراعم المضيئة في مرج الحمام بعمّان. (المصدر: https://www.lbsschools.com/)",
+  "about": "روضة ومدارس البراعم المضيئة مؤسسة تعليمية خاصة في مرج الحمام بعمّان، تضم روضة ومدرسة. لا يذكر موقعها تفاصيل عن الصفوف أو عن خدمات التربية الخاصة.",
+  "facts": [
+   "مرج الحمام، عمّان",
+   "روضة ومدرسة"
+  ],
+  "url": "https://www.lbsschools.com/",
+  "limited": false,
+  "warn": "الإيميل منشور في الموقع الرسمي. لا توجد صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "لدى أكاديمية نورث سيتي مركز للتدخل المبكر والتعليم الدامج يضم سبعة أقسام، منها قسم للتقييم وقسم للتعليم الدامج. (المصدر: https://nca.edu.jo/ar/early-intervention/departments)",
+  "about": "أكاديمية نورث سيتي مدرسة خاصة في الجبيهة بعمّان، من الروضة حتى الثانوية، ببرامج وطنية وثنائية اللغة ودولية. يتبع لها مركز للتدخل المبكر والتعليم الدامج بسبعة أقسام، ومركز للتدريب والتعليم المستمر.",
+  "facts": [
+   "الجبيهة، عمّان",
+   "مركز تدخل مبكر وتعليم دامج",
+   "أكثر من 1050 طالباً وطالبة",
+   "مركز تدريب"
+  ],
+  "url": "https://nca.edu.jo/ar/early-intervention/departments",
+  "limited": false,
+  "warn": "صفحة طلب التوظيف تقول: لا توجد شواغر حالياً، وسيُفتح التقديم عند توفر وظائف. الجهة مناسبة جداً لوجود مركز دمج فيها. الإيميل منشور في الموقع الرسمي.",
+  "careers_url": "https://nca.edu.jo/ar/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "تأسست مدارس دار الفكر في جدة عام 1985. (المصدر: https://www.edarabia.com/dar-al-fikr-schools-jeddah-saudi-arabia/)",
+  "about": "مدارس دار الفكر مدارس أهلية في جدة للبنين والبنات، تأسست عام 1985. يذكر دليل mdares أنها تشمل المراحل من الروضة حتى الثانوية، وأن لديها اعتماد كوجنيا.",
+  "facts": [
+   "جدة",
+   "تأسست عام 1985",
+   "بنين وبنات",
+   "من الروضة حتى الثانوية"
+  ],
+  "url": "https://www.edarabia.com/dar-al-fikr-schools-jeddah-saudi-arabia/",
+  "limited": true,
+  "warn": "تعذر فتح الموقع fikr.edu.sa وقت البحث، فالمعلومات من الأدلة (edarabia وmdares) ولم أتحقق من الإيميل في الموقع الرسمي. يذكر edarabia إيميلاً ثانياً info@fikrgs.edu.sa، ويذكر mdares sa@fikrgs.edu.sa، ونطاق fikrgs.edu.sa يستقبل البريد لكن موقعه لم يفتح أيضاً.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "تقع مدارس هلا جدة في حي الرحاب بجدة. (المصدر: https://mdares.ai/sa-ar/schools/hala-jeddah-international-school)",
+  "about": "مدارس هلا جدة مدرسة عالمية في حي الرحاب بجدة بمنهج أمريكي بحسب دليل mdares. لم يفتح موقعها الرسمي وقت البحث.",
+  "facts": [
+   "حي الرحاب، جدة",
+   "منهج أمريكي (بحسب mdares)"
+  ],
+  "url": "https://mdares.ai/sa-ar/schools/hala-jeddah-international-school",
+  "limited": true,
+  "warn": "لم أتأكد أن المدرسة قائمة من مصدر رسمي: موقعها لا يفتح، لكن صفحتها في دليل mdares محدّثة في 26/12/2026 وفيها الإيميل نفسه، والنطاق له خادم بريد. الأدلة متضاربة: mdares يذكر أنها للبنات وتأسست عام 2000، وedarabia يذكر أنها مختلطة من الحضانة حتى الصف الخامس وبدأت عام 2016. قد تكون للبنات فقط.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "في مدارس عبدالرحمن فقيه للبنات بمكة مسار عام ومسار دولي. (المصدر: https://www.afsg.edu.sa/about-us)",
+  "about": "مدارس عبدالرحمن فقيه للبنات مدارس في مكة المكرمة من رياض الأطفال حتى الثانوية. فيها مسار عام بمناهج وزارة التعليم ومسار دولي يدرّس المواد بالإنجليزية، ودبلوم أمريكي.",
+  "facts": [
+   "مكة المكرمة",
+   "مدرسة بنات",
+   "من الروضة حتى الثانوية",
+   "مسار عام ومسار دولي"
+  ],
+  "url": "https://www.afsg.edu.sa/about-us",
+  "limited": false,
+  "warn": "مدرسة بنات فقط، ونموذج التوظيف في موقعها مكتوب بصيغة المؤنث، فاحتمال توظيف معلم رجل ضعيف. الإيميل من دليل edarabia ولم يظهر في صفحات الموقع التي فتحتها، ونطاقه هو نطاق الموقع.",
+  "careers_url": "https://www.afsg.edu.sa/recruitment",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "تستقبل مدارس بلوم في جدة الأطفال من الروضة الأولى حتى الصف الرابع. (المصدر: https://bloom.edu.sa/about-bloom/)",
+  "about": "مدارس بلوم مدرسة في جدة للأطفال من الروضة الأولى حتى الصف الرابع، بمنهج يجمع المعايير الأمريكية ومتطلبات التعليم السعودي. موقعها يعمل والتسجيل فيها مفتوح.",
+  "facts": [
+   "جدة",
+   "من KG1 حتى الصف الرابع",
+   "معايير أمريكية ومتطلبات سعودية"
+  ],
+  "url": "https://bloom.edu.sa/about-bloom/",
+  "limited": false,
+  "warn": "المدرسة تبدو قائمة: الموقع يعمل والإيميل منشور فيه. قائمة الشواغر في صفحة التوظيف (عبر Workable باسم Waad Education) فارغة اليوم. رقم الهاتف المسجل 971+ إماراتي، ورقم الموقع 920026080.",
+  "careers_url": "https://bloom.edu.sa/join-bloom-team/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "تقدم مدارس الملك عبدالعزيز في المدينة المنورة برامج البكالوريا الدولية الثلاثة: الابتدائية والمتوسطة والدبلوما. (المصدر: https://kaism.org/about-kas/)",
+  "about": "مدارس الملك عبدالعزيز (القسم الدولي) في المدينة المنورة مدرسة بكالوريا دولية من الروضة حتى الصف الثاني عشر. تقدم برامج PYP وMYP وDP ومساراً أمريكياً، ومعتمدة من كوجنيا، ويذكر دليل edarabia أنها غير ربحية.",
+  "facts": [
+   "المدينة المنورة",
+   "بكالوريا دولية PYP وMYP وDP",
+   "من الروضة حتى الصف 12",
+   "اعتماد كوجنيا"
+  ],
+  "url": "https://kaism.org/about-kas/",
+  "limited": false,
+  "warn": "تم التحقق: الموقع kaism.org والإيميل يخصان مدارس الملك عبدالعزيز في المدينة المنورة (القسم الدولي)، والمدينة غير مسجلة في الملف. صفحة العمل لديهم تطلب إرسال السيرة إلى هذا الإيميل نفسه. الرسالة بالإنجليزية لأن المدرسة دولية (بكالوريا دولية) ولغة موقعها الأساسية الإنجليزية، مع أن اللغة المسجلة في الملف عربية.",
+  "careers_url": "https://kaism.org/work-at-kas/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "تستقبل إليسمير كوليدج الرياض الطلبة من 3 إلى 18 سنة. (المصدر: https://ellesmerecollegeriyadh.com/)",
+  "about": "إليسمير كوليدج الرياض مدرسة دولية للطلبة من 3 إلى 18 سنة، لها فرعان في الحمراء وسلوى. تقدم برنامج السنوات الابتدائية ودبلوما البكالوريا الدولية وIGCSE والدبلوم الأمريكي.",
+  "facts": [
+   "الرياض",
+   "الأعمار 3 إلى 18",
+   "فرعا الحمراء وسلوى",
+   "IB وIGCSE ودبلوم أمريكي"
+  ],
+  "url": "https://ellesmerecollegeriyadh.com/",
+  "limited": false,
+  "warn": "الإيميل منشور في الموقع الرسمي (فرع الحمراء). صفحة الشواغر لا تعرض وظائف محددة، والتقديم فيها عبر نموذج.",
+  "careers_url": "https://ellesmerecollegeriyadh.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "لدى مدارس دوحة الجزيرة العالمية فصول موهبة للطلبة الموهوبين معتمدة من وزارة التعليم. (المصدر: https://dawhataljazeera.edu.sa)",
+  "about": "مدارس دوحة الجزيرة العالمية (DAJIS) مدرسة عالمية في جدة خبرتها أكثر من 57 عاماً، ومعتمدة من كوجنيا. لديها فصول موهبة للطلبة الموهوبين، وهي مركز اختبار لـ SAT وAP.",
+  "facts": [
+   "جدة",
+   "أكثر من 57 عاماً",
+   "اعتماد كوجنيا",
+   "فصول موهبة"
+  ],
+  "url": "https://dawhataljazeera.edu.sa",
+  "limited": false,
+  "warn": "الاسم المسجل \"مدرسة بنات\"، فاحتمال توظيف معلم رجل قد يكون ضعيفاً. دليل mdares يذكر أن المدرسة للبنين والبنات بمنهج أمريكي، والموقع الرسمي لا يحدد. الإيميل منشور في الموقع الرسمي، ولا توجد صفحة توظيف تعمل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "بدأت عطاء التعليمية بمدارس الرواد الأهلية في الرياض عام 1991. (المصدر: https://ataa.sa/about-us/)",
+  "about": "شركة عطاء التعليمية مجموعة سعودية تشغّل مدارس أهلية وعالمية، منها مدارس الرواد ومدارس الشرق الأوسط العالمية ومدارس الوسط. بدأت بمدارس الرواد عام 1991، ومدرجة في السوق المالية السعودية منذ 2019.",
+  "facts": [
+   "مشغّل مدارس، الرياض",
+   "مدارس الرواد والشرق الأوسط والوسط",
+   "مدرجة في تداول منذ 2019"
+  ],
+  "url": "https://ataa.sa/about-us/",
+  "limited": false,
+  "warn": "شركة تشغّل مدارس وليست مدرسة واحدة، والإيميل عام للإدارة ومنشور في موقعها. التوظيف الرسمي عبر نموذج في موقعها، فيُفضّل التقديم عبر الرابط أيضاً.",
+  "careers_url": "https://hr.ataa.sa/recruitment",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school operator",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "",
+  "about": "منصة إلكترونية للتحضير لاختبارات إدارة المشاريع (PMP وCAPM وPMI-RMP وPgMP). ليست مدرسة.",
+  "facts": [
+   "تدريب إلكتروني لاختبارات PMI"
+  ],
+  "url": "https://eliteminds.co",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "company",
+  "drop": true,
+  "drop_reason": "ليست مدرسة: منصة دورات إلكترونية لاختبارات إدارة المشاريع PMP وغيرها (https://eliteminds.co)، بلا صلة بالتربية الخاصة."
+ },
+ {
+  "id": 37,
+  "fact": "مدرسة مدار الدولية في العين تأسست عام 2002 وتدرّس من الروضة الأولى حتى الصف الثاني عشر بمنهج أمريكي. (المصدر: https://edcare.ae/schools/madar-international-school)",
+  "about": "مدرسة مدار الدولية مدرسة خاصة في العين تأسست عام 2002، من الروضة الأولى حتى الصف الثاني عشر بمنهج أمريكي. لديها قسم تربية خاصة، وتعلن الآن عن شواغر فيه.",
+  "facts": [
+   "العين",
+   "تأسست عام 2002",
+   "KG1 حتى الصف 12",
+   "منهج أمريكي"
+  ],
+  "url": "https://edcare.ae/schools/madar-international-school",
+  "limited": false,
+  "warn": "وظيفة معلنة مناسبة: Inclusion Teacher (نُشرت 13/12/2026)، والمباشرة 04/01/2027 ولا يوجد آخر موعد مكتوب، فالوقت ضيق. تطلب بكالوريوس تربية خاصة وخبرة 2 إلى 3 سنوات في مدارس المنهج الأمريكي، والخبرة في المنهج الأمريكي غير موجودة في السيرة. التقديم الرسمي عبر زر APPLY NOW في الصفحة، فيُفضّل التقديم به أيضاً. إعلان ثانٍ أقدم (13/02/2026) ما زال معروضاً: Inclusion Head، ويطلب خبرة في الإمارات: https://www.madarschool.ae/careers/7d5f1f849a4ae3c6a3ae119a . الإيميل منشور في الموقع الرسمي.",
+  "careers_url": "https://www.madarschool.ae/careers",
+  "vacancy": "Inclusion Teacher | https://www.madarschool.ae/careers/ae6d78b23046ef9a247447cb | غير مذكور (المباشرة 04/01/2027)",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 38,
+  "fact": "صنّفت دائرة التعليم والمعرفة في أبوظبي (ADEK) مدرسة الإمارات فالكون الدولية الخاصة مدرسة دامجة بفئة Enhanced. (المصدر: https://falcon-school.com/admission/inclusion-learning-support/)",
+  "about": "مدرسة الإمارات فالكون الدولية الخاصة (EFIPS) مدرسة خاصة في فلج هزاع بالعين، تأسست عام 2007 وفيها أكثر من 1000 طالب. مصنفة لدى دائرة التعليم والمعرفة مدرسة دامجة بفئة Enhanced، وتقدم الدعم بثلاثة مستويات.",
+  "facts": [
+   "العين",
+   "تأسست عام 2007",
+   "أكثر من 1000 طالب",
+   "مدرسة دامجة بفئة Enhanced"
+  ],
+  "url": "https://falcon-school.com/admission/inclusion-learning-support/",
+  "limited": false,
+  "warn": "الإيميل منشور في الموقع الرسمي. لا توجد صفحة توظيف في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "تتبع حضانة فالكون البريطانية في أبوظبي إطار EYFS بالإنجليزية والعربية والفرنسية. (المصدر: https://edcare.ae/nurseries/falcon-british-nursery)",
+  "about": "حضانة فالكون البريطانية حضانة في الروضة بأبوظبي تتبع إطار المرحلة التأسيسية البريطاني EYFS، بالإنجليزية والعربية والفرنسية. يذكر دليل edarabia أنها تأسست عام 2014.",
+  "facts": [
+   "الروضة، أبوظبي",
+   "إطار EYFS",
+   "ثلاث لغات",
+   "تأسست عام 2014"
+  ],
+  "url": "https://edcare.ae/nurseries/falcon-british-nursery",
+  "limited": true,
+  "warn": "الموقع الرسمي لم يفتح وقت البحث (خطأ 502)، فالمعلومات من الأدلة edcare وedarabia. الإيميل نفسه منشور في edarabia ونطاقه نطاق موقع الحضانة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 40,
+  "fact": "تطبق حضانة فيوتشر الدولية برنامجاً بالعربية والإنجليزية للأطفال حتى 6 سنوات، مبنياً على منهج IEYC. (المصدر: https://futureinternationalnursery.com/about-us/)",
+  "about": "حضانة فيوتشر الدولية حضانة ثنائية اللغة للأطفال من الولادة حتى 6 سنوات، لها فرع في دبي وفرع في الشارقة. برنامجها بالعربية والإنجليزية ومبني على المنهج الدولي للسنوات المبكرة IEYC.",
+  "facts": [
+   "دبي والشارقة",
+   "الأعمار 0 إلى 6",
+   "عربي وإنجليزي",
+   "منهج IEYC"
+  ],
+  "url": "https://futureinternationalnursery.com/about-us/",
+  "limited": false,
+  "warn": "الموقع لا ينشر إيميلاً، فيه نموذج تواصل فقط. الإيميل المسجل من دليل yello ونطاقه نطاق الموقع. صفحة التوظيف نموذج عام بلا وظيفة محددة.",
+  "careers_url": "https://futureinternationalnursery.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 41,
+  "fact": "لدى مدرسة أميتي الدولية في أبوظبي فريق دمج يعمل مع الطلبة فردياً وفي مجموعات صغيرة، وينفذ خططاً تعليمية فردية. (المصدر: https://www.amityabudhabi.com/our-school/individual-support)",
+  "about": "مدرسة أميتي الدولية في أبوظبي مدرسة بريطانية مختلطة في الباهية للطلبة من 3 إلى 18 سنة، تأسست عام 2015. لديها فريق دمج ينفذ خططاً تعليمية فردية للطلبة أصحاب الهمم.",
+  "facts": [
+   "الباهية، أبوظبي",
+   "الأعمار 3 إلى 18",
+   "منهج بريطاني",
+   "فريق دمج"
+  ],
+  "url": "https://www.amityabudhabi.com/our-school/individual-support",
+  "limited": false,
+  "warn": "الموقع الرسمي amityabudhabi.com يستخدم إيميلات بنطاق amityabudhabi.ae، فاختلاف النطاق طبيعي. الإيميل الأنسب للتوظيف careers@amityabudhabi.ae من إعلان المدرسة في TES (إعلان منتهٍ في 13/05/2026). الشواغر تُنشر في TES، وإعلان معلم الدمج الذي وجدته منتهٍ منذ 20/02/2025.",
+  "careers_url": "https://www.amityabudhabi.com/employment/employment-opportunities",
+  "vacancy": "",
+  "better_email": "careers@amityabudhabi.ae",
+  "better_email_src": "https://www.tes.com/jobs/vacancy/2281411",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 42,
+  "fact": "يقدم قسم خدمات دعم الطلبة في مدرسة أبوظبي الدولية (AIS) خدمات تربية خاصة وإرشاد. (المصدر: https://aisschools.com/inclusion-services/)",
+  "about": "مدرسة أبوظبي الدولية (AIS) مدرسة خاصة من الروضة حتى الصف الثاني عشر، لها فرع في أبوظبي وفرع في مدينة محمد بن زايد. تقدم برامج البكالوريا الدولية والأمريكي والبريطاني، وفيها قسم لدعم الطلبة يقدم خدمات التربية الخاصة والإرشاد.",
+  "facts": [
+   "فرعان: أبوظبي ومدينة محمد بن زايد",
+   "برامج IB وأمريكي وبريطاني",
+   "قسم دعم الطلبة"
+  ],
+  "url": "https://aisschools.com/inclusion-services/",
+  "limited": false,
+  "warn": "صفحة التوظيف الرسمية تطلب إرسال السيرة إلى resume@aisuae.com، وهو أفضل من admin@. نطاق الإيميل aisuae.com يختلف عن الموقع aisschools.com لكنه منشور فيه. لا توجد وظيفة محددة معلنة.",
+  "careers_url": "https://aisschools.com/careers/",
+  "vacancy": "",
+  "better_email": "resume@aisuae.com",
+  "better_email_src": "https://aisschools.com/careers/",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 43,
+  "fact": "المدرسة الهندية الدولية في عجمان مدرسة من الروضة حتى الصف الثاني عشر تتبع منهج CBSE. (المصدر: https://habitatschool.org/)",
+  "about": "المدرسة الهندية الدولية في عجمان مدرسة من الروضة حتى الصف الثاني عشر بمنهج CBSE الهندي، في الجرف 2. هي إحدى ثلاث مدارس في مجموعة هابيتات، مع هابيتات الجرف وهابيتات التلة.",
+  "facts": [
+   "الجرف 2، عجمان",
+   "منهج CBSE",
+   "KG حتى الصف 12",
+   "مجموعة مدارس هابيتات"
+  ],
+  "url": "https://habitatschool.org/",
+  "limited": false,
+  "warn": "تم التحقق: الإيميل المسجل info@habitatschool.org هو إيميل مجموعة مدارس هابيتات المالكة، وليس مدرسة أخرى. الموقع الرسمي للمدرسة ينشر info@iisajman.org، وهو الأدق. بوابة الوظائف المرتبطة بالموقع لا تعمل، وصفحة الشواغر في موقع المجموعة لا تعرض وظائف.",
+  "careers_url": "https://habitatschool.org/vacancies.html",
+  "vacancy": "",
+  "better_email": "info@iisajman.org",
+  "better_email_src": "https://www.iisajman.org/contact-us.html",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 44,
+  "fact": "لدى مدرسة ساميت الدولية في أبوظبي قسم لدعم التعلم يضع خططاً للطلبة ذوي صعوبات التعلم أو الإعاقات ويتابعها. (المصدر: https://www.summitinternationalschool.com/learning-support/)",
+  "about": "مدرسة ساميت الدولية مدرسة خاصة في مدينة زايد بأبوظبي، تتبع معايير كاليفورنيا الأساسية المشتركة. لديها قسم لدعم التعلم يضع خططاً للطلبة ذوي صعوبات التعلم أو الإعاقات ويتابعها.",
+  "facts": [
+   "مدينة زايد، أبوظبي",
+   "منهج أمريكي (كاليفورنيا)",
+   "قسم دعم التعلم"
+  ],
+  "url": "https://www.summitinternationalschool.com/learning-support/",
+  "limited": false,
+  "warn": "صفحة التوظيف تقول إنهم يستقبلون حالياً طلبات للوظائف التعليمية عموماً (لا إعلان محدد لتربية خاصة)، بإرسال السيرة ونموذج طلب التدريس بالإيميل إلى info@summitschool.ae مع ذكر المادة. تشترط بكالوريوس وخبرة سنتين وشهادة تدريس. نموذج الطلب يحتاج تعبئة من المستخدم.",
+  "careers_url": "https://www.summitinternationalschool.com/career/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 45,
+  "fact": "تتبع مدرسة الرواد البريطانية الخاصة في الشارقة المنهج البريطاني من FS2 حتى الصف العاشر. (المصدر: https://edcare.ae/schools/al-rowad-british-private-school)",
+  "about": "مدرسة الرواد البريطانية الخاصة مدرسة في العزرة بالشارقة تتبع المنهج البريطاني من FS2 حتى الصف العاشر. يذكر دليل edcare أنها افتُتحت في يونيو 2019 وفيها نحو 565 طالباً.",
+  "facts": [
+   "العزرة، الشارقة",
+   "منهج بريطاني",
+   "FS2 حتى Year 10",
+   "افتُتحت عام 2019"
+  ],
+  "url": "https://edcare.ae/schools/al-rowad-british-private-school",
+  "limited": true,
+  "warn": "اختلاف النطاق مفسَّر: alrowadbritishschool.com يحوّل إلى rbps.ae، فهما للمدرسة نفسها، والإيميل منشور في دليلي edcare وedarabia. لم أتمكن من فتح rbps.ae بسبب خلل في شهادة الأمان، فالمعلومات من الأدلة ولم أتحقق من الإيميل في الموقع نفسه.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 46,
+  "fact": "تأسست المدرسة الأمريكية الدولية الحديثة في الشارقة في أغسطس 2015، وتدرّس المنهج الأمريكي من الروضة حتى الصف الثاني عشر. (المصدر: https://maisschool.com/about-us/)",
+  "about": "المدرسة الأمريكية الدولية الحديثة (MAIS) مدرسة خاصة في العزرة بالشارقة، تأسست في أغسطس 2015. تدرّس المنهج الأمريكي من الروضة حتى الصف الثاني عشر.",
+  "facts": [
+   "العزرة، الشارقة",
+   "تأسست عام 2015",
+   "منهج أمريكي",
+   "KG حتى الصف 12"
+  ],
+  "url": "https://maisschool.com/about-us/",
+  "limited": false,
+  "warn": "اختلاف النطاق طبيعي: الموقع maisschool.com نفسه ينشر info@maisschool.net. صفحة التوظيف تحيل إلى LinkedIn للشواغر، ولم أتمكن من فتحها.",
+  "careers_url": "https://maisschool.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "id": 17,
+  "fact": "قسم التربية الخاصة في كلية التربية بجامعة القصيم يضم سبعة مسارات، منها صعوبات التعلم واضطرابات طيف التوحد واضطرابات النطق والكلام (المصدر: https://www.qu.edu.sa/colleges/coe/departments/coe-6/).",
+  "about": "جامعة القصيم جامعة حكومية سعودية في بريدة. تضم كلية التربية فيها (أُنشئت 1429هـ) قسماً للتربية الخاصة تأسس 1425-1426هـ، ويدرّس سبعة مسارات للبكالوريوس وبرنامج ماجستير في التربية الخاصة حاصلاً على الاعتماد الكامل من هيئة تقويم التعليم والتدريب.",
+  "facts": [
+   "جامعة حكومية في بريدة، القصيم",
+   "كلية التربية تضم قسماً للتربية الخاصة",
+   "سبعة مسارات: عقلية، سمعية، بصرية، صعوبات تعلم، موهبة، توحد، نطق",
+   "ماجستير تربية خاصة معتمد اعتماداً كاملاً"
+  ],
+  "url": "https://www.qu.edu.sa/colleges/coe/departments/coe-6/",
+  "limited": false,
+  "warn": "الإيميل في الملف admission@qu.edu.sa للقبول (من دليل edarabia). استُخدم بدلاً منه إيميل قسم التربية الخاصة الرسمي specialed@qu.edu.sa (MX يعمل). التوظيف الأكاديمي في الجامعات السعودية يمر غالباً عبر إعلانات الجامعة ومنصة جدارات، والإعلانات الحالية في صفحة التوظيف للنقل الوظيفي (قدرات/مسار) أو لحملة الدكتوراه، فلا وظيفة معلنة مناسبة الآن.",
+  "careers_url": "https://www.qu.edu.sa/jobs/",
+  "vacancy": "",
+  "better_email": "specialed@qu.edu.sa",
+  "better_email_src": "https://www.qu.edu.sa/colleges/coe/departments/coe-6/",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 59,
+  "fact": "مدرسة GEMS الدولية (GIS) في دبي هيلز على طريق الخيل، مدرسة IB بالبرامج الأربعة، ومعتمدة مركز تميز دولي في علامة جودة الدمج IQM (المصدر: https://gemsinternationalschool-dubaihills.com/inclusion/).",
+  "about": "مدرسة GEMS International School (المعروفة سابقاً باسم الخيل) في دبي هيلز، مدرسة بكالوريا دولية تقدم برامج IB الأربعة، ومعتمدة مركز تميز دولي في علامة جودة الدمج (IQM).",
+  "facts": [
+   "دبي هيلز، طريق الخيل",
+   "مدرسة IB بالبرامج الأربعة",
+   "مركز تميز دولي في الدمج (IQM)"
+  ],
+  "url": "https://gemsinternationalschool-dubaihills.com/inclusion/",
+  "limited": false,
+  "warn": "مكرر: نفس المدرسة (الموقع نفسه gemsinternationalschool-dubaihills.com) جُهّزت لها رسالة في تشغيل 2026-12-06_0744_email باسم GEMS International School, Dubai Hills إلى reception_gis@gemsedu.com. الإيميل m.arias_gis@gemsedu.com شخصي من دليل yello ولا يظهر في الموقع الرسمي.",
+  "careers_url": "https://www.gemseducation.com/en/Careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: هي نفسها GEMS International School, Dubai Hills (اسمها السابق الخيل، الموقع نفسه)، وجُهّزت لها رسالة في دفعة 6/12 إلى reception_gis@gemsedu.com."
+ },
+ {
+  "id": 62,
+  "fact": "مدرسة ويسغرين الدولية تأسست في الشارقة عام 1991، وتدرّس المنهج الوطني البريطاني وبرامج كامبردج حتى السنة 13 (المصدر: https://www.wesgreeninternationalschool-sharjah.com/en/About-Us/Our-School).",
+  "about": "مدرسة ويسغرين الدولية في الشارقة (مجموعة GEMS) تأسست عام 1991 ومعتمدة من مجلس المدارس الدولية (CIS). تدرّس من مرحلة الطفولة المبكرة حتى السنة 13 بالمنهج البريطاني وبرامج كامبردج (IGCSE وA-level)، ولها قسمان ثانويان للبنين والبنات.",
+  "facts": [
+   "الشارقة، المويلح التجاري",
+   "تأسست 1991، مجموعة GEMS",
+   "معتمدة من CIS",
+   "منهج بريطاني وكامبردج حتى السنة 13"
+  ],
+  "url": "https://www.wesgreeninternationalschool-sharjah.com/en/About-Us/Our-School",
+  "limited": false,
+  "warn": "الإيميلان في الملف (hr.verma_wgp@ وR.BHARATH_WGP@gemsedu.com) شخصيان من دليل yello ولا يظهران في الموقع الرسمي، فاستُخدم registrar_wgp@gemsedu.com وهو الإيميل الوحيد المنشور في الموقع (مكتب التسجيل، MX يعمل). صفحة Work With Us تدعو للتواصل دون انتظار إعلان. بوابة وظائف GEMS كانت متوقفة للتحديث وقت البحث.",
+  "careers_url": "https://careers.gemseducation.com/school/wesgreen-international-school",
+  "vacancy": "",
+  "better_email": "registrar_wgp@gemsedu.com",
+  "better_email_src": "https://www.wesgreeninternationalschool-sharjah.com/en/About-Us/Work-With-Us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 69,
+  "fact": "مدرسة أكويلا مدرسة بمنهج بريطاني في دبي لاند، وهي عضو في شبكة International Schools Partnership (ISP) (المصدر: https://www.theaquilaschool.com/our-school/about-isp).",
+  "about": "مدرسة أكويلا مدرسة خاصة بمنهج بريطاني في دبي لاند، تقدم أيضاً دبلوم البكالوريا الدولية (IB) لما بعد السادسة عشرة، وهي ضمن شبكة مدارس ISP العالمية. لديها خدمات دعم التعلم والإرشاد ودعم اللغة الإنجليزية بخطط فردية.",
+  "facts": [
+   "دبي لاند، دبي",
+   "منهج بريطاني + دبلوم IB",
+   "عضو شبكة ISP",
+   "دعم تعلم بمعلمين وكوادر متخصصة"
+  ],
+  "url": "https://www.theaquilaschool.com/our-school/about-isp",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول؛ استُخدم info@theaquilaschool.com المنشور في الموقع (MX يعمل). التوظيف عبر بوابة ISP (Workday). اللغة عُدّلت من AR إلى EN لأنها مدرسة بريطانية دولية (قاعدة المستخدم: الإنجليزية للمدارس الدولية/البريطانية/IB).",
+  "careers_url": "https://www.theaquilaschool.com/careers",
+  "vacancy": "",
+  "better_email": "info@theaquilaschool.com",
+  "better_email_src": "https://www.theaquilaschool.com/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 72,
+  "fact": "مدرسة سيتي في عجمان تدرّس منهج CBSE الهندي، وهي مشروع لمؤسسة R Education and Academic Development (READ) (المصدر: https://cityschool.ae/about-city-school/).",
+  "about": "مدرسة سيتي (City School) في عجمان مدرسة خاصة بمنهج CBSE الهندي من الروضة حتى الصف 12، مرخصة من وزارة التربية الإماراتية وتتبع مؤسسة READ. تضم طلاباً من أكثر من 50 جنسية، ولها صفحة وظائف وإيميل للتوظيف.",
+  "facts": [
+   "عجمان",
+   "منهج CBSE، الروضة حتى الصف 12",
+   "تتبع مؤسسة READ",
+   "أكثر من 50 جنسية"
+  ],
+  "url": "https://cityschool.ae/about-city-school/",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول؛ استُخدم careers@cityschool.ae المنشور في صفحة الوظائف (MX يعمل). الوظائف المعلنة الآن للروضة والعربية فقط. اللغة عُدّلت من AR إلى EN لأنها مدرسة هندية دولية تعمل بالإنجليزية (كالمدارس الهندية والباكستانية في دفعة 5/12).",
+  "careers_url": "https://cityschool.ae/careers/",
+  "vacancy": "",
+  "better_email": "careers@cityschool.ae",
+  "better_email_src": "https://cityschool.ae/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 75,
+  "fact": "مدرسة دلتا الإنجليزية في الشارقة تأسست عام 1992، وتدرّس منهج CBSE من الروضة حتى الصف 12 (المصدر: https://www.deltasch.com/delta-facts.html).",
+  "about": "مدرسة دلتا الإنجليزية (Delta English School) في المويلح التجاري بالشارقة تأسست عام 1992، وتدرّس منهج CBSE الهندي من الروضة حتى الصف 12 بموافقة وزارة التربية الإماراتية. صفحة الوظائف في موقعها تعلن عن عدة وظائف منها معلم تربية خاصة (SEN)، والتقديم بإرسال السيرة إلى careers@deltasch.com.",
+  "facts": [
+   "الشارقة، المويلح التجاري",
+   "تأسست 1992",
+   "منهج CBSE، الروضة حتى الصف 12",
+   "صفحة وظائف تعلن عن معلم تربية خاصة (SEN)"
+  ],
+  "url": "https://www.deltasch.com/delta-facts.html",
+  "limited": false,
+  "warn": "الإيميل في الملف launchpad@ لمكتب القبول؛ استُخدم careers@deltasch.com المذكور في صفحة الوظائف (MX يعمل). وظيفة Special Education (SEN) Teacher معلنة بلا تاريخ، والموقع يبدو غير محدّث (آخر أخبار 2021)، فقد تكون قديمة. الإعلان يطلب: خبرة 3 سنوات فأكثر، شهادات معادلة أو موافقة وزارة التربية، وإرسال السيرة مع صورة وإثبات المؤهلات والخبرة. اللغة عُدّلت من AR إلى EN (مدرسة هندية تعمل بالإنجليزية، والإعلان بالإنجليزية).",
+  "careers_url": "https://www.deltasch.com/position-open.html",
+  "vacancy": "Special Education (SEN) Teacher | https://www.deltasch.com/position-open.html | بلا موعد معلن",
+  "better_email": "careers@deltasch.com",
+  "better_email_src": "https://www.deltasch.com/position-open.html",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

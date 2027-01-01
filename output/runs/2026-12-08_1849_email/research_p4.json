@@ -1,0 +1,191 @@
+[
+ {
+  "id": 31,
+  "fact": "أكاديمية بلومنغتون أول مؤسسة بمنهج بريطاني في إمارة عجمان، وهي معتمدة من Cambridge Assessment International Education وتتبع منهج كامبردج (المصدر: https://thebloomingtonacademy.com/about-us).",
+  "about": "أكاديمية بلومنغتون مدرسة خاصة في عجمان، وتقول إنها أول مؤسسة بمنهج بريطاني في الإمارة. تتبع منهج كامبردج (CAIE) من مرحلة الطفولة المبكرة EYFS حتى الثانوية، وطلابها من أكثر من 70 جنسية. في موقعها صفحة للدمج تذكر تعليم طلبة التربية الخاصة مع زملائهم في الصفوف العادية.",
+  "facts": [
+   "عجمان، منهج بريطاني (كامبردج CAIE)",
+   "أول مدرسة بمنهج بريطاني في عجمان حسب موقعها",
+   "طلاب من أكثر من 70 جنسية",
+   "صفحة للدمج ودعم اللغة الإنجليزية EAL"
+  ],
+  "url": "https://thebloomingtonacademy.com/about-us",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول ولا يظهر في الموقع. استُخدم contactus@thebloomingtonacademy.com (الإيميل العام المنشور في الموقع، MX يعمل). لا صفحة توظيف في الموقع الرسمي، وإيميلات التوظيف المتداولة (careers@) من مواقع إعلانات غير رسمية فلم تُستخدم.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "contactus@thebloomingtonacademy.com",
+  "better_email_src": "https://thebloomingtonacademy.com/about-us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "أطلقت مدرسة أمباسادور في دبي عام 2016 برنامج «Helping Hand» للدمج، القائم على دعم الأقران للطلبة أصحاب الهمم (المصدر: https://www.ambassadorschool.com/learning/2/13/inclusive-learning).",
+  "about": "مدرسة أمباسادور مدرسة هندية خاصة في المنخول ببر دبي تأسست عام 2010 وتدرّس منهج ICSE من الروضة حتى الثانوية. أطلقت عام 2016 برنامج «Helping Hand» للتعليم الدامج، يقوم على دعم الأقران (نظام الرفيق) للطلبة أصحاب الهمم. تتبع مجموعة مدارس أمباسادور التي تضم أيضاً مدرسة أمباسادور الشارقة (CBSE).",
+  "facts": [
+   "بر دبي (المنخول)، تأسست 2010",
+   "منهج هندي ICSE، تدريس بالإنجليزية",
+   "برنامج دمج «Helping Hand» منذ 2016 بدعم الأقران",
+   "صفحة وظائف تطلب الإرسال إلى careers@"
+  ],
+  "url": "https://www.ambassadorschool.com/learning/2/13/inclusive-learning",
+  "limited": false,
+  "warn": "مدرسة شقيقة لمدرسة أمباسادور الشارقة (id 37) في نفس الدفعة، بإيميل توظيف مختلف. صفحة الوظائف تذكر وظائف معلمين عامة (شرط B.Ed و3 سنوات خبرة) بلا وظيفة تربية خاصة معلنة.",
+  "careers_url": "https://www.ambassadorschool.com/about--asd/1/16/careers---ambassador",
+  "vacancy": "",
+  "better_email": "careers@ambassadorschool.com",
+  "better_email_src": "https://www.ambassadorschool.com/about--asd/1/16/careers---ambassador",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "مدرسة كابيتال تأسست عام 2014 في القصيص بدبي وتدرّس المنهج الوطني الإنجليزي من مرحلة التأسيس حتى السادس الثانوي (المصدر: https://capitalschooluae.com/about-us/).",
+  "about": "مدرسة كابيتال مدرسة خاصة بمنهج بريطاني (المنهج الوطني لإنجلترا) في القصيص بدبي، تأسست عام 2014 وفيها أكثر من 500 طالب من أكثر من 60 جنسية. تقييمها من KHDA «جيد» (2024) ولديها اعتماد BSO، وتعلن وظائفها على موقع Tes.",
+  "facts": [
+   "القصيص، دبي، تأسست 2014",
+   "منهج بريطاني من FS1 حتى A-Level",
+   "أكثر من 500 طالب و60 جنسية",
+   "تقييم KHDA جيد، والوظائف عبر Tes"
+  ],
+  "url": "https://capitalschooluae.com/about-us/",
+  "limited": false,
+  "warn": "الإيميل الوحيد في الموقع admissions@capitalschooluae.com (للقبول، MX يعمل)؛ info@ في الملف من الدليل ولا يظهر في الموقع. صفحة التوظيف تحيل لإعلانات Tes ولا وظيفة معلنة الآن.",
+  "careers_url": "https://capitalschooluae.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "تحمل أكاديمية عجمان علامة الجودة «المدارس الصديقة لعسر القراءة» من الجمعية البريطانية لعسر القراءة، وتضع خطط دعم تعلم (LSPs) للطلبة (المصدر: https://www.ajmanacademy.com/inclusion).",
+  "about": "أكاديمية عجمان مدرسة دولية خاصة في عجمان تقدم برامج البكالوريا الدولية للسنوات الابتدائية والمتوسطة (PYP وMYP) ثم IGCSE وA Levels. في قسم الدمج تضع خطط دعم تعلم (LSPs) وتكييفات صفية للطلبة أصحاب الهمم وذوي صعوبات التعلم، وتحمل علامة الجودة للمدارس الصديقة لعسر القراءة من الجمعية البريطانية لعسر القراءة.",
+  "facts": [
+   "عجمان، برامج IB (PYP/MYP) ثم IGCSE وA Levels",
+   "قسم دمج بخطط دعم تعلم LSPs",
+   "علامة جودة المدارس الصديقة لعسر القراءة (BDA)",
+   "صفحة وظائف مع إيميل employment@"
+  ],
+  "url": "https://www.ajmanacademy.com/inclusion",
+  "limited": false,
+  "warn": "صفحة الوظائف تقول حالياً إنه لا توجد وظائف شاغرة. استُخدم إيميل التوظيف المنشور employment@ajmanacademy.com بدل school@ (MX يعمل).",
+  "careers_url": "https://www.ajmanacademy.com/careers",
+  "vacancy": "",
+  "better_email": "employment@ajmanacademy.com",
+  "better_email_src": "https://www.ajmanacademy.com/careers",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "أكاديمية الربيع مدرسة خاصة ثنائية اللغة في مدينة محمد بن زايد بأبوظبي، افتتحت عام 2017 وتدرّس المنهج الوطني الإنجليزي إلى جانب العربية من FS1 حتى Year 13 (المصدر: https://alrabeehacademy.ae/vacancies/).",
+  "about": "أكاديمية الربيع مدرسة خاصة ثنائية اللغة في مدينة محمد بن زايد بأبوظبي، افتتحت في أغسطس 2017 ضمن شبكة مدارس الربيع المعروفة في المدينة منذ 1979. تدرّس المنهج الوطني الإنجليزي إلى جانب العربية من FS1 حتى Year 13، وهي عضو في رابطة المدارس البريطانية في الشرق الأوسط (BSME)، وحصلت على تقييم «جيد جداً» من دائرة التعليم والمعرفة 2025 و«متميز» في تفتيش BSO.",
+  "facts": [
+   "أبوظبي، مدينة محمد بن زايد، افتُتحت 2017",
+   "منهج إنجليزي وطني + العربية، FS1 حتى Year 13",
+   "ADEK جيد جداً (2025) وBSO متميز",
+   "صفحة وظائف مع hr@ وإعلانات Tes"
+  ],
+  "url": "https://alrabeehacademy.ae/vacancies/",
+  "limited": false,
+  "warn": "صفحة الوظائف (إعلان 2024-2025 لمعلمين عامين) تشترط جواز سفر من دولة ناطقة بالإنجليزية وخبرة سنتين في المنهج الإنجليزي، فقد لا تنطبق على عامر. استُخدم إيميل الموارد البشرية hr@alrabeehacademy.ae المنشور في صفحة الوظائف بدل reception@.",
+  "careers_url": "https://alrabeehacademy.ae/vacancies/",
+  "vacancy": "",
+  "better_email": "hr@alrabeehacademy.ae",
+  "better_email_src": "https://alrabeehacademy.ae/vacancies/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 37,
+  "fact": "أطلقت مجموعة أمباسادور فرعها في الشارقة عام 2016، وتدرّس فيه منهج المجلس المركزي للتعليم الثانوي الهندي (CBSE) (المصدر: https://sharjahambassadorschool.com/about-sas/1/16/an-overview).",
+  "about": "مدرسة أمباسادور الشارقة مدرسة هندية خاصة في مويلح بالشارقة، افتتحت عام 2016 وتدرّس منهج CBSE من الروضة حتى الصف الثاني عشر. تتبع مجموعة مدارس أمباسادور التي تضم مدرسة أمباسادور دبي (ICSE) وأكاديمية أمباسادور الدولية (IB).",
+  "facts": [
+   "مويلح، الشارقة، افتُتحت 2016",
+   "منهج هندي CBSE، تدريس بالإنجليزية",
+   "تتبع مجموعة مدارس أمباسادور",
+   "صفحة وظائف مع careers@"
+  ],
+  "url": "https://sharjahambassadorschool.com/about-sas/1/16/an-overview",
+  "limited": false,
+  "warn": "مدرسة شقيقة لمدرسة أمباسادور دبي (id 32) في نفس الدفعة، بإيميل توظيف مختلف. الموقع بـ www لا يعمل (502)، والنطاق بدونها يعمل. استُخدم careers@sharjahambassadorschool.com المنشور في صفحة الوظائف بدل admissions@ (MX يعمل).",
+  "careers_url": "https://sharjahambassadorschool.com/about-sas/1/10/careers---ambassador",
+  "vacancy": "",
+  "better_email": "careers@sharjahambassadorschool.com",
+  "better_email_src": "https://sharjahambassadorschool.com/about-sas/1/10/careers---ambassador",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 38,
+  "fact": "حصلت مدرسة السلام المجتمعية على جائزة الدمج لذوي الاحتياجات التعليمية الخاصة والإعاقة (SEND Inclusion Award) للفترة 2026-2028 (المصدر: https://www.alsalamcommunity.ae/excellence-in-inclusion-ascs-awarded-the-send-inclusion-award-2026-2028/).",
+  "about": "مدرسة السلام المجتمعية مدرسة خاصة بمنهج بريطاني في دبي، من مرحلة التأسيس (3 سنوات) حتى السادس الثانوي، وشعارها «كل طفل مميز». لديها قسم دمج يقدم الدعم والتكييفات والتعديلات المنهجية للطلبة أصحاب الهمم، وحصلت على جائزة SEND Inclusion Award البريطانية للفترة 2026-2028.",
+  "facts": [
+   "دبي، منهج بريطاني من FS حتى Post-16",
+   "قسم دمج لأصحاب الهمم والموهوبين",
+   "جائزة SEND Inclusion Award (2026-2028)",
+   "صفحة «انضم لفريقنا» مع careers@"
+  ],
+  "url": "https://www.alsalamcommunity.ae/excellence-in-inclusion-ascs-awarded-the-send-inclusion-award-2026-2028/",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف careers@alsalamcommunity.ae المنشور في صفحة Join our Team بدل admissions@ (MX يعمل).",
+  "careers_url": "https://www.alsalamcommunity.ae/our-people-strategy/join-our-team/",
+  "vacancy": "",
+  "better_email": "careers@alsalamcommunity.ae",
+  "better_email_src": "https://www.alsalamcommunity.ae/our-people-strategy/join-our-team/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "مدرسة سيتيزنز في دبي افتتحت عام 2022 بمنهج بريطاني يضيف ريادة الأعمال والتعلم القائم على المشاريع، ولديها مراحل من التأسيس حتى Year 10 (المصدر: https://citizens.me/about/).",
+  "about": "مدرسة سيتيزنز مدرسة خاصة بمنهج بريطاني في دبي افتتحت عام 2022، ولها حضانة من 3 أشهر ثم مراحل من التأسيس حتى Year 10 تتوسع سنوياً. تقوم على «إطار سيتيزنز للمستقبل» الذي يضيف ريادة الأعمال والمشاريع متعددة التخصصات والثقافة الرقمية، ويسمي المعلمين «مرشدين».",
+  "facts": [
+   "دبي، افتُتحت 2022",
+   "منهج بريطاني + ريادة أعمال ومشاريع",
+   "من الحضانة حتى Year 10",
+   "وظائف عبر Tes وإيميل recruitment@"
+  ],
+  "url": "https://citizens.me/about/",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف recruitment@citizens.me المنشور في صفحة الوظائف بدل admissions@ (MX يعمل).",
+  "careers_url": "https://citizens.me/careers/",
+  "vacancy": "",
+  "better_email": "recruitment@citizens.me",
+  "better_email_src": "https://citizens.me/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 40,
+  "fact": "الأكاديمية الأولى في عجمان تأسست عام 1998 وتدرّس المنهج الأمريكي من الروضة حتى الصف الثاني عشر، مع منهج وزارة التربية للمواد العربية (المصدر: https://www.edarabia.com/105765/the-first-academy-ajman-uae/).",
+  "about": "الأكاديمية الأولى مدرسة خاصة في الحميدية بعجمان تأسست عام 1998، وتدرّس المنهج الأمريكي من KG1 حتى الصف الثاني عشر إلى جانب منهج وزارة التربية والتعليم للمواد العربية. يذكر دليل إدارابيا أن فيها غرفة مصادر لطلبة الاحتياجات التعليمية الخاصة.",
+  "facts": [
+   "الحميدية، عجمان، تأسست 1998",
+   "منهج أمريكي KG1 حتى الصف 12",
+   "منهج الوزارة للمواد العربية",
+   "غرفة مصادر لطلبة SEN (حسب الدليل)"
+  ],
+  "url": "https://www.edarabia.com/105765/the-first-academy-ajman-uae/",
+  "limited": true,
+  "warn": "الموقع الرسمي firstacademy.org محجوب بحماية Cloudflare فلم يُتحقق منه؛ المعلومات من دليل إدارابيا. الإيميل registration@ للتسجيل ومن الدليل (MX يعمل). إيميل jobs@firstacademy.org يظهر فقط في موقع عقارات (Squareyards) غير رسمي فلم يُستخدم.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

@@ -1,0 +1,232 @@
+[
+ {
+  "id": 1,
+  "fact": "Valley Forge Academy Qatar مدرسة أمريكية للبنين في الدوحة من مرحلة ما قبل الروضة حتى الصف 12 (المصدر: https://vfaqatar.com/).",
+  "about": "Valley Forge Academy Qatar مدرسة أمريكية خاصة للبنين في الدوحة، تدرّس من مرحلة ما قبل الروضة (Pre-K) حتى الصف الثاني عشر. يذكر موقعها التركيز على تنمية القيادة والتميز الأكاديمي.",
+  "facts": [
+   "مدرسة أمريكية للبنين فقط",
+   "من Pre-K حتى الصف 12",
+   "التوظيف عبر نموذج اهتمام بالوظائف ورفع السيرة في صفحة Careers"
+  ],
+  "url": "https://vfaqatar.com/",
+  "limited": false,
+  "warn": "الإيميل الوحيد في الموقع admissions@vfaqatar.com (إيميل القبول لا التوظيف)، وللنطاق خادم بريد. صفحة التوظيف تطلب تعبئة نموذج اهتمام ورفع السيرة عبر الموقع، ولا وظيفة تربية خاصة معلنة. selection.json وضع AR وهي مدرسة أمريكية ← EN.",
+  "careers_url": "https://vfaqatar.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 2,
+  "fact": "مدرسة DESS مدرسة تحضيرية بريطانية غير ربحية في الدوحة للأطفال من 3 إلى 13 سنة (المصدر: https://www.dess.org/).",
+  "about": "Doha English Speaking School (DESS) مدرسة تحضيرية بريطانية غير ربحية في فريج كليب بالدوحة، للأطفال من 3 إلى 13 سنة، ولها أكثر من أربعة عقود. حصلت عام 2023 على تقييم Outstanding من COBIS وBSO بحسب صفحة التوظيف.",
+  "facts": [
+   "مدرسة تحضيرية بريطانية غير ربحية، الأعمار 3 إلى 13",
+   "تقييم Outstanding من COBIS وBSO عام 2023",
+   "طلاب من أكثر من 40 جنسية",
+   "الوظائف تُعلن عبر بوابة dess.breezy.hr"
+  ],
+  "url": "https://www.dess.org/careers",
+  "limited": false,
+  "warn": "secretary@dess.org ظاهر في الموقع (إيميل السكرتارية العام)، والنطاق على Google. المدرسة تقول إن الوظائف تُعلن فقط عبر موقعها وبوابة Breezy، وتفضّل المعلمين المدربين في بريطانيا. الوظائف الحالية (معلم KS1، قائد KS2) ليست تربية خاصة. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "https://dess.breezy.hr/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 3,
+  "fact": "لدى The Gulf English School قسم دعم تعلم ينسّق الدعم داخل الصف والمناهج المعدلة والخطط التربوية الفردية (IEP) (المصدر: https://www.gulfenglishschool.sch.qa/student-services/learning-support).",
+  "about": "The Gulf English School مدرسة بريطانية مختلطة في شارع الغرافة بالريان، للأعمار 3 إلى 18 سنة. لديها قسم دعم تعلم (Learning Support) وقسم للدمج (Inclusion)، ويطبّق القسم الدعم داخل الصف وبرامج تعلم فردية ومناهج معدلة وخططاً تربوية فردية.",
+  "facts": [
+   "منهج بريطاني، الأعمار 3 إلى 18",
+   "قسم Learning Support يطبّق IEP ومناهج معدلة",
+   "قسم Inclusion مستقل",
+   "التقديم بإرسال السيرة إلى قسم التوظيف hrhead@"
+  ],
+  "url": "https://www.gulfenglishschool.sch.qa/student-services/learning-support",
+  "limited": false,
+  "warn": "اخترت hrhead@gulfenglishschool.com (مسجل في الموقع باسم Employment، والنطاق على Outlook). صفحة الوظائف تطلب مع السيرة: رسالة تعريفية، صورة، نسخ الشهادات والجواز، المعرّفين، وشهادة عدم محكومية، وتفضّل مؤهل تدريس بريطاني (PGCE/QTS). لا وظيفة تربية خاصة معلنة. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "https://www.gulfenglishschool.sch.qa/about-ges/staff-trustees/vacancies",
+  "vacancy": "",
+  "better_email": "hrhead@gulfenglishschool.com",
+  "better_email_src": "https://www.gulfenglishschool.sch.qa/about-ges/staff-trustees/vacancies",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 4,
+  "fact": "حضانات Starfish Lane Kids في الدوحة تتبع المنهج الأسترالي ولها عدة فروع (المصدر: https://starfishlanekids.com/careers/).",
+  "about": "Starfish Lane Kids سلسلة حضانات في الدوحة تتبع المنهج الأسترالي، ولها فروع SF1 وSF2 وSF4. تذكر صفحة التوظيف أنها توظف الآن معلمين بمؤهل في الطفولة المبكرة ومساعدي تدريس وممرضات، وتدرب طاقمها عبر نظام CACHE.",
+  "facts": [
+   "حضانة بمنهج أسترالي",
+   "فروع SF1 وSF2 وSF4 في الدوحة",
+   "صفحة التوظيف: We are hiring NOW",
+   "السيرة ترسل إلى recruitment@starfishlanekids.com"
+  ],
+  "url": "https://starfishlanekids.com/careers/",
+  "limited": false,
+  "warn": "صفحة التوظيف الرسمية تطلب إرسال السيرة إلى recruitment@starfishlanekids.com بدلاً من sf1@ (غير ظاهر في الموقع). الحضانة تطلب مؤهلاً في الطفولة المبكرة، وصلتها بالتربية الخاصة متوسطة. selection.json وضع AR والمنهج أسترالي ← EN.",
+  "careers_url": "https://starfishlanekids.com/careers/",
+  "vacancy": "",
+  "better_email": "recruitment@starfishlanekids.com",
+  "better_email_src": "https://starfishlanekids.com/careers/",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "مدرسة Rajagiri Public School تتبع منهج CBSE الهندي وحرمها الرئيسي في أبو هامور بالدوحة (المصدر: https://www.rajagiridoha.com/).",
+  "about": "Rajagiri Public School مدرسة هندية في الدوحة معتمدة من QNSA وتابعة لمنهج CBSE، أُسست بشراكة بين مجموعة Rajagiri التعليمية في كوتشي وشركة الكعبي للمقاولات. حرمها الرئيسي في أبو هامور، وللصفوف 1 إلى 4 حرم في المطار القديم.",
+  "facts": [
+   "منهج CBSE هندي، معتمدة من QNSA",
+   "شراكة بين Rajagiri (كوتشي) والكعبي للمقاولات",
+   "حرم أبو هامور + حرم المطار القديم للصفوف 1–4",
+   "صفحة الوظائف: إرسال السيرة إلى hr@rajagiridoha.com"
+  ],
+  "url": "https://www.rajagiridoha.com/career",
+  "limited": false,
+  "warn": "hr@rajagiridoha.com ظاهر في صفحة الوظائف الرسمية (النطاق على Google). الوظائف المعلنة حالياً مؤقتة: معلم تربية رياضية ومعلم رياضيات فقط، لا تربية خاصة. المدرسة هندية وغالب طاقمها هندي. selection.json وضع AR ← EN.",
+  "careers_url": "https://www.rajagiridoha.com/career",
+  "vacancy": "",
+  "better_email": "hr@rajagiridoha.com",
+  "better_email_src": "https://www.rajagiridoha.com/career",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "مدرسة السلام الثالثة جزء من مؤسسة التعليم فوق الجميع، وتدرّس منهج كامبردج وPearson Edexcel IGCSE وبرامج BTEC (المصدر: https://www.thirdassalam.sch.qa/).",
+  "about": "The Third Assalam School مدرسة في بن عمران بالدوحة ضمن مؤسسة التعليم فوق الجميع، ضمن مشروع أطلقته صاحبة السمو الشيخة موزا لسد فجوة الأطفال غير الملتحقين بالمدارس. تقدم تعليماً بريطانياً تصفه بالدامج: منهج كامبردج وPearson Edexcel IGCSE وبرامج BTEC المهنية.",
+  "facts": [
+   "ضمن مؤسسة التعليم فوق الجميع",
+   "منهج كامبردج + Edexcel IGCSE + BTEC",
+   "المديرة: Ms. Hanem Anwar (رسالة المديرة في الموقع)",
+   "إيميل التواصل الرسمي tasinfo@thirdassalam.sch.qa"
+  ],
+  "url": "https://www.thirdassalam.sch.qa/",
+  "limited": false,
+  "warn": "tasinfo@thirdassalam.sch.qa ظاهر في صفحة التواصل (إيميل عام، النطاق على Google). رابط Careers في الموقع لا يعمل (#). المنهج بريطاني ← EN (selection.json وضع AR).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "Belgravia High School مدرسة ثانوية بريطانية في الدوحة تدرّس IGCSE وA Level (المصدر: https://belgravia.sch.qa/).",
+  "about": "Belgravia High School مدرسة ثانوية بريطانية في شارع حبيب بن مسلمة بالدوحة، تدرّس مناهج IGCSE وInternational A Level. يذكر موقعها برامج أنشطة لا صفية ومنحاً دراسية.",
+  "facts": [
+   "مدرسة ثانوية فقط بمنهج بريطاني",
+   "IGCSE وInternational A Level",
+   "العنوان: حبيب بن مسلمة، الدوحة",
+   "لا صفحة توظيف في الموقع"
+  ],
+  "url": "https://belgravia.sch.qa/contact-us/",
+  "limited": false,
+  "warn": "نطاق belgraviadoha.com (reception@) بلا خادم بريد (MX) ← سيرتد. استخدمت info@belgravia.sch.qa الظاهر في صفحة التواصل الرسمية (النطاق على Outlook). مدرسة ثانوية، ولم يذكر موقعها قسم دعم تعلم. selection.json وضع AR ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@belgravia.sch.qa",
+  "better_email_src": "https://belgravia.sch.qa/contact-us/",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 8,
+  "fact": "أكاديمية المها للبنين واحدة من ثلاث أكاديميات تابعة لمجموعة تعلّم، وتضم روضة ومرحلة ابتدائية وثانوية بمنهج بريطاني (المصدر: https://www.edarabia.com/122352/al-maha-academy-doha-qatar/).",
+  "about": "Al Maha Academy for Boys مدرسة بريطانية للبنين في عين خالد بالريان، من مرحلة FS حتى Year 12، وهي إحدى ثلاث أكاديميات تابعة لمجموعة تعلّم (Ta'allum Group). بحسب Edarabia فيها نحو 1500 طالب و250 موظفاً.",
+  "facts": [
+   "تابعة لمجموعة تعلّم (Ta'allum Group)",
+   "منهج بريطاني وIGCSE، بنين",
+   "FS حتى Year 12",
+   "نحو 1500 طالب و250 موظفاً (Edarabia)"
+  ],
+  "url": "https://www.edarabia.com/122352/al-maha-academy-doha-qatar/",
+  "limited": true,
+  "warn": "موقع المدرسة boys.almahaacademy.com.qa لا يعمل الآن (خطأ 502)، فلم أتحقق من الإيميل في الموقع الرسمي. في الملف إيميلان: almaha.boys@education.qa (نطاق وزارة التعليم) وinfoboys@almahaacademy.com.qa؛ اخترت الثاني لأنه على نطاق المدرسة ونطاقه على Outlook (MX سليم). selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "infoboys@almahaacademy.com.qa",
+  "better_email_src": "selection.json (ملف الدولة)، غير متحقق من الموقع لأنه معطل",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 9,
+  "fact": "فتحت Mesaieed International School أبوابها في سبتمبر 2008 وتدرّس المنهج البريطاني من FS حتى Year 13 (المصدر: https://www.edarabia.com/mesaieed-interantional-school-doha-qatar/).",
+  "about": "Mesaieed International School مدرسة بريطانية مختلطة في مسيعيد، تتبع مدارس قطر للطاقة (نطاق qpschools.qa)، وتدرّس من FS حتى Year 13. افتُتحت في سبتمبر 2008، وفيها بحسب Edarabia نحو 1200 طالب و144 موظفاً.",
+  "facts": [
+   "منهج بريطاني وEYFS، مختلطة",
+   "افتُتحت سبتمبر 2008",
+   "FS حتى Year 13",
+   "في مسيعيد، ضمن مدارس قطر للطاقة"
+  ],
+  "url": "https://www.edarabia.com/mesaieed-interantional-school-doha-qatar/",
+  "limited": true,
+  "warn": "موقع المدرسة mis.qp.qa يطلب تحقق CAPTCHA ولم أتمكن من فتحه، فلم أتحقق من Mis-admin@mis.qpschools.qa في الموقع الرسمي، لكن للنطاق خادم بريد (Outlook). إيميل إداري لا توظيف. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 10,
+  "fact": "مدرسة باك شمع في مسيمير تقدم مساراً باكستانياً (FBISE) ومساراً دولياً بمنهج كامبردج (المصدر: https://pakshamaa.com/).",
+  "about": "Pak Shamaa School مدرسة باكستانية في مسيمير بالدوحة، تقدم مسار المجلس الاتحادي الباكستاني (FBISE) ومساراً دولياً بمنهج كامبردج، وفتحت مؤخراً فصولاً مسائية من KG1 حتى الصف السادس. من أولوياتها المعلنة بيئة آمنة ودامجة وداعمة.",
+  "facts": [
+   "مدرسة باكستانية: FBISE + مسار كامبردج دولي",
+   "مسيمير، الدوحة",
+   "فصول مسائية من KG1 حتى الصف 6",
+   "pss@qatar.net.qa ظاهر في الموقع"
+  ],
+  "url": "https://pakshamaa.com/",
+  "limited": false,
+  "warn": "pss@qatar.net.qa ظاهر في الموقع الرسمي (نطاق Ooredoo، له MX). المدرسة باكستانية وطاقمها غالباً باكستاني، ولا صفحة توظيف ولا قسم تربية خاصة معلن. selection.json وضع AR ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 11,
+  "fact": "Qatar Academy Al Khor مدرسة تابعة لمؤسسة قطر بمنهج البكالوريا الدولية (IB) من PS3 حتى الصف 12، أُسست 2008 (المصدر: https://www.edarabia.com/122442/qatar-academy-al-khor-doha-qatar/).",
+  "about": "Qatar Academy Al Khor مدرسة مختلطة تابعة لمؤسسة قطر على طريق الخور الرئيسي، بمنهج البكالوريا الدولية (IB) من PS3 حتى الصف الثاني عشر. أُسست 2008، وفيها بحسب Edarabia نحو 1241 طالباً و140 موظفاً.",
+  "facts": [
+   "مؤسسة قطر، منهج IB",
+   "PS3 حتى الصف 12، مختلطة",
+   "أُسست 2008",
+   "الخور، شارع مواصلات"
+  ],
+  "url": "https://www.edarabia.com/122442/qatar-academy-al-khor-doha-qatar/",
+  "limited": true,
+  "warn": "موقع qak.edu.qa لا يفتح (خطأ شهادة/502)، فلم أتحقق من qaalkhor@qf.org.qa في الموقع، لكن نطاق qf.org.qa سليم (Outlook). سبق الإرسال إلى مدرسة أخرى من مؤسسة قطر (Qatar Academy Msheireb، 28/11) وهي جهة مختلفة. مؤسسة قطر توظف غالباً عبر بوابتها الإلكترونية. مؤسسة قطر ← EN وNoPhD.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "international_school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

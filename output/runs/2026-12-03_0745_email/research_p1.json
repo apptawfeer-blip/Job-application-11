@@ -1,0 +1,203 @@
+[
+ {
+  "id": 1,
+  "fact": "روضة دانة الشمال في الرويس تدرّس المنهج القطري للبنين والبنات في KG1 وKG2 (المصدر: https://mdares.ai/qa-en/schools/danat-al-shamal-kindergarten).",
+  "about": "روضة دانة الشمال الخاصة روضة مختلطة في الرويس شمال قطر، تدرّس المنهج الوطني القطري لمرحلتي KG1 وKG2. يذكر الدليل أنها حصلت على جائزة العلم الأبيض من وزارة التربية والتعليم والتعليم العالي وشهادة تقدير للعام 2023-2024.",
+  "facts": [
+   "روضة خاصة مختلطة في الرويس",
+   "المنهج القطري، KG1 وKG2",
+   "جائزة العلم الأبيض من الوزارة (2023-2024)"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/danat-al-shamal-kindergarten",
+  "limited": true,
+  "warn": "لا موقع رسمي؛ المعلومات من دليل mdares.ai. نطاق education.qa له خادم بريد. لا وظيفة معلنة. روضة عادية لا تذكر خدمات تربية خاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 2,
+  "fact": "روضة قطر الحديثة الخاصة في أم لخبا بالدوحة تأسست عام 2013 وتدرّس المنهج القطري (المصدر: https://mdares.ai/qa-en/schools/qatar-modern-kindergarten).",
+  "about": "روضة قطر الحديثة الخاصة روضة مختلطة في أم لخبا بالدوحة، تأسست عام 2013 وتدرّس المنهج القطري لمرحلتي KG1 وKG2. تذكر في أهدافها مراعاة الفروق الفردية بين الأطفال وتوفير فرص تعليم متساوية لهم.",
+  "facts": [
+   "تأسست عام 2013 في أم لخبا",
+   "المنهج القطري، KG1 وKG2",
+   "من أهدافها مراعاة الفروق الفردية"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/qatar-modern-kindergarten",
+  "limited": true,
+  "warn": "لا موقع رسمي؛ المعلومات من دليل mdares.ai. نطاق education.qa له خادم بريد. لا وظيفة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 3,
+  "fact": "مدرسة القاهرة في العزيزية بالدوحة تدرّس المنهج المصري من الروضة حتى الإعدادي (المصدر: https://mdares.ai/qa-en/schools/cairo-kindergarten-primary-preparatory-school).",
+  "about": "مدرسة القاهرة (روضة وابتدائي وإعدادي) في العزيزية بالدوحة تدرّس المنهج المصري، ولها قسما لغات وعربي وفرع في الوكرة.",
+  "facts": [
+   "المنهج المصري",
+   "العزيزية، الدوحة",
+   "روضة حتى الصف التاسع"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/cairo-kindergarten-primary-preparatory-school",
+  "limited": true,
+  "warn": "هذه هي نفسها مدرسة القاهرة الخاصة في العزيزية التي أُرسل لها 02/12 على cairo.kg@education.qa (سجل الإرسال صف 214)، وcairo.pp@ إيميل قسم آخر للمدرسة نفسها.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "local_school",
+  "drop": true,
+  "drop_reason": "مكرر: نفس مدرسة القاهرة الخاصة (العزيزية، المنهج المصري) التي أُرسل لها في 02/12 على cairo.kg@education.qa."
+ },
+ {
+  "id": 4,
+  "fact": "حضانة TLC (Tender Loving Care) في لقطيفية بالدوحة تأسست عام 2002 وتتبع المنهج البريطاني (المصدر: https://mdares.ai/qa-en/schools/the-tlc-nursery).",
+  "about": "حضانة Tender Loving Care (TLC) حضانة بريطانية المنهج في لقطيفية بالدوحة، تأسست عام 2002، وتقدم التعلم عبر اللعب النشط للأطفال في مرحلة الطفولة المبكرة. تذكر في رسالتها تقديم أنشطة تناسب احتياجات كل طفل.",
+  "facts": [
+   "تأسست عام 2002",
+   "منهج بريطاني، الطفولة المبكرة",
+   "التعلم عبر اللعب النشط"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/the-tlc-nursery",
+  "limited": true,
+  "warn": "موقع الحضانة tlcecd.com لا يعمل وقت البحث (خطأ 503)، فلم أتحقق من الإيميل في الموقع الرسمي. للنطاق سجل MX. الإيميل admissions@ (قبول لا توظيف). ليست مركز التعلم TLC التابع لمؤسسة قطر (أُرسل له سابقاً على tlc@qf.org.qa) بل حضانة مختلفة. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "حضانة Honoré de Balzac في عنيزة بالدوحة بدأت عملها في 1 مارس 2018 وتقدم برنامجها باللغة الفرنسية (المصدر: https://mdares.ai/qa-en/schools/honore-de-balzac-nursery).",
+  "about": "حضانة Honoré de Balzac حضانة مختلطة في منطقة عنيزة بالدوحة، بدأت عملها في مارس 2018، وتقدم منهجاً باللغة الفرنسية مع أنشطة حسية وعلمية تناسب عمر الطفل. يصنفها الدليل ضمن المناهج الدولية.",
+  "facts": [
+   "بدأت في 1 مارس 2018",
+   "عنيزة، الدوحة",
+   "برنامج باللغة الفرنسية"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/honore-de-balzac-nursery",
+  "limited": true,
+  "warn": "موقع balzac-nursery.com لا يعمل (خطأ 404)، فالإيميل غير متحقق منه في موقع رسمي؛ للنطاق خادم بريد (Hostinger). حضانة فرنسية اللغة: الرسالة بالإنجليزية، وقد تفضّل الحضانة الفرنسية. selection.json وضع AR ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "حضانة The Nest حضانة بريطانية للأطفال من شهرين إلى 4 سنوات تتبع منهج EYFS مع مبادئ ريجيو إيميليا (المصدر: https://thenestnursery.life).",
+  "about": "The Nest Nursery حضانة بريطانية بإدارة بريطانية في لقطيفية بالدوحة، للأطفال من عمر شهرين حتى 4 سنوات. تتبع منهج المرحلة التأسيسية البريطاني (EYFS) مع مبادئ ريجيو إيميليا، وتركز على التعلم المرتبط بالطبيعة.",
+  "facts": [
+   "من عمر شهرين حتى 4 سنوات",
+   "EYFS مع مبادئ ريجيو إيميليا",
+   "إدارة بريطانية، لقطيفية"
+  ],
+  "url": "https://thenestnursery.life",
+  "limited": false,
+  "warn": "manager@thenestnursery.life ظاهر في الموقع الرسمي، والنطاق على Zoho. لا صفحة توظيف ولا وظيفة معلنة. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "حضانة Mini Miracles في الخيسة تتبع المنهج البريطاني مع تعليم اللغة العربية والقيم الإسلامية وأنشطة مونتيسوري (المصدر: https://mdares.ai/qa-en/schools/mini-miracles-nursery).",
+  "about": "Mini Miracles Nursery حضانة في الخيسة (الضعاين) تتبع المنهج البريطاني، مع تعليم اللغة العربية والقيم الإسلامية وأنشطة مونتيسوري للتعلم باللعب والاستكشاف. يذكر الدليل تركيزها على تنمية مهارات التركيز والانتباه.",
+  "facts": [
+   "المنهج البريطاني مع العربية والقيم الإسلامية",
+   "أنشطة مونتيسوري",
+   "الخيسة، الضعاين"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/mini-miracles-nursery",
+  "limited": true,
+  "warn": "لا موقع رسمي؛ المعلومات من دليل mdares.ai. نطاق education.qa له خادم بريد. لا وظيفة معلنة. selection.json وضع AR وهي بريطانية ← EN.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 8,
+  "fact": "برنامج Ability Friendly انطلق عام 2018 وهو برنامج الرياضة الدامجة في مؤسسة قطر للأطفال والكبار ذوي الإعاقة من 5 إلى 40 سنة (المصدر: https://www.qf.org.qa/community/autism/ability-friendly-program).",
+  "about": "برنامج Ability Friendly تابع لقطاع التعليم ما قبل الجامعي في مؤسسة قطر، انطلق عام 2018 ويقدم أنشطة رياضية وتنموية مكيّفة للأطفال والكبار ذوي الإعاقة من 5 إلى 40 سنة. يقوده مدربون من المؤسسة عبر معسكرات وحصص كرة قدم وسباحة ستة أيام في الأسبوع، وأنشطته مكيّفة للأطفال ذوي اضطراب طيف التوحد.",
+  "facts": [
+   "انطلق عام 2018، تابع لمؤسسة قطر",
+   "رياضة دامجة لذوي الإعاقة من 5 إلى 40 سنة",
+   "كرة قدم وسباحة ومعسكرات، ستة أيام أسبوعياً",
+   "مكيّف للأطفال ذوي التوحد"
+  ],
+  "url": "https://www.qf.org.qa/community/autism/ability-friendly-program",
+  "limited": false,
+  "warn": "abilityfriendly@qf.org.qa ظاهر في صفحة البرنامج الرسمية، والنطاق على Outlook. البرنامج رياضي يقوده مدربون رياضيون، فالصلة عبر دعم المشاركين ذوي التوحد والإعاقة وتعديل السلوك لا التدريس. التوظيف الرسمي في مؤسسة قطر عبر بوابة Careers في qf.org.qa.",
+  "careers_url": "https://www.qf.org.qa/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "organization_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 9,
+  "fact": "كلية المجتمع في قطر أنشأتها وزارة التربية والتعليم والتعليم العالي وفتحت أبوابها عام 2010 بالتعاون مع كلية هيوستن المجتمعية (المصدر: https://jobs.ccq.edu.qa).",
+  "about": "كلية المجتمع في قطر كلية حكومية تقدم برامج أكاديمية لسنتين للتحويل إلى الجامعات وبرامج مهنية. لديها قسم الإرشاد وذوي الاحتياجات الخاصة لدعم طلبتها ذوي الإعاقة.",
+  "facts": [
+   "تأسست 2010 مع Houston Community College",
+   "قسم الإرشاد وذوي الاحتياجات الخاصة",
+   "التوظيف عبر بوابة jobs.ccq.edu.qa"
+  ],
+  "url": "https://www.ccq.edu.qa",
+  "limited": false,
+  "warn": "helpdesk@ إيميل دعم تقني. لا إيميل للموارد البشرية أو التوظيف في الموقع؛ التوظيف عبر بوابة jobs.ccq.edu.qa فقط (الوظائف الحالية: محاضر TESOL، أستاذ مساعد علم النفس، إعلام رقمي، أمن معلومات؛ لا تربية خاصة). قسم الإرشاد وذوي الاحتياجات الخاصة يعرض إيميلات موظفين بأسمائهم فقط.",
+  "careers_url": "https://jobs.ccq.edu.qa",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "college",
+  "drop": true,
+  "drop_reason": "لا إيميل توظيف رسمي (helpdesk@ دعم تقني)، والتوظيف عبر بوابة jobs.ccq.edu.qa فقط بلا وظيفة تربية خاصة معلنة. يمكن التقديم عبر البوابة لاحقاً."
+ },
+ {
+  "id": 10,
+  "fact": "مركز Leaders للتدريب في الدوحة يقدم دورات لإعداد المعلمين منها Highfield Train the Trainer ودبلوم PPTT لمعلمي ما قبل المدرسة والمرحلة الأساسية (المصدر: https://leaders.qa/training-teaching).",
+  "about": "مركز Leaders للتدريب مركز تدريب مهني في الدوحة يقدم مؤهلات دولية (ACCA وCIPD وNEBOSH وHighfield) ودورات قصيرة. لديه فئة دورات لإعداد المعلمين: Highfield Train the Trainer وPre & Primary Teacher Training (PPTT) للأطفال من 2 إلى 12 سنة، حضورياً وأونلاين وداخل المدارس.",
+  "facts": [
+   "مؤهلات دولية: ACCA وCIPD وNEBOSH وHighfield",
+   "دورات إعداد معلمين: Train the Trainer وPPTT",
+   "صفحة توظيف leaders.qa/careers بإيميل hr@leaders.qa"
+  ],
+  "url": "https://leaders.qa/",
+  "limited": false,
+  "warn": "مركز تدريب عام، والصلة عبر دورات إعداد المعلمين (PPTT وTrain the Trainer) فقط؛ لا وظيفة مدرب معلمين معلنة (المعلن حالياً: مدرب IT). hr@leaders.qa ظاهر في الموقع الرسمي (صفحة التوظيف) والنطاق له خادم بريد. الموقع بالإنجليزية والمركز محلي ← عربي حسب القاعدة.",
+  "careers_url": "https://leaders.qa/careers",
+  "vacancy": "",
+  "better_email": "hr@leaders.qa",
+  "better_email_src": "https://leaders.qa/careers",
+  "kind": "training_centre",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

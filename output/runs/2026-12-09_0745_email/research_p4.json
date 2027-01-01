@@ -1,0 +1,190 @@
+[
+ {
+  "id": 31,
+  "fact": "في مدرسة رجبي دبي يقود التعليم الدامج مدير للدمج على مستوى المدرسة كلها، مع منسقي احتياجات خاصة (SENDCo) ومعلمي دمج ومساعدي دعم تعلم (المصدر: https://www.rugbyschooldubai.ae/wellbeing-and-inclusion).",
+  "about": "مدرسة رجبي دبي مدرسة بريطانية دولية في ميدان بدبي، فرع من مدرسة رجبي الإنجليزية التي يزيد عمرها على 450 عاماً. لديها فريق دمج يقوده مدير الدمج ويضم منسقي احتياجات خاصة ومعلمي دمج ومساعدي دعم تعلم، ويعمل مع أخصائيين نفسيين وأخصائيي نطق وعلاج وظيفي وسلوك.",
+  "facts": [
+   "مدرسة بريطانية دولية في ميدان، دبي",
+   "فرع من مدرسة رجبي الإنجليزية (450+ عاماً)",
+   "فريق دمج: مدير دمج، SENDCo، معلمو دمج، مساعدو دعم تعلم"
+  ],
+  "url": "https://www.rugbyschooldubai.ae/wellbeing-and-inclusion",
+  "limited": false,
+  "warn": "الإيميل في الملف prm@ (يبدو للعلاقات العامة والتسويق، من دليل إيداربيا) ولا يظهر في الموقع. الإيميل الوحيد المنشور في الموقع admissions@rugbyschooldubai.ae (للقبول) فاستُخدم بدلاً منه (MX يعمل). لا صفحة وظائف في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "admissions@rugbyschooldubai.ae",
+  "better_email_src": "https://www.rugbyschooldubai.ae/about-us/contact-us",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "حصلت أكاديمية ياسمينة البريطانية على صفة \"مركز تميز\" من علامة جودة الدمج الدولية (IQM) لممارساتها في التعليم الدامج (المصدر: https://www.yasminabritishacademy.ae/).",
+  "about": "مدرسة الياسمينة صار اسمها أكاديمية ياسمينة البريطانية، وهي من مدارس الدار للتعليم في أبوظبي وتدرّس المنهج الوطني الإنجليزي حتى GCSE وA Level. حصلت على صفة مركز تميز من علامة جودة الدمج الدولية (IQM)، وتقدم تدخلات موجهة للطلبة الذين يحتاجون دعماً إضافياً.",
+  "facts": [
+   "أبوظبي، من مدارس الدار للتعليم",
+   "المنهج الوطني الإنجليزي حتى A Level",
+   "مركز تميز IQM في التعليم الدامج"
+  ],
+  "url": "https://www.yasminabritishacademy.ae/",
+  "limited": false,
+  "warn": "نطاق الإيميل في الملف alyasmina.sch.ae بلا خادم بريد (MX) والموقع القديم لا يعمل. الاسم الحالي أكاديمية ياسمينة البريطانية، والإيميل الوحيد في موقعها الرسمي PRE@yasminabritishacademy.ae (غالباً للتسجيل، MX يعمل) فاستُخدم بدلاً منه. التوظيف عادة عبر بوابة الدار للتعليم.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "PRE@yasminabritishacademy.ae",
+  "better_email_src": "https://www.yasminabritishacademy.ae/contact-us/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "تتبع مدرسة إليت الإنجليزية في دبي منهج CBSE الهندي من مرحلة التأسيس حتى الصف الثاني عشر (المصدر: https://www.edarabia.com/565/elite-english-school/).",
+  "about": "مدرسة إليت الإنجليزية مدرسة هندية خاصة في الوهيدة بديرة، دبي، تأسست عام 1992 وتتبع منهج CBSE من مرحلة التأسيس حتى الصف الثاني عشر. يذكر دليل إيداربيا أنها أضافت قسماً لغرفة المصادر عام 2010.",
+  "facts": [
+   "الوهيدة، ديرة، دبي",
+   "منهج CBSE الهندي",
+   "من التأسيس حتى الصف 12، تأسست 1992"
+  ],
+  "url": "https://www.edarabia.com/565/elite-english-school/",
+  "limited": true,
+  "warn": "موقع المدرسة محجوب بحماية Cloudflare فلم يُتحقق من الإيميل فيه. ees@eliteenglishschool.com مذكور في دليل إيداربيا ونطاقه يعمل (MX Google). المعلومة من الدليل لا من الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "مدرسة جيمس رويال دبي مدرسة بمنهج بريطاني في مردف، حاصلة على تقييم \"متميز\" من هيئة المدارس البريطانية في الخارج (BSO)، وبدأت المرحلة الثانوية بالصف السابع في أغسطس 2024 (المصدر: https://www.royaldubaischool.com/).",
+  "about": "مدرسة جيمس رويال دبي مدرسة بريطانية في مردف بدبي تتبع مجموعة جيمس للتعليم، بتقييم متميز من BSO. بدأت المرحلة الثانوية بالصف السابع في أغسطس 2024 مع حرم ثانوي جديد قريب من المدرسة.",
+  "facts": [
+   "مردف، دبي، مجموعة جيمس",
+   "منهج بريطاني، تقييم BSO متميز",
+   "ثانوية بدأت 2024"
+  ],
+  "url": "https://www.royaldubaischool.com/",
+  "limited": false,
+  "warn": "نطاق الإيميل في الملف royaldubaischool.com بلا خادم بريد (MX) فالإيميل سيرتد. استُخدم الإيميل المنشور في الموقع الرسمي PRE_RDS@gemsedu.com (عام/تسجيل، MX يعمل). التوظيف الرسمي عبر بوابة جيمس. مدارس جيمس أخرى في الدفتر بعناوين مختلفة (ليست تكراراً).",
+  "careers_url": "https://www.gemseducation.com/en/Careers",
+  "vacancy": "",
+  "better_email": "PRE_RDS@gemsedu.com",
+  "better_email_src": "https://www.royaldubaischool.com/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "",
+  "about": "مدرسة الشارقة الإنجليزية مدرسة بريطانية غير ربحية في الشارقة (3 إلى 18 سنة) تحتفل بخمسين عاماً.",
+  "facts": [],
+  "url": "https://www.sharjahenglishschool.org/work",
+  "limited": false,
+  "warn": "",
+  "careers_url": "https://www.sharjahenglishschool.org/work",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "صفحة التوظيف تقول صراحة إن السير المرسلة بالإيميل وطلبات الوظائف غير المعلنة لا تُقبل، والتقديم عبر TES فقط. صفحة التوظيف: https://www.sharjahenglishschool.org/work"
+ },
+ {
+  "id": 36,
+  "fact": "",
+  "about": "كلية EM Normandie للأعمال في دبي: إدارة أعمال وبرامج تنفيذية.",
+  "facts": [],
+  "url": "https://em-normandie.ae/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "كلية إدارة أعمال بلا برامج تربية أو تربية خاصة، والإيميلات للقبول وإيميل شخصي."
+ },
+ {
+  "id": 37,
+  "fact": "تعتمد حضانة أوديسي نهج ريجيو إميليا في التعليم المبكر (المصدر: https://www.odysseynursery.com/about/).",
+  "about": "حضانة أوديسي في دبي تتبع مجموعة Kids First، وتعتمد نهج ريجيو إميليا والأنشطة التي يوجهها الطفل لتنمية الإبداع والاستقلالية. لها صفحة وظائف تستقبل السير على careers@odysseynursery.com.",
+  "facts": [
+   "حضانة في دبي، مجموعة Kids First",
+   "نهج ريجيو إميليا",
+   "صفحة وظائف و careers@"
+  ],
+  "url": "https://www.odysseynursery.com/about/",
+  "limited": false,
+  "warn": "حضانة للطفولة المبكرة، لا تذكر خدمات تربية خاصة في موقعها. careers@odysseynursery.com منشور في صفحة الوظائف (MX يعمل).",
+  "careers_url": "https://www.odysseynursery.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 38,
+  "fact": "تأسست مدرسة الأمير الإنجليزية في عجمان عام 1991، وتدرّس من KG1 حتى الصف الثاني عشر وفق منهج CBSE (المصدر: https://www.alameerschool.com/).",
+  "about": "مدرسة الأمير الإنجليزية مدرسة هندية خاصة في عجمان تأسست عام 1991 في فلل بالرميلة وانتقلت إلى مقرها الحالي عام 2004. تدرّس من KG1 حتى الصف الثاني عشر بمنهج CBSE مع العربية والتربية الإسلامية والدراسات الاجتماعية الإماراتية، ولها مبانٍ منفصلة للبنين والبنات.",
+  "facts": [
+   "عجمان، تأسست 1991",
+   "منهج CBSE من KG1 حتى الصف 12",
+   "مبانٍ منفصلة للبنين والبنات"
+  ],
+  "url": "https://www.alameerschool.com/",
+  "limited": false,
+  "warn": "hr@alameerschool.com من دليل يلو ولا يظهر في الموقع؛ الإيميل المنشور في الموقع mail@alameerschool.com فاستُخدم بدلاً منه (MX يعمل). المدرسة نفسها مكررة في sel_p3 (id 25): يُكتفى بهذه الرسالة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "mail@alameerschool.com",
+  "better_email_src": "https://www.alameerschool.com/contact.php",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "",
+  "about": "النطاق alphaschool.ae صار موقعاً معلوماتياً عن أوراق عمل الاستعداد للروضة.",
+  "facts": [],
+  "url": "https://alphaschool.ae/en-AU/about/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "النطاق alphaschool.ae لم يعد للمدرسة: صار موقع نشر معلوماتي عن أوراق عمل الروضة، والإيميل contact@ تابع له لا للمدرسة، ولا إيميل رسمي بديل."
+ },
+ {
+  "id": 40,
+  "fact": "تأسست مدرسة الوحدة العربية في المزهر بدبي عام 1975، وهي مدرسة كامبريدج دولية معتمدة تدرّس المنهج البريطاني من FS2 حتى Year 13 (المصدر: https://www.arabunityschool.ae/about.html).",
+  "about": "مدرسة الوحدة العربية مدرسة عائلية خاصة في المزهر بدبي تأسست عام 1975، معتمدة من كامبريدج الدولية وتدرّس IGCSE وA Level من FS2 حتى Year 13. فيها طلاب من أكثر من 60 جنسية، ولها فريق دمج ومنسق احتياجات خاصة يعدّ خطط التعلم الفردية.",
+  "facts": [
+   "المزهر، دبي، تأسست 1975",
+   "مدرسة كامبريدج دولية، IGCSE وA Level",
+   "فريق دمج وخطط تعلم فردية"
+  ],
+  "url": "https://www.arabunityschool.ae/about.html",
+  "limited": false,
+  "warn": "accounts@ للحسابات وadmission@ للقبول. صفحة التواصل تحيل التوظيف وفريق الدمج إلى info@arabunityschool.ae فاستُخدم (MX يعمل). لا صفحة وظائف فعلية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@arabunityschool.ae",
+  "better_email_src": "https://www.arabunityschool.ae/contact.html",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

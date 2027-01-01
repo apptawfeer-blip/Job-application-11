@@ -1,0 +1,419 @@
+[
+ {
+  "id": 22,
+  "fact": "تتبع مدرسة رويال كراون منهج كامبردج في اللغة الإنجليزية والرياضيات والعلوم. (المصدر: https://mdares.ai/qa-en/schools/al-royal-crown-school)",
+  "about": "مدرسة خاصة مختلطة في الدوحة (غرب الهلال) تتبع منهج كامبردج في الإنجليزية والرياضيات والعلوم والحاسوب، ومنهج وزارة التربية في العربية والإسلامية وتاريخ قطر. تعرض صفحة الدليل صفوفاً من الروضة حتى التاسع.",
+  "facts": [
+   "غرب الهلال، الدوحة",
+   "منهج كامبردج",
+   "من الروضة حتى الصف التاسع"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/al-royal-crown-school",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). موقع المدرسة royalcrown.school لا يعمل كموقع مدرسة (يحوّل إلى صفحة نطاق متوقف)، فالمعلومات من دليل mdares. غُيّرت اللغة إلى الإنجليزية لأن المنهج بريطاني.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "تمتد أكاديمية أوسكار من مرحلة التأسيس حتى السنة السادسة، ويشمل منهج الدعم فيها دعم التعلّم. (المصدر: https://oscar-academy.com/academics)",
+  "about": "مدرسة ابتدائية خاصة في عين خالد بالدوحة، من مرحلة التأسيس حتى السنة السادسة، بمنهج معدّل عن المنهج الوطني لإنجلترا. معتمدة من ACS WASC وQNSA. تذكر صفحتها الأكاديمية دعم تعلّم فردياً للطلبة ذوي الفروق في التعلم.",
+  "facts": [
+   "عين خالد، الدوحة",
+   "من التأسيس حتى السنة السادسة",
+   "دعم تعلّم فردي",
+   "اعتماد WASC وQNSA"
+  ],
+  "url": "https://oscar-academy.com/",
+  "limited": false,
+  "warn": "الإيميل ظاهر في موقعها الرسمي. المنهج بريطاني معدّل بحسب وثيقة المدرسة، لا أمريكي كما في ملاحظة البحث السابق. لا صفحة توظيف. لها روضتان في قائمة الوزارة (أبو هامور وعين خالد).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "افتُتحت مدرسة الفرسان عام 2016 وتتبع منهج كامبردج. (المصدر: https://www.alfoursan.qa/en/about-us)",
+  "about": "مدرسة خاصة في روضة الحمامة افتتحت أبوابها في العام الدراسي 2016/2017، وتتبع منهج كامبردج البريطاني ونظام القسائم التعليمية. يعرض دليل mdares صفوف الروضة والابتدائي للبنين والبنات.",
+  "facts": [
+   "روضة الحمامة، الضعاين",
+   "تأسست 2016",
+   "منهج كامبردج"
+  ],
+  "url": "https://www.alfoursan.qa/en/about-us",
+  "limited": false,
+  "warn": "الإيميل ظاهر في موقعها الرسمي. غُيّرت اللغة إلى الإنجليزية لأن المنهج بريطاني (الموقع بالعربية والإنجليزية).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "يذكر موقعكم خدمات دعم متخصصة للطلبة ذوي احتياجات التعلم الخاصة. (المصدر: https://alashbalprimaryschool.com/)",
+  "about": "مدرسة ابتدائية خاصة في عين خالد بالدوحة، بمنهج بريطاني دولي مع المنهج الابتدائي الدولي (IPC) ومصادر كامبردج. يذكر موقعها خدمات دعم متخصصة للطلبة ذوي احتياجات التعلم الخاصة.",
+  "facts": [
+   "عين خالد، الدوحة",
+   "منهج بريطاني وIPC",
+   "خدمات دعم متخصصة"
+  ],
+  "url": "https://alashbalprimaryschool.com/",
+  "limited": false,
+  "warn": "أُرسل في 18/12 إلى Alashbal International School (info@aisdoha.net)، وهي مدرسة بالاسم نفسه ونطاق مختلف، فقد تكونان من مجموعة واحدة. صفحة التوظيف مفتوحة بلا شواغر محددة وتطلب السيرة على careersalashbal2024@gmail.com. أبقيت info@ لأنه على نطاقها ومنشور في موقعها.",
+  "careers_url": "https://alashbalprimaryschool.com/index.php/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "تأسست مدرستكم عام 2013 وتدرّس المنهج السوري. (المصدر: https://mdares.ai/qa-en/schools/the-syrian-school)",
+  "about": "مدرسة الجالية السورية في قطر، فرع الدحيل، تأسست في 1 أكتوبر 2013 بإشراف وزارة التربية والتعليم القطرية وتمويلها. تدرّس المنهج السوري من الروضة حتى الثانوي، بنين وبنات.",
+  "facts": [
+   "تأسست 2013",
+   "المنهج السوري",
+   "من الروضة حتى الثانوي"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/the-syrian-school",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). لا موقع رسمياً لها، والمعلومات من دليل mdares. المدرسة ممولة من الوزارة بحسب الدليل، فقد يمر التعيين عبر جهة أخرى.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "تدرّس مدرستكم المنهج القطري باللغة العربية من الصف الأول حتى الثاني عشر. (المصدر: https://mdares.ai/qa-en/schools/the-fifth-assalam-school)",
+  "about": "مدرسة غير ربحية أُنشئت بالتعاون بين مؤسسة التعليم فوق الجميع ووزارة التربية وجهات خيرية، لأبناء الجاليات العربية المنقطعين عن التعليم. تدرّس المنهج القطري بالعربية من الأول حتى الثاني عشر: مختلطة حتى الرابع، ثم بنات صباحاً وبنين مساءً.",
+  "facts": [
+   "أم صلال علي",
+   "غير ربحية",
+   "المنهج القطري من الأول حتى الثاني عشر"
+  ],
+  "url": "https://fifth-assalamschool.com/",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). من مجموعة مدارس السلم: أُرسل للأولى في 27/11 وللثالثة في 30/11، ورسالة الثانية مجهزة في تشغيل 29/12 الصباحي. في موقعها نموذج توظيف عام بلا شواغر محددة.",
+  "careers_url": "https://fifth-assalamschool.com/career/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "تتبع مدرستكم النظام التعليمي التونسي وتدرّس العربية والفرنسية والإنجليزية. (المصدر: https://www.atfaalalghad-schools.com/about)",
+  "about": "مدرسة ابتدائية تونسية خاصة في الدوحة، للبنين والبنات، تتبع النظام التعليمي التونسي وتركز على العربية والفرنسية والإنجليزية.",
+  "facts": [
+   "وادي الذيبية، الدوحة",
+   "النظام التونسي",
+   "ثلاث لغات"
+  ],
+  "url": "https://www.atfaalalghad-schools.com/",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). لا إيميل في موقعها.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "تأسست المدرسة البريطانية الحديثة الدولية عام 2008 وتقدم المنهج البريطاني. (المصدر: https://www.britishcouncil.qa/en/exam/igcse-school/partner-schools/bmis)",
+  "about": "مدرسة خاصة في المسيلة بالدوحة تأسست عام 2008، وهي مدرسة شريكة للمجلس الثقافي البريطاني وكامبردج الدولية وتقدم المنهج البريطاني.",
+  "facts": [
+   "المسيلة، الدوحة",
+   "تأسست 2008",
+   "المنهج البريطاني"
+  ],
+  "url": "https://www.britishcouncil.qa/en/exam/igcse-school/partner-schools/bmis",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). لم أجد موقعاً رسمياً لها. المعلومة من مقتطف بحث لصفحتها لدى المجلس الثقافي البريطاني، فالصفحة لم تفتح عندي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "أكاديمية سوليد روك مدرسة خاصة في قطر. (المصدر: https://www.edu.gov.qa/ar/Content/ListOfPrivateSchools/?file=c5e0e026-c565-4be4-8182-ec1aa3d91cf4)",
+  "about": "مدرسة خاصة مدرجة في قائمة وزارة التربية والتعليم القطرية للمدارس ورياض الأطفال الخاصة. لم أجد لها موقعاً ولا صفحة تعريفية، فالمنهج والمراحل غير معروفين.",
+  "facts": [
+   "مدرسة خاصة في قطر",
+   "مدرجة في قائمة الوزارة"
+  ],
+  "url": "https://www.edu.gov.qa/ar/Content/ListOfPrivateSchools/?file=c5e0e026-c565-4be4-8182-ec1aa3d91cf4",
+  "limited": true,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). معلومات قليلة: لا موقع لها ولا منهج معروف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "تتبع أكاديمية هيريتج الدولية المنهج الأمريكي من ما قبل الروضة حتى الثانوي. (المصدر: https://www.doris.school/schools/qatar/heritage-international-academy)",
+  "about": "مدرسة دولية خاصة مختلطة في الدوحة افتُتحت عام 2025 بحسب دليل doris، وتدرّس المنهج الأمريكي بالإنجليزية للأعمار من 3 إلى 17 سنة.",
+  "facts": [
+   "شارع المطار، الدوحة",
+   "المنهج الأمريكي",
+   "من 3 إلى 17 سنة",
+   "افتُتحت 2025"
+  ],
+  "url": "https://www.doris.school/schools/qatar/heritage-international-academy",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). المعلومات من دليل doris وحده ولم تؤكدها المدرسة. لم أجد موقعاً رسمياً ولا شواغر.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "مدارس بريمير الدولية مدرسة خاصة في قطر. (المصدر: https://www.edu.gov.qa/ar/Content/ListOfPrivateSchools/?file=c5e0e026-c565-4be4-8182-ec1aa3d91cf4)",
+  "about": "مدرسة خاصة مدرجة في قائمة وزارة التربية والتعليم القطرية للمدارس ورياض الأطفال الخاصة. لم أجد لها موقعاً ولا صفحة تعريفية، فالمنهج والمراحل غير معروفين.",
+  "facts": [
+   "مدرسة خاصة في قطر",
+   "مدرجة في قائمة الوزارة"
+  ],
+  "url": "https://www.edu.gov.qa/ar/Content/ListOfPrivateSchools/?file=c5e0e026-c565-4be4-8182-ec1aa3d91cf4",
+  "limited": true,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). معلومات قليلة: لا موقع لها ولا منهج معروف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "تقدم حضانة جليفيش منهجاً بريطانياً مبنياً على إطار مرحلة السنوات الأولى (EYFS). (المصدر: https://jellyfishnursery.com/)",
+  "about": "حضانة في الدوحة بالمنهج البريطاني وإطار EYFS، فيها غرفة موسيقى ومكتبة وصف للبناء والليغو وحديقة للأنشطة الخارجية.",
+  "facts": [
+   "الدوحة",
+   "المنهج البريطاني EYFS"
+  ],
+  "url": "https://jellyfishnursery.com/about-us/",
+  "limited": false,
+  "warn": "الإيميل ظاهر في موقعها الرسمي. لا صفحة توظيف. الحضانات توظف نساء غالباً، ولم أجد شرطاً مكتوباً.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "تقدم حضانتكم رعاية خاصة للطفل المنتظم إذا احتاج إليها جسدياً أو نفسياً. (المصدر: https://www.kalimatnursery.com/home-ar.html)",
+  "about": "حضانة خاصة في الدوحة لها فروع في النعيجة والغرافة وشارع 22 فبراير. تعتمد التعلم باللعب، ومن خدماتها رعاية خاصة للطفل المنتظم الذي لديه حاجة جسدية أو نفسية، ودعم أسري مع مستشارين تربويين.",
+  "facts": [
+   "فروع: النعيجة والغرافة و22 فبراير",
+   "رعاية خاصة لأطفال الحضانة",
+   "تعلّم باللعب"
+  ],
+  "url": "https://www.kalimatnursery.com/home-ar.html",
+  "limited": false,
+  "warn": "الإيميل ظاهر في موقعها الرسمي. صفحة الفريق تذكر معلمات ومساعدات ومربيات، فقد يكون التوظيف للنساء فقط. صفحة الانضمام نموذج عام بلا شواغر محددة.",
+  "careers_url": "https://www.kalimatnursery.com/join-ar.html",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "تستقبل حضانتكم الأطفال من عمر 12 شهراً حتى 4 سنوات وفق إطار EYFS البريطاني. (المصدر: https://littleseeds.qa/ar/about)",
+  "about": "حضانة في منطقة العِبّ بالدوحة تأسست عام 2021، تستقبل الأطفال من 12 شهراً حتى 4 سنوات في 7 فصول، وتعمل وفق إطار EYFS البريطاني.",
+  "facts": [
+   "العِبّ",
+   "تأسست 2021",
+   "من 12 شهراً حتى 4 سنوات"
+  ],
+  "url": "https://littleseeds.qa/ar/about",
+  "limited": false,
+  "warn": "الإيميل ظاهر في موقعها الرسمي (نطاق الإيميل lsn.education يختلف عن نطاق الموقع littleseeds.qa). الموقع يتحدث عن معلمات، فقد يكون التوظيف للنساء فقط. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 36,
+  "fact": "تستقبل حضانة كندر أكاديمي في الثمامة الأطفال من عمر شهرين حتى 4 سنوات وتتبع إطار EYFS البريطاني. (المصدر: https://www.kinderacademynursery.com/)",
+  "about": "حضانة في الثمامة بالدوحة تعمل منذ أكثر من 7 سنوات، تستقبل الأطفال من شهرين حتى 4 سنوات وتتبع إطار EYFS البريطاني.",
+  "facts": [
+   "الثمامة، الدوحة",
+   "من شهرين حتى 4 سنوات",
+   "EYFS"
+  ],
+  "url": "https://www.kinderacademynursery.com/",
+  "limited": false,
+  "warn": "الإيميل ظاهر في موقعها الرسمي. فريق التدريس الظاهر في الموقع من المعلمات، فقد يكون التوظيف للنساء فقط. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 37,
+  "fact": "يشمل منهجكم التعلم الاجتماعي والعاطفي والنمو المعرفي ومبادئ القراءة والكتابة. (المصدر: https://www.pioneerskindergarten.com/)",
+  "about": "روضة خاصة في الدفنة بالدوحة. يشمل منهجها التعلم الاجتماعي والعاطفي والنمو المعرفي ومبادئ القراءة والكتابة والتفكير الرياضي والفنون. يصنفها دليل mdares ضمن المنهج الأمريكي.",
+  "facts": [
+   "الدفنة / القطيفية، الدوحة",
+   "رياض أطفال",
+   "المنهج الأمريكي بحسب الدليل"
+  ],
+  "url": "https://www.pioneerskindergarten.com/",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). الإيميل المنشور في موقعها info@pioneerskindergarten.com نطاقه بلا خادم بريد فلا يُستخدم.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 38,
+  "fact": "تقدم روضة برمنجهام الدولية مرحلتي الروضة الأولى والثانية في معيذر بالمنهج البريطاني. (المصدر: https://mdares.ai/qa-en/schools/birmingham-international-kindergarten)",
+  "about": "روضة خاصة في معيذر الجنوبي بالريان، فيها KG1 وKG2 بالمنهج البريطاني بحسب دليل mdares.",
+  "facts": [
+   "معيذر، الريان",
+   "KG1 وKG2",
+   "المنهج البريطاني"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/birmingham-international-kindergarten",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). لا موقع رسمياً لها، والمعلومات من دليل mdares.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "تقع روضتكم في منطقة السودان بالدوحة وتقدم المنهج البريطاني. (المصدر: https://mdares.ai/qa-en/schools/coventry-kindergarten)",
+  "about": "روضة خاصة في منطقة السودان بالدوحة، تقدم المنهج البريطاني بحسب دليل mdares.",
+  "facts": [
+   "السودان، الدوحة",
+   "المنهج البريطاني"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/coventry-kindergarten",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). موقعها coventrykindergarten.online لم يفتح عندي، والمعلومات من دليل mdares.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 40,
+  "fact": "تجمع روضتكم في قرية بروة بين إطار EYFS البريطاني وأساليب مونتيسوري. (المصدر: https://www.qatarliving.com/en/properties/schools/36_bedford_kindergarten_qatar)",
+  "about": "روضة خاصة مختلطة في قرية بروة، للأعمار من 3 إلى 5 سنوات. تتبع إطار EYFS البريطاني مع أساليب مونتيسوري، ولغتا التدريس العربية والإنجليزية.",
+  "facts": [
+   "قرية بروة",
+   "EYFS ومونتيسوري",
+   "عربي وإنجليزي"
+  ],
+  "url": "https://www.qatarliving.com/en/properties/schools/36_bedford_kindergarten_qatar",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). المعلومات من صفحة الروضة في دليل Qatar Living بلا تاريخ. الموقع المذكور فيه bedforqatar.com لا يفتح.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 41,
+  "fact": "تستقبل روضتكم في معيذر الأطفال من مرحلة ما قبل الروضة حتى الروضة الثانية. (المصدر: https://mdares.ai/qa-ar/schools/creative-international-kindergarten)",
+  "about": "روضة خاصة في معيذر بالريان، وتظهر أيضاً باسم روضة المبدعون الصغار. فيها ما قبل الروضة وKG1 وKG2 للبنين والبنات، ويصنفها دليل mdares ضمن المنهج البريطاني.",
+  "facts": [
+   "معيذر، الريان",
+   "من ما قبل الروضة حتى KG2",
+   "المنهج البريطاني بحسب الدليل"
+  ],
+  "url": "https://mdares.ai/qa-ar/schools/creative-international-kindergarten",
+  "limited": false,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). لا موقع رسمياً لها، والمعلومات من دليل mdares، وتقييمات الأهالي فيه منخفضة (1.4 من 5).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 42,
+  "fact": "روضة الحماد الدولية المتطورة روضة خاصة في قطر. (المصدر: https://www.edu.gov.qa/ar/Content/ListOfPrivateSchools/?file=c5e0e026-c565-4be4-8182-ec1aa3d91cf4)",
+  "about": "روضة خاصة مدرجة في قائمة وزارة التربية والتعليم القطرية للمدارس ورياض الأطفال الخاصة. لم أجد لها موقعاً ولا صفحة تعريفية.",
+  "facts": [
+   "روضة خاصة في قطر",
+   "مدرجة في قائمة الوزارة"
+  ],
+  "url": "https://www.edu.gov.qa/ar/Content/ListOfPrivateSchools/?file=c5e0e026-c565-4be4-8182-ec1aa3d91cf4",
+  "limited": true,
+  "warn": "هذا إيميل المدرسة لدى وزارة التربية (قائمة المدارس الخاصة الرسمية). معلومات قليلة: لا موقع لها ولا منهج معروف، والاسم العربي ترجمة للاسم الإنجليزي في القائمة ويحتاج تأكيداً.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

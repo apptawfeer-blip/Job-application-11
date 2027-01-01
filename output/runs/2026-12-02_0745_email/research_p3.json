@@ -1,0 +1,193 @@
+[
+ {
+  "id": 21,
+  "fact": "تتبع Lifetime Nursery (وقت الحياة) منهج المرحلة التأسيسية البريطاني EYFS في فرعيها بعنيزة والنعيجة بالدوحة (المصدر: https://www.lifetimenursery.qa/our-curriculum-at-lifetime-nursery-qatar/).",
+  "about": "Lifetime Nursery (حضانة وقت الحياة) حضانة بالإنجليزية في الدوحة لها فرعان في عنيزة والنعيجة، وتتبع لمجموعة Enara Education. تعتمد منهج EYFS البريطاني للأطفال من شهرين حتى 4 سنوات، مع حصص اختيارية بالعربية والفرنسية والتربية الإسلامية.",
+  "facts": [
+   "حضانة بالإنجليزية بمنهج EYFS",
+   "فرعان: عنيزة والنعيجة",
+   "الأعمار من شهرين حتى 4 سنوات",
+   "تتبع Enara Education"
+  ],
+  "url": "https://www.lifetimenursery.qa/",
+  "limited": false,
+  "warn": "الإيميل reception@lifetimenursery.com منشور في الموقع الرسمي لفرع النعيجة (نفس رقم الملف)، وهو إيميل استقبال لا موارد بشرية. لا توجد صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 22,
+  "fact": "روضة قمم (ABC 123 سابقاً) في الوكرة، ورسالتها المعلنة توفير فرص تربوية متكافئة لجميع الأطفال (المصدر: https://abc123kg8.wixsite.com/abckindergarten).",
+  "about": "روضة قمم، وكانت تُعرف بروضة ABC 123، روضة خاصة مرخصة من وزارة التربية والتعليم في الوكرة. تذكر في موقعها أن رسالتها توفير فرص تربوية متكافئة لجميع الأطفال ونموهم الشامل، ويذكر دليل مدارس أنها تعلّم بالإنجليزية مع حلقات لتحفيظ القرآن.",
+  "facts": [
+   "روضة خاصة في الوكرة (منطقة 90)",
+   "مرخصة من وزارة التربية والتعليم والتعليم العالي",
+   "يذكر الدليل أنها تتبع المنهج البريطاني"
+  ],
+  "url": "https://abc123kg8.wixsite.com/abckindergarten",
+  "limited": true,
+  "warn": "الإيميل في الملف abcwakra@education.qa من دليل mdares فقط، أما موقع الروضة نفسه فينشر abc123.kg@education.qa فاستخدمته. الدليل يصف المنهج بالبريطاني لكن موقعها بالعربية فكتبت بالعربية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "abc123.kg@education.qa",
+  "better_email_src": "https://abc123kg8.wixsite.com/abckindergarten",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "Kiddy Corner Daycare حضانة في Qanat Quartier بجزيرة اللؤلؤة تأسست في يوليو 2016 (المصدر: https://kcnthepearl.com/about-us/).",
+  "about": "Kiddy Corner Daycare حضانة خاصة في Qanat Quartier بجزيرة اللؤلؤة في الدوحة، تأسست في يوليو 2016. تستقبل الأطفال من شهرين حتى الخامسة في صفوف للرضع والدارجين وما قبل المدرسة، وموقعها بالإنجليزية وفريقها متعدد الجنسيات. مديرتها العامة سهيلة الحديدي (Souhaila El-Hadidy).",
+  "facts": [
+   "حضانة في جزيرة اللؤلؤة منذ 2016",
+   "الأعمار من شهرين حتى 5 سنوات",
+   "المديرة العامة: Souhaila El-Hadidy (من موقعها)"
+  ],
+  "url": "https://kcnthepearl.com/",
+  "limited": false,
+  "warn": "إيميل الملف خاطئ النطاق (kcthepearl.com بلا خادم بريد). الموقع الرسمي ينشر souhaila.alhadidi@kcnthepearl.com (النطاق الصحيح، له خادم Zoho)، وهو إيميل المديرة العامة. اللغة غُيّرت إلى الإنجليزية لأن الحضانة بالإنجليزية وفريقها دولي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "souhaila.alhadidi@kcnthepearl.com",
+  "better_email_src": "https://kcnthepearl.com/contact-us/",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "Clover Leaf Nursery تعمل منذ 2021 في المرخية بالدوحة، وتعتمد على إطار EYFS مع أساليب مونتيسوري وريجيو إميليا (المصدر: https://cloverleafnursery.qa/about-us/).",
+  "about": "Clover Leaf Nursery حضانة دولية في المرخية بالدوحة افتُتحت عام 2021، تستقبل الأطفال من شهرين حتى نحو 4 سنوات. تعتمد على إطار EYFS البريطاني مع أساليب مونتيسوري وريجيو إميليا، وشعارها التعلم بالحب والرعاية.",
+  "facts": [
+   "حضانة دولية في المرخية منذ 2021",
+   "EYFS مع مونتيسوري وريجيو إميليا",
+   "صفحة التوظيف تقول إنها تستقبل الطلبات حالياً عبر نموذج"
+  ],
+  "url": "https://cloverleafnursery.qa/",
+  "limited": false,
+  "warn": "موقعها يحجب الأدوات الآلية وقُرئ عبر WebFetch. إيميل الملف cloverleaf@education.qa من دليل فقط، والموقع الرسمي ينشر info@cloverleafnursery.qa فاستخدمته. صفحة التوظيف فيها نموذج طلب عبر الموقع (يمكن التقديم عليه أيضاً). اللغة غُيّرت إلى الإنجليزية (حضانة دولية).",
+  "careers_url": "https://cloverleafnursery.qa/careers/",
+  "vacancy": "",
+  "better_email": "info@cloverleafnursery.qa",
+  "better_email_src": "https://cloverleafnursery.qa/about-us/",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "حضانة السنافر في الوكرة تقبل الأطفال من عمر سنة إلى أقل من 4 سنوات (المصدر: https://alsanafer.qa/newnursery/registration.php).",
+  "about": "حضانة السنافر حضانة خاصة في الوكرة تستقبل الرضع والدارجين وأطفال ما قبل الروضة من سنة إلى أقل من 4 سنوات، ودوامها من الأحد إلى الخميس. تعتمد التعلم باللعب وتهتم بالقيم والعادات القطرية.",
+  "facts": [
+   "حضانة في الوكرة",
+   "الأعمار من سنة إلى أقل من 4 سنوات",
+   "التعلم باللعب"
+  ],
+  "url": "https://alsanafer.qa/newnursery/registration.php",
+  "limited": false,
+  "warn": "نطاق alsanafer.qa بلا خادم بريد، لكن الإيميل المستخدم alsanafer@education.qa منشور في موقع الحضانة الرسمي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "nursery",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "Amman Academy مدرسة دولية ثنائية اللغة ضمن مجموعة Nord Anglia، تقدم برامج البكالوريا الدولية من الروضة حتى الدبلوم (المصدر: https://www.nordangliaeducation.com/amman-academy).",
+  "about": "أكاديمية عمّان مدرسة دولية ثنائية اللغة (إنجليزي وعربي) في عمّان، تأسست عام 1991 وانضمت إلى مجموعة Nord Anglia Education عام 2022. تقدم الروضة وبرامج البكالوريا الدولية PYP وMYP وDP للأعمار من 3 إلى 18 سنة.",
+  "facts": [
+   "مدرسة IB ثنائية اللغة",
+   "جزء من Nord Anglia Education",
+   "مديرتها Yasmin Nassif",
+   "إيميل الموارد البشرية منشور في صفحة التوظيف"
+  ],
+  "url": "https://www.nordangliaeducation.com/amman-academy",
+  "limited": false,
+  "warn": "الوظائف تُعلن عبر بوابة Nord Anglia (careers.nordangliaeducation.com) ولم أجد وظيفة دعم تعلم معلنة لها الآن.",
+  "careers_url": "https://www.nordangliaeducation.com/amman-academy/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "افتتح الملك عبدالله الأول مدارس الكلية العلمية الإسلامية عام 1947، ولها حرمان في جبل عمّان والجبيهة (المصدر: https://www.iec.edu.jo/en).",
+  "about": "مدارس الكلية العلمية الإسلامية مدارس خاصة في عمّان تأسست عام 1947 وتشرف عليها جمعية الثقافة الإسلامية، ولها حرمان في جبل عمّان والجبيهة. تقدم البرنامج الوطني والبريطاني والأمريكي والبكالوريا الدولية وBTEC، وفيها أكثر من 7,200 طالب و1,250 موظفاً.",
+  "facts": [
+   "تأسست 1947",
+   "حرمان: جبل عمّان والجبيهة",
+   "برامج وطني وبريطاني وأمريكي وIB",
+   "بوابة توظيف إلكترونية"
+  ],
+  "url": "https://www.iec.edu.jo/en",
+  "limited": false,
+  "warn": "الإيميل relation@islamic-ec.edu.jo إيميل العلاقات العامة وهو الوحيد المنشور في الموقع. للمدرسة بوابة توظيف بنموذج إلكتروني (careers.iec.edu.jo)، فيُستحسن التقديم عبرها أيضاً.",
+  "careers_url": "https://careers.iec.edu.jo/web/#/wizard/onlineApplicationforms",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "",
+  "about": "",
+  "facts": [],
+  "url": "https://www.nordangliaeducation.com/amman-academy",
+  "limited": true,
+  "warn": "",
+  "careers_url": "https://www.nordangliaeducation.com/amman-academy/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": true,
+  "drop_reason": "تكرار لأكاديمية عمّان (id 26، نفس hr@aa.edu.jo)."
+ },
+ {
+  "id": 29,
+  "fact": "",
+  "about": "مدارس وروضة الألفية الجديدة مدرسة خاصة مختلطة بالمنهج الوطني في شفا بدران بعمّان (دليل مدارسنا).",
+  "facts": [],
+  "url": "https://madaresonajo.com/",
+  "limited": true,
+  "warn": "لا موقع رسمي ولا صفحة رسمية تظهر الإيميل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": true,
+  "drop_reason": "الإيميل nm.school@ymail.com من دليل مدارسنا فقط ولم أجد موقعاً أو صفحة رسمية للمدرسة تؤكده أو إيميلاً بديلاً."
+ },
+ {
+  "id": 30,
+  "fact": "",
+  "about": "مدارس وروضة العرين مدرسة خاصة مختلطة بالمنهج الوطني (روضة وأساسي) في عين الباشا بالبلقاء (دليل مدارسنا).",
+  "facts": [],
+  "url": "https://madaresonajo.com/en/institutions/Al-Areen-Schools-and-kindergarten",
+  "limited": true,
+  "warn": "لها جوال في الدليل +962777815208 يمكن استخدامه للواتساب بطلب المستخدم.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": true,
+  "drop_reason": "الإيميل areens688@gmial.com خطأ إملائي في النطاق (gmial.com بلا خادم بريد)، ولا موقع رسمي، ولم أجد إيميلاً رسمياً بديلاً (لا أخمّن التصحيح)."
+ }
+]

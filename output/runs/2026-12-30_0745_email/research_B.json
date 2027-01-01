@@ -1,0 +1,302 @@
+[
+ {
+  "id": 17,
+  "fact": "روضة خاصة في الدوحة (المصدر: https://www.edu.gov.qa/ar/Content/ListOfPrivateSchools/?file=c5e0e026-c565-4be4-8182-ec1aa3d91cf4)",
+  "about": "روضة خاصة في الدوحة، مدرجة في قائمة وزارة التربية والتعليم القطرية للمدارس ورياض الأطفال الخاصة. لم أجد لها موقعاً ولا صفحة في أدلة المدارس.",
+  "facts": [
+   "روضة خاصة",
+   "الدوحة"
+  ],
+  "url": "https://www.edu.gov.qa/ar/Content/ListOfPrivateSchools/?file=c5e0e026-c565-4be4-8182-ec1aa3d91cf4",
+  "limited": true,
+  "warn": "لا موقع لها ولم أجد منهجها ولا عنوانها التفصيلي. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "تتبع روضة الشموخ في الوكرة المنهج البريطاني وفيها KG1 وKG2 وKG3 (المصدر: https://mdares.ai/qa-en/schools/al-shomoukh-for-excellence-international-kindergarten-al-wakra-branch)",
+  "about": "روضة دولية في الوكرة للبنين والبنات بالمنهج البريطاني، وفيها KG1 وKG2 وKG3 بحسب دليل مدارس.",
+  "facts": [
+   "المنهج البريطاني",
+   "KG1 إلى KG3",
+   "الوكرة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/al-shomoukh-for-excellence-international-kindergarten-al-wakra-branch",
+  "limited": false,
+  "warn": "من مجموعة أكاديمية الشموخ الدولية (روضة الحمامة) التي جُهّزت رسالتها في المكتب يوم 29/12: باعد بين الرسالتين. لا موقع رسمي لها، ويسميها الدليل \"روضة الشموخ للامتياز الدولية\". المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 19,
+  "fact": "تتبع روضة ريتشموند الدولية في أم السنيم المنهج البريطاني (المصدر: https://abh.richmonddoha.com/careers-2/)",
+  "about": "روضة دولية في أم السنيم بالدوحة، من مدرسة ريتشموند الدولية التي تأسست عام 2019. تتبع المنهج البريطاني.",
+  "facts": [
+   "المنهج البريطاني",
+   "المدرسة الأم تأسست 2019",
+   "أم السنيم، الدوحة"
+  ],
+  "url": "https://abh.richmonddoha.com/",
+  "limited": false,
+  "warn": "راسلنا المدرسة الأم Richmond International School يوم 28/11 (ask@richmonddoha.com). صفحة التوظيف تطلب تعبئة نموذج طلب وإرساله إلى recruitment@richmonddoha.com وتذكر أن السير الذاتية وحدها لا تُقبل، وإعلاناتها كلها من 2023 ومنتهية. الإيميل المستخدم من قائمة وزارة التربية الرسمية.",
+  "careers_url": "https://abh.richmonddoha.com/careers-2/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 20,
+  "fact": "تستقبل روضة نور الخليج الأطفال من 3 إلى 6 سنوات، ولها فرعان في الهلال والدحيل (المصدر: https://nooralkhaleej.com/preschool/curriculum)",
+  "about": "روضة دولية بالمنهج البريطاني للأطفال من 3 إلى 6 سنوات، وهي فرع الدحيل من مدرسة نور الخليج الدولية التي تأسست عام 2002. للروضة فرع آخر في الهلال.",
+  "facts": [
+   "المنهج البريطاني",
+   "من 3 إلى 6 سنوات",
+   "فرعا الهلال والدحيل"
+  ],
+  "url": "https://nooralkhaleej.com/preschool/welcome",
+  "limited": false,
+  "warn": "راسلنا المدرسة الأم Noor Al Khaleej International School يوم 28/11 على إيميل التوظيف jobs@nooralkhaleej.com. صفحة التوظيف تقول إنه لا شواغر حالياً، وتقبل السير على ذلك الإيميل، وتشترط بكالوريوس تربية أو ما يعادله وخبرة 3 سنوات. الإيميل المستخدم لفرع الدحيل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "https://nooralkhaleej.com/resources/career",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 21,
+  "fact": "تتبع روضة فانتج الدولية المنهج الأمريكي في منطقة الخيسة (المصدر: https://mdares.ai/qa-en/schools/vantage-international-kindergarten)",
+  "about": "حضانة وروضة دولية في الخيسة بالضعاين، للبنين والبنات، بالمنهج الأمريكي بحسب دليل مدارس. يذكر موقعها أنها تهيئ الأطفال للمرحلة الابتدائية.",
+  "facts": [
+   "المنهج الأمريكي",
+   "حضانة وروضة",
+   "الخيسة، الضعاين"
+  ],
+  "url": "https://www.vantagekg.com/",
+  "limited": false,
+  "warn": "الموقع يعرض إيميل Gmail (Vantageinternationalkg@gmail.com). الإيميل المستخدم من قائمة وزارة التربية الرسمية واسمه مختلف (alafdaliya.kg)، فتأكد أنه للروضة نفسها. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 22,
+  "fact": "تتبع روضة الدفنة الدولية المنهج الأمريكي في منطقة عنيزة (المصدر: https://mdares.ai/qa-en/schools/dafna-international-kindergarten)",
+  "about": "روضة دولية في عنيزة بالدوحة، للبنين والبنات، بالمنهج الأمريكي بحسب دليل مدارس.",
+  "facts": [
+   "المنهج الأمريكي",
+   "بنين وبنات",
+   "عنيزة، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/dafna-international-kindergarten",
+  "limited": false,
+  "warn": "موقعها dafnaikg.com لم يفتح. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "تعلّم روضة الريادة اللغة العربية بمنهج نور البيان (المصدر: https://alreyadahkindergarten.com/)",
+  "about": "روضة في اللقطة بالريان للأطفال من 3 إلى 5 سنوات (Pre-KG وKG1 وKG2). برنامجها فيه القرآن الكريم واللغة العربية بمنهج نور البيان والإنجليزية والحساب الذهني.",
+  "facts": [
+   "Pre-KG وKG1 وKG2",
+   "العربية بمنهج نور البيان",
+   "اللقطة، الريان"
+  ],
+  "url": "https://alreyadahkindergarten.com/",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى العربية لأنها روضة محلية تركز على العربية والقرآن. الموقع يعرض إيميل Gmail (pioneershipnursery019@gmail.com)، والإيميل المستخدم من قائمة وزارة التربية الرسمية. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "تطبق روضة السنافر الدولية إطار EYFS البريطاني مع حصص اللغة العربية والقرآن الكريم (المصدر: http://alsanafer.qa/newsite/index.php)",
+  "about": "روضة في الوكرة للأطفال من 3 إلى 6 سنوات. تطبق إطار EYFS البريطاني وبرنامج جولي فونيكس، مع اللغة العربية والقاعدة النورانية والقرآن الكريم.",
+  "facts": [
+   "إطار EYFS البريطاني",
+   "من 3 إلى 6 سنوات",
+   "الوكرة"
+  ],
+  "url": "http://alsanafer.qa/newsite/index.php",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى العربية لأن موقع الروضة عربي. راسلنا حضانة السنافر (Smurfs Nursery) من الجهة نفسها يوم 2/12 على alsanafer@education.qa. إيميل الروضة ظاهر في موقعها الرسمي. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "تعلّم روضة العبقري الصغير الدولية العربية والفرنسية والإنجليزية (المصدر: https://www.alabqarialsaghir-kindergarten.com/)",
+  "about": "روضة في الدوحة يتضمن منهجها الفرنسية والعربية والإنجليزية والتربية الإسلامية والموسيقى والرياضة. يصنفها دليل مدارس ضمن المنهج الفرنسي في عين خالد.",
+  "facts": [
+   "العربية والفرنسية والإنجليزية",
+   "عين خالد، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/al-abqari-al-saghir-international-kindergarten",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى العربية لأن موقع الروضة عربي. موقعها يبدو مخترقاً: صفحة \"من نحن\" تعرض محتوى قمار، فلا تفتحه، ووضعت رابط دليل مدارس بدلاً منه. الموقع يعرض إيميل Gmail، والإيميل المستخدم من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "تعتمد روضة فرساي الدولية منهجاً ثنائي اللغة بالعربية والفرنسية (المصدر: https://mdares.ai/qa-en/schools/versailles-international-kindergarten)",
+  "about": "روضة دولية في المرخية بالدوحة تأسست عام 2014، بالمنهج الفرنسي وبرنامج ثنائي اللغة (عربي وفرنسي) بحسب دليل مدارس.",
+  "facts": [
+   "المنهج الفرنسي",
+   "عربي وفرنسي",
+   "تأسست 2014",
+   "المرخية، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/versailles-international-kindergarten",
+  "limited": false,
+  "warn": "لغة التدريس عربية وفرنسية، وعامر لا يذكر الفرنسية في سيرته. موقعها versailleskindergarten.com لم يفتح. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "تستقبل روضة قرطبة الدولية الأطفال من 3 إلى 5 سنوات بالمنهج البريطاني (المصدر: https://mdares.ai/qa-en/schools/qurtoba-international-kindergarten)",
+  "about": "روضة دولية في مدينة خليفة الشمالية بالدوحة تأسست عام 2010. تتبع المنهج البريطاني للأطفال من 3 إلى 5 سنوات بحسب دليل مدارس.",
+  "facts": [
+   "المنهج البريطاني",
+   "من 3 إلى 5 سنوات",
+   "تأسست 2010",
+   "مدينة خليفة الشمالية"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/qurtoba-international-kindergarten",
+  "limited": false,
+  "warn": "موقعها qurtobakindergarten.com لم يفتح. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "تتبع روضة جسر المعرفة الدولية المنهج الأمريكي لمرحلة ما قبل المدرسة (المصدر: https://mdares.ai/qa-en/schools/knowledge-bridge-international-kindergarten)",
+  "about": "روضة دولية في جريان نجيمة بالدوحة، للبنين والبنات، بالمنهج الأمريكي لمرحلة ما قبل المدرسة بحسب دليل مدارس.",
+  "facts": [
+   "المنهج الأمريكي",
+   "ما قبل المدرسة",
+   "جريان نجيمة، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/knowledge-bridge-international-kindergarten",
+  "limited": false,
+  "warn": "موقعها knowledgebridge-edu.com لا يعمل. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "تتبع روضة الضياء الدولية المنهج البريطاني لمرحلة ما قبل المدرسة (المصدر: https://mdares.ai/qa-en/schools/aldiaa-international-kindergarten)",
+  "about": "روضة دولية للبنين والبنات بالمنهج البريطاني، وفي برنامجها اللغة العربية وتحفيظ القرآن الكريم بحسب دليل مدارس.",
+  "facts": [
+   "المنهج البريطاني",
+   "بنين وبنات",
+   "الضعاين"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/aldiaa-international-kindergarten",
+  "limited": false,
+  "warn": "لا موقع لها، والدليل يذكر عنوانين مختلفين (الخيسة وخوير حسان). المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "تتبع روضة برايت هورايزن الدولية المنهج البريطاني في مدينة خليفة الشمالية، وفيها KG1 وKG2 (المصدر: https://mdares.ai/qa-en/schools/bright-horizon-international-kindergarten)",
+  "about": "روضة دولية في مدينة خليفة الشمالية بالدوحة، للبنين والبنات، بالمنهج البريطاني وفيها KG1 وKG2 بحسب دليل مدارس.",
+  "facts": [
+   "المنهج البريطاني",
+   "KG1 وKG2",
+   "مدينة خليفة الشمالية"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/bright-horizon-international-kindergarten",
+  "limited": false,
+  "warn": "لا موقع لها. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "روضة رواد المستقبل الدولية مخصصة لمرحلة الروضة فقط وتدرّس بالمنهج البريطاني (المصدر: https://mdares.ai/qa-en/schools/future-pioneers-international-kindergarten)",
+  "about": "روضة دولية في روضة الحمامة بالضعاين، لمرحلة الروضة فقط، بالمنهج البريطاني بحسب دليل مدارس.",
+  "facts": [
+   "المنهج البريطاني",
+   "مرحلة الروضة فقط",
+   "روضة الحمامة، الضعاين"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/future-pioneers-international-kindergarten",
+  "limited": false,
+  "warn": "لا موقع لها. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

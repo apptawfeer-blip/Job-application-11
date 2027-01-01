@@ -1,0 +1,52 @@
+[
+ {
+  "id": 35,
+  "field": "drop",
+  "new_value": true,
+  "reason": "Duplicate: Indian School Al-Seeb, recruitment@indianschoolseeb.com, already SENT on 2026-12-02 (applications_log row 227; ledger run 2026-12-01_0744_email)."
+ },
+ {
+  "id": 33,
+  "field": "drop",
+  "new_value": true,
+  "reason": "Duplicate: American International School Kuwait, info@ais.edu.kw, was already drafted to the desk in run 2026-12-14_0744_email (ledger, same email and same subject). Not a chain issue: same school, same address."
+ },
+ {
+  "id": 31,
+  "field": "drop",
+  "new_value": true,
+  "reason": "Duplicate: Emirates Autism Center, info@emiratesautism.ae, was already drafted to the desk in run 2026-12-14_0744_email (ledger). Also the site says applications are accepted only via its jobs portal."
+ },
+ {
+  "id": 18,
+  "field": "drop",
+  "new_value": true,
+  "reason": "The Toddler House careers page says they are looking for female teachers and assistants only; same reason research used to drop 20 PreScholars."
+ },
+ {
+  "id": 17,
+  "field": "drop",
+  "new_value": true,
+  "reason": "Kipina careers page (checked 17/12): applications without a 2-minute video link are not forwarded to the school, and teachers need native English or IELTS 8. An email with only a CV will not be processed."
+ },
+ {
+  "id": 36,
+  "field": "drop",
+  "new_value": true,
+  "reason": "info@kgis-edu.com comes from the Edarabia directory only; it is not on the official site kgis.edu.om (contact page publishes no email, checked 17/12) and kgis-edu.com is not the school's domain. Same rule research applied to 4 and 13. Apply via the Inspired careers portal instead."
+ },
+ {
+  "id": 30,
+  "field": "items[0]",
+  "old_value": "قدّمت دورات في تعديل السلوك والتعامل مع ذوي الهمم في جامعة عمّان الأهلية وجامعة البتراء.",
+  "new_value": "قدّمت دورات في تعديل السلوك والتعامل مع ذوي الهمم في جامعة عمّان الأهلية، وورشة في تعديل السلوك في جامعة البتراء.",
+  "reason": "Faithfulness to cv_content.py: the People of Determination courses were at Al-Ahliyya Amman University only; Petra was a behaviour-modification workshop."
+ },
+ {
+  "id": 39,
+  "field": "paras[0]",
+  "old_value": "Dear The Asian School Hiring Team,",
+  "new_value": "Dear Hiring Team at The Asian School,",
+  "reason": "'Dear The Asian School Hiring Team' reads awkwardly in English."
+ }
+]

@@ -1,0 +1,335 @@
+[
+ {
+  "id": 35,
+  "fact": "",
+  "about": "مركز برنس لتأهيل النطق في أبوظبي مدرج في دليل disability-hub، لكن موقعه p5mc.com لا يعمل.",
+  "facts": [
+   "أبوظبي",
+   "تأهيل النطق",
+   "الموقع لا يستجيب"
+  ],
+  "url": "https://disability-hub.com/arab-world-directory/page/7/",
+  "limited": true,
+  "warn": "نطاق p5mc.com بلا خادم بريد (لا MX) والموقع لا يستجيب، ولم أجد موقعاً أو إيميلاً رسمياً بديلاً.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": true,
+  "drop_reason": "نطاق الإيميل admin@p5mc.com بلا خادم بريد والموقع لا يعمل، ولا يوجد إيميل رسمي بديل."
+ },
+ {
+  "id": 36,
+  "fact": "يخدم مركز SNF في دبي الشباب من ذوي الاحتياجات الخاصة من عمر 14 سنة فما فوق، ببرنامج صباحي وبرامج مسائية فردية منها العلاج السلوكي بأساليب ABA والتدريب المهني (المصدر: https://snfgroup.com/what-we-do/).",
+  "about": "مركز تطوير مستقبل ذوي الاحتياجات الخاصة (SNF) في المنخول بدبي يركز على تمكين الشباب من ذوي الاحتياجات الخاصة فوق 14 سنة ليصبحوا معتمدين على أنفسهم شخصياً ومهنياً. يقدم برنامجاً صباحياً شاملاً وجلسات مسائية فردية (علاج سلوكي ABA، تدريب مهني، حاسوب)، وبرامج تدريب وتوظيف، وله قاعدة متطوعين تزيد على 1500.",
+  "facts": [
+   "دبي، المنخول",
+   "شباب من ذوي الاحتياجات الخاصة فوق 14 سنة",
+   "علاج سلوكي ABA وتدريب مهني",
+   "صفحة Join Our Team بوظيفة معلنة"
+  ],
+  "url": "https://snfgroup.com/what-we-do/",
+  "limited": false,
+  "warn": "وظيفة معلنة في صفحة Join Our Team: المطلوب بكالوريوس تربية خاصة وخبرة 1–2 سنة، والسيرة إلى info@snfgroup.com (الإعلان بلا مسمى محدد وبلا موعد نهائي، وصورته مرفوعة 10/2025). الإعلان بالإنجليزية، فكُتبت الرسالة بالإنجليزية والسيرة الكاملة (Full) لأنه مركز لا مدرسة. الإيميل منشور في الموقع.",
+  "careers_url": "https://snfgroup.com/get-involved/#joinourteam",
+  "vacancy": "Special Education (Bachelor's Degree in Special Education, 1-2 years experience; send CV to info@snfgroup.com) | https://snfgroup.com/get-involved/#joinourteam | لا يوجد موعد نهائي",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 37,
+  "fact": "",
+  "about": "اتحاد الإمارات لرياضة المعاقين في الشارقة يدير المنتخبات والمشاركات البارالمبية والبطولات الرياضية لأصحاب الهمم.",
+  "facts": [
+   "الشارقة",
+   "اتحاد رياضي بارالمبي",
+   "لا برامج تعليمية"
+  ],
+  "url": "https://www.uaedsf.ae/",
+  "limited": false,
+  "warn": "جهة رياضية بحتة (منتخبات وبطولات)، ولا يظهر في موقعها أي عمل تعليمي أو تربية خاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": true,
+  "drop_reason": "اتحاد رياضي للمنتخبات والبطولات، بلا برامج تعليمية أو وظائف تربية خاصة."
+ },
+ {
+  "id": 38,
+  "fact": "يعمل مركز ويلسون في الإمارات منذ 23 عاماً، ويقدم تقييم التكامل الحسي وبرامج علاجية بفريق متعدد التخصصات من مختصي الصحة والتعليم، وورش عمل للمعلمين (المصدر: https://thewilsoncentre.com/).",
+  "about": "مركز ويلسون لتنمية الطفل وإعادة التأهيل في الشارقة ودبي أسسته شينا ويلسون، ويعمل في الإمارات منذ 23 عاماً. يقدم الاستشارة والفحص المبكر وتقييم التكامل الحسي والعلاج الوظيفي وبرامج علاجية بفريق من مختصي الصحة والتعليم، إضافة إلى ورش عمل للمعلمين.",
+  "facts": [
+   "الشارقة ودبي",
+   "23 عاماً في الإمارات",
+   "تكامل حسي وعلاج وظيفي",
+   "ورش عمل للمعلمين"
+  ],
+  "url": "https://thewilsoncentre.com/",
+  "limited": false,
+  "warn": "نطاق wilsoncentre.ae غير موجود (لا DNS). الموقع الرسمي الحالي thewilsoncentre.com (نفس الهاتف 06 538 3114) ينشر إيميلاً واحداً للتواصل: sheena@sheenawilsonconsulting.com (إيميل المؤسسة شينا ويلسون، نطاق مختلف، MX يعمل). نفس المركز (Wilson Centre for Children) كان في batch_01 وتُخطّي 26/11 لأن نطاق wilsoncentreforchildren.com ميت، ولم يُرسل له. المركز يغلب عليه العلاج الوظيفي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "sheena@sheenawilsonconsulting.com",
+  "better_email_src": "https://thewilsoncentre.com/",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "تعمل مدرسة FAIPS في الأحمدي تحت مظلة جمعية مدارس دلهي العامة (DPS Society) في نيودلهي، وهي معتمدة من المجلس المركزي للتعليم الثانوي CBSE (المصدر: https://www.faipskuwait.com/AboutUs/Index).",
+  "about": "مدرسة الفحيحيل الوطنية الهندية الخاصة (FAIPS) في الأحمدي بالكويت تعمل تحت مظلة جمعية مدارس دلهي العامة وشركة الريان القابضة. معتمدة من CBSE في نيودلهي وتقدم أيضاً O Level، وتضم الروضة والابتدائي والمتوسط والثانوي.",
+  "facts": [
+   "الأحمدي، الكويت",
+   "تحت مظلة DPS Society",
+   "منهج CBSE وO Level",
+   "صفحة وظائف في الموقع"
+  ],
+  "url": "https://www.faipskuwait.com/AboutUs/Index",
+  "limited": false,
+  "warn": "الإيميل info@faipskuwait.com منشور في الموقع (مكتوب معكوساً)، وMX يعمل. صفحة الوظائف محمية ولم تُقرأ.",
+  "careers_url": "https://www.faipskuwait.com/Careers/Index",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 40,
+  "fact": "تقدم مدرسة GEIS في الفحيحيل منهجي CBSE وكامبردج (المصدر: https://www.globaleischool.com/).",
+  "about": "المدرسة الهندية الإنجليزية العالمية (GEIS) في الفحيحيل بالكويت تقدم منهج CBSE ومنهج كامبردج من رياض الأطفال حتى المرحلة الإعدادية الدنيا. في موقعها رابط بعنوان 'Vacancies Available' يحيل لملف خارجي.",
+  "facts": [
+   "الفحيحيل، الكويت",
+   "منهجا CBSE وكامبردج",
+   "رابط وظائف شاغرة في الموقع"
+  ],
+  "url": "https://www.globaleischool.com/",
+  "limited": false,
+  "warn": "الإيميل info@globaleischool.com من دليل edarabia ولا يظهر في الموقع (صفحة التواصل فيها إيميلات وهمية)، لكن MX يعمل. موقع المدرسة قديم (تقويم 2022)، ورابط الوظائف ملف SharePoint خارجي لم يُفتح.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 41,
+  "fact": "مدرسة أكاديمية اللغة الإنجليزية الهندية (IEAS) في الكويت مؤسسة سالزيانية تتبع منهج CBSE (المصدر: https://ieasonline.edu.in/).",
+  "about": "أكاديمية اللغة الإنجليزية الهندية (IEAS) في السالمية بالكويت مؤسسة تعليمية سالزيانية تتبع منهج CBSE. صفحة الوظائف تقول إنه لا شواغر الآن، وترحب بإرسال السيرة إلى info@ieasonline.edu.in.",
+  "facts": [
+   "السالمية، الكويت",
+   "مؤسسة سالزيانية",
+   "منهج CBSE",
+   "تقبل السير الذاتية رغم عدم وجود شواغر"
+  ],
+  "url": "https://ieasonline.edu.in/",
+  "limited": false,
+  "warn": "صفحة الوظائف: لا شواغر حالياً، وتطلب إرسال السيرة إلى info@ieasonline.edu.in و ieaskuwait@gmail.com. استُخدم info@ (منشور، MX يعمل).",
+  "careers_url": "https://ieasonline.edu.in/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 42,
+  "fact": "يعتمد برنامج الأكاديمية الدولية في الكويت (IAK) على المنهج الوطني الإنجليزي (المصدر: https://iak-alshayaschools.com/).",
+  "about": "الأكاديمية الدولية في الكويت (IAK) من مدارس الشايع، مدرسة دولية تدرّس بالإنجليزية وفق المنهج الوطني الإنجليزي من مرحلة الأساس حتى الثانوي. في موقعها صفحة وظائف لرفع السيرة الذاتية.",
+  "facts": [
+   "مدارس الشايع، الكويت",
+   "المنهج الوطني الإنجليزي",
+   "من التأسيسي حتى الثانوي",
+   "صفحة وظائف لرفع السيرة"
+  ],
+  "url": "https://iak-alshayaschools.com/",
+  "limited": false,
+  "warn": "الإيميل info@iak-alshayaschools.com منشور في الموقع وMX يعمل. صفحة الوظائف بلا شواغر معلنة، وفيها رفع للسيرة.",
+  "careers_url": "https://iak-alshayaschools.com/vacancies/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 43,
+  "fact": "تقدم مجموعة ABQ في مدارسها الدولية برنامج 'شامل' لدعم التعلم، بدعم فردي ومختصين يعملون مع معلمي الصفوف وصفوف دامجة (المصدر: https://www.abq.edu.om/seeb-international-school/unique-programmes/shamil-learning-support-programme/).",
+  "about": "مدرسة السيب الدولية من مجموعة ABQ التعليمية في الخوض بمسقط، مدرسة كامبردج دولية تقدم منهجي CIE وGED. تطبق برنامج 'شامل' لدعم التعلم (دعم فردي، مختصون مع معلمي الصفوف، صفوف دامجة، تدريب المعلمين على التدريس المتمايز).",
+  "facts": [
+   "السيب، مسقط",
+   "مجموعة ABQ، منهج كامبردج وGED",
+   "برنامج شامل لدعم التعلم",
+   "التوظيف عبر بوابة ABQ"
+  ],
+  "url": "https://www.abq.edu.om/seeb-international-school/unique-programmes/shamil-learning-support-programme/",
+  "limited": false,
+  "warn": "الإيميل في الملف Info@asseebis.com (دليل، MX يعمل)، لكن الموقع الرسمي ينشر info@abqseeb.edu.om فاستُخدم بدلاً منه. مدرسة شقيقة من ABQ (عزان بن قيس) معتمدة في المكتب 17/12 بإيميلها الخاص info@abqazzan.edu.om، وسوحار (id 44) في نفس الدفعة. بوابة التوظيف careers-page.com/abq-education-group فيها طلبات عامة فقط (KG/ابتدائي/ثانوي).",
+  "careers_url": "https://www.abq.edu.om/seeb-international-school/careers/join-our-team/",
+  "vacancy": "",
+  "better_email": "info@abqseeb.edu.om",
+  "better_email_src": "https://www.abq.edu.om/seeb-international-school/careers/join-our-team/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 44,
+  "fact": "مدرسة صحار الدولية مدرسة كامبردج دولية تقدم منهجي CIE وGED (المصدر: https://www.abq.edu.om/sohar-international-school/).",
+  "about": "مدرسة صحار الدولية من مجموعة ABQ التعليمية في صحار بسلطنة عُمان، مدرسة كامبردج دولية تقدم منهجي CIE وGED، ولها صفحة دعم تعلم ضمن برنامج 'شامل' للمجموعة.",
+  "facts": [
+   "صحار، عُمان",
+   "مجموعة ABQ",
+   "منهج كامبردج وGED",
+   "دعم التعلم (برنامج شامل)"
+  ],
+  "url": "https://www.abq.edu.om/sohar-international-school/",
+  "limited": false,
+  "warn": "الإيميل Info@abqsohar.edu.om منشور في صفحات المدرسة الرسمية وMX يعمل. مدرسة شقيقة من ABQ (عزان بن قيس) معتمدة في المكتب 17/12، والسيب (id 43) في نفس الدفعة، بإيميلات مختلفة. التوظيف أيضاً عبر بوابة ABQ (طلبات عامة).",
+  "careers_url": "https://www.abq.edu.om/sohar-international-school/careers/join-our-team/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 45,
+  "fact": "افتُتحت مدرسة الصعود العالمية في مسقط في سبتمبر 2016، وتتبع منهج كامبردج الدولي من KG1 حتى الصف الثاني عشر (المصدر: https://www.edarabia.com/asoud-global-school-seeb-oman/).",
+  "about": "مدرسة الصعود العالمية (AGS) في وادي البحايص بالسيب، مسقط، افتُتحت في سبتمبر 2016، وتتبع منهج كامبردج الدولي (بريطاني وIGCSE) من KG1 حتى الصف الثاني عشر. تنشر وظائفها على TES وGulfTalent.",
+  "facts": [
+   "السيب، مسقط",
+   "افتُتحت 2016",
+   "منهج كامبردج الدولي",
+   "KG1 حتى الصف 12"
+  ],
+  "url": "https://www.edarabia.com/asoud-global-school-seeb-oman/",
+  "limited": true,
+  "warn": "الموقع الرسمي agsmuscat.com يحوّل إلى agsmuscat.edu.om الذي لا يستجيب الآن (503)، فالمعلومة من edarabia. للمدرسة إيميلان في الملف؛ اختير info@agsmuscat.com (نطاق المدرسة، MX يعمل) بدل registrar@.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@agsmuscat.com",
+  "better_email_src": "https://www.edarabia.com/asoud-global-school-seeb-oman/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 46,
+  "fact": "مدرسة رواد مسقط الدولية (RMIS) مدرسة IB متكاملة تقدم برامج PYP وMYP وDP، مع شهادة GED العُمانية للصفين 11 و12 (المصدر: https://rmis.edu.om/community/join-our-team/).",
+  "about": "مدرسة رواد مسقط الدولية (RMIS، سابقاً الرواد الدولية وشريكة كلية إلسمير البريطانية منذ 2023) تأسست 2012، وهي أول مدرسة IB متكاملة من الروضة حتى الصف 12 في مسقط (2021). تقدم برامج PYP وMYP وDP مع GED العُمانية.",
+  "facts": [
+   "مسقط",
+   "تأسست 2012، IB من الروضة حتى الصف 12",
+   "شراكة مع Ellesmere College (2023)",
+   "تفضّل خبرة IB في التوظيف"
+  ],
+  "url": "https://rmis.edu.om/about/history/",
+  "limited": false,
+  "warn": "موقع Ellesmere Muscat يحوّل الآن إلى rmis.edu.om (المدرسة نفسها باسم جديد: Ruwad Muscat International School). صفحة التوظيف: لا شواغر حالياً، والطلبات المبادرة إلى cv@rmis.edu.om (فريق التوظيف) فاستُخدم بدل info@ellesmeremuscat.com وAdmissions@. تفضّل خبرة IB.",
+  "careers_url": "https://rmis.edu.om/community/join-our-team/",
+  "vacancy": "",
+  "better_email": "cv@rmis.edu.om",
+  "better_email_src": "https://rmis.edu.om/community/join-our-team/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 47,
+  "fact": "تأسست روضة كيدز وورلد في البحرين عام 1996، وأعيدت هيكلتها بالمنهج البريطاني عام 2010 (المصدر: https://kidzworldkindergarten.com/).",
+  "about": "روضة كيدز وورلد في العدلية بالبحرين تأسست 1996 وتتبع المنهج البريطاني منذ 2010، وتستقبل الأطفال من 3 إلى 6 سنوات (Nursery وReception وYear 1) مع نهج مونتيسوري. لها صفحة وظائف لرفع السيرة.",
+  "facts": [
+   "العدلية، البحرين",
+   "تأسست 1996، منهج بريطاني 2010",
+   "أعمار 3–6 سنوات",
+   "صفحة وظائف لرفع السيرة"
+  ],
+  "url": "https://kidzworldkindergarten.com/",
+  "limited": false,
+  "warn": "الإيميل منشور في الموقع وMX يعمل. روضة تدرّس بالمنهج البريطاني، فكُتبت بالإنجليزية.",
+  "careers_url": "https://kidzworldkindergarten.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 48,
+  "fact": "تقدم مدارس المعرفة الحديثة في البحرين المنهج الأمريكي إلى جانب البكالوريا الدولية (المصدر: https://mks.edu.bh/).",
+  "about": "مدارس المعرفة الحديثة (MKS) في المنامة بالبحرين تقدم المنهج الأمريكي والبكالوريا الدولية (IB) من الروضة حتى الثانوي. صفحة الوظائف تطلب إرسال السيرة إلى قسم الموارد البشرية.",
+  "facts": [
+   "المنامة، البحرين",
+   "منهج أمريكي وIB",
+   "من الروضة حتى الثانوي",
+   "التوظيف عبر hr@mkschoolsbh.com"
+  ],
+  "url": "https://mks.edu.bh/careers/",
+  "limited": false,
+  "warn": "الإيميل في الملف info@mks.edu.bh نطاقه بلا خادم بريد (لا MX). صفحة الوظائف الرسمية تطلب السيرة إلى hr@mkschoolsbh.com (MX يعمل) فاستُخدم بدلاً منه.",
+  "careers_url": "https://mks.edu.bh/careers/",
+  "vacancy": "",
+  "better_email": "hr@mkschoolsbh.com",
+  "better_email_src": "https://mks.edu.bh/careers/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 49,
+  "fact": "تأسست مدرسة الشيخة حصة للبنات عام 2001 أول مدرسة خاصة للبنات في البحرين، وتقدم IGCSE ودبلوم البكالوريا الدولية (المصدر: https://www.shgs.edu.bh/about-us/introduction/).",
+  "about": "مدرسة الشيخة حصة للبنات في الرفاع تأسست 2001 أول مدرسة خاصة للبنات في البحرين، وتقدم منهجاً دولياً (IGCSE ودبلوم IB) مع التركيز على القيم العربية والإسلامية. صفحة التوظيف تعلن فرص تدريس للعام 2026–2027.",
+  "facts": [
+   "الرفاع، البحرين",
+   "أول مدرسة خاصة للبنات (2001)",
+   "IGCSE ودبلوم IB",
+   "فرص تدريس 2026–2027"
+  ],
+  "url": "https://www.shgs.edu.bh/about-us/introduction/",
+  "limited": false,
+  "warn": "الموقع لا يشترط كادراً نسائياً (قائمة الموظفين فيها رجال). صفحة التوظيف تعلن فرص تدريس عامة 2026–2027 والسيرة إلى SHGS.HR@shgs.edu.bh فاستُخدم بدل Admin@. لا وظيفة تربية خاصة محددة.",
+  "careers_url": "https://www.shgs.edu.bh/employment/",
+  "vacancy": "",
+  "better_email": "SHGS.HR@shgs.edu.bh",
+  "better_email_src": "https://www.shgs.edu.bh/employment/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 50,
+  "fact": "افتُتحت أكاديمية الأطفال في سبتمبر 2008 أول مدرسة مستقلة مخصصة لذوي الاحتياجات الخاصة في البحرين (المصدر: https://www.childrensacademybahrain.com/AboutUs/About%20School/).",
+  "about": "أكاديمية الأطفال في الرفاع بالبحرين أول مدرسة مستقلة مخصصة لذوي الاحتياجات الخاصة في البحرين (2008)، للأطفال ذوي صعوبات التعلم المتوسطة. تدرّس المنهج الوطني البريطاني بصفوف صغيرة ومساعدي معلمين، مع علاج وظيفي وعلاج نطق.",
+  "facts": [
+   "الرفاع، البحرين",
+   "مدرسة تربية خاصة مستقلة منذ 2008",
+   "صعوبات التعلم المتوسطة، منهج بريطاني",
+   "علاج وظيفي ونطق"
+  ],
+  "url": "https://www.childrensacademybahrain.com/AboutUs/About%20School/",
+  "limited": false,
+  "warn": "الإيميل منشور في الموقع وصفحة الوظائف تطلب إرسال السيرة إليه، MX يعمل. مدرسة تربية خاصة: صلة عالية.",
+  "careers_url": "https://www.childrensacademybahrain.com/Careers/CAreer.aspx",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

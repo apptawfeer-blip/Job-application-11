@@ -1,0 +1,373 @@
+[
+ {
+  "doc_id": 1,
+  "to": "secondassalamschool@education.qa",
+  "name": "The Second Assalam School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 2,
+  "to": "info@qaa.edu.jo",
+  "name": "Qubbat AlMarifeh Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 3,
+  "to": "info@qns.edu.jo",
+  "name": "Qumra National schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "info@sanabel-sch.com",
+  "name": "Sanabel Alkhair School and Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "info@sps.edu.jo",
+  "name": "Scientific principles schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 6,
+  "to": "info@sky-schools.com",
+  "name": "Sky National Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "info@saa-schools.com",
+  "name": "Smart Application Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "info@sofiaacademy.com",
+  "name": "Sofia Model Kindergarten and Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "info@tlacademy.edu.jo",
+  "name": "The Little Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "info@waldorf.edu.jo",
+  "name": "The Waldorf School of Jordan",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "info@universalschools.com",
+  "name": "Universal Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "info@zuis.edu.jo",
+  "name": "Zarqa University Schools & KG",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "info@alufoq.com",
+  "name": "Al-Ofuq Kindergarten and High Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "info@ittihad.com.jo",
+  "name": "Alitihad School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 15,
+  "to": "info@btc-jordan.com",
+  "name": "BTC ‏",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "info@aqabarosary.com",
+  "name": "Rosary Sister Group",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "info@smssjo.com",
+  "name": "Scientific Model School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "Info@alshifa.com",
+  "name": "Alshifa Private Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "info@alhassanacademy.com",
+  "name": "أكاديمية الحسن العالمية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 24,
+  "to": "info@afaqedu.com.sa",
+  "name": "مدارس آفاق السويدي الأهلية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "info@alaqsa.edu.sa",
+  "name": "مدارس الأقصى الأهلية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "info@lcet.edu.sa",
+  "name": "مدارس التعلم النموذجية الأهلية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "careers@rgs.edu.sa",
+  "name": "Reigate Grammar School Riyadh",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "info@das.edu.sa",
+  "name": "Dar-Assalam Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "info@albassamschools.com",
+  "name": "Al Bassam Schools Boys Branch",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "info@alsschools.com",
+  "name": "Advanced Learning Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "info@fakhar-co.edu.sa",
+  "name": "مدرسة فخر الإسلام الأهلية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 35,
+  "to": "info@abc-ksa.com",
+  "name": "ABC Diagnostic & Learning Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 36,
+  "to": "info@abtalalmarefah.com",
+  "name": "Abtal Al Marefah Clinics",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "info@amaali.org",
+  "name": "Amaali Center for Health Consultations",
+  "verdict": "risky",
+  "reason": "النطاق amaali.org لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 38,
+  "to": "info@childabiling.com",
+  "name": "Child’s Ability",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "info@coi.com.sa",
+  "name": "Circle of Integration",
+  "verdict": "risky",
+  "reason": "النطاق coi.com.sa لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 40,
+  "to": "info@huduoa.com.sa",
+  "name": "Huduoa Consulting Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 41,
+  "to": "info@hdc.com.sa",
+  "name": "Human Development Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 42,
+  "to": "info@adiips.ae",
+  "name": "Abu Dhabi Island International Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 43,
+  "to": "info@misdibba.com",
+  "name": "Modern Indian School Dibba",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 44,
+  "to": "info@rakaag.com",
+  "name": "Ras Al Khaimah American Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 45,
+  "to": "careers@bcacad.org",
+  "name": "BC Academy International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 46,
+  "to": "info@isckhalifa.sabis.net",
+  "name": "International School of Choueifat - Khalifa City",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 47,
+  "to": "info@tcsidxb.ae",
+  "name": "The City School International",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 48,
+  "to": "info@credencehighschool.com",
+  "name": "Credence High School Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 49,
+  "to": "admissions@vhprimary.com",
+  "name": "Victory Heights Primary School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 50,
+  "to": "info@dmes.ae",
+  "name": "Dubai Modern Education School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 51,
+  "to": "info@rpsdubai.com",
+  "name": "Ranches Primary School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 52,
+  "to": "careers@durhamdubai.ae",
+  "name": "Durham School Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 53,
+  "to": "info@grammarschool.ae",
+  "name": "Grammar School Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 54,
+  "to": "pc@dovegreenschool.com",
+  "name": "Dove Green Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 55,
+  "to": "info@tens.ae",
+  "name": "The Emirates National School Sharjah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 56,
+  "to": "jobs@icademymiddleeast.com",
+  "name": "iCademy Middle East",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 57,
+  "to": "info@daralmarefa.ae",
+  "name": "Dar Al Marefa School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 58,
+  "to": "info@abcprivateschool.ae",
+  "name": "ABC Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 59,
+  "to": "info@wschool.ae",
+  "name": "Al Wahda Private School Sharjah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 60,
+  "to": "careers@brightlearners.ae",
+  "name": "Bright Learners Private School",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

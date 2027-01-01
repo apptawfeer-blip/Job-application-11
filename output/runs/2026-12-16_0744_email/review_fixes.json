@@ -1,0 +1,30 @@
+[
+ {
+  "id": 22,
+  "field": "drop",
+  "new_value": true,
+  "reason": "Not relevant: We Love Reading is a read-aloud volunteer programme with no special education or inclusion services. The same target was dropped by research and the reviewer on 14/12 (run 2026-12-14_0744_email, id 22). Suggest marking column 14 'مستبعد – غير ذي صلة' so select stops picking it."
+ },
+ {
+  "id": 35,
+  "field": "email",
+  "new_value": "careers@mis.edu.om",
+  "reason": "Selection email starts with admin@mis.edu.om; desk-export takes the first selection email and does not read better_email. careers@mis.edu.om is published on https://mis.edu.om/careers (MX Google OK)."
+ },
+ {
+  "id": 33,
+  "field": "after",
+  "new_value": [
+   "I am applying for an Inclusion Coordinator, Special Education Teacher or Resource Room Teacher role. My CV is attached."
+  ],
+  "reason": "Grammar: 'a Inclusion Coordinator' -> 'an Inclusion Coordinator'."
+ },
+ {
+  "id": 35,
+  "field": "after",
+  "new_value": [
+   "I am applying for an SEN Teacher, Learning Support Teacher or Inclusion Coordinator role. My CV is attached."
+  ],
+  "reason": "Grammar: 'a SEN Teacher' -> 'an SEN Teacher' (same as run 0753 id 3)."
+ }
+]

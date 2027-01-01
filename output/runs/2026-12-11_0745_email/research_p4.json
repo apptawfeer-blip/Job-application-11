@@ -1,0 +1,188 @@
+[
+ {
+  "id": 28,
+  "fact": "مدارس التكنولوجيا التطبيقية تقدم للشباب الإماراتيين تعليماً تقنياً مهنياً بمنهج قوي في العلوم والرياضيات (المصدر: https://www.iat.ac.ae/).",
+  "about": "مدرسة التكنولوجيا التطبيقية للبنين في رأس الخيمة تتبع منظومة مدارس التكنولوجيا التطبيقية (ATHS) التابعة لمعهد التكنولوجيا التطبيقية (IAT)، وهي مدارس حكومية تقدم للشباب الإماراتيين تعليماً تقنياً مهنياً بمنهج قوي في العلوم والرياضيات. التوظيف مركزي عبر الموارد البشرية في المعهد، وصفحة التوظيف تطلب إرسال السيرة إلى Hr.Recruitment@actvet.gov.ae مع ذكر المسمى في الموضوع.",
+  "facts": [
+   "مدرسة حكومية للبنين في رأس الخيمة",
+   "تتبع معهد التكنولوجيا التطبيقية (IAT)",
+   "تعليم تقني مهني بمنهج علوم ورياضيات",
+   "توظيف مركزي عبر Hr.Recruitment@actvet.gov.ae"
+  ],
+  "url": "https://www.iat.ac.ae/",
+  "limited": false,
+  "warn": "موقع المدرسة aths.ac.ae لا يعمل، والإيميل SS.RAK@aths.ac.ae من دليل edarabia (MX يعمل). استُخدم بدلاً منه إيميل التوظيف المركزي المنشور في صفحة التوظيف الرسمية لمعهد التكنولوجيا التطبيقية (MX يعمل)، فالرسالة تصل للموارد البشرية للمعهد لا للمدرسة مباشرة. الموقع لا يذكر خدمات تربية خاصة. مدرسة حكومية تدرّس بالإنجليزية فالرسالة بالإنجليزية.",
+  "careers_url": "https://www.iat.ac.ae/employment/",
+  "vacancy": "",
+  "better_email": "Hr.Recruitment@actvet.gov.ae",
+  "better_email_src": "https://www.iat.ac.ae/employment/",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "مدرسة صن مارك في دبي تتبع مجموعة Fortes Education، ولها قسم دمج باسم The Achievement Centre (المصدر: https://sunmarke.com/about/the-achievement-centre-inclusion-department/).",
+  "about": "مدرسة صن مارك مدرسة بريطانية المنهج في قرية جميرا الثلاثية بدبي تتبع مجموعة Fortes Education، وتقدم مسارات A-level وBTEC والبكالوريا الدولية. لها قسم دمج (The Achievement Centre) يعمل مع الأهل والمعلمين والأخصائيين لخطط فردية للطلبة.",
+  "facts": [
+   "مدرسة بريطانية في JVT، دبي",
+   "تتبع Fortes Education",
+   "A-level وBTEC وIBDP",
+   "قسم دمج: The Achievement Centre"
+  ],
+  "url": "https://sunmarke.com/about/the-achievement-centre-inclusion-department/",
+  "limited": false,
+  "warn": "لا يوجد إيميل رسمي للمدرسة في موقعها (sunmarke.com)، والإيميل info.sms@forteseducation.com من دليل disability-hub ولا يظهر في موقع المدرسة أو موقع Fortes. التقديم جارٍ عبر بوابة Fortes: Primary Inclusion Teacher (يناير 2027، آخر موعد 15/12/2026)، وأيضاً Inclusion Learning Support Assistant (آخر موعد 21/12/2026) على https://careers.forteseducation.com/CurrentOpening.aspx .",
+  "careers_url": "https://careers.forteseducation.com/CurrentOpening.aspx",
+  "vacancy": "Primary Inclusion Teacher – January 2027 start | https://careers.forteseducation.com/CurrentOpening.aspx | 15/12/2026",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "لا إيميل رسمي للمدرسة في موقعها (الإيميل من دليل فقط)، والتقديم جارٍ عبر بوابة Fortes على وظيفة Primary Inclusion Teacher (آخر موعد 15/12/2026)."
+ },
+ {
+  "id": 30,
+  "fact": "مدرسة الظفرة الخاصة في مدينة محمد بن زايد بأبوظبي مدرسة بمنهج أمريكي من الروضة حتى الصف الثاني عشر، وفيها أكثر من 1200 طالب (المصدر: https://abu-dhabi.dhafraschools.com/careers).",
+  "about": "مدرسة الظفرة الخاصة في مدينة محمد بن زايد بأبوظبي مدرسة مختلطة بمنهج أمريكي من الروضة حتى الصف الثاني عشر، تخدم المجتمع الإماراتي والدولي وفيها أكثر من 1200 طالب. في موقعها صفحة لأصحاب الهمم وصفحة وظائف تطلب إرسال السيرة إلى secretary@dhafraschools.com مع ذكر الوظيفة في الموضوع.",
+  "facts": [
+   "مدينة محمد بن زايد، أبوظبي",
+   "منهج أمريكي K-12، أكثر من 1200 طالب",
+   "صفحة لأصحاب الهمم",
+   "التقديم: secretary@dhafraschools.com"
+  ],
+  "url": "https://abu-dhabi.dhafraschools.com/careers",
+  "limited": false,
+  "warn": "الإيميلان في الملف للحسابات والإدارة؛ استُخدم إيميل التقديم المنشور في صفحة الوظائف الرسمية secretary@dhafraschools.com (MX يعمل). الوظائف المعلنة الآن ثانوية (رياضيات، علوم، إنجليزي، تاريخ، فيزياء، حاسوب) بلا وظيفة تربية خاصة. الصفحة تذكر أن ADEK يشترط مؤهلاً تربوياً معترفاً (BEd أو PGCE). المدرسة تدرّس بمنهج أمريكي بالإنجليزية وإعلاناتها بالإنجليزية، فالرسالة بالإنجليزية.",
+  "careers_url": "https://abu-dhabi.dhafraschools.com/careers",
+  "vacancy": "",
+  "better_email": "secretary@dhafraschools.com",
+  "better_email_src": "https://abu-dhabi.dhafraschools.com/careers",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "مدرسة جيمس ولينغتون – دبي هيلز (ولينغتون أكاديمي – الخيل سابقاً) مدرسة بريطانية منذ 2013، ولها فريق دمج يضم مديري دمج ومنسقي احتياجات خاصة ومعلمين متخصصين (المصدر: https://www.gemswellington-dubaihills.com/en/inclusion).",
+  "about": "جيمس ولينغتون – دبي هيلز (الاسم السابق: جيمس ولينغتون أكاديمي – الخيل) مدرسة بريطانية المنهج من الحضانة حتى السادس الثانوي منذ 2013. لها فريق دمج يضم مديري دمج ومنسقي احتياجات خاصة (SENCO) ومعلمين متخصصين.",
+  "facts": [
+   "دبي هيلز، منذ 2013",
+   "منهج بريطاني من الحضانة حتى Sixth Form",
+   "فريق دمج: مديرو دمج وSENCOs"
+  ],
+  "url": "https://www.gemswellington-dubaihills.com/en/inclusion",
+  "limited": false,
+  "warn": "مكرر: المدرسة نفسها (GEMS Wellington - Dubai Hills) موجودة في طابور المكتب بالحالة ready منذ 10/12 على registrar_wdh@gemsedu.com. الإيميل العام الرسمي info_wdh@gemsedu.com (صفحة الموقع) إن أراد المستخدم تغييره هناك.",
+  "careers_url": "https://www.gemseducation.com/careers",
+  "vacancy": "",
+  "better_email": "info_wdh@gemsedu.com",
+  "better_email_src": "https://www.gemswellington-dubaihills.com/en/our-location",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: المدرسة موجودة في طابور مكتب الإرسال منذ 10/12 (registrar_wdh@gemsedu.com) باسمها الجديد جيمس ولينغتون – دبي هيلز."
+ },
+ {
+  "id": 32,
+  "fact": "أكاديمية جيمس العالمية في أبوظبي تقدم برامج البكالوريا الدولية للسنوات الابتدائية والمتوسطة والبرنامج المهني، وتقييمها جيد جداً من دائرة التعليم والمعرفة (المصدر: https://www.gemsworldacademy-abudhabi.com/en/).",
+  "about": "أكاديمية جيمس العالمية في أبوظبي مدرسة دولية تقدم منهج البكالوريا الدولية (PYP وMYP وCP، ومرشحة لبرنامج الدبلوما) مع منهج المرحلة التأسيسية البريطاني، وتقييمها جيد جداً من ADEK. التوظيف عبر بوابة جيمس المركزية.",
+  "facts": [
+   "مدرسة دولية في أبوظبي",
+   "البكالوريا الدولية PYP وMYP وCP",
+   "تقييم جيد جداً من ADEK",
+   "التوظيف عبر بوابة جيمس"
+  ],
+  "url": "https://www.gemsworldacademy-abudhabi.com/en/",
+  "limited": false,
+  "warn": "info_waa@gemsedu.com منشور في موقع المدرسة (MX يعمل). في بوابة جيمس وظيفة Director of Inclusion and Student Services (أغسطس 2027) وهي إدارية عليا لا تطابق خبرة عامر، فلم تُعتمد كفرصة.",
+  "careers_url": "https://www.gemseducation.com/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "أكاديمية الصغار في دبي تستقبل الأطفال من عمر 45 يوماً إلى 4 سنوات، وتقدم ست دورات تربوية باللغتين العربية والإنجليزية (المصدر: https://kidsacademy-uae.ae/).",
+  "about": "أكاديمية الصغار حضانة وطنية في دبي للأطفال من عمر 45 يوماً إلى 4 سنوات، تقدم ست دورات تربوية باللغتين العربية والإنجليزية تغطي جوانب النمو في الطفولة المبكرة. في موقعها قسم \"بيئة الدمج\" يذكر أن الأكاديمية تهدف إلى بيئة شاملة للأطفال ذوي الاحتياجات الإضافية مع أقرانهم.",
+  "facts": [
+   "حضانة في دبي",
+   "من عمر 45 يوماً إلى 4 سنوات",
+   "ست دورات تربوية بالعربية والإنجليزية",
+   "قسم بيئة الدمج"
+  ],
+  "url": "https://kidsacademy-uae.ae/",
+  "limited": false,
+  "warn": "الإيميل kids.academy@mydischool.com منشور في صفحة التواصل الرسمية (نطاق mydischool.com له MX، ونطاق الموقع نفسه بلا MX). لم يُستخدم إيميل المديرة الشخصي suhad@. الجهة حضانة لأعمار حتى 4 سنوات.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "مدرسة جيمس أور أون الإنجليزية الثانوية في دبي تدرّس منهج CBSE منذ 1968، وهي المدرسة الأم لمجموعة جيمس (المصدر: https://www.gemsoo-dubai.com/).",
+  "about": "مدرسة جيمس أور أون الإنجليزية الثانوية (OOD) في دبي مدرسة هندية المنهج (CBSE) منذ 1968، ومن أقدم مدارس الدولة والمدرسة الأم لمجموعة جيمس. تقييمها جيد جداً من DSIB، ولها قسم دمج ضمن رعاية الطلبة.",
+  "facts": [
+   "دبي، منذ 1968",
+   "منهج CBSE",
+   "المدرسة الأم لمجموعة جيمس",
+   "تقييم جيد جداً من DSIB"
+  ],
+  "url": "https://www.gemsoo-dubai.com/",
+  "limited": false,
+  "warn": "الإيميل الوحيد المنشور في موقع المدرسة communication_ood@gemsedu.com (للتواصل العام، MX يعمل). info_jps@ يظهر في رابط الصفحة لكنه لمدرسة أخرى (JPS) فلم يُستخدم. التوظيف عبر بوابة جيمس.",
+  "careers_url": "https://www.gemseducation.com/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "مدرسة سانت ماري الثانوية في المحيصنة تأسست عام 2015 وتتبع مجموعة مدارس سانت ماري (المصدر: https://stmarysmuhaisnah.com/).",
+  "about": "مدرسة سانت ماري الثانوية في المحيصنة بدبي مدرسة بريطانية المنهج (IGCSE وA-level وBTEC) تأسست عام 2015 وتتبع مجموعة مدارس سانت ماري، ولها قسم دمج.",
+  "facts": [
+   "المحيصنة، دبي، تأسست 2015",
+   "منهج بريطاني IGCSE وA-level",
+   "تتبع مجموعة مدارس سانت ماري"
+  ],
+  "url": "https://stmarysmuhaisnah.com/",
+  "limited": false,
+  "warn": "مكرر: المدرسة موجودة في طابور المكتب بالحالة ready منذ 10/12 على info-smm@smgeducation.org (نفس الإيميل).",
+  "careers_url": "https://stmarysmuhaisnah.com/contact/%d9%8bworking-with-us/",
+  "vacancy": "",
+  "better_email": "info-smm@smgeducation.org",
+  "better_email_src": "https://stmarysmuhaisnah.com/",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "مكرر: المدرسة بنفس الإيميل info-smm@smgeducation.org موجودة في طابور مكتب الإرسال منذ 10/12."
+ },
+ {
+  "id": 36,
+  "fact": "كلية إس بي جاين للإدارة العالمية في دبي تقدم برامج إدارة الأعمال والاقتصاد وعلم البيانات (المصدر: https://www.spjain.ae/).",
+  "about": "كلية إس بي جاين للإدارة العالمية كلية إدارة أعمال لها حرم في دبي، تقدم بكالوريوس إدارة الأعمال والاقتصاد وعلم البيانات وبرامج MBA.",
+  "facts": [
+   "كلية إدارة أعمال، دبي",
+   "BBA واقتصاد وعلم بيانات وMBA",
+   "لا برامج تربية"
+  ],
+  "url": "https://www.spjain.ae/",
+  "limited": false,
+  "warn": "لا برامج تربية أو تربية خاصة أو إعداد معلمين.",
+  "careers_url": "https://www.spjain.ae/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university",
+  "drop": true,
+  "drop_reason": "كلية إدارة أعمال واقتصاد وعلم بيانات بلا برنامج تربية أو تربية خاصة أو إعداد معلمين، فهي غير ذات صلة."
+ }
+]

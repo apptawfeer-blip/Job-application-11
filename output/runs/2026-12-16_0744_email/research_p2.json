@@ -1,0 +1,245 @@
+[
+ {
+  "id": 15,
+  "fact": "روضة البطيل الدولية في المعمورة بالدوحة (المصدر: https://www.edarabia.com/al-bateel-international-kindergarten-doha-qatar/).",
+  "about": "روضة أطفال دولية في منطقة المعمورة بالدوحة، تذكر الأدلة أنها تقبل مراحل Pre KG وKG1 وKG2. موقعها الرسمي albateelkindergarten.qa لم يعد موجوداً.",
+  "facts": [
+   "روضة دولية، المعمورة، الدوحة",
+   "مراحل Pre KG وKG1 وKG2 (حسب الأدلة)",
+   "الموقع والنطاق غير موجودين"
+  ],
+  "url": "https://www.edarabia.com/al-bateel-international-kindergarten-doha-qatar/",
+  "limited": true,
+  "warn": "النطاق albateelkindergarten.qa غير موجود (NXDOMAIN) فلا MX، ولم أجد إيميلاً رسمياً بديلاً. الهاتف المتاح +97444502168.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "نطاق الإيميل albateelkindergarten.qa غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولا إيميل رسمي بديل منشور."
+ },
+ {
+  "id": 16,
+  "fact": "روضة Kangaroo Kids الدولية في الوكرة فرع لشركة Kangaroo Kids Education Limited (المصدر: http://kangarookidsqatar.com/).",
+  "about": "روضة دولية في الوكرة قرب استاد الوكرة، فرع لشركة Kangaroo Kids Education Limited الهندية التي تقودها المربية لينا أشار. تعتمد التعلم باللعب وتخصيص التعلم لكل طفل، ولها برامج انتقال إلى مدارس GEMS Wellington وDPS في قطر. في موقعها صفحة توظيف بنموذج لرفع السيرة.",
+  "facts": [
+   "الوكرة، قرب استاد الوكرة",
+   "فرع Kangaroo Kids Education Limited",
+   "التعلم باللعب وتخصيص التعلم",
+   "صفحة توظيف بنموذج رفع سيرة"
+  ],
+  "url": "http://kangarookidsqatar.com/",
+  "limited": false,
+  "warn": "الموقع يعمل على http فقط. صفحة التوظيف تعرض وظائف معلم ومساعد معلم وغيرها بلا وظيفة تربية خاصة. الإيميل info@ منشور في الموقع وMX يعمل (Outlook).",
+  "careers_url": "http://kangarookidsqatar.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "حضانة Luxury International Nursery في الخور تستقبل الأطفال من عمر شهرين حتى أربع سنوات (المصدر: https://lin-alkhor.com/).",
+  "about": "حضانة دولية في مدينة الخور (منطقة 74) تقدم رعاية الأطفال في ثلاث فئات: الرضع (شهران إلى سنة و11 شهراً)، والدارجون (سنتان)، وما قبل المدرسة (3 إلى 4 سنوات). التسجيل عبر نموذج يُرسل إلى إيميلها.",
+  "facts": [
+   "الخور، منطقة 74",
+   "من عمر شهرين حتى 4 سنوات",
+   "رعاية أطفال وما قبل المدرسة"
+  ],
+  "url": "https://lin-alkhor.com/",
+  "limited": false,
+  "warn": "الحضانة في الخور لا في الدوحة. حضانة رعاية أطفال صغيرة بلا خدمات تربية خاصة معلنة. الإيميل info@ منشور وMX يعمل (Zoho).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "مدرسة الأشبال الدولية تقع في منطقة المطار القديم على الطريق الدائري E بالدوحة (المصدر: https://www.aisdoha.net/).",
+  "about": "مدرسة الأشبال الدولية (Alashbal International School) مدرسة خاصة في منطقة المطار القديم بالدوحة، شعارها Home of the Cubs. تذكر رسالة المديرة الحرص على بيئة تعلم دامجة وداعمة لكل طالب.",
+  "facts": [
+   "منطقة المطار القديم، الدوحة",
+   "مدرسة دولية خاصة",
+   "رسالة المديرة تذكر بيئة دامجة"
+  ],
+  "url": "https://www.aisdoha.net/",
+  "limited": false,
+  "warn": "الاسم في الملف روضة الأشبال الدولية وموقعها alashbalkindergarten.com لا يعمل (502)؛ الإيميل info@aisdoha.net هو إيميل مدرسة الأشبال الدولية المنشور في موقعها (MX Google يعمل)، فالرسالة موجهة للمدرسة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 19,
+  "fact": "أكاديمية إتقان العالمية تدرّس عبر برامج البكالوريا الدولية IB ودبلوم الثانوية الأمريكية ببرامج ثنائية اللغة بالكامل (المصدر: https://www.nordangliaeducation.com/ega-doha).",
+  "about": "أكاديمية إتقان العالمية مدرسة دولية في الدوحة ضمن مجموعة نورد أنجليا، تقول إنها المدرسة الدولية الوحيدة في الدوحة القائمة على الهوية القطرية والقيم الإسلامية. تستقبل الطلاب من 3 إلى 18 سنة، وتدرّس عبر سلسلة IB ودبلوم الثانوية الأمريكية ببرامج ثنائية اللغة.",
+  "facts": [
+   "ضمن مجموعة نورد أنجليا",
+   "من 3 إلى 18 سنة",
+   "IB ودبلوم الثانوية الأمريكية",
+   "ثنائية اللغة بالكامل"
+  ],
+  "url": "https://www.nordangliaeducation.com/ega-doha",
+  "limited": false,
+  "warn": "كُتبت بالإنجليزية (مدرسة دولية IB ضمن نورد أنجليا). الإيميل info@ega.qa من دليل mdares ولا يظهر في الموقع (يظهر registrar@ega.qa للقبول)، وMX يعمل. الوظائف المعلنة الآن (4): مساعد المدير التنفيذي، ممرض، معلم إنجليزي MYP، معلم رياضيات/علوم PYP، بلا وظيفة تربية خاصة. التوظيف عبر بوابة نورد أنجليا.",
+  "careers_url": "https://www.nordangliaeducation.com/ega-doha/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 20,
+  "fact": "مدرسة بودار بيرل تتبع منهج CBSE الهندي ولها فروع في مشاف والثمامة والخليج الغربي (المصدر: https://podarpearlschool.org/our-campuses/).",
+  "about": "مدرسة بودار بيرل مدرسة هندية في الدوحة تحت إشراف وزارة التربية القطرية، معتمدة من CBSE وحاصلة على ISO 9001:2015، ولها فروع في مشاف والثمامة والخليج الغربي من الروضة حتى الصف 12. التوظيف عبر بوابة تسجيل المرشحين في موقعها.",
+  "facts": [
+   "مدرسة هندية، منهج CBSE",
+   "فروع: مشاف، الثمامة، الخليج الغربي",
+   "من الروضة حتى الصف 12",
+   "بوابة توظيف للمرشحين"
+  ],
+  "url": "https://podarpearlschool.org/our-campuses/",
+  "limited": false,
+  "warn": "كُتبت بالإنجليزية (مدرسة هندية CBSE بالإنجليزية). الإيميل info@pearlschool.org منشور في الموقع وMX يعمل. التقديم الرسمي عبر بوابة http://recruitement.pearlschool.org/ (تتطلب تسجيلاً).",
+  "careers_url": "https://podarpearlschool.org/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 21,
+  "fact": "360Moms منصة رقمية للأمهات والآباء في الأردن بمساعد ذكي واشتراكات وعروض (المصدر: https://360moms.net/ar).",
+  "about": "360 أمهات منصة وتطبيق تجاري للأهل في الأردن: مقالات ووصفات ومساعد ذكي للاستشارات واشتراكات شهرية وخصومات لدى أكثر من 200 شريك.",
+  "facts": [
+   "منصة وتطبيق للأهل",
+   "مساعد ذكي واستشارات",
+   "اشتراكات وخصومات"
+  ],
+  "url": "https://360moms.net/ar",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": true,
+  "drop_reason": "منصة رقمية تجارية للأهل (مقالات وتطبيق واشتراكات وخصومات) وليست مركز تربية خاصة أو جهة توظيف تربوية."
+ },
+ {
+  "id": 22,
+  "fact": "يدرّب برنامج نحن نحب القراءة متطوعين محليين على القراءة بصوت عالٍ للأطفال في مجتمعاتهم (المصدر: https://welovereading.org/).",
+  "about": "نحن نحب القراءة مؤسسة أردنية غير ربحية في اللويبدة بعمّان أسستها الأستاذة الدكتورة رنا الدجاني، وأتم برنامجها عشرين عاماً. تدرّب متطوعين محليين (سفراء القراءة) على القراءة للأطفال في أحيائهم، وتطوّر كتب أطفال في موضوعات منها الإعاقة واللاجئون والتعاطف.",
+  "facts": [
+   "اللويبدة، عمّان",
+   "تدريب متطوعين على القراءة للأطفال",
+   "كتب أطفال تشمل موضوع الإعاقة",
+   "صفحة وظائف في الموقع"
+  ],
+  "url": "https://welovereading.org/",
+  "limited": false,
+  "warn": "مؤسسة قراءة للأطفال وليست مركز تربية خاصة؛ أُبقيت كجهة تعليمية بوظيفة مدرب/منسق. صفحة الوظائف لا تعرض وظائف الآن. info@ منشور في صفحة تواصل معنا وMX يعمل.",
+  "careers_url": "https://welovereading.org/jobs/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "مركز وسن في الحصن بإربد أكاديمية متخصصة برعاية الأطفال ذوي اضطراب طيف التوحد (المصدر: https://madaresonajo.com/en/institutions/Wasan-Centre).",
+  "about": "مركز وسن أكاديمية في الحصن بإربد تخدم الأطفال ذوي التوحد وأسرهم. موقعها wasanacademy.com يعرض الآن نظام امتحانات تايلندياً لا علاقة له بالمركز.",
+  "facts": [
+   "الحصن، إربد",
+   "أطفال التوحد"
+  ],
+  "url": "https://madaresonajo.com/en/institutions/Wasan-Centre",
+  "limited": true,
+  "warn": "الرقم في دليل مدارسنا (+962796385230) هو رقم واتساب الدليل نفسه لا المركز.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": true,
+  "drop_reason": "النطاق wasanacademy.com لم يعد للمركز (يعرض نظام امتحانات تايلندياً)، فالإيميل قد يصل لجهة أخرى، ولا إيميل رسمي بديل."
+ },
+ {
+  "id": 25,
+  "fact": "جمعية الوفاء الخيرية النسائية في الرياض تأسست عام 1395هـ وتقدم خدمات للأسر المحتاجة (المصدر: https://www.wco.org.sa/about).",
+  "about": "جمعية الوفاء الخيرية النسائية في حي الورود بالرياض، تأسست عام 1395هـ. خدماتها: السلال الغذائية، وبناء المساكن، ودعم المقبلين على الزواج، والتدريب لسوق العمل، والمساعدات العلاجية.",
+  "facts": [
+   "الرياض، تأسست 1395هـ",
+   "دعم الأسر المحتاجة",
+   "لا خدمات تأهيل أو تربية خاصة"
+  ],
+  "url": "https://www.wco.org.sa/services",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": true,
+  "drop_reason": "جمعية خيرية لدعم الأسر المحتاجة (سلال غذائية ومساكن وزواج وتمكين اقتصادي) بلا مركز تأهيل أو خدمات تربية خاصة في موقعها، رغم تسمية الدليل لها مركز تأهيل."
+ },
+ {
+  "id": 26,
+  "fact": "عيادة Sky Clinic في الرياض تقدم جلسات علاج للأطفال (حسب إعلان وظيفة أخصائي علاج وظيفي في Wuzzuf).",
+  "about": "عيادة تأهيل أطفال في حي المروج بالرياض، تذكر مصادر ثانوية أنها تقدم النطق والعلاج الوظيفي وABA. لم أجد لها موقعاً رسمياً يعمل.",
+  "facts": [
+   "الرياض، المروج",
+   "نطق وعلاج وظيفي وABA (مصادر ثانوية)",
+   "لا موقع رسمي يعمل"
+  ],
+  "url": "https://wuzzuf.net/saudi/jobs/p/g/kvbkdle3u1lu-occupational-therapy-skyclinic-riyadh-saudi-arabia",
+  "limited": true,
+  "warn": "لها خدمات تأهيل أطفال ذات صلة؛ يمكن التواصل بالهاتف/الواتساب 00966503986508 أو 00966506551195 من الدليل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": true,
+  "drop_reason": "النطاق skyclinic.sa.com غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولم أجد إيميلاً رسمياً بديلاً."
+ },
+ {
+  "id": 27,
+  "fact": "مركز تميز لصعوبات التعلم في الرياض (حي المصيف) حسب دليل disability-hub (المصدر: https://disability-hub.com/arab-world-directory/page/8/).",
+  "about": "مركز لصعوبات التعلم في حي المصيف بالرياض حسب الدليل. نطاقه tamayuz.sa بلا خادم بريد وموقعه لا يعمل، والنطاق المشابه tamayuz.com.sa لشركة استشارات إدارية أخرى.",
+  "facts": [
+   "الرياض، المصيف",
+   "صعوبات التعلم (حسب الدليل)",
+   "الموقع لا يعمل"
+  ],
+  "url": "https://disability-hub.com/arab-world-directory/page/8/",
+  "limited": true,
+  "warn": "الأرقام في الدليل: 00966535466688 (جوال).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": true,
+  "drop_reason": "نطاق tamayuz.sa بلا MX وموقعه لا يعمل (503)، ولا إيميل رسمي بديل (tamayuz.com.sa لشركة استشارات مختلفة)."
+ }
+]

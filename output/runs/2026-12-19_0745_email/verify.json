@@ -1,0 +1,555 @@
+[
+ {
+  "doc_id": 1,
+  "to": "info@altamiuzkg.com",
+  "name": "Al Tamiuz Kindergarten",
+  "verdict": "risky",
+  "reason": "النطاق altamiuzkg.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 2,
+  "to": "Info@gmskindergarten.com",
+  "name": "Al Ghad Al Moshreq Kindergarten",
+  "verdict": "risky",
+  "reason": "النطاق gmskindergarten.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 3,
+  "to": "info@jilqatar.com",
+  "name": "Jil Almustaqbal Kindergarten",
+  "verdict": "risky",
+  "reason": "النطاق jilqatar.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 4,
+  "to": "info@hilltop-kinder.com",
+  "name": "Hilltop Kindergarten",
+  "verdict": "risky",
+  "reason": "النطاق hilltop-kinder.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 5,
+  "to": "info@elefriendsnursery.com",
+  "name": "ELE FRIENDS NURSERY",
+  "verdict": "risky",
+  "reason": "النطاق elefriendsnursery.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 6,
+  "to": "info@carousel.qa",
+  "name": "Carousel Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "info@royalkidsnursery.com",
+  "name": "Royal Kids Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "info@elder-tree.com",
+  "name": "Eldertree Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "info@qatarsocial.org",
+  "name": "Qatar Foundation for Social Work (QFSW) – المؤسسة القطرية للعمل الاجتماعي",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "info@qcharity.org",
+  "name": "Qatar Charity – قطر الخيرية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "info@qrcs.org.qa",
+  "name": "Qatar Red Crescent Society – الهلال الأحمر القطري",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "info@teachforqatar.org",
+  "name": "Teach For Qatar – علّم لأجل قطر",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "info@eaa.org.qa",
+  "name": "Silatech",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "info@eaa.org.qa",
+  "name": "Education Above All Foundation (Reach Out To All)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 15,
+  "to": "info@icontrainingcentre.qa",
+  "name": "ICON Training Centre",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "info@excellence.qa",
+  "name": "Excellence Training Centre",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "info@bright-qatar.com",
+  "name": "Bright Education Centre",
+  "verdict": "risky",
+  "reason": "النطاق bright-qatar.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 18,
+  "to": "info@caddarabia.com",
+  "name": "CADD Arabia",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 19,
+  "to": "info@diss.com.qa",
+  "name": "DISS",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 20,
+  "to": "info@educare-qatar.com",
+  "name": "Educare Training Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "info@eliteqatar.qa",
+  "name": "Elite Training and Consultancy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "info@niitqatar.com",
+  "name": "Niit Qatar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "info@northfieldtraining.com",
+  "name": "Northfield Training Center",
+  "verdict": "risky",
+  "reason": "النطاق northfieldtraining.com لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 24,
+  "to": "info@educate.com.qa",
+  "name": "Educate Learning Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "info@edu-tec.net",
+  "name": "Edutec Training Center - Qatar - Doha",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "info@alettifag.com",
+  "name": "Al-Ettifag International Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "info@rakaiz.school.com",
+  "name": "Alrakaiz International Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "info@ipa.edu.jo",
+  "name": "Alrowwad International Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "info@aajzarqa.edu.jo",
+  "name": "American Academy Jordan",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "info@ads-edu.com",
+  "name": "American Digital School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 31,
+  "to": "info@qimamelhayat.com",
+  "name": "Qimam El-Hayat International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 32,
+  "to": "info@tis.edu.sa",
+  "name": "Thamer International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "info@alhamraaschool.edu.sa",
+  "name": "Al Hamraa International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 34,
+  "to": "admin@alyasmin.edu.sa",
+  "name": "Al Yasmin International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 35,
+  "to": "info@wilsoncentre.ae",
+  "name": "Wilson Centre for Child Development and Rehabilitation",
+  "verdict": "risky",
+  "reason": "النطاق wilsoncentre.ae لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 36,
+  "to": "info@sensescenter.ae",
+  "name": "Senses Residential and Day Care for Special Needs",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "info@dubaiautismcenter.ae",
+  "name": "Dubai Autism Center - UAE",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 38,
+  "to": "info@sanadvillage.com",
+  "name": "قرية سند",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "info@jahrapakistani.com",
+  "name": "Jahra Pakistani School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 40,
+  "to": "info@kieskuwait.com",
+  "name": "Kuwait International English School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 41,
+  "to": "admin@mabs.edu.kw",
+  "name": "Modern American Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 42,
+  "to": "info@newgiskuwait.com",
+  "name": "New Gulf Indian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 43,
+  "to": "info@npschool.net",
+  "name": "National Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 44,
+  "to": "info@applegreenschool.com",
+  "name": "Apple Green Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 45,
+  "to": "info@slsm.edu.om",
+  "name": "Sri Lankan School Muscat",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 46,
+  "to": "info@slsm.edu.om",
+  "name": "Sri Lankan School - Muscat - Oman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 47,
+  "to": "info@alrawabi.edu.bh",
+  "name": "Al-Rawabi Private School (Grades 7 to 12)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 48,
+  "to": "info@omniabh.com",
+  "name": "Omnia Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 49,
+  "to": "info@mdares.ai",
+  "name": "Al Safa Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 50,
+  "to": "info@falahschool.com",
+  "name": "Al Falah School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 51,
+  "to": "info@afg-aberdeen.edu.qa",
+  "name": "AFG College with the University of Aberdeen – جامعة أبردين قطر",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 52,
+  "to": "info@bia.edu.jo",
+  "name": "British International Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 53,
+  "to": "info@jis.edu.jo",
+  "name": "Jordanian International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 54,
+  "to": "info@levant.edu.jo",
+  "name": "Levant International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 55,
+  "to": "info@marshallschool.edu.jo",
+  "name": "Marshall International schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 56,
+  "to": "info@jischool.org",
+  "name": "Jeddah International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 57,
+  "to": "info@coralschool.edu.sa",
+  "name": "Coral International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 58,
+  "to": "careers@tlc-riyadh.com",
+  "name": "The Learning Caravan International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 59,
+  "to": "info@kki.edu.sa",
+  "name": "Knights of Knowledge International Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 60,
+  "to": "admin@bloomtherapydubai.com",
+  "name": "مركز Bloom Therapy Speech Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 61,
+  "to": "info@giftedminduae.com",
+  "name": "مركز Gifted Mind",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 62,
+  "to": "info@timemaster.ae",
+  "name": "مركز Time Master Skill Development",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 63,
+  "to": "jobs@austincenteruae.com",
+  "name": "مركز أوستن-Austin Center For Rehabilitation",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 64,
+  "to": "support@wingsrehabilitationcenter.com",
+  "name": "Wings Rehabilitation Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 65,
+  "to": "info@atfoffice.com",
+  "name": "Autism Trust Foundation",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 66,
+  "to": "info-adclinic@necc-consulting.org",
+  "name": "NECC Abu Dhabi",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 67,
+  "to": "info@alkaramahschool.ae",
+  "name": "Al Karamah School for Special Needs",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 68,
+  "to": "reception@sycr.ae",
+  "name": "Sharifa Yateem Center for Rehabilitation",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 69,
+  "to": "info@uaepuzzle.com",
+  "name": "Puzzle Rehabilitation Centre",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 70,
+  "to": "info@giskuwait.com",
+  "name": "Gulf Indian School Kuwait",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 71,
+  "to": "careers@ajialholding.com",
+  "name": "Ajial Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 72,
+  "to": "info@gbs.edu.kw",
+  "name": "AlGhanim Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 73,
+  "to": "info@absk.edu.kw",
+  "name": "Aspire Bilingual School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 74,
+  "to": "hr@sultansschool.edu.om",
+  "name": "The Sultan's School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 75,
+  "to": "Info@alhuda.edu.om",
+  "name": "Al-Huda Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 76,
+  "to": "info@myschool.edu.om",
+  "name": "MySchool Oman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 77,
+  "to": "info@motherandchildbh.org",
+  "name": "Children & Mothers Welfare Society",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 78,
+  "to": "info@cleverplay.org",
+  "name": "Clever Play - Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 79,
+  "to": "info@psb.edu.bh",
+  "name": "Philippine School, Bahrain",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

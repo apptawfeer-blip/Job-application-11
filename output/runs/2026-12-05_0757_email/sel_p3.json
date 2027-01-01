@@ -1,0 +1,53 @@
+[
+ {
+  "country": "UAE",
+  "row": 1278,
+  "name": "Al Ansar International School",
+  "type": "مدرسة",
+  "email": "acc@alansarschool.net, admissions@alansarschool.net",
+  "whatsapp": "",
+  "phone": "+971 6 545 9441",
+  "city": "sharjah",
+  "website": "http://alansarschool.net/",
+  "careers": "",
+  "source": "https://www.yello.ae/company/13942/al-ansar-international-school",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "relevance": "متوسطة",
+  "id": 82
+ },
+ {
+  "country": "UAE",
+  "row": 1336,
+  "name": "International Academic School",
+  "type": "مدرسة",
+  "email": "registration@ias.sch.ae",
+  "whatsapp": "",
+  "phone": "+971 2 448 8868",
+  "city": "abu-dhabi",
+  "website": "http://ias.sch.ae/",
+  "careers": "",
+  "source": "https://www.yello.ae/company/14140/international-academic-school",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "relevance": "متوسطة",
+  "id": 83
+ },
+ {
+  "country": "UAE",
+  "row": 1367,
+  "name": "Raha International School",
+  "type": "مدرسة",
+  "email": "frontdesk@ris.ae, gcadmissionsadmin@ris.ae",
+  "whatsapp": "",
+  "phone": "+971 2 556 1567",
+  "city": "abu-dhabi",
+  "website": "http://www.ris.ae/",
+  "careers": "",
+  "source": "https://www.yello.ae/company/14246/raha-international-school",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "relevance": "متوسطة",
+  "id": 84
+ }
+]

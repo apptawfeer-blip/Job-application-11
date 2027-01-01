@@ -1,0 +1,11 @@
+{
+  "org": "Abu Obaida Ibn Al Jarrah Private School (Ajman, UAE)",
+  "bounced": "admissions@abuobaidaschool.com",
+  "alt_email": "recruitment@abuobaidaschool.com",
+  "source_url": "https://ae.linkedin.com/posts/abuobaidabinaljarahpvtschool_%D9%81%D8%B1%D8%B5-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1%D9%83%D9%85-%D8%A7%D9%86%D8%B6%D9%85%D9%88%D8%A7-%D8%A5%D9%84%D9%89-%D9%81%D8%B1%D9%8A%D9%82-activity-7510555202522066945-wGf4",
+  "mx_ok": true,
+  "mx_detail": "abuobaidaschool.com MX: 0 abuobaidaschool-com.mail.protection.outlook.com (Microsoft 365, via dns.google DoH). Same domain as the bounced address, so the domain accepts mail; admissions@ mailbox itself does not exist.",
+  "careers_url": null,
+  "phone": "+971 6 743 3222 / +971 6 748 2939 / WhatsApp +971 56 995 8272 (abuobaidaschool.com/contact/)",
+  "notes": "Source = the school's official LinkedIn company page (linked from the school website footer: linkedin.com/company/abuobaidabinaljarahpvtschool). Recruitment post dated ~2026-09-29 (decoded from activity ID): 'انضموا إلى فريق مدرسة أبو عبيدة بن الجراح الخاصة – عجمان ... 📩 recruitment@abuobaidaschool.com'. The website itself (all WP pages/posts scanned via wp-json, contact/faq/admission pages) lists only admissions@abuobaidaschool.com; one page (/school-timings/) shows admissions@abuobaidaschool.ae but that domain is NXDOMAIN (dead). No careers page on site (/careers, /jobs, /career, /vacancies all 404). An older LinkedIn post (~2026-02-07, Social Worker/Library Officer/Islamic Education vacancies) asked for CVs to recruitment@mindz.ae (MX ok: mindz-ae.mail.protection.outlook.com) - likely an operator/group HR address; not chosen because the newer post uses the school's own domain. Facebook/Instagram pages returned no email to an unauthenticated fetch."
+}

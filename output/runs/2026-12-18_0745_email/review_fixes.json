@@ -1,0 +1,25 @@
+[
+ {
+  "id": 36,
+  "field": "paras[0]",
+  "before": "Dear SNF Development Center Hiring Team,",
+  "after": "Dear Special Needs Future Development Center Hiring Team,"
+ },
+ {
+  "id": 36,
+  "field": "body_ar",
+  "before": "فريق التوظيف في مركز SNF للتطوير المحترمين،",
+  "after": "فريق التوظيف في مركز تنمية مستقبل ذوي الاحتياجات الخاصة (SNF) المحترمين،"
+ },
+ {
+  "id": 50,
+  "field": "paras[0]",
+  "before": "Dear The Children's Academy Hiring Team,",
+  "after": "Dear Children's Academy Hiring Team,"
+ },
+ {
+  "id": 38,
+  "drop": true,
+  "reason": "The only address is the founder's personal consulting mailbox sheena@sheenawilsonconsulting.com on another domain (wilsoncentre.ae has no DNS), not a centre/HR address; the centre is mainly an occupational therapy and sensory integration clinic; and the message is Arabic to an English-only, UK-run practice. If wanted, contact by phone +971 6 538 3114 instead."
+ }
+]

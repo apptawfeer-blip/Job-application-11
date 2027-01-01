@@ -1,0 +1,935 @@
+[
+ {
+  "id": 1,
+  "fact": "تدرج وزارة التربية القطرية المدرسة ضمن مدارس دمج الطلبة المكفوفين. (المصدر: https://www.edu.gov.qa/ar/Content/SpecialNeedsEducation/?file=3c6f770a-1400-4dc8-aee7-72b38f65d037)",
+  "about": "مدرسة خليفة الثانوية مدرسة حكومية في الدوحة، مدرجة في قائمة وزارة التربية (2024) ضمن المدارس التي فيها مركز دمج للطلبة المكفوفين.",
+  "facts": [
+   "مدرسة حكومية ثانوية",
+   "دمج مكفوفين (قائمة الوزارة 2024)",
+   "الدوحة"
+  ],
+  "url": "https://www.edu.gov.qa/ar/Content/SpecialNeedsEducation/?file=3c6f770a-1400-4dc8-aee7-72b38f65d037",
+  "limited": true,
+  "warn": "التعيين في المدارس الحكومية مركزي عبر وزارة التربية، فالرد المباشر من المدرسة غير مضمون. لم أجد موقعاً للمدرسة، ولم أتمكن من إعادة فتح ملف القائمة؛ المعلومة من صف الجهة في ملف قطر.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 2,
+  "fact": "تتبع المدرسة منهجاً أمريكياً في مواد اللغة الإنجليزية ومنهج قطر للعربية وتاريخ قطر والتربية الإسلامية. (المصدر: https://rayyan.gaiqatar.com/academics-2/curriculum/)",
+  "about": "فرع الريان من أكاديمية جلوبال الدولية (GAI) في الدوحة. تتبع منهجاً أمريكياً ومنهج قطر للعربية والتربية الإسلامية، وتذكر في موقعها التعليم المتمايز لكل الأعمار.",
+  "facts": [
+   "منهج أمريكي",
+   "التعليم المتمايز لكل الأعمار",
+   "المنطقة 53، الريان"
+  ],
+  "url": "https://rayyan.gaiqatar.com/academics-2/curriculum/",
+  "limited": false,
+  "warn": "فرع من مجموعة GAI التي راسلنا فرعها في معيذر (recruitment@gaiqatar.com) يوم 29/11/2026. الإيميل الحالي هو إيميل التوظيف الخاص بفرع الريان ومنشور في صفحة وظائفه. الصفحة تستقبل السير دون وظائف محددة.",
+  "careers_url": "https://rayyan.gaiqatar.com/vacancies/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 3,
+  "fact": "تأسست المدرسة عام 1999 وتقدم منهجاً مبنياً على المنهج البريطاني مع اللغة العربية والدراسات الإسلامية. (المصدر: https://www.edarabia.com/leaders-international-school-doha-qatar/)",
+  "about": "مدرسة دولية في الدوحة تأسست عام 1999 حسب دليل Edarabia. منهجها مبني على المنهج البريطاني مع برنامج للعربية والدراسات الإسلامية.",
+  "facts": [
+   "تأسست 1999 (دليل)",
+   "منهج بريطاني",
+   "شارع روضة بو سمرة، الدوحة"
+  ],
+  "url": "https://www.edarabia.com/leaders-international-school-doha-qatar/",
+  "limited": true,
+  "warn": "موقع المدرسة لا يفتح، والمعلومات من دليل Edarabia فقط. الإيميل من قائمة الوزارة ويبدو من عنوانه (kg) أنه لقسم الروضة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 4,
+  "fact": "افتُتحت المدرسة رسمياً في تشرين الثاني 2020 في الشحانية، ومرخصة من الروضة حتى المرحلة الثانوية. (المصدر: https://www.qatar-tribune.com/article/202190/NATION/Education-minister-inaugurates-Ethiopian--Community-International-School-in-Doha)",
+  "about": "مدرسة الجالية الإثيوبية في قطر، افتتحها وزير التعليم في تشرين الثاني 2020 في الشحانية. تدرّس اللغة والثقافة الإثيوبية إلى جانب لغات ومواد دولية، للبنين والبنات من الروضة حتى الثانوي.",
+  "facts": [
+   "مدرسة جالية، بنين وبنات",
+   "افتتاح رسمي 11/2020",
+   "الشحانية"
+  ],
+  "url": "https://www.qatar-tribune.com/article/202190/NATION/Education-minister-inaugurates-Ethiopian--Community-International-School-in-Doha",
+  "limited": false,
+  "warn": "موقع المدرسة ecisdoha.com لم يفتح. لم أجد مصدراً يؤكد الصفوف العاملة حالياً (بدأت بالروضة والصفوف الأولى).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "تتبع الروضة المنهج الأمريكي (معايير كاليفورنيا) للأطفال من 3 إلى 5 سنوات. (المصدر: https://www.almuroojkg.com/curriculum)",
+  "about": "روضة المروج الدولية في الدوحة للأطفال من 3 إلى 5 سنوات. تتبع المنهج الأمريكي بمعايير كاليفورنيا، مع حصص للعربية والتربية الإسلامية.",
+  "facts": [
+   "من 3 إلى 5 سنوات",
+   "منهج أمريكي (كاليفورنيا)",
+   "عربي وتربية إسلامية"
+  ],
+  "url": "https://www.almuroojkg.com/curriculum",
+  "limited": false,
+  "warn": "الموقع ينشر إيميل almuroojkindergarten@hotmail.com، أما الإيميل المستخدم فمن قائمة الوزارة الرسمية وهو أفضل. لا صفحة توظيف في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "فرع الثمامة من مدرسة أوليف الدولية مدرسة ابتدائية بمنهج CBSE الهندي. (المصدر: https://mdares.ai/qa-en/schools/olive-international-school-al-thumama)",
+  "about": "فرع الثمامة من مدرسة الزيتون (أوليف) الدولية في الدوحة. مدرسة هندية بمنهج CBSE، ويذكر دليل mdares.ai أن الفرع للمرحلة الابتدائية.",
+  "facts": [
+   "منهج CBSE هندي",
+   "ابتدائي (دليل mdares.ai)",
+   "الثمامة، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/olive-international-school-al-thumama",
+  "limited": true,
+  "warn": "فرع من مجموعة راسلناها (Olive International School، info@oliveschooldoha.com) يوم 27/11/2026. موقع المدرسة لم يفتح والمعلومة من دليل. لم أجد شاغر تربية خاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "للأكاديمية فرعان في عين خالد والعزيزية بالدوحة. (المصدر: https://www.eadad.org)",
+  "about": "أكاديمية إعداد الدولية مدرسة في الدوحة لها فرعان في عين خالد والعزيزية. تصفها أدلة المدارس بأنها بريطانية المنهج للروضة والابتدائي، ويذكر موقعها أن فيها 513 طالباً.",
+  "facts": [
+   "فرعان: عين خالد والعزيزية",
+   "513 طالباً حسب الموقع",
+   "منهج بريطاني (أدلة المدارس)"
+  ],
+  "url": "https://www.eadad.org",
+  "limited": false,
+  "warn": "راسلنا فرع عين خالد (info@eadad.org) يوم 27/11/2026. قائمة الوزارة لا تسمّي الفرع، لكن هاتفها (44111577) يختلف عن هاتف فرع عين خالد المسجل عندنا (44366280)، فالأرجح أنه فرع العزيزية دون تأكيد. قسم الوظائف في الموقع لا يعرض وظائف حالياً.",
+  "careers_url": "https://www.eadad.org/ViewCareer.html",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 8,
+  "fact": "مدرسة دولية في منطقة المطار القديم بالدوحة. (المصدر: https://mdares.ai/qa-en/schools/al-ashbal-international-school-old-airport)",
+  "about": "مدرسة الأشبال الدولية، فرع المطار القديم في الدوحة. تصفها الأدلة بأنها بريطانية المنهج.",
+  "facts": [
+   "المطار القديم، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/al-ashbal-international-school-old-airport",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": true,
+  "drop_reason": "مكرر: رسالة 16/12/2026 إلى info@aisdoha.net (باسم Al Ashbal International Kindergarten) كانت موجهة لمدرسة الأشبال الدولية في المطار القديم نفسها، ودليل mdares.ai يضع الإيميل نفسه لهذا الفرع."
+ },
+ {
+  "id": 9,
+  "fact": "تضم مدرسة الخور الدولية قسمين: بريطاني وهندي (CBSE). (المصدر: https://www.akis.sch.qa/careers)",
+  "about": "مدرسة الخور الدولية (AKIS) تملكها شركة QatarEnergy LNG وتضم نحو 4000 طالب في المنهجين البريطاني وCBSE.",
+  "facts": [
+   "المنهج البريطاني وCBSE",
+   "نحو 4000 طالب"
+  ],
+  "url": "https://www.akis.sch.qa/careers",
+  "limited": false,
+  "warn": "المفتوح الآن على TES: Learning Assistant - BC Primary (Family Sponsored)، آخر موعد 3/1/2027، لكنه لمن كفالته على العائلة في قطر، فلا يناسب عامر. https://www.tes.com/jobs/vacancy/learning-assistant-bc-primary-family-sponsored-qatar-2369572",
+  "careers_url": "https://www.akis.sch.qa/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": true,
+  "drop_reason": "ردت المدرسة آلياً على رسالتنا (28/11/2026) بأن كل الطلبات عبر TES فقط ولا تُقبل بالإيميل. وصفحة التوظيف تؤكد ذلك."
+ },
+ {
+  "id": 10,
+  "fact": "يتبع الفرع في دعم ذوي الاحتياجات (SEND) النهج المتدرج في دليل SEN Code of Practice 2015 ونظام دعم متعدد المستويات. (المصدر: https://dohabritishschool.com/rawdatalhamama/pastoral-care/)",
+  "about": "فرع روضة الحمامة من مدرسة الدوحة البريطانية، قرب استاد لوسيل. فيه مراحل الروضة والابتدائي والثانوي بالمنهج البريطاني، وقسم SEND له منسقة ونظام دعم متعدد المستويات.",
+  "facts": [
+   "منهج بريطاني",
+   "قسم SEND ومنسقة (SENCO)",
+   "قرب استاد لوسيل"
+  ],
+  "url": "https://dohabritishschool.com/rawdatalhamama/pastoral-care/",
+  "limited": false,
+  "warn": "فرع من مجموعة راسلناها (recruitment@dohabritishschool.com) يوم 14/12/2026. التوظيف في المجموعة عبر TES، ولا شاغر تربية خاصة بين الشواغر العشرة المعلنة لها هناك الآن. إيميل الفرع في موقعه info.rw@dohabritishschool.com.",
+  "careers_url": "https://www.tes.com/jobs/employer/doha-british-school-1057808",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 11,
+  "fact": "تخدم المدرسة طلبة من 7 إلى 12 سنة، والفترة المسائية بالمنهج البريطاني لغير الناطقين بالعربية. (المصدر: https://educationaboveall.org/media-centre/news/eaa-foundation-ministry-education-and-higher-education-qatar-charity-celebrate)",
+  "about": "مدرسة السلم الرابعة من مدارس السلم لمؤسسة التعليم فوق الجميع مع قطر الخيرية ووزارة التربية. تعمل بفترتين: صباحية بالمنهج القطري ومسائية بالمنهج البريطاني، وفيها 587 طالباً عند افتتاحها الرسمي في شباط 2026.",
+  "facts": [
+   "فترتان: منهج قطري ومنهج بريطاني",
+   "طلبة من 7 إلى 12 سنة",
+   "التعليم فوق الجميع وقطر الخيرية"
+  ],
+  "url": "https://educationaboveall.org/media-centre/news/eaa-foundation-ministry-education-and-higher-education-qatar-charity-celebrate",
+  "limited": false,
+  "warn": "من مجموعة مدارس السلم التي راسلناها: الأولى 27/11 والثالثة 30/11 والثانية 29/12/2026 (والخامسة مجهزة في المكتب). بعض المصادر تذكر أنها للبنين وللصفوف 7 إلى 12، والمعتمد هنا خبر المؤسسة نفسها.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 12,
+  "fact": "مدرسة هندية بمنهج CBSE في معيذر. (المصدر: https://mdares.ai/qa-en/schools/the-scholars-international-school)",
+  "about": "مدرسة سكولارز الدولية (العلماء) مدرسة هندية بمنهج CBSE في معيذر بالريان، تأسست عام 2012.",
+  "facts": [
+   "منهج CBSE",
+   "معيذر، الريان"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/the-scholars-international-school",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": true,
+  "drop_reason": "مكرر: هي نفسها The Scholars International School التي راسلناها يوم 13/12/2026 (info@scholarsqatar.com). الأدلة تضع مدرسة واحدة بهذا الاسم في معيذر، ورقم الهاتف 44336336 مسجل لها."
+ },
+ {
+  "id": 13,
+  "fact": "مدرسة مونتيسوري بمنهج أمريكي في لوسيل. (المصدر: https://www.montessoriway.qa/)",
+  "about": "مدرسة النبراس الدولية (The Montessori Way) في لوسيل، مونتيسوري بمنهج أمريكي من الروضة حتى الصف التاسع.",
+  "facts": [
+   "مونتيسوري ومنهج أمريكي",
+   "حرم واحد في لوسيل"
+  ],
+  "url": "https://www.montessoriway.qa/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": true,
+  "drop_reason": "مكرر: هي نفسها Al Nebras International Preschool التي راسلناها يوم 13/12/2026 (info@montessoriway.qa). دليل أولياء الأمور 2026-2027 يذكر أن المدرسة حرم واحد موحد في لوسيل."
+ },
+ {
+  "id": 14,
+  "fact": "تدعم المدرسة الطلبة ذوي احتياجات التعلم الإضافية (ALN) وتدمجهم في جوانب المدرسة كلها. (المصدر: https://www.psisd.sch.qa/index.php/about/additional-learning/)",
+  "about": "فرع الغرافة من مدرسة بيرلنج سيزون الدولية في الدوحة، افتُتح في آب 2021. منهج بريطاني للأعمار من 3 إلى 15 سنة، وفي المدرسة قسم لاحتياجات التعلم الإضافية (ALN).",
+  "facts": [
+   "افتُتح في 8/2021",
+   "قسم ALN",
+   "من 3 إلى 15 سنة (TES)"
+  ],
+  "url": "https://www.psisd.sch.qa/index.php/about/additional-learning/",
+  "limited": false,
+  "warn": "فرع من مدرسة راسلناها (HR@psisd.sch.qa) يوم 18/12/2026، وصفحة التوظيف تطلب السير على الإيميل نفسه للفرعين. إيميل الفرع في الموقع info@psisg.sch.qa. لا شاغر تربية خاصة لهذا الفرع على TES الآن.",
+  "careers_url": "https://www.psisd.sch.qa/index.php/about/employment-opportunities/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 15,
+  "fact": "حرم الواحة (Oasis) في الوكير يستقبل الطلبة من الروضة حتى الصف الثاني عشر. (المصدر: https://www.lisdoha.com/about-oasis/)",
+  "about": "حرم الواحة من مدرسة لويولا الدولية في الوكير، من الروضة حتى الصف 12. مدرسة هندية بمنهج CBSE لها حرم آخر في النصر.",
+  "facts": [
+   "منهج CBSE",
+   "من الروضة حتى الصف 12",
+   "مجمع إزدان الواحة، الوكير"
+  ],
+  "url": "https://www.lisdoha.com/about-oasis/",
+  "limited": false,
+  "warn": "راسلنا المدرسة (info@lisdoha.com، حرم النصر) يوم 18/12/2026. صفحة التوظيف تقول إنهم يوظفون حالياً معلمين مقيمين في قطر، وتطلب السيرة على recruitment.lisd@gmail.com (إيميل مجاني لكنه منشور في الموقع). لا شاغر تربية خاصة بين المعلن.",
+  "careers_url": "https://www.lisdoha.com/career/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 16,
+  "fact": "مدرسة نوبل الدولية مدرسة هندية معتمدة من CBSE ولها حرم في الوكير. (المصدر: https://www.nobleqatar.com/upload/mpd_pdf/PNwqoDCanpphtkzoW3dmW4djW9UkWcEd6WuM2nqI.pdf)",
+  "about": "مدرسة نوبل الدولية مدرسة هندية في قطر معتمدة من CBSE. مقرها الرئيسي في الوكير، ولها مواقع أخرى في المشاف وعين خالد والهلال.",
+  "facts": [
+   "منهج CBSE",
+   "المقر الرئيسي في الوكير",
+   "مواقع أخرى في المشاف وعين خالد والهلال"
+  ],
+  "url": "https://www.nobleqatar.com/",
+  "limited": false,
+  "warn": "راسلنا المدرسة (fds@nobleqatar.com) يوم 28/11/2026. الشواغر المعلنة الآن: فرنسي، اجتماعيات، مدرب سباحة؛ لا تربية خاصة. الصفحة ترحب بإرسال السير على hr@nobleqatar.com. (أبقينا إيميل الفرع لأن الإدارة العامة راسلناها 28/11.)",
+  "careers_url": "https://www.nobleqatar.com/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "https://www.nobleqatar.com/careers",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "روضة خاصة في الدوحة (المصدر: https://www.edu.gov.qa/ar/Content/ListOfPrivateSchools/?file=c5e0e026-c565-4be4-8182-ec1aa3d91cf4)",
+  "about": "روضة خاصة في الدوحة، مدرجة في قائمة وزارة التربية والتعليم القطرية للمدارس ورياض الأطفال الخاصة. لم أجد لها موقعاً ولا صفحة في أدلة المدارس.",
+  "facts": [
+   "روضة خاصة",
+   "الدوحة"
+  ],
+  "url": "https://www.edu.gov.qa/ar/Content/ListOfPrivateSchools/?file=c5e0e026-c565-4be4-8182-ec1aa3d91cf4",
+  "limited": true,
+  "warn": "لا موقع لها ولم أجد منهجها ولا عنوانها التفصيلي. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "تتبع روضة الشموخ في الوكرة المنهج البريطاني وفيها KG1 وKG2 وKG3 (المصدر: https://mdares.ai/qa-en/schools/al-shomoukh-for-excellence-international-kindergarten-al-wakra-branch)",
+  "about": "روضة دولية في الوكرة للبنين والبنات بالمنهج البريطاني، وفيها KG1 وKG2 وKG3 بحسب دليل مدارس.",
+  "facts": [
+   "المنهج البريطاني",
+   "KG1 إلى KG3",
+   "الوكرة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/al-shomoukh-for-excellence-international-kindergarten-al-wakra-branch",
+  "limited": false,
+  "warn": "من مجموعة أكاديمية الشموخ الدولية (روضة الحمامة) التي جُهّزت رسالتها في المكتب يوم 29/12: باعد بين الرسالتين. لا موقع رسمي لها، ويسميها الدليل \"روضة الشموخ للامتياز الدولية\". المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 19,
+  "fact": "تتبع روضة ريتشموند الدولية في أم السنيم المنهج البريطاني (المصدر: https://abh.richmonddoha.com/careers-2/)",
+  "about": "روضة دولية في أم السنيم بالدوحة، من مدرسة ريتشموند الدولية التي تأسست عام 2019. تتبع المنهج البريطاني.",
+  "facts": [
+   "المنهج البريطاني",
+   "المدرسة الأم تأسست 2019",
+   "أم السنيم، الدوحة"
+  ],
+  "url": "https://abh.richmonddoha.com/",
+  "limited": false,
+  "warn": "راسلنا المدرسة الأم Richmond International School يوم 28/11 (ask@richmonddoha.com). صفحة التوظيف تطلب تعبئة نموذج طلب وإرساله إلى recruitment@richmonddoha.com وتذكر أن السير الذاتية وحدها لا تُقبل، وإعلاناتها كلها من 2023 ومنتهية. الإيميل المستخدم من قائمة وزارة التربية الرسمية.",
+  "careers_url": "https://abh.richmonddoha.com/careers-2/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 20,
+  "fact": "تستقبل روضة نور الخليج الأطفال من 3 إلى 6 سنوات، ولها فرعان في الهلال والدحيل (المصدر: https://nooralkhaleej.com/preschool/curriculum)",
+  "about": "روضة دولية بالمنهج البريطاني للأطفال من 3 إلى 6 سنوات، وهي فرع الدحيل من مدرسة نور الخليج الدولية التي تأسست عام 2002. للروضة فرع آخر في الهلال.",
+  "facts": [
+   "المنهج البريطاني",
+   "من 3 إلى 6 سنوات",
+   "فرعا الهلال والدحيل"
+  ],
+  "url": "https://nooralkhaleej.com/preschool/welcome",
+  "limited": false,
+  "warn": "راسلنا المدرسة الأم Noor Al Khaleej International School يوم 28/11 على إيميل التوظيف jobs@nooralkhaleej.com. صفحة التوظيف تقول إنه لا شواغر حالياً، وتقبل السير على ذلك الإيميل، وتشترط بكالوريوس تربية أو ما يعادله وخبرة 3 سنوات. الإيميل المستخدم لفرع الدحيل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "https://nooralkhaleej.com/resources/career",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 21,
+  "fact": "تتبع روضة فانتج الدولية المنهج الأمريكي في منطقة الخيسة (المصدر: https://mdares.ai/qa-en/schools/vantage-international-kindergarten)",
+  "about": "حضانة وروضة دولية في الخيسة بالضعاين، للبنين والبنات، بالمنهج الأمريكي بحسب دليل مدارس. يذكر موقعها أنها تهيئ الأطفال للمرحلة الابتدائية.",
+  "facts": [
+   "المنهج الأمريكي",
+   "حضانة وروضة",
+   "الخيسة، الضعاين"
+  ],
+  "url": "https://www.vantagekg.com/",
+  "limited": false,
+  "warn": "الإيميل من قائمة وزارة التربية الرسمية باسم \"الأفضلية الدولية\"، وهي الروضة نفسها: الهاتف في القائمة 44433400 هو هاتف فانتج، ودليل مدارس العربي يسمّيها روضة الأفضلية الدولية. موقعها يعرض إيميل Gmail فقط. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 22,
+  "fact": "تتبع روضة الدفنة الدولية المنهج الأمريكي في منطقة عنيزة (المصدر: https://mdares.ai/qa-en/schools/dafna-international-kindergarten)",
+  "about": "روضة دولية في عنيزة بالدوحة، للبنين والبنات، بالمنهج الأمريكي بحسب دليل مدارس.",
+  "facts": [
+   "المنهج الأمريكي",
+   "بنين وبنات",
+   "عنيزة، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/dafna-international-kindergarten",
+  "limited": false,
+  "warn": "موقعها dafnaikg.com لم يفتح. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "تعلّم روضة الريادة اللغة العربية بمنهج نور البيان (المصدر: https://alreyadahkindergarten.com/)",
+  "about": "روضة في اللقطة بالريان للأطفال من 3 إلى 5 سنوات (Pre-KG وKG1 وKG2). برنامجها فيه القرآن الكريم واللغة العربية بمنهج نور البيان والإنجليزية والحساب الذهني.",
+  "facts": [
+   "Pre-KG وKG1 وKG2",
+   "العربية بمنهج نور البيان",
+   "اللقطة، الريان"
+  ],
+  "url": "https://alreyadahkindergarten.com/",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى العربية لأنها روضة محلية تركز على العربية والقرآن. الموقع يعرض إيميل Gmail (pioneershipnursery019@gmail.com)، والإيميل المستخدم من قائمة وزارة التربية الرسمية. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "تطبق روضة السنافر الدولية إطار EYFS البريطاني مع حصص اللغة العربية والقرآن الكريم (المصدر: http://alsanafer.qa/newsite/index.php)",
+  "about": "روضة في الوكرة للأطفال من 3 إلى 6 سنوات. تطبق إطار EYFS البريطاني وبرنامج جولي فونيكس، مع اللغة العربية والقاعدة النورانية والقرآن الكريم.",
+  "facts": [
+   "إطار EYFS البريطاني",
+   "من 3 إلى 6 سنوات",
+   "الوكرة"
+  ],
+  "url": "http://alsanafer.qa/newsite/index.php",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى العربية لأن موقع الروضة عربي. راسلنا حضانة السنافر (Smurfs Nursery) من الجهة نفسها يوم 3/12 على alsanafer@education.qa. إيميل الروضة ظاهر في موقعها الرسمي. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "تعلّم روضة العبقري الصغير الدولية العربية والفرنسية والإنجليزية (المصدر: https://www.alabqarialsaghir-kindergarten.com/)",
+  "about": "روضة في الدوحة يتضمن منهجها الفرنسية والعربية والإنجليزية والتربية الإسلامية والموسيقى والرياضة. يصنفها دليل مدارس ضمن المنهج الفرنسي في عين خالد.",
+  "facts": [
+   "العربية والفرنسية والإنجليزية",
+   "عين خالد، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/al-abqari-al-saghir-international-kindergarten",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى العربية لأن موقع الروضة عربي. موقعها يبدو مخترقاً: صفحة \"من نحن\" تعرض محتوى قمار، فلا تفتحه، ووضعت رابط دليل مدارس بدلاً منه. الموقع يعرض إيميل Gmail، والإيميل المستخدم من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "تعتمد روضة فرساي الدولية منهجاً ثنائي اللغة بالعربية والفرنسية (المصدر: https://mdares.ai/qa-en/schools/versailles-international-kindergarten)",
+  "about": "روضة دولية في المرخية بالدوحة تأسست عام 2014، بالمنهج الفرنسي وبرنامج ثنائي اللغة (عربي وفرنسي) بحسب دليل مدارس.",
+  "facts": [
+   "المنهج الفرنسي",
+   "عربي وفرنسي",
+   "تأسست 2014",
+   "المرخية، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/versailles-international-kindergarten",
+  "limited": false,
+  "warn": "لغة التدريس عربية وفرنسية، وعامر لا يذكر الفرنسية في سيرته. موقعها versailleskindergarten.com لم يفتح. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "تستقبل روضة قرطبة الدولية الأطفال من 3 إلى 5 سنوات بالمنهج البريطاني (المصدر: https://mdares.ai/qa-en/schools/qurtoba-international-kindergarten)",
+  "about": "روضة دولية في مدينة خليفة الشمالية بالدوحة تأسست عام 2010. تتبع المنهج البريطاني للأطفال من 3 إلى 5 سنوات بحسب دليل مدارس.",
+  "facts": [
+   "المنهج البريطاني",
+   "من 3 إلى 5 سنوات",
+   "تأسست 2010",
+   "مدينة خليفة الشمالية"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/qurtoba-international-kindergarten",
+  "limited": false,
+  "warn": "موقعها qurtobakindergarten.com لم يفتح. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "تتبع روضة جسر المعرفة الدولية المنهج الأمريكي لمرحلة ما قبل المدرسة (المصدر: https://mdares.ai/qa-en/schools/knowledge-bridge-international-kindergarten)",
+  "about": "روضة دولية في جريان نجيمة بالدوحة، للبنين والبنات، بالمنهج الأمريكي لمرحلة ما قبل المدرسة بحسب دليل مدارس.",
+  "facts": [
+   "المنهج الأمريكي",
+   "ما قبل المدرسة",
+   "جريان نجيمة، الدوحة"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/knowledge-bridge-international-kindergarten",
+  "limited": false,
+  "warn": "موقعها knowledgebridge-edu.com لا يعمل. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "تتبع روضة الضياء الدولية المنهج البريطاني لمرحلة ما قبل المدرسة (المصدر: https://mdares.ai/qa-en/schools/aldiaa-international-kindergarten)",
+  "about": "روضة دولية للبنين والبنات بالمنهج البريطاني، وفي برنامجها اللغة العربية وتحفيظ القرآن الكريم بحسب دليل مدارس.",
+  "facts": [
+   "المنهج البريطاني",
+   "بنين وبنات",
+   "الضعاين"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/aldiaa-international-kindergarten",
+  "limited": false,
+  "warn": "لا موقع لها، والدليل يذكر عنوانين مختلفين (الخيسة وخوير حسان). المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "تتبع روضة برايت هورايزن الدولية المنهج البريطاني في مدينة خليفة الشمالية، وفيها KG1 وKG2 (المصدر: https://mdares.ai/qa-en/schools/bright-horizon-international-kindergarten)",
+  "about": "روضة دولية في مدينة خليفة الشمالية بالدوحة، للبنين والبنات، بالمنهج البريطاني وفيها KG1 وKG2 بحسب دليل مدارس.",
+  "facts": [
+   "المنهج البريطاني",
+   "KG1 وKG2",
+   "مدينة خليفة الشمالية"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/bright-horizon-international-kindergarten",
+  "limited": false,
+  "warn": "لا موقع لها. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "روضة رواد المستقبل الدولية مخصصة لمرحلة الروضة فقط وتدرّس بالمنهج البريطاني (المصدر: https://mdares.ai/qa-en/schools/future-pioneers-international-kindergarten)",
+  "about": "روضة دولية في روضة الحمامة بالضعاين، لمرحلة الروضة فقط، بالمنهج البريطاني بحسب دليل مدارس.",
+  "facts": [
+   "المنهج البريطاني",
+   "مرحلة الروضة فقط",
+   "روضة الحمامة، الضعاين"
+  ],
+  "url": "https://mdares.ai/qa-en/schools/future-pioneers-international-kindergarten",
+  "limited": false,
+  "warn": "لا موقع لها. المعلومات من دليل مدارس فقط. الإيميل من قائمة وزارة التربية الرسمية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "kindergarten",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "يقدم صندوق الأمان منحاً دراسية كاملة للشباب الأيتام بعد مغادرتهم دور الرعاية. (المصدر: https://alamanfund.jo/our-programs)",
+  "about": "صندوق غير ربحي في عمّان تأسس عام 2006 لدعم الشباب الأيتام بعد سن 18 بالمنح الجامعية والمعيشة والمهارات والدعم النفسي.",
+  "facts": [
+   "شباب أيتام فوق 18 سنة",
+   "منح جامعية ومهارات توظيف"
+  ],
+  "url": "https://alamanfund.jo/our-programs",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": true,
+  "drop_reason": "عمله منح جامعية ودعم معيشي لشباب فوق 18 سنة، ولا يظهر في صفحة برامجه عمل في التربية الخاصة أو الإعاقة أو تدريب المعلمين."
+ },
+ {
+  "id": 33,
+  "fact": "تعمل المؤسسة على تنمية اقتصادية واجتماعية مجتمعية في الشرق الأوسط وأفريقيا والقوقاز. (المصدر: https://neareast.org/)",
+  "about": "منظمة دولية للتنمية الاقتصادية وسبل العيش في مناطق الأزمات.",
+  "facts": [
+   "سبل عيش وتنمية اقتصادية"
+  ],
+  "url": "https://neareast.org/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "https://neareast.org/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": true,
+  "drop_reason": "غير ذات صلة: تنمية اقتصادية وسبل عيش، ولا عمل ظاهر في التعليم أو الإعاقة."
+ },
+ {
+  "id": 34,
+  "fact": "يضم جهد خمسين مركزاً لتنمية المجتمع في المملكة، ومدرسة الرجاء للصم منذ عام 1977. (المصدر: https://johud.org.jo/en/ecosystem/)",
+  "about": "الصندوق الأردني الهاشمي للتنمية البشرية (جهد) مؤسسة تنموية وطنية لها خمسون مركزاً لتنمية المجتمع في الأردن. تتبع له مدرسة الرجاء للطلبة الصم وضعاف السمع (منذ 1977)، ومعهد الملكة زين الشرف التنموي للتدريب والبحث.",
+  "facts": [
+   "خمسون مركزاً لتنمية المجتمع",
+   "مدرسة الرجاء للصم منذ 1977",
+   "معهد الملكة زين الشرف للتدريب"
+  ],
+  "url": "https://johud.org.jo/en/ecosystem/",
+  "limited": false,
+  "warn": "الإيميل مطابق للموقع. صفحة \"Get Involved\" فيها قسم وظائف ونموذج لقاعدة المرشحين (منها مجال التدريب وبناء القدرات)، ولا تعرض أي شواغر محددة.",
+  "careers_url": "https://johud.org.jo/en/get-involved/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "تقدم اللجنة المساعدة والحماية للمهاجرين واللاجئين. (المصدر: https://www.icmc.net/vacancies/)",
+  "about": "لجنة كاثوليكية دولية للهجرة واللاجئين مقرها جنيف.",
+  "facts": [
+   "هجرة ولاجئون",
+   "المقر: جنيف"
+  ],
+  "url": "https://www.icmc.net/contact/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "https://www.icmc.net/vacancies/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "ngo",
+  "drop": true,
+  "drop_reason": "غير ذات صلة: هجرة ولاجئون. لا مكتب في الأردن ضمن صفحة التواصل، وصفحة الوظائف تقول إنه لا شواغر حالياً. الإيميل الثاني (applications@cimc-global.com) على نطاق جهة أخرى."
+ },
+ {
+  "id": 36,
+  "fact": "مركز Marifi مدرج في دليل الجهات العاملة مع الإعاقة في العالم العربي. (المصدر: https://disability-hub.com/arab-world-directory/page/6/)",
+  "about": "مركز في حي المروج بالسعودية، مصدره في قائمتنا دليل disability-hub للجهات العاملة في مجال الإعاقة. لم أتمكن من فتح موقعه لمعرفة خدماته.",
+  "facts": [
+   "حي المروج، السعودية",
+   "من دليل جهات الإعاقة"
+  ],
+  "url": "http://www.marifi-center.com/",
+  "limited": true,
+  "warn": "معلومات قليلة جداً، والقرار لك: موقع المركز يعرض صفحة تحقق ولا يفتح آلياً، وصفحة الدليل لم تعرض القائمة اليوم. لم أتأكد من خدماته ولا من ظهور الإيميل في موقعه، لكن الإيميل على نطاق الموقع نفسه وله خادم بريد. الاسم العربي غير مؤكد فاستُخدم الاسم الإنجليزي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 37,
+  "fact": "مركز Amaly مدرج في دليل الجهات العاملة مع الإعاقة في العالم العربي. (المصدر: https://disability-hub.com/arab-world-directory/page/2/)",
+  "about": "مركز في حي المصيف بالسعودية، مصدره في قائمتنا دليل disability-hub للجهات العاملة في مجال الإعاقة. لم أجد له موقعاً يعمل ولا صفحة تعريفية.",
+  "facts": [
+   "حي المصيف، السعودية",
+   "من دليل جهات الإعاقة"
+  ],
+  "url": "https://disability-hub.com/arab-world-directory/page/2/",
+  "limited": true,
+  "warn": "معلومات قليلة: موقع amalycenter.com صفحة فارغة وamaly.sa يعرض خطأ ربط نطاق، فقد يكون المركز متوقفاً. نطاق الإيميل (amaly.sa) مختلف عن الموقع المسجل، وله خادم بريد يعمل. الاسم العربي غير مؤكد فاستُخدم الاسم الإنجليزي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "center",
+  "drop": true,
+  "drop_reason": "تعذر التحقق من أن المركز قائم: موقعه المسجل فارغ، وamaly.sa يعرض خطأ ربط نطاق (Wix)، ولا أثر له في البحث. خطر ارتداد، ولا معلومة عن الجهة. يبقى الجوال +966534562426 في ملف السعودية."
+ },
+ {
+  "id": 38,
+  "fact": "يقدم المركز التدريب والشهادات والتقييم والتدقيق للشركات. (المصدر: https://www.edarabia.com/specialized-technicians-training-center-dammam-saudi-arabia/)",
+  "about": "مركز تدريب فني في الدمام يقدم التدريب والشهادات والتدقيق للشركات.",
+  "facts": [
+   "الدمام",
+   "تدريب فني للشركات"
+  ],
+  "url": "https://www.edarabia.com/specialized-technicians-training-center-dammam-saudi-arabia/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "غير ذات صلة: تدريب فني وتدقيق للشركات. والإيميل info@sttc.com على نطاق شركة إطارات شاحنات أمريكية (Service Tire Truck Centers) وليس المركز."
+ },
+ {
+  "id": 39,
+  "fact": "تدمج مدارس جسور العلاج بالتعليم داخل الصف للأطفال من 3 إلى 12 سنة، ولكل طفل خطة فردية. (المصدر: https://josour.sa/careers/)",
+  "about": "مدرسة متخصصة للأطفال ذوي الاحتياجات الإضافية في حي سدرة (روشن) بالرياض، للبنين والبنات من 3 إلى 12 سنة، بمنهج بريطاني. علاج النطق والوظيفي والنفسي والسلوكي جزء من اليوم الدراسي، ولكل طفل خطة فردية. وهي ضمن CareBridges، شراكة بين جزالة القابضة وCareTech.",
+  "facts": [
+   "مدرسة متخصصة لذوي الاحتياجات الإضافية",
+   "من الروضة إلى الصف السادس",
+   "منهج بريطاني",
+   "سدرة، الرياض"
+  ],
+  "url": "https://josour.sa/",
+  "limited": false,
+  "warn": "جهة مناسبة جداً رغم أن درجة صلتها في القائمة منخفضة. صفحة التوظيف لا تعلن شاغراً محدداً، لكنها تستقبل الطلبات طوال السنة، ومن الأدوار فيها معلم صف (يقبل مؤهل تربية خاصة) ومساعد معلم ومحلل سلوك، وتذكر TEACCH وPECS وABA. السيرة تُرسل على الإيميل نفسه info@josour.sa مع ذكر الفريق في الموضوع. تذكر الصفحة لفريق المعلمين: رخصة هيئة تقويم التعليم والتدريب (ETEC) ومؤهل تربية خاصة أو طفولة مبكرة. وفيها أيضاً نموذج تقديم إلكتروني.",
+  "careers_url": "https://josour.sa/careers/",
+  "vacancy": "معلم صف / معلم تربية خاصة (طلبات مفتوحة طوال السنة) | https://josour.sa/careers/ | بلا موعد",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 40,
+  "fact": "تقدم مدارس نكون في الخرج مسار تربية خاصة إلى جانب المسار الوطني والدبلومة الأمريكية. (المصدر: https://ncon.edu.sa/)",
+  "about": "مدارس أهلية في الخرج تأسست عام 1445هـ، من رياض الأطفال إلى الثانوية، بأقسام للبنين والبنات. فيها المسار العام الوطني والدبلومة الأمريكية وبرامج تربية خاصة، ومعهد تدريب مستقل.",
+  "facts": [
+   "مسار تربية خاصة",
+   "من الروضة إلى الثانوية، بنين وبنات",
+   "الخرج",
+   "تأسست عام 1445هـ"
+  ],
+  "url": "https://ncon.edu.sa/",
+  "limited": false,
+  "warn": "الإيميل مطابق للموقع. صفحة الوظائف نموذج عام يقبل غير السعوديين، بلا شواغر محددة.",
+  "careers_url": "https://ncon.edu.sa/jobs/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 41,
+  "fact": "يقدم المركز دورات NCFE CACHE لإعداد معلمي الطفولة المبكرة. (المصدر: https://skillszonetraining.com/)",
+  "about": "مركز تدريب في الرياض يقدم دورات لمعلمي الطفولة المبكرة (NCFE CACHE بالمستويات 1 و2 و3 و5)، ودورات في الرعاية الصحية والاجتماعية واللغات والمحاسبة.",
+  "facts": [
+   "دورات معلمي الطفولة المبكرة",
+   "رعاية صحية ولغات ومحاسبة",
+   "الرياض"
+  ],
+  "url": "https://skillszonetraining.com/",
+  "limited": false,
+  "warn": "مركز تدريب عام، والصلة من جهة دورات معلمي الطفولة المبكرة فقط، ولا دورات تربية خاصة ظاهرة فيه. الإيميل مطابق للموقع. الرقم في الموقع +966557197704 وليس +971 كما في القائمة. لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 42,
+  "fact": "تقدم الأكاديمية تدريباً طبياً معتمداً للعاملين الصحيين. (المصدر: https://aos-ksa.com/en/about)",
+  "about": "أكاديمية تدريب طبي في الرياض وجدة.",
+  "facts": [
+   "تدريب طبي",
+   "الرياض وجدة"
+  ],
+  "url": "https://aos-ksa.com/en/about",
+  "limited": false,
+  "warn": "",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training",
+  "drop": true,
+  "drop_reason": "غير ذات صلة: تدريب طبي وسلامة للعاملين الصحيين فقط."
+ },
+ {
+  "id": 43,
+  "fact": "تتبع مدرسة دلهي الخاصة في عجمان منهج CBSE من الروضة إلى المرحلة الثانوية العليا. (المصدر: https://dpsajman.com/)",
+  "about": "مدرسة هندية في عجمان ضمن مجموعة PACE التعليمية، بمنهج CBSE من الروضة إلى المرحلة الثانوية العليا.",
+  "facts": [
+   "منهج CBSE الهندي",
+   "من الروضة إلى الثانوية",
+   "مجموعة PACE",
+   "عجمان"
+  ],
+  "url": "https://dpsajman.com/",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى الإنجليزية لأنها مدرسة هندية. ضمن مجموعة PACE التي راسلنا مدارس أخرى منها: PACE International (25/12) وPace Modern British (26/12) وIndia International (29/12) وCreative British (29/12). التوظيف عبر بوابة PACE (بحساب)، وفيها 4 وظائف لهذه المدرسة ليس بينها تربية خاصة. الإيميل مطابق للموقع.",
+  "careers_url": "https://paceeducation.com/careers/index.php?school_id=4",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 44,
+  "fact": "تتبع مدرسة برايت رايدرز في أبوظبي منهج CBSE من الروضة إلى الصف الثاني عشر. (المصدر: http://www.brightriders.ae/about-us)",
+  "about": "مدرسة خاصة مختلطة في مدينة محمد بن زايد بأبوظبي، بمنهج CBSE الهندي من الروضة إلى الصف 12، وفيها نحو 3950 طالباً بحسب موقعها. تعرّف نفسها بأنها مدرسة دامجة تستقبل الطلبة بمختلف قدراتهم.",
+  "facts": [
+   "منهج CBSE الهندي",
+   "من الروضة إلى الصف 12",
+   "نحو 3950 طالباً",
+   "مدينة محمد بن زايد، أبوظبي"
+  ],
+  "url": "http://www.brightriders.ae/about-us",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى الإنجليزية لأنها مدرسة هندية. راسلنا مدرسة تحمل الاسم نفسه في دبي (recruitment@brightridersdubai.com) يوم 06/12. صفحة التوظيف نموذج عام بلا شواغر محددة. الإيميل مطابق للموقع.",
+  "careers_url": "http://www.brightriders.ae/career",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 45,
+  "fact": "في مدرسة إجنايت قسم دمج يعمل فيه معلم تربية خاصة ومساعدو دعم تعلم داخل الصفوف. (المصدر: https://igniteschool.ae/inclusion/)",
+  "about": "مدرسة أمريكية في الورقاء 3 بدبي من ما قبل الروضة إلى الصف 12. فيها قسم دمج، وأكثر من 9% من طلبتها من أصحاب الهمم، والدعم داخل الصف أولاً مع جلسات سحب قصيرة.",
+  "facts": [
+   "منهج أمريكي، حتى الصف 12",
+   "أكثر من 9% من الطلبة أصحاب همم",
+   "قسم دمج ومساعدو دعم تعلم",
+   "الورقاء 3، دبي"
+  ],
+  "url": "https://igniteschool.ae/inclusion/",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى الإنجليزية لأنها مدرسة أمريكية. صفحة التوظيف تستقبل طلبات 2026/2027 على careers@igniteschool.ae بلا مسميات محددة، وتطلب رخصة تدريس سارية وخبرة سنتين ورسالتي توصية مع الطلب (الناقص من عامر: رسالتا التوصية).",
+  "careers_url": "https://igniteschool.ae/careers/",
+  "vacancy": "",
+  "better_email": "careers@igniteschool.ae",
+  "better_email_src": "https://igniteschool.ae/careers/",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 46,
+  "fact": "تقدم مدرسة كراون الخاصة المنهج البريطاني للطلبة من 3 إلى 18 سنة. (المصدر: https://www.edarabia.com/crown-private-school-ajman-uae/)",
+  "about": "مدرسة خاصة مختلطة في عجمان تأسست عام 2015، بمنهج بريطاني للطلبة من 3 إلى 18 سنة.",
+  "facts": [
+   "منهج بريطاني",
+   "من 3 إلى 18 سنة",
+   "عجمان، تأسست 2015"
+  ],
+  "url": "https://www.edarabia.com/crown-private-school-ajman-uae/",
+  "limited": true,
+  "warn": "غيّرت اللغة إلى الإنجليزية لأنها مدرسة بريطانية المنهج. موقعها يعرض صفحة تحقق ولا يفتح آلياً، فالمعلومات من دليلي Edarabia وEdcare، والإيميل ظاهر فيهما وعلى نطاق الموقع. لم أجد شاغراً لها. وهي غير مدرسة Crown American في عجمان.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 47,
+  "fact": "تقدم أكاديمية دبي هايتس المنهج البريطاني من FS1 إلى Year 13، وفيها مسار منهج بديل بشهادات ASDAN وBTEC المستوى الأول. (المصدر: https://www.dubaiheightsacademy.com/academics/inclusion/)",
+  "about": "مدرسة بريطانية في البرشاء جنوب بدبي من FS1 إلى Year 13، تأسست عام 2017 وتقييمها من هيئة المعرفة \"جيد جداً\". فيها فريق دمج، وعلاج نطق ووظيفي داخل المدرسة، ومسار منهج بديل.",
+  "facts": [
+   "منهج بريطاني، FS1 إلى Year 13",
+   "فريق دمج وعلاج نطق ووظيفي",
+   "مسار ASDAN وBTEC",
+   "البرشاء جنوب، دبي"
+  ],
+  "url": "https://www.dubaiheightsacademy.com/academics/inclusion/",
+  "limited": false,
+  "warn": "غيّرت اللغة إلى الإنجليزية لأنها مدرسة بريطانية. التوظيف عبر صفحتها في TES، وفيها وظائف لشهر 8/2027 (معلمو مراحل ومواد) ليس بينها تربية خاصة أو دمج. اخترت info@ لأنه المنشور في صفحتها على TES، والثاني للقبول.",
+  "careers_url": "https://www.tes.com/jobs/employer/dubai-heights-academy-1167754",
+  "vacancy": "",
+  "better_email": "info@dubaiheightsacademy.com",
+  "better_email_src": "https://www.tes.com/jobs/employer/dubai-heights-academy-1167754",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

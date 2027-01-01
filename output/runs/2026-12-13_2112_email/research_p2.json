@@ -1,0 +1,249 @@
+[
+ {
+  "id": 15,
+  "fact": "مدرسة M.E.S الهندية في الدوحة تأسست عام 1974، وهي معتمدة من وزارة التربية والتعليم والتعليم العالي ومنتسبة للمجلس المركزي للتعليم الثانوي الهندي CBSE (المصدر: https://mesqatar.org/about-us/mes-history/).",
+  "about": "مدرسة M.E.S الهندية مدرسة خاصة في الدوحة تأسست عام 1974 وتدرّس بالإنجليزية وفق منهج CBSE الهندي، ويعمل فيها 295 معلماً و180 موظفاً. لها فرع في أبو هامور (MES International School) وصفحة وظائف ونموذج تقديم إلكتروني.",
+  "facts": [
+   "تأسست في الدوحة 1974",
+   "منهج CBSE الهندي، تدريس بالإنجليزية",
+   "295 معلماً و180 موظفاً",
+   "صفحة وظائف (المعلن الآن: مشتريات وسلامة فقط)"
+  ],
+  "url": "https://mesqatar.org/about-us/mes-history/",
+  "limited": false,
+  "warn": "المدرسة الأم لـ MES International School (id 16) وكلتاهما تحيلان لنموذج التوظيف نفسه https://mesqatar.org/career-form/ ، فالرسالتان تصلان غالباً لنفس الإدارة؛ يمكن الاكتفاء بواحدة. الإيميل info@ منشور في الموقع (MX يعمل). الوظائف المعلنة الآن: مسؤول مشتريات ومسؤول سلامة فقط.",
+  "careers_url": "https://mesqatar.org/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 16,
+  "fact": "MES International School (MESIS) هو فرع أبو هامور لمدرسة M.E.S الهندية ويتبع منهج CBSE (المصدر: https://www.mesisqatar.com/).",
+  "about": "MES International School فرع مدرسة M.E.S الهندية في أبو هامور بالدوحة، يتبع منهج CBSE الهندي ويضم مراحل حتى الصف الثاني عشر (علمي وتجاري). في موقعها صفحة وظائف بنموذج تقديم إلكتروني.",
+  "facts": [
+   "فرع أبو هامور لمدرسة M.E.S الهندية",
+   "منهج CBSE",
+   "حاصلة على جائزة العلم الأبيض",
+   "صفحة وظائف بنموذج تقديم"
+  ],
+  "url": "https://www.mesisqatar.com/",
+  "limited": false,
+  "warn": "فرع لمدرسة M.E.S الهندية (id 15) ونموذج التوظيف مشترك (mesqatar.org/career-form)، فالرسالتان قد تصلان لنفس الإدارة. الإيميل info@mesisqatar.com منشور في الموقع (MX يعمل).",
+  "careers_url": "https://www.mesisqatar.com/careers/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 17,
+  "fact": "قسم دعم التعلم في الأكاديمية العربية الدولية يضم مختصين في التربية الخاصة والنطق واللغة يعدّون خططاً تعليمية فردية للطلبة (المصدر: https://doha.aia.qa/ar/academics/learning-support-services).",
+  "about": "الأكاديمية العربية الدولية مدرسة خاصة في الدوحة تأسست عام 2016 ضمن مشاريع ترشيد التربوية التابعة للمركز العربي للأبحاث ودراسة السياسات، ولها فرع في لوسيل افتُتح 2024. معتمدة من البكالوريا الدولية (PYP وMYP، وDP وCP في لوسيل)، ولديها قسم دعم تعلم يضم مختصي تربية خاصة ونطق ولغة يعدّون خططاً فردية.",
+  "facts": [
+   "تأسست في الدوحة 2016، وفرع لوسيل 2024",
+   "برامج البكالوريا الدولية IB",
+   "قسم دعم تعلم: تربية خاصة ونطق ولغة",
+   "توظيف عبر TES وصفحة التوظيف"
+  ],
+  "url": "https://doha.aia.qa/ar/academics/learning-support-services",
+  "limited": false,
+  "warn": "اختير info@aia.qa (منشور في موقع فرع الدوحة) بدل a.sabah@aia.qa (إيميل شخص). المدرسة عربية الهوية وموقعها بالعربية أساساً مع أنها IB؛ الرسالة بالإنجليزية حسب الاختيار، ويمكن للمستخدم تحويلها للعربية. وظائف TES الحالية لا تشمل التربية الخاصة.",
+  "careers_url": "https://doha.aia.qa/ar/careers",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 18,
+  "fact": "Northview International School تأسست عام 2022 وهي أول مدارس مجموعة Artemis Education، وتقدم المنهج الأمريكي من Pre-K حتى الصف الحادي عشر (المصدر: https://www.northview.school/).",
+  "about": "مدرسة نورث فيو الدولية مدرسة أمريكية المنهج في أم قرن تأسست عام 2022 كأول مدارس مجموعة Artemis Education، وتدرّس من Pre-K حتى الصف 11 وتتوسع حتى الصف 12 بحلول 2028، وهي مرشحة لاعتماد WASC. تنشر كل وظائف التدريس على TES.",
+  "facts": [
+   "أم قرن، تأسست 2022",
+   "منهج أمريكي (Common Core) من Pre-K إلى G11",
+   "مرشحة لاعتماد WASC",
+   "الوظائف عبر TES"
+  ],
+  "url": "https://www.northview.school/",
+  "limited": false,
+  "warn": "الإيميل info@ منشور في الموقع (MX يعمل). كل وظائف التدريس على TES ولا وظيفة تربية خاصة معلنة الآن.",
+  "careers_url": "https://www.northview.school/about-us/work-with-us/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 19,
+  "fact": "AWIS مدرسة ابتدائية دولية في الدوحة تتبع منهج السنوات المبكرة الدولي IEYC ومنهج المرحلة الابتدائية الدولي IPC (المصدر: https://www.awisdoha.com/jobs).",
+  "about": "مدرسة الوطنية الدولية (AWIS) مدرسة ابتدائية بنظام بريطاني في الدوحة (الخليج الغربي، منطقة اللقطيفية)، تتبع منهجي IEYC وIPC. صفحة الوظائف تقول إنها مكتفية حالياً وتقبل سيراً ذاتية مبادرة.",
+  "facts": [
+   "مدرسة ابتدائية بنظام بريطاني",
+   "منهجا IEYC وIPC",
+   "الخليج الغربي – اللقطيفية",
+   "لا شواغر حالياً وتقبل سيراً مبادرة"
+  ],
+  "url": "https://www.awisdoha.com/jobs",
+  "limited": false,
+  "warn": "صفحة الوظائف: لا شواغر الآن وتقبل السير المبادرة. معلمو الصفوف يُشترط لهم مؤهل تدريس بريطاني، ولا ذكر لوظائف تربية خاصة. الإيميل info@ منشور في صفحة الاتصال (MX Google يعمل).",
+  "careers_url": "https://www.awisdoha.com/jobs",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 20,
+  "fact": "المرحلة الابتدائية في المدرسة الألمانية الدولية بالدوحة تعرض نهجها في الدمج في صفحة Fördern und fordern (المصدر: https://www.ds-doha.de/grundschule/foerdern-und-fordern/).",
+  "about": "المدرسة الألمانية الدولية في الدوحة (المعمورة) تضم روضة ومرحلة ابتدائية وثانوية وبرنامج البكالوريا الدولية الألمانية GIB، والتدريس بالألمانية أساساً. صفحة الوظائف تقبل الطلبات المبادرة على application@ds-doha.de لوظائف منها معلم ومساعد مدرسي.",
+  "facts": [
+   "روضة وابتدائي وثانوي وGIB",
+   "التدريس بالألمانية",
+   "صفحة عن الدمج في الابتدائي",
+   "طلبات مبادرة عبر application@"
+  ],
+  "url": "https://www.ds-doha.de/grundschule/foerdern-und-fordern/",
+  "limited": false,
+  "warn": "استُخدم application@ds-doha.de المنشور في صفحة الوظائف بدل info@. المدرسة تدرّس بالألمانية، والوظائف غالباً تتطلب الألمانية، فاحتمال التوظيف ضعيف.",
+  "careers_url": "https://www.ds-doha.de/verwaltung/freie-stellen/",
+  "vacancy": "",
+  "better_email": "application@ds-doha.de",
+  "better_email_src": "https://www.ds-doha.de/verwaltung/freie-stellen/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 21,
+  "fact": "The Scholars International School مدرسة هندية في الريان بالدوحة تأسست 2012 وتتبع منهج CBSE من KG1 حتى الصف الرابع (المصدر: https://www.edarabia.com/97467/scholars-international-school-qatar/).",
+  "about": "مدرسة سكولارز الدولية مدرسة هندية صغيرة في الريان بالدوحة، تأسست عام 2012 وتتبع منهج CBSE من الروضة حتى الصف الرابع (حسب دليل Edarabia). موقعها الرسمي لا يعمل حالياً.",
+  "facts": [
+   "الريان، الدوحة",
+   "منهج CBSE",
+   "من KG1 إلى الصف الرابع",
+   "تأسست 2012 (دليل)"
+  ],
+  "url": "https://www.edarabia.com/97467/scholars-international-school-qatar/",
+  "limited": true,
+  "warn": "موقع المدرسة scholarsqatar.com يعرض صفحة استضافة افتراضية (Plesk) ولا يعمل. الإيميل info@scholarsqatar.com من دليل Edarabia لا من الموقع، لكن النطاق له MX فعّال (Outlook). المعلومة من الدليل.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 22,
+  "fact": "مدرسة غراس الدولية تأسست عام 2015 في الخليج الغربي (اللقطيفية)، وهي معتمدة من كامبردج الدولية (المصدر: https://www.gherasschool.com/index.php/about-gheras-international-school).",
+  "about": "مدرسة غراس الدولية مدرسة خاصة بالدوحة في منطقة الخليج الغربي خلف مبنى وزارة التعليم، تأسست عام 2015 وتضم السنوات المبكرة والمرحلة الابتدائية بنحو 300 طالب. معتمدة من كامبردج الدولية وتتبع منهج أكسفورد الدولي، وحاصلة على الاعتماد الوطني القطري 2019.",
+  "facts": [
+   "تأسست 2015، الخليج الغربي",
+   "معتمدة من كامبردج، منهج أكسفورد الدولي",
+   "نحو 300 طالب، EYFS والابتدائي",
+   "الاعتماد الوطني QNSA 2019"
+  ],
+  "url": "https://www.gherasschool.com/index.php/about-gheras-international-school",
+  "limited": false,
+  "warn": "الإيميل info@ منشور في الموقع (للاستفسارات، MX يعمل). لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 23,
+  "fact": "",
+  "about": "مدرسة الأشبال الدولية في عين خالد تأسست روضة عام 2009.",
+  "facts": [],
+  "url": "https://isaschools.org/news/alashbal-international-school-new-isa-member/",
+  "limited": false,
+  "warn": "النطاق yapisdoha.com غير موجود (NXDOMAIN).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "نطاق الإيميل yapisdoha.com غير موجود (لا موقع ولا MX) فالإيميل سيرتد، ولم يُعثر على موقع رسمي أو إيميل رسمي بديل للمدرسة."
+ },
+ {
+  "id": 24,
+  "fact": "فريق الدمج في حرم عين خالد بمدارس الدوحة البريطانية يضم منسق احتياجات خاصة (SENCO) ومساعدي دعم تعلم (المصدر: https://dohabritishschool.com/ainkhaled/inclusion/).",
+  "about": "مدارس الدوحة البريطانية (DBS) مدرسة بريطانية دولية منذ 1997، لها ثلاثة فروع: عين خالد (1997) والوكرة (2014) وروضة الحمامة (2022). تدرّس المنهج الإنجليزي وبرامج IB، ومعتمدة من CIS وBSO وQNSA، ولديها فريق دمج يضم SENCO ومساعدي دعم تعلم.",
+  "facts": [
+   "مدرسة بريطانية منذ 1997، ثلاثة فروع",
+   "المنهج الإنجليزي وIB وA Level وBTEC",
+   "معتمدة CIS وBSO وQNSA",
+   "فريق دمج: SENCO ومساعدو دعم تعلم"
+  ],
+  "url": "https://dohabritishschool.com/ainkhaled/inclusion/",
+  "limited": false,
+  "warn": "استُخدم إيميل التوظيف recruitment@dohabritishschool.com المنشور في صفحة Join Our Team بدل info@. التقديم يطلب أيضاً نموذجاً إلكترونياً وخطاباً موجهاً للمدير. وظائف TES الحالية لا تشمل التربية الخاصة.",
+  "careers_url": "https://dohabritishschool.com/ainkhaled/join-team/",
+  "vacancy": "",
+  "better_email": "recruitment@dohabritishschool.com",
+  "better_email_src": "https://dohabritishschool.com/ainkhaled/join-team/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "مدرسة النبراس الدولية (The Montessori Way) عضو في الجمعية الأمريكية لمونتيسوري (AMS) والمجلس الدولي لمونتيسوري (IMC) (المصدر: https://www.montessoriway.qa/).",
+  "about": "مدرسة النبراس الدولية (The Montessori Way) مدرسة مونتيسوري في لوسيل (فوكس هيلز) تقدم برنامج ما قبل المدرسة والمرحلة الابتدائية الدنيا والعليا. تقول إنها مدرسة المونتيسوري الوحيدة في الدوحة العضو في AMS وIMC.",
+  "facts": [
+   "مونتيسوري، لوسيل – فوكس هيلز",
+   "ما قبل المدرسة والابتدائي",
+   "عضو AMS وIMC",
+   "تعليم فردي بالتجربة العملية"
+  ],
+  "url": "https://www.montessoriway.qa/",
+  "limited": false,
+  "warn": "الإيميل info@ منشور في الموقع (MX يعمل). لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "برنامج دعم التعلم في مدرسة المستقبل المشرق الدولية يتضمن خطط متابعة فردية للطلبة الذين يحتاجون مساعدة إضافية (المصدر: https://bfis.qa/learning-support/).",
+  "about": "مدرسة المستقبل المشرق الدولية (BFIS) مدرسة خاصة في أبو هامور بالدوحة منذ 1996، تدرّس من السنوات المبكرة حتى IGCSE وA Level ومسار FBISE. لديها قسم دعم تعلم يشمل التعليم المتمايز وخطط متابعة فردية ومرشداً وأخصائياً اجتماعياً.",
+  "facts": [
+   "أبو هامور، منذ 1996",
+   "EYFS حتى IGCSE وA Level وFBISE",
+   "دعم تعلم: تعليم متمايز وخطط متابعة فردية",
+   "مرشد وأخصائي اجتماعي"
+  ],
+  "url": "https://bfis.qa/learning-support/",
+  "limited": false,
+  "warn": "الإيميل info@ منشور في الموقع (MX يعمل). لا صفحة توظيف.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

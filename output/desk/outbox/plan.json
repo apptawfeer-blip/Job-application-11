@@ -1,0 +1,23 @@
+{
+ "now": "2026-12-23 14:58",
+ "paused": false,
+ "daily_max": 40,
+ "sent_today": 35,
+ "approved_waiting": 39,
+ "send_now": 0,
+ "ramp": {
+  "stage": 2,
+  "cap": 40,
+  "bounce_rate": 0.07,
+  "reply_rate": 0.0,
+  "days_at_stage": 1,
+  "next_cap": 50,
+  "days_needed": 5,
+  "changed_now": ""
+ },
+ "gap_minutes": [
+  2,
+  5
+ ],
+ "items": []
+}

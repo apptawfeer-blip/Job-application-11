@@ -1,0 +1,228 @@
+[
+ {
+  "id": 23,
+  "fact": "مدرسة بريطانية المنهج في مدينة محمد بن زايد بأبوظبي، تعلّم من FS1 حتى Year 13 في حرم واحد (المصدر: https://ajyal.sch.ae/).",
+  "about": "مدرسة أجيال الدولية – فرع محمد بن زايد في أبوظبي، مدرسة خاصة بمنهج بريطاني من مرحلة التأسيس FS1 حتى Year 13 في حرم واحد. حصلت على تقييم \"جيد جداً\" من دائرة التعليم والمعرفة (ADEK) عام 2024 بحسب موقعها، وتنشر في موقعها سياسة لدمج الطلبة من أصحاب الهمم.",
+  "facts": [
+   "منهج بريطاني من FS1 حتى Year 13",
+   "تقييم \"جيد جداً\" من ADEK عام 2024 (موقعها)",
+   "تقع في مدينة محمد بن زايد، المنطقة 15، أبوظبي",
+   "صفحة التوظيف تطلب إرسال السيرة إلى hr.manager@ajyal.sch.ae مع ذكر الوظيفة في الموضوع"
+  ],
+  "url": "https://ajyal.sch.ae/",
+  "limited": false,
+  "warn": "الإيميل في الملف registrar@ إيميل تسجيل طلاب؛ استبدلته بإيميل الموارد البشرية المنشور في صفحة التوظيف. الوظائف المنشورة في الصفحة قديمة (للعام 2024/2025) ولا تشمل وظيفة تربية خاصة.",
+  "careers_url": "https://ajyal.sch.ae/careers/",
+  "vacancy": "",
+  "better_email": "hr.manager@ajyal.sch.ae",
+  "better_email_src": "https://ajyal.sch.ae/careers/",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 24,
+  "fact": "تقود قسم دعم التعلم في المدرسة منسقة للتربية الخاصة (SENCO)، والمدرسة تتبع المنهج الوطني الإنجليزي في العين (المصدر: https://belvedereinternationalschool.com/learning-support/).",
+  "about": "مدرسة بلفيدير الدولية في العين، مدرسة خاصة مختلطة مرخصة من دائرة التعليم والمعرفة (ADEK) وتتبع المنهج الوطني الإنجليزي من الحضانة حتى IGCSE. تصف نفسها بأنها مدرسة دامجة غير انتقائية، ولديها قسم دعم تعلم يقوده منسق التربية الخاصة (SENCO) وأخصائيون اجتماعيون.",
+  "facts": [
+   "منهج وطني إنجليزي من الحضانة حتى IGCSE",
+   "قسم دعم تعلم يقوده SENCO بدوام كامل",
+   "تقييم \"جيد\" في آخر تفتيش ADEK (موقعها)",
+   "صفحة الوظائف تطلب إرسال السيرة إلى hr@belvedereinternationalschool.com"
+  ],
+  "url": "https://belvedereinternationalschool.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف marketing@ ضعيف؛ استبدلته بإيميل الموارد البشرية المنشور في صفحة الوظائف. الوظائف المعلنة حالياً (رياضيات ابتدائي، معلم مواطن إماراتي، تسويق) لا تشمل تربية خاصة. الموقع يعرض رسائل أخطاء PHP في أعلاه لكنه يعمل.",
+  "careers_url": "https://belvedereinternationalschool.com/staff-vacancies/",
+  "vacancy": "",
+  "better_email": "hr@belvedereinternationalschool.com",
+  "better_email_src": "https://belvedereinternationalschool.com/staff-vacancies/",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 25,
+  "fact": "حرم المدرسة في جزيرة الريم بأبوظبي، وتقدم منهجاً بريطانياً للأعمار من 3 إلى 18 سنة (المصدر: https://www.nordangliaeducation.com/nas-abu-dhabi).",
+  "about": "مدرسة نورد أنجليا الدولية في أبوظبي، ضمن مجموعة Nord Anglia Education للمدارس الدولية. حرمها في جزيرة الريم، وتقدم منهجاً بريطانياً من الطفولة المبكرة (3 سنوات) حتى السادس الثانوي (18 سنة).",
+  "facts": [
+   "جزء من مجموعة Nord Anglia Education",
+   "حرم في جزيرة الريم، أبوظبي",
+   "منهج بريطاني للأعمار 3 إلى 18",
+   "التوظيف عبر بوابة careers.nordangliaeducation.com"
+  ],
+  "url": "https://www.nordangliaeducation.com/nas-abu-dhabi",
+  "limited": false,
+  "warn": "الإيميل admissions@nasabudhabi.ae إيميل قبول طلاب (منشور في الموقع وله MX)، ولم أجد إيميل توظيف للمدرسة؛ المجموعة توظف عبر بوابتها. الوظائف المعلنة الآن (14 وظيفة) لا تشمل دعم تعلم أو تربية خاصة. فرع آخر للمجموعة (Nord Anglia Al Khor في قطر) أُرسل له 28/11، وهذه مدرسة مختلفة.",
+  "careers_url": "https://careers.nordangliaeducation.com/search/?q=&optionsFacetsDD_customfield3=NAS+Abu+Dhabi+School",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 26,
+  "fact": "تقدم المدرسة المنهج البريطاني في حرمين في حولي والمنقف بالكويت (المصدر: https://cambridge-kw.com/home-hawally/).",
+  "about": "مدرسة كامبردج الإنجليزية في الكويت، مدرسة خاصة بالمنهج البريطاني لها حرمان في حولي والمنقف، من المرحلة التأسيسية (EYFS) حتى ما بعد 16 سنة. في موقعها قسم \"الرفاه ودعم التعلم\" وسياسة للدمج، وتنشر إيميلاً خاصاً بالتوظيف.",
+  "facts": [
+   "منهج بريطاني، حرمان في حولي والمنقف",
+   "من EYFS حتى مسار ما بعد 16",
+   "سياسة دمج وقسم دعم تعلم في موقعها",
+   "إيميل التوظيف recruitment@cambridge-kw.com منشور في صفحة \"لماذا نحن\""
+  ],
+  "url": "https://cambridge-kw.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف enquiries@cambridge-kw.com غير منشور في الموقع؛ استبدلته بإيميل التوظيف المنشور. موقع الملف cambridgehawally-kw.com لا يستجيب، والموقع الرسمي الحالي cambridge-kw.com.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "recruitment@cambridge-kw.com",
+  "better_email_src": "https://cambridge-kw.com/why-choose-us-hawally/",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 27,
+  "fact": "مدرسة هندية في جليب الشيوخ تأسست عام 1994 وتتبع المجلس المركزي للتعليم الثانوي في الهند (CBSE) (المصدر: https://www.edarabia.com/new-indian-central-school-jleeb-al-shyoukh-kuwait/).",
+  "about": "مدرسة New Indian Central School في جليب الشيوخ بالكويت، مدرسة خاصة ابتدائية وثانوية تتبع منهج CBSE الهندي، تأسست عام 1994 بحسب Edarabia. ترعاها شركة دار السلام للخدمات التعليمية.",
+  "facts": [
+   "تأسست 1994 (Edarabia)",
+   "منهج CBSE الهندي",
+   "شارع 100، قطعة 1، جليب الشيوخ",
+   "الهاتف +96522274360"
+  ],
+  "url": "https://www.edarabia.com/new-indian-central-school-jleeb-al-shyoukh-kuwait/",
+  "limited": true,
+  "warn": "موقع المدرسة لا يعمل (icskwt.edu بلا نطاق، وicskwt.com لا يستجيب)، فلم أتحقق من الإيميل من موقعها. الإيميل icskt@icskwt.com من دليل Edarabia ولنطاقه خادم بريد (Outlook).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 28,
+  "fact": "مدرسة هندية في السالمية تتبع منهج CBSE وتعمل منذ 1995 (المصدر: https://www.ipskwt.com/).",
+  "about": "المدرسة الهندية العامة (Indian Public School) في السالمية بالكويت، مدرسة خاصة تتبع منهج CBSE الهندي، وشعارها في موقعها \"Igniting Minds since 1995\". تنشر في موقعها نموذج طلب توظيف إلكتروني.",
+  "facts": [
+   "منهج CBSE",
+   "في السالمية، شارع ناصر البدر، قطعة 12",
+   "تعمل منذ 1995 (موقعها)",
+   "نموذج توظيف إلكتروني (Google Form) في الموقع"
+  ],
+  "url": "https://www.ipskwt.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف webmaster@ipskuwait.com نطاقه بلا خادم بريد (سيرتد). استبدلته بالإيميل المنشور في الموقع الرسمي ipskwt@gmail.com، وهو gmail لكنه منشور في موقع المدرسة. المدرسة تطلب أيضاً تعبئة نموذج التوظيف الإلكتروني.",
+  "careers_url": "https://docs.google.com/forms/d/e/1FAIpQLSc2yQjjrl-FtVpnnMh5SyRjX9a0EqidfUOHCyZtHerbPi1Rbw/viewform",
+  "vacancy": "",
+  "better_email": "ipskwt@gmail.com",
+  "better_email_src": "https://www.ipskwt.com/",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 29,
+  "fact": "تأسست المدرسة في صحار عام 1982، وهي مدرسة مختلطة بالإنجليزية من الروضة حتى الصف الثاني عشر تتبع منهج CBSE (المصدر: https://www.indianschoolsohar.com/history.php).",
+  "about": "المدرسة الهندية في صحار، تأسست عام 1982 وتديرها جمعية من أبناء الجالية الهندية من رجال الأعمال. مدرسة مختلطة بالإنجليزية من الروضة حتى الصف الثاني عشر، تتبع منهج CBSE الهندي ومعتمدة من وزارة التربية والتعليم في عُمان.",
+  "facts": [
+   "تأسست 1982",
+   "من الروضة حتى الصف 12، منهج CBSE",
+   "معتمدة من وزارة التربية والتعليم العُمانية",
+   "صفحة Careers في الموقع فارغة حالياً"
+  ],
+  "url": "https://www.indianschoolsohar.com/",
+  "limited": false,
+  "warn": "اخترت office@indianschoolsohar.com (منشور في الموقع وله MX) بدل الإيميل الثاني inscohar@omantel.net.om. صفحة التوظيف في الموقع بلا محتوى.",
+  "careers_url": "https://www.indianschoolsohar.com/careers.php",
+  "vacancy": "",
+  "better_email": "office@indianschoolsohar.com",
+  "better_email_src": "https://www.indianschoolsohar.com/careers.php",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 30,
+  "fact": "بدأت المدرسة في بوشر عام 2019 وتتبع منهج CBSE (المصدر: https://www.isboman.com/profile-of-isb/).",
+  "about": "المدرسة الهندية في بوشر بمسقط، بدأت عام 2019 وتتبع منهج CBSE الهندي حتى الصف الثاني عشر. لديها خدمة إرشاد للطلبة، وتنشر في صفحة التوظيف إيميلاً لاستقبال السير الذاتية مع نموذج إلكتروني إلزامي.",
+  "facts": [
+   "بدأت عام 2019",
+   "منهج CBSE حتى الصف 12",
+   "خدمة إرشاد للطلبة (Counselling Service)",
+   "التوظيف: إيميل career@isboman.com ونموذج Google إلزامي"
+  ],
+  "url": "https://www.isboman.com/",
+  "limited": false,
+  "warn": "اخترت career@isboman.com (منشور في صفحة التوظيف) بدل الإيميل الثاني Avp.grades1and2@. صفحة التوظيف تقول إن النموذج الإلكتروني إلزامي لكل المتقدمين (https://forms.gle/ASY1bvyJCZDLtkbB7) ويطلب صورة وشهادات وخطابات خبرة، وتشترط B.Ed وخبرة 5 سنوات بخطابات؛ قد يحتاج المستخدم تعبئته بنفسه.",
+  "careers_url": "https://www.isboman.com/careers/",
+  "vacancy": "",
+  "better_email": "career@isboman.com",
+  "better_email_src": "https://www.isboman.com/careers/",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 31,
+  "fact": "يضم حرم العذيبة في مسقط الروضة حتى الصف الخامس، ويتبع منهج كامبردج تحت إشراف وزارة التربية والتعليم في عُمان (المصدر: https://www.americanlyceum.com/school).",
+  "about": "مدرسة American Lyceum International School في مسقط، ضمن مجموعة Lyceum للمدارس (لها فروع في عُمان وباكستان). حرم العذيبة للروضة حتى الصف الخامس بمنهج كامبردج تحت إشراف وزارة التربية والتعليم، ولها حضانة وفرع في الغبرة.",
+  "facts": [
+   "الروضة حتى الصف الخامس في حرم العذيبة",
+   "منهج كامبردج بإشراف وزارة التربية العُمانية",
+   "فروع: العذيبة والغبرة + حضانة",
+   "صفحة الوظائف فيها نموذج تقديم إلكتروني"
+  ],
+  "url": "https://www.americanlyceum.com/school",
+  "limited": false,
+  "warn": "الإيميل school@americanlyceum.com إيميل عام منشور في الموقع وله MX. صفحة الوظائف تطلب التقديم عبر نموذج في الموقع، وقائمة الوظائف عامة (Teacher, Junior Teacher...) بلا وظيفة تربية خاصة.",
+  "careers_url": "https://www.americanlyceum.com/vacancies",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "",
+  "about": "",
+  "facts": [],
+  "url": "http://www.canadianschoolbh.com/",
+  "limited": false,
+  "warn": "مكررة: الجهة نفسها (The Canadian School Bahrain - Muharraq) في طابور المكتب برسالة معتمدة إلى careers@canadianschoolbh.com (2026-11-29-0745-email-33).",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school",
+  "drop": true,
+  "drop_reason": "مكررة مع رسالة معتمدة في المكتب لنفس المدرسة (careers@canadianschoolbh.com، تشغيل 29/11)."
+ },
+ {
+  "id": 33,
+  "fact": "المدرسة عضو في شبكة SABIS وتضم مراحل الروضة والدنيا والمتوسطة والثانوية، ولديها خدمات دعم للطلبة (المصدر: https://iscmanama.sabis.net/).",
+  "about": "المدرسة الدولية في الشويفات – المنامة، عضو في شبكة مدارس SABIS العالمية. تضم مراحل الروضة والمدرسة الدنيا والمتوسطة والثانوية، وتذكر في موقعها خدمات دعم للطلبة (Student Support Services).",
+  "facts": [
+   "عضو شبكة SABIS",
+   "من الروضة حتى الثانوية",
+   "خدمات دعم الطلبة (Student Support Services)",
+   "التوظيف عبر بوابة careers.sabis.net (المعلن الآن: معلم رياضيات فقط)"
+  ],
+  "url": "https://iscmanama.sabis.net/",
+  "limited": false,
+  "warn": "اخترت info@iscmanama.sabis.net المنشور في صفحة التواصل (له MX) بدل إيميلي الملف. SABIS توظف عبر بوابتها، ولا وظيفة تربية خاصة معلنة. فروع أخرى للشبكة تم التواصل معها: الدوحة (أُرسل 27/11)، مسقط وعمّان (معتمدة في المكتب)؛ هذه مدرسة مختلفة في البحرين.",
+  "careers_url": "https://careers.sabis.net/educational-services/asia/Bahrain/manama/the-international-school-of-choueifat-manama",
+  "vacancy": "",
+  "better_email": "info@iscmanama.sabis.net",
+  "better_email_src": "https://iscmanama.sabis.net/contact-us",
+  "kind": "school",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

@@ -1,0 +1,205 @@
+[
+ {
+  "id": 31,
+  "fact": "Dubai British School Jumeirah Park Foundation (DBF) مدرسة طفولة مبكرة تابعة لتعليم (Taaleem) تأسست عام 2014، تدرّس منهج EYFS الإنجليزي لأطفال FS1 وFS2 (من 3 إلى 5 سنوات)، وفيها غرفة حسية (المصدر: https://www.dubaibritishfs.ae/).",
+  "about": "مدرسة دبي البريطانية جميرا بارك للطفولة المبكرة (DBF) تابعة لمجموعة تعليم، تأسست عام 2014 في منطقة جزر جميرا بدبي. تدرّس منهج المرحلة التأسيسية الإنجليزي EYFS لأطفال FS1 وFS2 من 3 إلى 5 سنوات، وهي المدرسة التأسيسية لمجتمع مدارس دبي البريطانية، وحصلت على تقييم متميز من KHDA في 2022-2023 و2023-2024.",
+  "facts": [
+   "مدرسة طفولة مبكرة (3 إلى 5 سنوات) تابعة لتعليم",
+   "تأسست عام 2014 في جزر جميرا بدبي",
+   "منهج EYFS الإنجليزي، وفيها غرفة حسية",
+   "تقييم متميز من KHDA في 2022-2023 و2023-2024"
+  ],
+  "url": "https://www.dubaibritishfs.ae/",
+  "limited": false,
+  "warn": "مدرسة شقيقة لـ Dubai British School Jumeirah Park (أُعدّت له رسالة 4/12 إلى admissions@dubaibritishschooljp.ae)، والتوظيف مركزي عبر بوابة تعليم careers.taaleem.ae (لا وظائف لهذه المدرسة الآن). الإيميل الوحيد المنشور admissions@. مرحلة رياض أطفال فقط. قد يفضّل المستخدم تخطيها.",
+  "careers_url": "https://careers.taaleem.ae/en/job-search-results/?keyword=&job_city=ae,4,0&trigger=company_name&company_name=Dubai%20British%20School%20Foundation",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 32,
+  "fact": "مدرسة هامبتون هايتس تضع خططاً تربوية فردية (IEP) أو خطط تعلم فردية (ILP) للطلبة الذين يحتاجون دعماً إضافياً بالتعاون مع الأسر والأخصائيين، ويشرف على الدمج رئيس قسم الدمج (المصدر: https://hamptonheights.ae/inclusion/).",
+  "about": "مدرسة هامبتون هايتس الدولية في دبي تدرّس منهج كامبريدج البريطاني عبر CAIE، ومنهج EYFS للأطفال الصغار. لها صفحة دمج تذكر أن معظم احتياجات الطلبة تُلبّى بالتعليم المتمايز داخل الصف، ومن يحتاج دعماً إضافياً تُعد له خطة IEP أو ILP مع الأسرة والأخصائيين.",
+  "facts": [
+   "منهج كامبريدج البريطاني (CAIE) وEYFS",
+   "خطط IEP وILP للطلبة ذوي الاحتياجات",
+   "رئيس قسم للدمج، ودعم EAL والموهوبين"
+  ],
+  "url": "https://hamptonheights.ae/inclusion/",
+  "limited": false,
+  "warn": "لا صفحة توظيف في الموقع. الموقع ينشر info@ فقط، فاستُخدم بدل admissions@.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@hamptonheights.ae",
+  "better_email_src": "https://hamptonheights.ae/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 33,
+  "fact": "مدرسة الواحة الدولية في العين تأسست عام 1988 وتدرّس منهج CBSE الهندي (المصدر: https://www.oasisalain.com/).",
+  "about": "مدرسة الواحة الدولية في العين مدرسة خاصة تأسست عام 1988 وتتبع منهج CBSE الهندي، وتذكر في موقعها أنها فازت بجوائز ADEK لعام 2024. في موقعها صفحة وظائف تطلب إرسال السيرة إلى careers@oasisalain.com.",
+  "facts": [
+   "تأسست عام 1988 في العين",
+   "منهج CBSE",
+   "جوائز ADEK 2024",
+   "صفحة وظائف بإيميل توظيف خاص"
+  ],
+  "url": "https://www.oasisalain.com/",
+  "limited": false,
+  "warn": "",
+  "careers_url": "https://oasisalain.com/career/",
+  "vacancy": "",
+  "better_email": "careers@oasisalain.com",
+  "better_email_src": "https://oasisalain.com/career/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 34,
+  "fact": "مدرسة دبي البريطانية جميرا هي الفرع الثالث لمدارس دبي البريطانية، تديرها مجموعة تعليم (Taaleem)، ومديرها المؤسس لي هول (المصدر: https://dubaibritishschooljumeira.ae/).",
+  "about": "مدرسة دبي البريطانية جميرا (DBSJ) الفرع الثالث لمدارس دبي البريطانية التابعة لمجموعة تعليم، تدرّس المنهج البريطاني بدءاً من المرحلة التأسيسية. في موقعها قسم للدمج والدعم، والتوظيف عبر بوابة تعليم.",
+  "facts": [
+   "الفرع الثالث لمدارس دبي البريطانية",
+   "تديرها مجموعة تعليم (Taaleem)",
+   "منهج بريطاني من المرحلة التأسيسية",
+   "قسم للدمج والدعم في الموقع"
+  ],
+  "url": "https://dubaibritishschooljumeira.ae/",
+  "limited": false,
+  "warn": "مدرسة شقيقة لـ Dubai British School Jumeirah Park (رسالة 4/12)، والتوظيف مركزي عبر careers.taaleem.ae (لا وظائف لهذه المدرسة الآن). الموقع ينشر reception@ فقط، فاستُخدم بدل admissions@.",
+  "careers_url": "https://careers.taaleem.ae/en/job-search-results/?keyword=&job_city=ae,4,0&trigger=company_name&company_name=Dubai%20British%20School%20Jumeira",
+  "vacancy": "",
+  "better_email": "reception@dubaibritishschooljumeira.ae",
+  "better_email_src": "https://dubaibritishschooljumeira.ae/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "مدرسة جاردن سيتي البريطانية في العين تجمع بين منهج كامبريدج الدولي (CAIE) والمنهج الوطني الإنجليزي، والأخير للمرحلة التأسيسية والإنسانيات (المصدر: https://gardencityschool.ae/overview/).",
+  "about": "مدرسة جاردن سيتي البريطانية مدرسة خاصة في العين تتبع ADEK، تجمع بين منهج كامبريدج الدولي (CAIE) للمواد الأساسية والمنهج الوطني الإنجليزي للمرحلة التأسيسية والإنسانيات. تتابع تقدم الطلبة بنظام تتبع رقمي للمخرجات.",
+  "facts": [
+   "مدرسة بريطانية في العين",
+   "CAIE مع المنهج الوطني الإنجليزي",
+   "من الروضة حتى الثانوية",
+   "صفحة توظيف في الموقع بلا وظائف معلنة"
+  ],
+  "url": "https://gardencityschool.ae/overview/",
+  "limited": false,
+  "warn": "صفحة التوظيف في الموقع فارغة (لا وظائف ولا إيميل توظيف). الموقع ينشر admissions@ وreception@، فاستُخدم reception@ (عام) بدل admissions@.",
+  "careers_url": "https://gardencityschool.ae/recruitment/",
+  "vacancy": "",
+  "better_email": "reception@gardencityschool.ae",
+  "better_email_src": "https://gardencityschool.ae/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 36,
+  "fact": "",
+  "about": "",
+  "facts": [],
+  "url": "https://www.iqraaschool.com/",
+  "limited": true,
+  "warn": "نطاق iqraaschool.com معروض للبيع (صفحة above.com) وخادم البريد park-mx.above.com لنطاق مركون.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "نطاق iqraaschool.com مركون ومعروض للبيع (لا موقع للمدرسة، وMX لخادم النطاقات المركونة) فالإيميل سيرتد، ولا إيميل رسمي بديل."
+ },
+ {
+  "id": 37,
+  "fact": "مدرسة أبل الدولية المجتمعية تديرها LEAMS Education وتتبع منهج EYFS والمنهج الوطني الإنجليزي (المصدر: https://applecommunityschool.ae/about-us/).",
+  "about": "مدرسة أبل الدولية المجتمعية (AICS) في دبي تديرها مجموعة LEAMS Education، وتتبع منهج EYFS والمنهج الوطني الإنجليزي من FS1 حتى KS4. تصف نفسها بأنها مدرسة دامجة. مجموعة LEAMS تعلن الآن وظيفة Special Educator في دبي.",
+  "facts": [
+   "تديرها LEAMS Education",
+   "منهج EYFS والمنهج الوطني الإنجليزي",
+   "من FS1 حتى KS4",
+   "وظيفة Special Educator معلنة لدى المجموعة"
+  ],
+  "url": "https://applecommunityschool.ae/about-us/",
+  "limited": false,
+  "warn": "وظيفة Special Educator معلنة على صفحة وظائف مجموعة LEAMS (لا تذكر المدرسة بالاسم)، والتقديم عبر نموذج الموقع. الإعلان يشترط أن يكون المتقدم داخل الإمارات حالياً وجاهزاً للالتحاق فوراً، ويفضّل من لديه إقامة خاصة. يُنصح بالتقديم عبر الرابط أيضاً. الإيميل info@ بدل admission@.",
+  "careers_url": "https://leamseducation.com/career/",
+  "vacancy": "Special Educator (SEN Teacher) | https://leamseducation.com/career/#op-677494-special-educator- | لا موعد نهائي معلن",
+  "better_email": "info@applecommunityschool.ae",
+  "better_email_src": "https://applecommunityschool.ae/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 38,
+  "fact": "مدرسة السعد الهندية في العين تتبع منهج CBSE، وهي جزء من مؤسسة بهارتيا فيديا بهافان التعليمية الهندية التي تأسست عام 1938 (المصدر: https://www.bhavansalain.com/).",
+  "about": "مدرسة السعد الهندية (بهافانز) في العين تتبع منهج CBSE في نيودلهي، وهي جزء من مؤسسة بهارتيا فيديا بهافان التي أسسها ك. م. منشي عام 1938. صفحة الوظائف تنشر إيميل الموارد البشرية وتشترط خبرة 3 سنوات على الأقل ومؤهلاً وفق معايير CBSE/ADEK.",
+  "facts": [
+   "منهج CBSE في العين",
+   "جزء من بهارتيا فيديا بهافان (1938)",
+   "التوظيف مباشر عبر الموارد البشرية",
+   "تشترط خبرة 3 سنوات"
+  ],
+  "url": "https://www.bhavansalain.com/",
+  "limited": false,
+  "warn": "الإيميل في الملف director@ (المدير)؛ صفحة الوظائف تنشر hr@bhavansalain.com فاستُخدم.",
+  "careers_url": "https://bhavansalain.com/career/",
+  "vacancy": "",
+  "better_email": "hr@bhavansalain.com",
+  "better_email_src": "https://bhavansalain.com/career/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 39,
+  "fact": "مدرسة الشارقة الهندية تأسست عام 1979 وتملكها وتديرها الجمعية الهندية في الشارقة، وتتبع منهج CBSE (المصدر: https://www.sisjuwaiza.com/).",
+  "about": "مدرسة الشارقة الهندية (فرع الجويزعة) مدرسة ثانوية تملكها الجمعية الهندية في الشارقة، تأسست عام 1979 بـ280 طالباً، وفيها اليوم نحو 5200 طالب و350 معلماً. مرخصة من هيئة الشارقة للتعليم الخاص وتتبع منهج CBSE.",
+  "facts": [
+   "تأسست عام 1979",
+   "تملكها الجمعية الهندية في الشارقة",
+   "نحو 5200 طالب و350 معلماً",
+   "منهج CBSE، ترخيص SPEA"
+  ],
+  "url": "https://www.sisjuwaiza.com/",
+  "limited": false,
+  "warn": "صفحة الوظائف تقول 'سيتم التحديث قريباً' وفيها نموذج إلكتروني لإرسال السيرة.",
+  "careers_url": "https://sisjuwaiza.com/vacancy/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 40,
+  "fact": "مدرسة هارو الدولية في دبي شراكة بين مدرسة هارو البريطانية ومجموعة تعليم، وستفتتح بطلبة من المرحلة التأسيسية حتى Year 6، والقبول مفتوح للعام 2027/28 (المصدر: https://harrowdubai.ae/).",
+  "about": "مدرسة هارو الدولية دبي مدرسة جديدة قيد الافتتاح، شراكة بين مدرسة هارو في بريطانيا ومجموعة تعليم. ستدرّس المنهج البريطاني للبنين والبنات بدءاً من المرحلة التأسيسية حتى Year 6، والقبول مفتوح من FS1 حتى Year 8 للعام الدراسي 2027/28.",
+  "facts": [
+   "شراكة بين Harrow School وتعليم",
+   "مدرسة جديدة: القبول للعام 2027/28",
+   "منهج بريطاني مع نظام البيوت (Houses)"
+  ],
+  "url": "https://harrowdubai.ae/",
+  "limited": false,
+  "warn": "مدرسة لم تفتتح بعد (2027/28)، ولا صفحة توظيف في الموقع؛ تعليم توظف عادة عبر careers.taaleem.ae. الموقع ينشر reception@ فاستُخدم بدل admissions@.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "reception@harrowdubai.ae",
+  "better_email_src": "https://harrowdubai.ae/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

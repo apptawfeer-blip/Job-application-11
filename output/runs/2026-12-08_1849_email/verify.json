@@ -1,0 +1,275 @@
+[
+ {
+  "doc_id": 1,
+  "to": "contact@Ibnsina.edu.sa",
+  "name": "Ibn Sina National College for Medical Studies",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 2,
+  "to": "ir@jic.edu.sa",
+  "name": "Jubail Industrial College",
+  "verdict": "risky",
+  "reason": "النطاق jic.edu.sa لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 3,
+  "to": "Otaibin@ucj.edu.sa",
+  "name": "Jubail University College",
+  "verdict": "risky",
+  "reason": "النطاق ucj.edu.sa لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 4,
+  "to": "dart@ut.edu.sa",
+  "name": "University of Tabuk",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "cedd.se@iau.edu.sa",
+  "name": "Imam Abdulrahman Bin Faisal University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 6,
+  "to": "Hr.maf@uhb.edu.sa",
+  "name": "University of Hafr Al Batin",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "coledub@ju.edu.sa",
+  "name": "Aljouf University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "jobs@dah.edu.sa",
+  "name": "Dar Al Hekma University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "elc@jazanu.edu.sa",
+  "name": "Jazan University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "kfsc@kfsc.edu.sa",
+  "name": "King Fahd Security College",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "rector@mu.edu.sa",
+  "name": "Majmaah University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "edu-college@nu.edu.sa",
+  "name": "Najran University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "ucs-edu@nbu.edu.sa",
+  "name": "Northern Borders University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "webmaster@psau.edu.sa",
+  "name": "Prince Sattam Bin Abdulaziz University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 15,
+  "to": "care@seu.edu.sa",
+  "name": "Saudi Electronic University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "eduquality@tu.edu.sa",
+  "name": "Taif University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "ced@uoh.edu.sa",
+  "name": "University of Hail",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "DES@psau.edu.sa",
+  "name": "Prince Sattam Bin Abdul-Aziz University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 19,
+  "to": "admissions@kaust.edu.sa",
+  "name": "King Abdullah University of Science and Technology",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 20,
+  "to": "care@iu.edu.sa",
+  "name": "Islamic University of Medina",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "dir-oudmetha@lgp.ae",
+  "name": "Lycee Francais International Georges Pompidou Oud-Metha",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "jobs@newlandsschool.ae",
+  "name": "Newlands School Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "hr@jsspsdubai.com",
+  "name": "JSS Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 24,
+  "to": "admissionsmanager@kings-edu.com",
+  "name": "Kings School Nad Al Sheba",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "career@pepsschool.ae",
+  "name": "Providence English Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "admissions@dwight.ae",
+  "name": "Dwight School Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "contactus@royalacademyajman.com",
+  "name": "The Royal Academy Ajman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "hr@svschool.ae",
+  "name": "Smart Vision School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "careers@kings-edu.com",
+  "name": "Kings School Al Barsha",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "admissions@clarionschooldubai.com",
+  "name": "Clarion School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 31,
+  "to": "contactus@thebloomingtonacademy.com",
+  "name": "The Bloomington Academy, Ajman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 32,
+  "to": "careers@ambassadorschool.com",
+  "name": "Ambassador School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "info@capitalschooluae.com",
+  "name": "Capital School, Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 34,
+  "to": "employment@ajmanacademy.com",
+  "name": "Ajman Academy School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 35,
+  "to": "hr@alrabeehacademy.ae",
+  "name": "Al Rabeeh Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "careers@sharjahambassadorschool.com",
+  "name": "Ambassador School Sharjah",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 38,
+  "to": "careers@alsalamcommunity.ae",
+  "name": "Al Salam Community School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "recruitment@citizens.me",
+  "name": "Citizens School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 40,
+  "to": "registration@firstacademy.org",
+  "name": "The First Academy Ajman",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

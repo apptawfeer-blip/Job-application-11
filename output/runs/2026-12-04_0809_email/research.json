@@ -1,0 +1,281 @@
+[
+ {
+  "id": 1,
+  "fact": "",
+  "about": "مدارس حضارة الشرق مدرسة خاصة في عمّان على طريق المطار (حي الأمير علي) تدرّس المنهج الوطني، بحسب دليل مدارسنا.",
+  "facts": [
+   "مدرسة خاصة، عمّان، طريق المطار",
+   "المنهج الوطني"
+  ],
+  "url": "https://madaresonajo.com/en/institutions/Orient-Civilization-Schools",
+  "limited": true,
+  "warn": "الإيميل hadeel1@madaresonajo.com عنوان موظفة في دليل مدارسنا وليس إيميل المدرسة. لا موقع رسمي، وصفحة فيسبوك فقط بلا إيميل منشور.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "لا إيميل رسمي للمدرسة: الإيميل الموجود تابع لدليل مدارسنا (hadeel1@madaresonajo.com)، ولا موقع رسمي منشور فيه إيميل."
+ },
+ {
+  "id": 2,
+  "fact": "",
+  "about": "مدرسة ورياض رماس النموذجية مدرسة خاصة في ضواحي عجلون تأسست عام 2016، بحسب دليل مدارسنا.",
+  "facts": [
+   "مدرسة خاصة، عجلون",
+   "تأسست 2016"
+  ],
+  "url": "https://madaresonajo.com/en/institutions/Ramas-School-and-Kindergarten",
+  "limited": true,
+  "warn": "الإيميل ramas@gmsil.com خطأ مطبعي (gmsil بدل gmail) ولا يمكن تخمين الصحيح. لا موقع رسمي.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": true,
+  "drop_reason": "الإيميل الوحيد ramas@gmsil.com خطأ مطبعي، ولا يوجد موقع رسمي أو إيميل منشور للمدرسة."
+ },
+ {
+  "id": 3,
+  "fact": "مدارس ورياض Sago على طريق حوارة في إربد، وهي أحد قطاعات مجموعة Sago الدولية (المصدر: https://madaresonajo.com/en/institutions/Sago-School).",
+  "about": "مدارس ورياض Sago مدرسة خاصة على طريق حوارة في إربد، تتبع مجموعة Sago الدولية. يذكر الدليل برامج مثل الحساب الذهني ونظام Sago الدولي للتعليم الذكي والتدريب (SSS) وبرنامج اليوم الطويل للمتابعة.",
+  "facts": [
+   "مدرسة ورياض أطفال خاصة، إربد",
+   "تتبع مجموعة Sago الدولية",
+   "برامج: الحساب الذهني، اليوم الطويل"
+  ],
+  "url": "https://madaresonajo.com/en/institutions/Sago-School",
+  "limited": true,
+  "warn": "موقع sagoworld.com صفحة \"قريباً\" بلا محتوى، والإيميل schools@sagoworld.com منشور في دليل مدارسنا فقط (لا في موقع رسمي). النطاق له خادم بريد (Google). لا خدمات تربية خاصة مذكورة. لا وظيفة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 4,
+  "fact": "مدارس القلعة الحجازية مدارس أهلية ودولية للبنين في المدينة المنورة (المصدر: https://linktr.ee/QHschools0).",
+  "about": "مدارس القلعة الحجازية الأهلية والدولية مدارس للبنين في حي القبلتين بالمدينة المنورة، لها قسم أهلي وقسم عالمي. تنشر إعلانات وظائف تعليمية وإدارية في أدلة التوظيف السعودية.",
+  "facts": [
+   "مدارس بنين، المدينة المنورة (القبلتين)",
+   "قسم أهلي وقسم عالمي",
+   "التسجيل ودفع الرسوم إلكترونياً"
+  ],
+  "url": "https://linktr.ee/QHschools0",
+  "limited": true,
+  "warn": "الموقع qhs.edu.sa لا يفتح (403). الإيميل info@qhs.edu.sa منشور في صفحة المدارس الرسمية على Linktree، والنطاق له خادم بريد (Google). press@linktr.ee حُذف لأنه إيميل Linktree وليس المدرسة. اللغة: عربي (مدارس سعودية أهلية تتواصل بالعربية) رغم أن الاختيار وضع EN. لا وظيفة تربية خاصة معلنة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@qhs.edu.sa",
+  "better_email_src": "https://linktr.ee/QHschools0",
+  "kind": "school_local_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 5,
+  "fact": "Pakistan International School Jeddah English Section تدرّس منهج كامبردج من مرحلة الطفولة المبكرة حتى AS وA Level (المصدر: https://pisjes.edu.sa/).",
+  "about": "المدرسة الباكستانية الدولية بجدة (القسم الإنجليزي) مدرسة دولية في حي الصفا الشمالية بجدة، تدرّس منهج كامبردج من Early Years حتى IGCSE وO Level وAS/A Level (K-12). لها بوابة توظيف إلكترونية.",
+  "facts": [
+   "مدرسة دولية بمنهج كامبردج، جدة",
+   "من الطفولة المبكرة حتى A Level",
+   "بوابة توظيف: portal.pisjes.edu.sa/career"
+  ],
+  "url": "https://pisjes.edu.sa/",
+  "limited": false,
+  "warn": "بوابة التوظيف تعرض الآن وظيفتين غير تعليميتين فقط (كهربائي، عاملة). استُخدم إيميل الإدارة principal@ المنشور في صفحة التواصل بدل career.counsellor@ (إرشاد الطلبة) وaccounts@. ليست نفس المدرسة الباكستانية بالرياض (pisr.org) الموجودة في الدفتر.",
+  "careers_url": "https://portal.pisjes.edu.sa/career",
+  "vacancy": "",
+  "better_email": "principal@pisjes.edu.sa",
+  "better_email_src": "https://pisjes.edu.sa/contact/",
+  "kind": "school_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 6,
+  "fact": "Andalus International School في جدة تدرّس المنهج الأمريكي والمنهج الوطني من الصف الأول حتى الثاني عشر منذ 2007 (المصدر: https://www.edarabia.com/andalus-international-schools-jeddah-saudi-arabia/).",
+  "about": "مدارس الأندلس العالمية في شارع الكيال بحي الروضة في جدة، تأسست عام 2007 وتدرّس المنهجين الأمريكي والوطني للطلاب من الصف الأول حتى الثاني عشر، بحسب دليل Edarabia.",
+  "facts": [
+   "مدرسة عالمية، جدة (الروضة)",
+   "المنهج الأمريكي والوطني، الصفوف 1-12",
+   "تأسست 2007"
+  ],
+  "url": "https://www.edarabia.com/andalus-international-schools-jeddah-saudi-arabia/",
+  "limited": true,
+  "warn": "الموقع الرسمي aais.edu.sa يعرض صفحة خادم افتراضية فقط (لا محتوى ولا إيميل توظيف). الإيميل agomaa@as.sch.sa إيميل موظف شخصي مذكور في Edarabia كإيميل القبول، ونطاق as.sch.sa له خادم بريد (Outlook) لكن بلا موقع. لم أجد إيميل HR رسمياً. احتمال ارتداد أو عدم وصول للجهة المختصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 7,
+  "fact": "DIA Al Barsha تقدّم برامج البكالوريا الدولية الأربعة (PYP وMYP وDP وCP) من Pre-KG حتى الصف الثاني عشر منذ افتتاحها عام 2018 (المصدر: https://www.diabarsha.com/).",
+  "about": "أكاديمية دبي الدولية – البرشاء مدرسة IB في دبي تتبع مجموعة Innoventures Education، افتُتحت عام 2018 وتقدّم برامج البكالوريا الدولية الأربعة من Pre-KG حتى الصف 12. لديها فريق دمج يضم معلمي ومساعدي دعم التعلم ومرشدين، ويدعم الطلبة ذوي الاحتياجات الخاصة والإعاقات (SEND).",
+  "facts": [
+   "مدرسة IB، البرشاء، دبي (افتتحت 2018)",
+   "فريق دمج: Learning Support Teachers وAssistants",
+   "صفحة التوظيف تطلب Learning Support Teachers للعام القادم",
+   "التقديم عبر TES أو diab.careers@diabarsha.com مع المسمى في الموضوع"
+  ],
+  "url": "https://www.diabarsha.com/",
+  "limited": false,
+  "warn": "صفحة التوظيف تقول إن التقديم عبر TES.com أو بإرسال السيرة إلى diab.careers@diabarsha.com، ويجب كتابة المسمى في موضوع الإيميل. لا موعد نهائي مذكور.",
+  "careers_url": "https://www.diabarsha.com/careers-dia-ab",
+  "vacancy": "Learning Support Teacher | https://www.diabarsha.com/careers-dia-ab | ",
+  "better_email": "diab.careers@diabarsha.com",
+  "better_email_src": "https://www.diabarsha.com/careers-dia-ab",
+  "kind": "school_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 8,
+  "fact": "مدرسة أجيال الدولية – الفلاح في مدينة الفلاح الجديدة بأبوظبي تدرّس المنهج الأمريكي مدمجاً مع منهج وزارة التربية والتعليم الإماراتية (المصدر: https://www.ajyalfalah.sch.ae/).",
+  "about": "مدرسة أجيال الدولية – الفلاح مدرسة دولية بمنهج أمريكي في مدينة الفلاح الجديدة بأبوظبي، تجمع بين المنهج الأمريكي ومنهج وزارة التربية والتعليم الإماراتية. تضم مراحل الروضة والابتدائي والمتوسط والثانوي، وفيها قسم للرعاية والإرشاد الطلابي.",
+  "facts": [
+   "منهج أمريكي مدمج مع منهج الوزارة الإماراتية",
+   "من الروضة حتى الثانوي",
+   "صفحة التوظيف تطلب إرسال السيرة إلى hr@ajyalfalah.sch.ae"
+  ],
+  "url": "https://www.ajyalfalah.sch.ae/",
+  "limited": false,
+  "warn": "صفحة التوظيف تقول: لا وظائف شاغرة حالياً، ويمكن إرسال السيرة إلى hr@ajyalfalah.sch.ae للحفظ. استُبدل registrar@ (التسجيل) بإيميل الموارد البشرية الرسمي. نطاقها له خادم بريد (Google). أُرسل سابقاً (2/12) لمدرسة أجيال الدولية MBZ، وهي حرم آخر بإيميل ونطاق مختلفين.",
+  "careers_url": "https://www.ajyalfalah.sch.ae/career",
+  "vacancy": "",
+  "better_email": "hr@ajyalfalah.sch.ae",
+  "better_email_src": "https://www.ajyalfalah.sch.ae/career",
+  "kind": "school_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 9,
+  "fact": "مدرسة دبي البريطانية جميرا بارك تأسست عام 2015 وتدرّس المنهج البريطاني لطلاب من 3 إلى 18 عاماً (المصدر: https://www.dubaibritishschooljp.ae/).",
+  "about": "مدرسة دبي البريطانية جميرا بارك مدرسة بريطانية تابعة لمجموعة تعليم (Taaleem) في دبي، تأسست عام 2015 وتضم أكثر من 2200 طالب من 3 إلى 18 عاماً. حصلت على تقييم متميز من هيئة المعرفة والتنمية البشرية (KHDA) ومن تفتيش المدارس البريطانية في الخارج (BSO)، ولديها قسم للدمج (Inclusion at DBSJP).",
+  "facts": [
+   "منهج بريطاني، من 3 إلى 18 عاماً",
+   "تأسست 2015، أكثر من 2200 طالب",
+   "تقييم متميز من KHDA وBSO",
+   "التوظيف عبر بوابة careers.taaleem.ae"
+  ],
+  "url": "https://www.dubaibritishschooljp.ae/",
+  "limited": false,
+  "warn": "الإيميل الوحيد في الموقع admissions@ (القبول)، ولا يوجد إيميل موارد بشرية. التوظيف عبر بوابة تعليم الإلكترونية (9 وظائف حالياً، لا شيء منها في التربية الخاصة أو الدمج). يُفضَّل التقديم أيضاً عبر البوابة. النطاق له خادم بريد (Outlook).",
+  "careers_url": "https://careers.taaleem.ae/en/job-search-results/?trigger=company_name&company_name=Dubai%20British%20School%20Jumeirah%20Park",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 10,
+  "fact": "الكلية الدولية للهندسة والإدارة في السيب تقدم برامج في الهندسة والسلامة والإدارة (المصدر: https://www.icem.edu.om/).",
+  "about": "الكلية الدولية للهندسة والإدارة (ICEM) في السيب بسلطنة عُمان كلية خاصة تقدم برامج في هندسة الصيانة الميكانيكية والتصنيع والسلامة من الحرائق والصحة والسلامة والبيئة وإدارة المشاريع، بالشراكة مع جامعة سنترال لانكشاير.",
+  "facts": [
+   "برامج هندسة وسلامة وإدارة",
+   "لا برامج تربية أو إعداد معلمين",
+   "شراكة مع جامعة سنترال لانكشاير"
+  ],
+  "url": "https://www.icem.edu.om/",
+  "limited": false,
+  "warn": "كلية هندسة وإدارة فقط، بلا برامج تربية أو إعداد معلمين أو مكتب لذوي الإعاقة. الإيميل في الملف إيميل موظفة شخصي.",
+  "careers_url": "https://www.icem.edu.om/careers-icem",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university_engineering",
+  "drop": true,
+  "drop_reason": "كلية هندسة وإدارة، لا برامج تربية ولا إعداد معلمين؛ ليست جهة توظيف للتربية الخاصة."
+ },
+ {
+  "id": 11,
+  "fact": "كلية التربية والآداب في جامعة صحار تطرح دبلوم إعداد المعلم وبرامج بكالوريوس وماجستير في التربية (المصدر: https://www.su.edu.om/faculty-of-education-and-arts/).",
+  "about": "جامعة صحار جامعة خاصة في سلطنة عُمان، فيها كلية للتربية والآداب تقدم بكالوريوس في تعليم اللغات والعلوم والتربية البدنية والإسلامية، وماجستير في المناهج وطرق التدريس والإدارة التربوية، ودبلوم إعداد المعلم. للجامعة مركز للتطوير التربوي ومعهد المسار للتدريب.",
+  "facts": [
+   "كلية التربية والآداب",
+   "دبلوم إعداد المعلم، ماجستير المناهج وطرق التدريس",
+   "التوظيف عبر بوابة jobs.su.edu.om"
+  ],
+  "url": "https://www.su.edu.om/faculty-of-education-and-arts/",
+  "limited": false,
+  "warn": "بوابة التوظيف jobs.su.edu.om لا تعرض أي وظيفة حالياً (0)، والتقديم الرسمي عبرها. استُخدم suinfo@su.edu.om (الإيميل العام المنشور في الموقع)، واستُبعد RShibli@ لأنه إيميل موظف شخصي. لا يوجد قسم تربية خاصة مستقل. التدريس في الجامعة بالإنجليزية والعربية، وأُبقيت الرسالة بالعربية حسب قاعدة الجامعات المحلية.",
+  "careers_url": "https://jobs.su.edu.om/",
+  "vacancy": "",
+  "better_email": "suinfo@su.edu.om",
+  "better_email_src": "https://www.su.edu.om/",
+  "kind": "university_local",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 12,
+  "fact": "كلية صور الجامعية في صور بسلطنة عُمان (المصدر: https://www.edarabia.com/sur-university-college-sur-oman/).",
+  "about": "كلية صور الجامعية كلية خاصة في مدينة صور بسلطنة عُمان. تعذّر فتح موقعها ونطاقها لا يعمل.",
+  "facts": [
+   "كلية خاصة في صور",
+   "النطاق suc.edu.om غير موجود في DNS"
+  ],
+  "url": "https://www.edarabia.com/sur-university-college-sur-oman/",
+  "limited": true,
+  "warn": "النطاق suc.edu.om لا يُحلّ في DNS (NXDOMAIN) ولا خادم بريد له، فالإيميل سيرتد حتماً. الموقع لا يفتح.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "university_local",
+  "drop": true,
+  "drop_reason": "نطاق الإيميل suc.edu.om ميت (لا DNS ولا MX) والموقع لا يفتح؛ لا إيميل رسمي بديل."
+ },
+ {
+  "id": 13,
+  "fact": "مدرسة نور الديار الخاصة في ديار المحرق من مجموعة النور التعليمية، وتدرّس برنامج كامبريدج الدولي حتى A Level (المصدر: https://nooraldiyarschool.com/).",
+  "about": "مدرسة نور الديار الخاصة مدرسة في ديار المحرق بالبحرين، وهي أحدث مدارس مجموعة النور التعليمية التي لها مدارس في البحرين وقطر منذ أكثر من 32 عاماً. تدرّس برنامج كامبريدج الدولي من الطفولة المبكرة حتى AS وA Level في 12 سنة.",
+  "facts": [
+   "من مجموعة النور التعليمية",
+   "برنامج كامبريدج الدولي حتى A Level",
+   "صفحة توظيف تستقبل الطلبات على hr@nooraldiyar.com"
+  ],
+  "url": "https://nooraldiyarschool.com/",
+  "limited": false,
+  "warn": "مدرسة بمنهج بريطاني (كامبريدج) ولغة تدريس إنجليزية، فالرسالة بالإنجليزية (الاختيار كان AR). صفحة التوظيف تدعو لإرسال الطلبات إلى hr@nooraldiyar.com لوظائف التدريس من الابتدائي حتى A Level، بلا وظيفة تربية خاصة معلنة. النطاق له خادم بريد (Outlook).",
+  "careers_url": "https://nooraldiyarschool.com/career-opportunity/",
+  "vacancy": "",
+  "better_email": "hr@nooraldiyar.com",
+  "better_email_src": "https://nooraldiyarschool.com/career-opportunity/",
+  "kind": "school_international",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 14,
+  "fact": "معهد المعلم في البحرين يقدم منذ 1992 دورات مهنية في المحاسبة وإدارة المشاريع والسلامة والهندسة (المصدر: https://www.almoalem.net/en/).",
+  "about": "معهد المعلم مركز تدريب مهني في البحرين منذ 1992، يقدم دورات ACCA وAAT وPMP وNEBOSH وبرامج هندسية ودورات في الموارد البشرية والمهارات الشخصية.",
+  "facts": [
+   "تدريب مهني منذ 1992",
+   "محاسبة، إدارة مشاريع، سلامة، هندسة",
+   "لا دورات تربوية أو لإعداد المعلمين"
+  ],
+  "url": "https://www.almoalem.net/en/",
+  "limited": false,
+  "warn": "رغم الاسم، لا يقدم المعهد أي دورات تربوية أو لإعداد المعلمين أو التربية الخاصة.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "training_centre_general",
+  "drop": true,
+  "drop_reason": "مركز تدريب مهني (محاسبة، مشاريع، سلامة، هندسة) بلا أي برامج تربوية أو لإعداد المعلمين."
+ }
+]

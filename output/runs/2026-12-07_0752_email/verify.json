@@ -1,0 +1,121 @@
+[
+ {
+  "doc_id": 16,
+  "to": "sped@ksu.edu.sa",
+  "name": "King Saud University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "specialed@qu.edu.sa",
+  "name": "Qassim University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "Hr-tu@taibahu.edu.sa",
+  "name": "Taibah University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 32,
+  "to": "foe-sed@kau.edu.sa",
+  "name": "King Abdulaziz University",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 59,
+  "to": "m.arias_gis@gemsedu.com",
+  "name": "GEMS International School - Al Khail",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 60,
+  "to": "communications@nasdubai.ae",
+  "name": "Nord Anglia International School Dubai - UAE",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 61,
+  "to": "info@virginia.sch.ae",
+  "name": "Virginia International Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 62,
+  "to": "registrar_wgp@gemsedu.com",
+  "name": "Wesgreen International School - Sharjah - UAE",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 64,
+  "to": "hr@futureleaders.sch.ae",
+  "name": "Future Leaders International Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 66,
+  "to": "uips_careers@uips.ae",
+  "name": "United International Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 69,
+  "to": "info@theaquilaschool.com",
+  "name": "The Aquila School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 70,
+  "to": "info@tws-rak.org",
+  "name": "The WellSpring Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 71,
+  "to": "admissions@rgsgd.com",
+  "name": "The Royal Grammar School Guildford Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 72,
+  "to": "careers@cityschool.ae",
+  "name": "City Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 73,
+  "to": "admissions@scholarsschool.com",
+  "name": "The Scholars School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 74,
+  "to": "careers@qedubaisportscity.com",
+  "name": "Queen Elizabeth's School, Dubai",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 75,
+  "to": "careers@deltasch.com",
+  "name": "Delta English School",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

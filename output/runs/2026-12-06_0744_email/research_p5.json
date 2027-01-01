@@ -1,0 +1,211 @@
+[
+ {
+  "id": 5,
+  "fact": "تأسست كلية العلوم التربوية في جامعة الإسراء عام 2002، وتضم قسمي معلم الصف وتربية الطفل (المصدر: https://www.iu.edu.jo/index.php/en/faculties-iu/educational-sciences-faculty-iu).",
+  "about": "جامعة الإسراء جامعة أردنية خاصة تأسست عام 1991 على طريق مطار الملكة علياء الدولي جنوب عمّان. كلية العلوم التربوية فيها تأسست عام 2002 وتضم قسمي معلم الصف وتربية الطفل، مع ماجستير في تربية الطفل، ولا يظهر في الموقع قسم مستقل للتربية الخاصة. لدائرة الموارد البشرية صفحة وظائف شاغرة ونموذج توظيف إلكتروني.",
+  "facts": [
+   "جامعة خاصة في عمّان تأسست 1991",
+   "كلية العلوم التربوية منذ 2002: معلم الصف وتربية الطفل",
+   "لا قسم مستقل للتربية الخاصة في الموقع",
+   "إيميل تقديم السيرة الرسمي Job@iu.edu.jo"
+  ],
+  "url": "https://www.iu.edu.jo/index.php/en/faculties-iu/educational-sciences-faculty-iu",
+  "limited": false,
+  "warn": "الإيميل في الملف siu@iu.edu.jo من دليل مدارسنا ولا يظهر في الموقع. استُخدم بدلاً منه إيميل تقديم السيرة الذاتية الرسمي Job@iu.edu.jo المنشور في صفحة الموارد البشرية (MX يعمل). لا قسم تربية خاصة مستقل في الكلية (معلم صف وتربية طفل)، فالفرصة محدودة. للجامعة نموذج توظيف إلكتروني: https://app.iu.edu.jo/applicationform/applicationform.aspx",
+  "careers_url": "https://www.iu.edu.jo/index.php/ar/available-jobs",
+  "vacancy": "",
+  "better_email": "Job@iu.edu.jo",
+  "better_email_src": "https://www.iu.edu.jo/index.php/ar/contact-us-hr",
+  "kind": "university",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 10,
+  "fact": "هيئة التدريس في Downe House Riyadh كلها من الإناث، وكل الوظائف المعلنة على TES للإناث فقط (المصدر: https://downehouseriyadh.com).",
+  "about": "Downe House Riyadh مدرسة بريطانية دولية للبنات في حي العقيق شمال الرياض افتُتحت عام 2022 بشراكة مع Downe House UK، ضمن مجموعة Cognita. تستقبل البنين والبنات من 3 إلى 9 سنوات ثم البنات فقط حتى 18 سنة، وهيئة التدريس كلها من الإناث.",
+  "facts": [
+   "مدرسة بريطانية للبنات في الرياض، افتُتحت 2022",
+   "شراكة مع Downe House UK (مجموعة Cognita)",
+   "هيئة تدريس نسائية بالكامل",
+   "الوظائف المعلنة على TES Female Only"
+  ],
+  "url": "https://downehouseriyadh.com",
+  "limited": false,
+  "warn": "الإيميل في الملف admissions@ للقبول؛ الموقع ينشر careers@downehouseriyadh.com للتوظيف. لكن الموقع يذكر أن هيئة التدريس كلها من الإناث (all-female faculty)، والوظائف المعلنة على TES (آخر موعد 12/12/2026) كلها Female Only. مدرسة شقيقة: Downe House Muscat أُرسل لها 2/12.",
+  "careers_url": "https://downehouseriyadh.com/careers/",
+  "vacancy": "",
+  "better_email": "careers@downehouseriyadh.com",
+  "better_email_src": "https://downehouseriyadh.com/careers/",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "هيئة التدريس في المدرسة كلها من الإناث وكل الوظائف المعلنة للإناث فقط، فلا تناسب متقدماً رجلاً."
+ },
+ {
+  "id": 15,
+  "fact": "مدرسة حدائق البيان في الخبر تدرّس منهجاً أمريكياً في العلوم والتقنية والهندسة والفنون والرياضيات (STEAM) معتمداً من Cognia، من الروضة حتى الصف الثاني عشر (المصدر: https://www.bayaan.com).",
+  "about": "مدرسة حدائق البيان (BGS) مدرسة خاصة في الخبر على طريق الأمير فيصل بن فهد، تعمل منذ أكثر من 25 عاماً. تدرّس منهجاً أمريكياً معتمداً من Cognia بتركيز على STEAM، من الروضة والتمهيدي حتى الصف الثاني عشر.",
+  "facts": [
+   "الخبر، المنطقة الشرقية",
+   "منهج أمريكي معتمد من Cognia بتركيز STEAM",
+   "أكثر من 25 عاماً",
+   "من الروضة حتى الصف 12"
+  ],
+  "url": "https://www.bayaan.com",
+  "limited": false,
+  "warn": "الإيميل في الملف bgsannouncements@bgs.edu.sa (للإعلانات، من دليل إدارابيا). استُخدم بدلاً منه info@bgs.edu.sa المنشور في الموقع الرسمي (MX يعمل). لا صفحة توظيف في الموقع. اللغة: الملف يقترح عربي، لكن المدرسة بمنهج أمريكي فوفق قاعدة المستخدم (المدارس الأمريكية بالإنجليزي) كُتبت بالإنجليزية.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@bgs.edu.sa",
+  "better_email_src": "https://www.bayaan.com",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 20,
+  "fact": "مدرسة KAUST تقع في حرم جامعة الملك عبدالله للعلوم والتقنية في ثول وتخدم مجتمع الجامعة من الروضة حتى الصف الثاني عشر (المصدر: https://tks.kaust.edu.sa/join-tks/careers).",
+  "about": "مدرسة KAUST (TKS) مدرسة دولية بمنهج البكالوريا الدولية في حرم جامعة الملك عبدالله للعلوم والتقنية في ثول، تخدم مجتمع الجامعة من الروضة حتى الصف الثاني عشر. التوظيف عبر منصات Search Associates وISS وGRC فقط.",
+  "facts": [
+   "ثول، داخل حرم جامعة KAUST",
+   "منهج IB من الروضة حتى الصف 12",
+   "وظائف دعم تعلم معلنة الآن",
+   "لا تقبل طلبات التوظيف بالإيميل"
+  ],
+  "url": "https://tks.kaust.edu.sa/join-tks/careers",
+  "limited": false,
+  "warn": "فرصة عمل معلنة: Learning Support (intensive needs) وElementary Learning Support (2026-27) وHigh School Learning Support (2027-28)، تتطلب 5+ سنوات (IB) ويفضَّل سنتان في التربية الخاصة. الموقع يصرّح: All faculty applicants must apply through Search Associates, ISS, or GRC. We do not accept applications submitted directly by email. الإيميلان في الملف لمكتبي الروضة والابتدائي. ← أخبر المستخدم ليقدّم عبر ISS أو Search Associates.",
+  "careers_url": "https://tks.kaust.edu.sa/join-tks/careers",
+  "vacancy": "Learning Support (intensive needs) / Elementary Learning Support (2026-27), High School Learning Support (2027-28) | https://tks.kaust.edu.sa/join-tks/careers | لا موعد محدد (الوظائف تُملأ عند إيجاد المرشح، الموسم حتى يناير)؛ التقديم عبر ISS / Search Associates / GRC فقط",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "المدرسة تصرّح بأنها لا تقبل طلبات التوظيف بالإيميل، والتقديم عبر منصات Search Associates وISS وGRC فقط (توجد وظائف دعم تعلم معلنة يقدّم عليها المستخدم عبر المنصة)."
+ },
+ {
+  "id": 25,
+  "fact": "مدرسة رحة الدولية في أبوظبي أول مدرسة في الإمارة تقدم برامج البكالوريا الدولية المتصلة (IB Continuum)، وتتبع مجموعة تعليم (المصدر: https://www.ris.ae).",
+  "about": "مدرسة رحة الدولية مدرسة بمنهج البكالوريا الدولية في أبوظبي تتبع مجموعة تعليم، لها حرمان في حدائق الراحة ومدينة خليفة. أول مدرسة IB Continuum في أبوظبي.",
+  "facts": [
+   "أبوظبي، حرمان (حدائق الراحة ومدينة خليفة)",
+   "IB Continuum، مجموعة تعليم",
+   "لا تقبل طلبات التوظيف غير المطلوبة"
+  ],
+  "url": "https://www.ris.ae/why-work-with-us/",
+  "limited": false,
+  "warn": "الموقع يصرّح: The school does not accept and will not respond to unsolicited job applications. الإيميلات المنشورة للقبول فقط، وfrontdesk@ غير منشور. استُبعدت أيضاً في تشغيل 5/12 للسبب نفسه. التوظيف عبر بوابة تعليم.",
+  "careers_url": "https://careers.taaleem.ae/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": true,
+  "drop_reason": "المدرسة تصرّح بأنها لا تقبل ولا ترد على طلبات التوظيف غير المطلوبة، والإيميلات المنشورة للقبول فقط (استُبعدت للسبب نفسه في 5/12)."
+ },
+ {
+  "id": 30,
+  "fact": "مدرسة دبي البريطانية في الإمارات هيلز (DBSEH) تتبع مجموعة تعليم وتعلّم طلاباً من 3 إلى 18 سنة في حرمين، وفي حرم Islands فريق للدمج (المصدر: https://www.dubaibritishschool.ae).",
+  "about": "مدرسة دبي البريطانية في الإمارات هيلز مدرسة بريطانية دولية تابعة لمجموعة تعليم في منطقة The Springs وThe Meadows بدبي، تعمل منذ 2005 ومصنفة متميزة من KHDA منذ 2017. تعلّم نحو 1500 طالب من 3 إلى 18 سنة في حرمين، والحرم الجديد Islands للصغار (Rising 3 إلى Year 2) وفيه فريق للدمج.",
+  "facts": [
+   "دبي، الإمارات هيلز، مجموعة تعليم",
+   "منهج بريطاني من 3 إلى 18 سنة، نحو 1500 طالب",
+   "حرمان، وفريق دمج في حرم Islands",
+   "التوظيف عبر بوابة تعليم"
+  ],
+  "url": "https://www.dubaibritishschool.ae",
+  "limited": false,
+  "warn": "الإيميل الوحيد المنشور admissions@ (القبول)، ولا إيميل توظيف؛ التوظيف عبر بوابة تعليم (10 وظائف حالياً لهذه المدرسة، لا شيء منها في التربية الخاصة أو الدمج). مدارس شقيقة من مجموعة تعليم: DBS Jumeirah Park (أُرسل 4/12) وDBS Jumeira (مسودة 5/12) بإيميلات مختلفة. قد يفضّل المستخدم تخطيها.",
+  "careers_url": "https://careers.taaleem.ae/en/job-search-results/?keyword=&trigger=company_name&company_name=Dubai%20British%20School%20Emirates%20Hills",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 35,
+  "fact": "صفحة التوظيف في مدرسة برايت رايدرز بدبي تعلن عن وظائف Special Educators وLSAs (المصدر: https://www.brightridersdubai.com/new-openings).",
+  "about": "مدرسة برايت رايدرز (BRS) مدرسة هندية بمنهج CBSE في مجمع دبي للاستثمار 1. لها سياسة دمج تتبع القانون الاتحادي 29 وسياسة دبي للتعليم الدامج 2017، ولديها قسم SEN. صفحة التوظيف تعلن الآن عن وظائف معلمي تربية خاصة ومساعدي دعم تعلم.",
+  "facts": [
+   "دبي، مجمع دبي للاستثمار 1",
+   "منهج CBSE الهندي",
+   "سياسة دمج وقسم SEN",
+   "وظيفة معلنة: Special Educators وLSAs"
+  ],
+  "url": "https://www.brightridersdubai.com/new-openings",
+  "limited": false,
+  "warn": "الاسم في الملف \"Indian Schools in dubai\" تسمية دليل؛ الجهة الحقيقية من النطاق والموقع هي Bright Riders School Dubai. وظيفة معلنة: Special Educators (بلا موعد نهائي)، والمتطلبات المعلنة: شهادة في التخصص + B.Ed وخبرة 3–4 سنوات. الصفحة تطلب إرسال السيرة إلى recruitment@brightridersdubai.com (MX يعمل).",
+  "careers_url": "https://www.brightridersdubai.com/new-openings",
+  "vacancy": "Special Educators | https://www.brightridersdubai.com/new-openings | لا موعد نهائي معلن (التقديم بإرسال السيرة إلى recruitment@brightridersdubai.com)",
+  "better_email": "recruitment@brightridersdubai.com",
+  "better_email_src": "https://www.brightridersdubai.com/new-openings",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 40,
+  "fact": "مدرسة جيمس الخليج الدولية في الورقاء بدبي تقدم المنهج الأمريكي مع مساقات Advanced Placement وبرنامج دبلوم البكالوريا الدولية (المصدر: https://www.gemsakns.com).",
+  "about": "مدرسة جيمس الخليج الدولية (AKIS) مدرسة بمنهج أمريكي معتمد من NEASC في الورقاء 4 بدبي، من الروضة حتى الصف الثاني عشر، وتضم أكثر من 80 جنسية. تقدم مسارين: المنهج الأمريكي مع AP ودبلوم البكالوريا الدولية، ولديها مركز تميز للغة العربية.",
+  "facts": [
+   "دبي، الورقاء 4، مجموعة جيمس",
+   "منهج أمريكي معتمد من NEASC + دبلوم IB",
+   "من الروضة حتى الصف 12، 80+ جنسية",
+   "التوظيف عبر بوابة جيمس"
+  ],
+  "url": "https://www.gemsakns.com",
+  "limited": false,
+  "warn": "info_akn@gemsedu.com منشور في الموقع الرسمي (MX يعمل). التوظيف المركزي عبر بوابة جيمس (لم تفتح البوابة وقت البحث، فلم يُتحقق من وظائف التربية الخاصة).",
+  "careers_url": "https://careers.gemseducation.com/en/job-search-results/?keyword=al%20khaleej&job_city=,ae,4,0&trigger=company_name&company_name=,AL%20KHALEEJ%20INTERNATIONAL%20SCHOOL&page=1",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 45,
+  "fact": "في مدرسة جيمس ويلينغتون الدولية فريق دعم للدمج يضم رئيس قسم الدمج، وتضع المدرسة أهداف الخطة التربوية الفردية للطلبة من أصحاب الهمم عند الحاجة (المصدر: https://www.wellingtoninternationalschool.com/Curriculum/Inclusion).",
+  "about": "مدرسة جيمس ويلينغتون الدولية (WIS) مدرسة بريطانية في دبي على مساحة ثمانية أفدنة، تقدم أيضاً البكالوريا الدولية في المرحلة الثانوية، وتعمل منذ أكثر من 20 عاماً. لها نهج دمج على مستوى المدرسة كلها، وفريق دعم الدمج يضم المدير ورئيس قسم الدمج، وتستخدم أهداف IEP للطلبة من أصحاب الهمم.",
+  "facts": [
+   "دبي، مجموعة جيمس",
+   "منهج بريطاني + IB للمرحلة الثانوية",
+   "فريق دعم الدمج ورئيس قسم الدمج",
+   "أهداف IEP لأصحاب الهمم"
+  ],
+  "url": "https://www.wellingtoninternationalschool.com/Curriculum/Inclusion",
+  "limited": false,
+  "warn": "reception_wis@gemsedu.com منشور في الموقع الرسمي (MX يعمل)، ولا إيميل توظيف خاص. التوظيف المركزي عبر بوابة جيمس. مدرسة مختلفة عن GEMS Wellington School Qatar (أُرسل لها 27/11).",
+  "careers_url": "https://careers.gemseducation.com/",
+  "vacancy": "",
+  "better_email": "",
+  "better_email_src": "",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ },
+ {
+  "id": 50,
+  "fact": "مدرسة العلوم الإبداعية الأمريكية في مليحة تجمع المنهج الأمريكي مع اللغة العربية والتربية الإسلامية والدراسات الاجتماعية للإمارات (المصدر: https://ascs.sch.ae/maliha/).",
+  "about": "مدرسة العلوم الإبداعية الأمريكية (ASCS) فرع مليحة في الشارقة، من مدارس العلوم الإبداعية التابعة لمجموعة بوخاطر للتعليم (BEAM). تدرّس المنهج الأمريكي مع العربية والتربية الإسلامية والدراسات الاجتماعية وفق متطلبات الإمارات، من الروضة حتى الثانوية، ولها بيان للدمج في موقعها.",
+  "facts": [
+   "الشارقة، مليحة، مجموعة BEAM (بوخاطر)",
+   "منهج أمريكي + عربي وإسلامية ودراسات اجتماعية",
+   "من الروضة حتى الثانوية",
+   "بيان دمج في الموقع"
+  ],
+  "url": "https://ascs.sch.ae/maliha/",
+  "limited": false,
+  "warn": "في الملف إيميلان: admissions@beam.co.ae (قبول المجموعة) وinfo@ascs.sch.ae. استُخدم info@ascs.sch.ae المنشور في موقع المدرسة (MX يعمل). لا صفحة توظيف ظاهرة في الموقع.",
+  "careers_url": "",
+  "vacancy": "",
+  "better_email": "info@ascs.sch.ae",
+  "better_email_src": "https://ascs.sch.ae/maliha/",
+  "kind": "school_intl",
+  "drop": false,
+  "drop_reason": ""
+ }
+]

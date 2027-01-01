@@ -1,0 +1,296 @@
+[
+ {
+  "doc_id": 1,
+  "to": "info@firststepqatar.com",
+  "name": "First Step Special Needs Center – فيرست ستيب",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 2,
+  "to": "info@lifeskillshubqa.com",
+  "name": "Life Skills Hub – لايف سكيلز هب",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 3,
+  "to": "info@odyssey-center.com",
+  "name": "Odyssey Center – مركز أوديسي",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "info@autismparentsqa.com",
+  "name": "Autism Parents Platform – منصة أهالي التوحد",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "alhidaya-alhilal@edu.gov.qa",
+  "name": "مدرسة الهداية لذوي الاحتياجات الخاصة- بنين",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 6,
+  "to": "alhidaya-alsakhama@edu.gov.qa",
+  "name": "مدرسة الهداية لذوي الاحتياجات الخاصة – الصخامة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "attarbia-b@edu.gov.qa",
+  "name": "مجمع التربية السمعية – بنين",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "doha-pdc@education.qa",
+  "name": "Doha International Center for Special Needs",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "handinhand-pdc@education.qa",
+  "name": "Hand in Hand for Special Needs",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "jumpstart-pdc@education.qa",
+  "name": "Jumpstart Center",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "info@astateqatar.com",
+  "name": "Arkansas State University Qatar (A-State Qatar)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "info@ceskpreschool.co",
+  "name": "CESK Pre-School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "babygardennursery@gmail.com",
+  "name": "Baby Garden Nursery - Beta",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "recruitment@gaiqatar.com",
+  "name": "Global Academy International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 15,
+  "to": "kingscollegemeasaimeer@education.qa",
+  "name": "King's College Doha – Mesaimeer",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "sherborne.alrayyan@education.qa",
+  "name": "Sherborne Qatar School – Al Rayyan",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "qataracademy.alwajba@education.qa",
+  "name": "Qatar Academy - Doha",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "isme@education.qa",
+  "name": "Michael E. DeBakey High School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 19,
+  "to": "jordanian@education.qa",
+  "name": "Jordanian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 20,
+  "to": "zenithheights@education.qa",
+  "name": "Zenith Heights Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "alshoumoukh.academy@education.qa",
+  "name": "Al Shoumoukh International Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "alroyalcrown@education.qa",
+  "name": "Al Royal Crown School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "info@oscar-academy.com",
+  "name": "Oscar Academy Doha",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 24,
+  "to": "info@alfoursan.qa",
+  "name": "Al Forsan Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "info@alashbalprimaryschool.com",
+  "name": "Al Ashbal Primary International School (Ain Khaled) – مدرسة الأشبال الابتدائية الدولية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "syrian.duhail@education.qa",
+  "name": "The Syrian School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "fifthassalamschool@education.qa",
+  "name": "The Fifth Assalam School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "atfalalghad.pri@education.qa",
+  "name": "Atfal Alghad Primary School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "britishmischool@education.qa",
+  "name": "British Modern International School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "solidrock@education.qa",
+  "name": "Solid Rock Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 31,
+  "to": "heritage@education.qa",
+  "name": "Heritage International Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 32,
+  "to": "premier@education.qa",
+  "name": "Premier Schools International Qatar",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "info@jellyfishnursery.com",
+  "name": "Jellyfish Nursery – حضانة جليفيش",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 34,
+  "to": "info@kalimatnursery.com",
+  "name": "Kalimat Private Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 35,
+  "to": "littleseedsnursery@lsn.education",
+  "name": "Little Seeds Nursery",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 36,
+  "to": "kinderacademy@education.qa",
+  "name": "Kinder Academy Nursery – حضانة كندر أكاديمي",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "pioneers.kg@education.qa",
+  "name": "Pioneers International Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 38,
+  "to": "birmingham.kg@education.qa",
+  "name": "Birmingham International Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "coventry-kg@education.qa",
+  "name": "Coventry Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 40,
+  "to": "bedford-kg@education.qa",
+  "name": "Bedford Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 41,
+  "to": "creative.kg@education.qa",
+  "name": "Creative International Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 42,
+  "to": "alhammad.kg@education.qa",
+  "name": "Al Hammad International Developed Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

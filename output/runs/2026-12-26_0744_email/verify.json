@@ -1,0 +1,254 @@
+[
+ {
+  "doc_id": 2,
+  "to": "ican.pdc@education.qa",
+  "name": "مركز آي كان للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 3,
+  "to": "scales-pdc@education.qa",
+  "name": "مركز سكيلز للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "mc@hiahealthcare.com",
+  "name": "مركز مينيسوتا للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "basira-pdc@education.qa",
+  "name": "مركز بصيرة للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 6,
+  "to": "basmat.pdc@education.qa",
+  "name": "مركز بصمة قدراتي للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "lavender.pdc@education.qa",
+  "name": "لافندر كير للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "happyworld.pdc@education.qa",
+  "name": "مركز هابي وورلد للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "noor-pdc@education.qa",
+  "name": "مركز نور للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "sanaalshams-pdc@education.qa",
+  "name": "مركز سنا الشمس للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "international-pdc@education.qa",
+  "name": "مركز انترناشونال للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "ispeak.pdc@education.qa",
+  "name": "مركز آي سبيك للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "montessori-pdc@education.qa",
+  "name": "مركز مونتيسوري للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "progress-pdc@education.qa",
+  "name": "مركز التقدم للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "duhail.pdc@education.qa",
+  "name": "مركز الدحيل للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "sanad-pdc@education.qa",
+  "name": "مركز سند للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "texas-pdc@education.qa",
+  "name": "مركز تكساس للأشخاص ذوي الإعاقة",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 20,
+  "to": "registrar.lagoon@newtonschools.sch.qa",
+  "name": "Newton International School - Lagoon",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "reg.nba-dafna@newtonschools.sch.qa",
+  "name": "Newton British Academy - Al Dafna",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "registrar.niasmash@newtonschools.sch.qa",
+  "name": "Newton International Academy - SMASH",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "Info.nbs@newtonschools.sch.qa",
+  "name": "Newton British School - Al Waab",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 24,
+  "to": "office@edisonqatar.com",
+  "name": "Edison International Academy - Muraikh",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "info.th@nais.qa",
+  "name": "Compass International School - Themaid",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "compass.algarafa@education.qa",
+  "name": "Compass International School - Gharrafa",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "info@anwarandalus.com",
+  "name": "Anwar Al Andalus School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "info@awtad.edu.jo",
+  "name": "Awtad Academy",
+  "verdict": "risky",
+  "reason": "النطاق awtad.edu.jo لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 30,
+  "to": "info@bna.edu.jo",
+  "name": "Balance Academy",
+  "verdict": "risky",
+  "reason": "النطاق bna.edu.jo لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 31,
+  "to": "info@brs.jo",
+  "name": "Bayat Alradwan School and kindergarten",
+  "verdict": "risky",
+  "reason": "النطاق brs.jo لا يستقبل بريداً (لا يوجد خادم بريد)"
+ },
+ {
+  "doc_id": 32,
+  "to": "info@cga.edu.jo",
+  "name": "Crown Global Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "info@alolaya.edu.sa",
+  "name": "Britus International School (BIS Al Olaya)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 34,
+  "to": "info@aldenhamprepriyadh.com",
+  "name": "Aldenham Prep Riyadh",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 36,
+  "to": "info@alfuratschools.edu.sa",
+  "name": "Alfurat Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "info@acs.edu.sa",
+  "name": "Academic City Schools",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 38,
+  "to": "info@lisq.ae",
+  "name": "Liwa International School, Al Qattara",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "info@pacembs.com",
+  "name": "Pace Modern British School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 40,
+  "to": "info@gipa.ae",
+  "name": "The Gulf International Private Academy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 41,
+  "to": "info@northgatebritishschool.com",
+  "name": "North Gate British Private School",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

@@ -17900,7 +17900,7 @@
   "date": "2026-12-22",
   "run": "2026-12-22_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "Jordan",
   "row": 34,
   "name": "New English School",
@@ -17911,7 +17911,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2027-01-01"
  },
  {
   "date": "2026-12-22",

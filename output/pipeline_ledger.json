@@ -23382,5 +23382,23 @@
   "gmail_id": "1a2c65b10b2d8107",
   "source": "gmail-direct 30/12 09:49 (خارج المكتب)",
   "note": "الرسالة ارتدت برد mailbox full (مؤقت)"
+ },
+ {
+  "date": "2027-01-01",
+  "run": "2026-12-23-0744-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 194,
+  "name": "Sharjah American International School, Abu Dhabi",
+  "email": "careers@saisabudhabi.com",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, SAIS Abu Dhabi | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2027-01-01"
  }
 ]

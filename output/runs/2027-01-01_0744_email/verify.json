@@ -1,0 +1,282 @@
+[
+ {
+  "doc_id": 1,
+  "to": "alzitoon.ummsalal@education.qa",
+  "name": "Al Zitoon (Olive) International School – Umm Salal",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 2,
+  "to": "noble-muaither@education.qa",
+  "name": "Noble International School – Muaither",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 3,
+  "to": "newton.lusail@education.qa",
+  "name": "Newton International Academy – Lusail",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 4,
+  "to": "newtonbritish.mashaf@education.qa",
+  "name": "Newton British Academy – Al Mashaf",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 5,
+  "to": "newton-muraykh@education.qa",
+  "name": "Newton British School – Muraykh",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 6,
+  "to": "newton.westbay@education.qa",
+  "name": "Newton International School – West Bay",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 7,
+  "to": "newton.oryx.kg@education.qa",
+  "name": "Newton British Kindergarten – Oryx",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 8,
+  "to": "newton.pearl.kg@education.qa",
+  "name": "Newton British Kindergarten – Pearl",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 9,
+  "to": "nobleindian.kg@education.qa",
+  "name": "Noble Indian Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 10,
+  "to": "glorious.kg@education.qa",
+  "name": "Glorious International Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 11,
+  "to": "victory.kg@education.qa",
+  "name": "Victory International Kindergarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 12,
+  "to": "alkhor.cbse@education.qa",
+  "name": "Al Khor International School – CBSE Curriculum",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 13,
+  "to": "kingdom.kg@education.qa",
+  "name": "Kingdom Kindrgarten",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 14,
+  "to": "bangladesh@education.qa",
+  "name": "Bangladesh Mashhoor Ul Haq Memorial High School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 15,
+  "to": "qpdukhanschool@qp.com.qa",
+  "name": "Dukhan English School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 16,
+  "to": "japan@education.qa",
+  "name": "Japan School of Doha",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 17,
+  "to": "aljaliaalturkiya@education.qa",
+  "name": "Turkish School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 18,
+  "to": "almujtama@education.qa",
+  "name": "Al-Mujtama Private School for Girls",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 19,
+  "to": "s.binzaid-pb@edu.gov.qa",
+  "name": "مدرسة سعيد بن زيد الإعدادية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 20,
+  "to": "t.obaidallah-pb@edu.gov.qa",
+  "name": "مدرسة طلحة بن عبيد الله الإعدادية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 21,
+  "to": "a.alaas-sb@edu.gov.qa",
+  "name": "مدرسة عمرو بن العاص الثانوية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 22,
+  "to": "a.binturky-p@edu.gov.qa",
+  "name": "مدرسة عبدالله بن تركي الابتدائية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 23,
+  "to": "a.binjassim-p@edu.gov.qa",
+  "name": "مدرسة عبدالله بن جاسم آل ثاني الابتدائية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 24,
+  "to": "alzubairbinalawam@edu.gov.qa",
+  "name": "مدرسة الزبير بن العوام الابتدائية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 25,
+  "to": "ahmed-mansour@edu.gov.qa",
+  "name": "مدرسة أحمد منصور الابتدائية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 26,
+  "to": "ibnalhaitham@edu.gov.qa",
+  "name": "مدرسة ابن الهيثم الابتدائية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 27,
+  "to": "qatar-pb@edu.gov.qa",
+  "name": "مدرسة قطر الابتدائية",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 28,
+  "to": "info@ahsrehab.org",
+  "name": "Al-Hussein Society For Hamperications Of Physically Challenge",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 29,
+  "to": "info@qrta.edu.jo",
+  "name": "Queen Rania Teacher Academy (QRTA)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 30,
+  "to": "info@sijal.org",
+  "name": "Sijal Institute for Arabic Language and Culture",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 31,
+  "to": "Admin@keyjordan.com",
+  "name": "Key Jordan - Amman",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 32,
+  "to": "info@aacmena.com",
+  "name": "AAC MENA - Aswar Akka Consultancy",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 33,
+  "to": "info@epicconsulting.co.uk",
+  "name": "Effective Performance Integral Consultancy Limited (EPIC)",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 34,
+  "to": "info@mayadin.edu.sa",
+  "name": "Al-Mayadin Institute for Training",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 35,
+  "to": "info@its2.com",
+  "name": "IT Security Training & Solutions – I(TS)2",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 36,
+  "to": "info@menadev.edu.sa",
+  "name": "MENA Company for Education & Development",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 37,
+  "to": "info@adnoc.sch.ae",
+  "name": "ADNOC Schools, Sas Al Nakhl",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 38,
+  "to": "Info@Masarschool.Com",
+  "name": "Masar Private School",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 39,
+  "to": "info@beaconhouse-fhz.ac.ae",
+  "name": "Beaconhouse Private School - Al Ain",
+  "verdict": "ok",
+  "reason": ""
+ },
+ {
+  "doc_id": 40,
+  "to": "info@elspvtdubai.com",
+  "name": "English Language School Dubai",
+  "verdict": "ok",
+  "reason": ""
+ }
+]

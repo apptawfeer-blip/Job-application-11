@@ -19051,7 +19051,7 @@
   "date": "2026-12-23",
   "run": "2026-12-23_0744_email",
   "channel": "email",
-  "status": "drafted",
+  "status": "sent",
   "country": "UAE",
   "row": 201,
   "name": "Al Rushed American School (ARAS)",
@@ -19062,7 +19062,8 @@
   "lang": "EN",
   "cv": "NoPhD",
   "type": "مدرسة",
-  "send_day": 1
+  "send_day": 1,
+  "sent_date": "2027-01-02"
  },
  {
   "date": "2026-12-23",

@@ -23407,5 +23407,23 @@
   "type": "مدرسة",
   "send_day": 0,
   "sent_date": "2027-01-01"
+ },
+ {
+  "date": "2027-01-02",
+  "run": "2026-12-23-0752-email",
+  "channel": "email",
+  "status": "sent",
+  "country": "UAE",
+  "row": 263,
+  "name": "PACE Springfield International School",
+  "email": "info@pacespringfield.com",
+  "phone": "",
+  "subject": "Application | Learning Support Teacher, PACE Springfield | Amer AlSaaideh",
+  "draft_id": "",
+  "lang": "EN",
+  "cv": "NoPhD",
+  "type": "مدرسة",
+  "send_day": 0,
+  "sent_date": "2027-01-02"
  }
 ]
